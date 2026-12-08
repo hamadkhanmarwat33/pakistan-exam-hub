@@ -22,6 +22,8 @@ topics = load_parts("topics-*.json"); questions = load_parts("questions-*.json")
 notes = load_parts("notes-*.json")
 past = load("past-papers.json")["items"]; affairs = load("current-affairs.json")["items"]
 notifications = load("notifications.json")["items"]
+authored_oneliners = load("one-liners.json")["items"] if (DATA/"one-liners.json").exists() else []
+authored_facts = load("facts.json")["items"] if (DATA/"facts.json").exists() else []
 SUB = {s["slug"]: s for s in subjects}; EXAM = {e["slug"]: e for e in exams}
 TOPIC = {t["slug"]: t for t in topics}
 q_by_subject = {}; q_by_topic = {}
@@ -44,49 +46,46 @@ LOGO = ('<svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true"><rec
 def header(p):
     exam_links = "".join(f'<a href="{p}exams/{s}.html">{esc(EXAM[s]["short_name"])} preparation</a>'
                          for s in ["fpsc","css","pms","ppsc","kppsc","spsc","bpsc"])
-    subj_links = "".join(f'<a href="{p}subjects/{s}.html">{esc(SUB[s]["name"])}</a>'
-                         for s in ["english-grammar","pakistan-affairs","general-knowledge","islamic-studies","everyday-science","computer-science","mathematics","current-affairs"])
+    cat_links = "".join(f'<a href="{p}categories/{c[0]}.html">{esc(c[1])}</a>' for c in CATEGORIES)
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap header-in">
 <a class="logo" href="{p}index.html">{LOGO}<span>Pakistan Exam Hub<small>{TAGLINE}</small></span></a>
 <button class="burger" aria-label="Open navigation menu" aria-expanded="false">☰</button>
 <nav class="main" aria-label="Main navigation"><ul>
 <li><a href="{p}index.html">Home</a></li>
-<li class="has-drop"><button aria-haspopup="true" aria-expanded="false">Exams ▾</button><div class="drop">
-{exam_links}<a href="{p}exams/index.html"><strong>All examinations →</strong></a></div></li>
+<li class="has-drop"><button aria-haspopup="true" aria-expanded="false">Competitive Exams ▾</button><div class="drop">
+{exam_links}<a href="{p}exams/index.html"><strong>All competitive exams →</strong></a></div></li>
 <li class="has-drop"><button aria-haspopup="true" aria-expanded="false">Subjects ▾</button><div class="drop">
-{subj_links}<a href="{p}subjects/index.html"><strong>All subjects →</strong></a></div></li>
-<li class="has-drop"><button aria-haspopup="true" aria-expanded="false">Practice ▾</button><div class="drop">
-<a href="{p}mcqs/index.html">MCQ Bank</a><a href="{p}practice-tests/index.html">Mock Tests</a>
-<a href="{p}practice-tests/index.html?mode=smart">Smart Practice</a>
-<a href="{p}daily-challenge/index.html">Daily Challenge</a>
-<a href="{p}dashboard/index.html">My Dashboard</a></div></li>
+{cat_links}<a href="{p}subjects/index.html"><strong>All subjects →</strong></a></div></li>
+<li><a href="{p}study-notes/index.html">Study Notes</a></li>
+<li><a href="{p}one-liners/index.html">One-Liners</a></li>
+<li><a href="{p}mcqs/index.html">MCQs &amp; Explanations</a></li>
 <li><a href="{p}past-papers/index.html">Past Papers</a></li>
 <li><a href="{p}current-affairs/index.html">Current Affairs</a></li>
-<li><a href="{p}study-notes/index.html">Study Notes</a></li>
+<li><a href="{p}search/index.html">Search</a></li>
 </ul></nav>
-<form class="header-search" action="{p}search/index.html" method="get" role="search">
-<label class="skip" for="hs">Search</label><input id="hs" name="q" type="search" placeholder="Search exams, MCQs…">
-<button class="btn small" type="submit">Search</button></form>
 </div></header>'''
 
 def footer(p):
     exam_links = "".join(f'<a href="{p}exams/{e["slug"]}.html">{esc(e["short_name"])}</a>' for e in exams[:10])
     subj_links = "".join(f'<a href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a>' for s in subjects[:10])
     return f'''<footer class="site"><div class="wrap"><div class="footer-grid">
-<div><h3>Pakistan Exam Hub</h3><p>{TAGLINE}. Free preparation for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, banking, teaching and other government job tests in Pakistan.</p>
+<div><h3>Pakistan Exam Hub</h3><p>{TAGLINE}. A notes-first study library for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, banking, teaching and other government job tests in Pakistan.</p>
 <p>Practice questions are original and labelled. Always confirm official advertisements, syllabus and dates on the official commission website.</p></div>
 <div><h3>Examinations</h3>{exam_links}<a href="{p}exams/index.html">All examinations</a></div>
 <div><h3>Subjects</h3>{subj_links}<a href="{p}subjects/index.html">All subjects</a></div>
-<div><h3>Practice &amp; Study</h3>
-<a href="{p}mcqs/index.html">MCQ Bank</a><a href="{p}practice-tests/index.html">Online Mock Tests</a>
-<a href="{p}daily-challenge/index.html">Daily Challenge</a><a href="{p}dashboard/index.html">Student Dashboard</a>
-<a href="{p}past-papers/index.html">Past Papers</a><a href="{p}study-notes/index.html">Study Notes</a>
-<a href="{p}current-affairs/index.html">Current Affairs</a><a href="{p}search/index.html">Search</a></div>
+<div><h3>Study Library</h3>
+<a href="{p}study-notes/index.html">Study Notes</a><a href="{p}one-liners/index.html">One-Liner Q&amp;A</a>
+<a href="{p}facts/index.html">Facts &amp; Figures</a><a href="{p}mcqs/index.html">MCQs with Answers</a>
+<a href="{p}past-papers/index.html">Solved Past Papers</a><a href="{p}current-affairs/index.html">Current Affairs Notes</a>
+<a href="{p}search/index.html">Search</a></div>
+<div><h3>Optional Practice</h3>
+<a href="{p}practice-tests/index.html">Mock Tests &amp; Smart Practice</a>
+<a href="{p}daily-challenge/index.html">Daily Challenge</a><a href="{p}dashboard/index.html">My Progress (browser-local)</a></div>
 <div><h3>About &amp; Trust</h3>
 <a href="{p}about.html">About Us</a><a href="{p}contact.html">Contact Us</a>
 <a href="{p}privacy-policy.html">Privacy Policy</a><a href="{p}terms.html">Terms and Conditions</a>
-<a href="{p}disclaimer.html">Disclaimer</a><a href="{p}leaderboard/index.html">Leaderboard</a></div>
+<a href="{p}disclaimer.html">Disclaimer</a></div>
 </div><div class="footer-bottom">© {datetime.date.today().year} Pakistan Exam Hub. Educational practice material only — not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS or any government body.</div>
 </div></footer>'''
 
@@ -135,89 +134,168 @@ def head_block(h1, lead):
 def exam_card(p, e):
     n = sum(1 for q in questions if e["slug"] in q.get("exam_categories", []))
     return (f'<a class="card" href="{p}exams/{e["slug"]}.html"><h3>{esc(e["name"])}</h3>'
-            f'<p>{esc(e["description"][:150])}…</p><span class="meta">{n} related practice MCQs · syllabus outline · mock test</span></a>')
+            f'<p>{esc(e["description"][:150])}…</p><span class="meta">{n} related MCQs with answers · syllabus outline · study subjects</span></a>')
 
 def subject_card(p, s):
     return (f'<a class="card" href="{p}subjects/{s["slug"]}.html"><h3>{esc(s["name"])}</h3><p>{esc(s["description"])}</p>'
-            f'<span class="meta">{len(topics_by_subject.get(s["slug"], []))} topic modules · {len(q_by_subject.get(s["slug"], []))} practice MCQs</span></a>')
+            f'<span class="meta">{len(topics_by_subject.get(s["slug"], []))} topic notes · {len(q_by_subject.get(s["slug"], []))} MCQs with answers · one-liners</span></a>')
+
+
+# Main study categories mapped from the real 24 subjects (no invented categories).
+CATEGORIES = [
+ ("english", "English", "Grammar, vocabulary and composition — the highest-weight subject in most tests.",
+  ["english-grammar", "english-vocabulary", "precis-and-composition"], "book"),
+ ("pakistan", "Pakistan Affairs & Studies", "Pakistan movement, constitution, geography and governance.",
+  ["pakistan-affairs", "pakistan-studies", "constitution-and-governance"], "flag"),
+ ("general-knowledge", "General Knowledge & World", "World GK, geography, history, organisations, economics and law basics.",
+  ["general-knowledge", "geography", "world-history", "international-relations", "economics", "political-science", "basic-law"], "globe"),
+ ("islamic-studies", "Islamic Studies", "Quran, Seerah, pillars, Islamic history and ethics.",
+  ["islamic-studies"], "moon"),
+ ("science", "Everyday & General Science", "Human body, physics, chemistry, biology, earth and space basics.",
+  ["everyday-science", "general-science"], "flask"),
+ ("computer", "Computer & IT", "Computer fundamentals, MS Office, internet, security and abbreviations.",
+  ["computer-science", "information-technology"], "monitor"),
+ ("maths-reasoning", "Mathematics & Reasoning", "Arithmetic, quantitative aptitude, analytical and logical reasoning.",
+  ["mathematics", "quantitative-aptitude", "analytical-reasoning", "logical-reasoning", "general-intelligence"], "sigma"),
+ ("current-affairs", "Current Affairs", "Concepts behind the news plus dated, sourced current-affairs notes.",
+  ["current-affairs"], "news"),
+]
+CAT_OF = {slug: (cslug, cname) for cslug, cname, _, slugs, _ in CATEGORIES for slug in slugs}
+ICONS = {
+ "book": '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/>',
+ "flag": '<path d="M5 21V4"/><path d="M5 4h13l-2.5 4L18 12H5"/>',
+ "globe": '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/>',
+ "moon": '<path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/>',
+ "flask": '<path d="M10 3h4M10 3v6l-5.5 9A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-3L14 9V3"/><path d="M8 15h8"/>',
+ "monitor": '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M9 20h6M12 16v4"/>',
+ "sigma": '<path d="M17 5H8l6 7-6 7h9"/>',
+ "news": '<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2"/><path d="M7 9h7M7 13h7M7 17h4"/>',
+ "note": '<path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h6M9 16h6"/>',
+ "bolt": '<path d="M13 2 4 14h6l-1 8 9-12h-6z"/>',
+ "check": '<circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5.5"/>',
+ "archive": '<rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10h14V9M10 13h4"/>',
+ "landmark": '<path d="M3 21h18M5 21v-9M9.5 21v-9M14.5 21v-9M19 21v-9M2.5 12 12 4l9.5 8z"/>',
+}
+def icon(name):
+    return (f'<span class="cat-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" '
+            f'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{ICONS[name]}</svg></span>')
+def cat_counts(slugs):
+    t = sum(len(topics_by_subject.get(x, [])) for x in slugs)
+    q = sum(len(q_by_subject.get(x, [])) for x in slugs)
+    n = sum(len(notes_by_subject.get(x, [])) for x in slugs)
+    return t, q, n
+def category_card(p, c):
+    cslug, cname, desc, slugs, ic = c
+    t, q, n = cat_counts(slugs)
+    return (f'<div class="card cat-card">{icon(ic)}<h3>{esc(cname)}</h3><p>{esc(desc)}</p>'
+            f'<span class="meta">{len(slugs)} subjects · {t} topic notes · {q} MCQs with answers · {q} one-liners'
+            + (f' · {n} study notes' if n else '') + '</span>'
+            f'<p style="margin-top:12px"><a class="btn small" href="{p}categories/{cslug}.html">Explore {esc(cname)}</a></p></div>')
 
 # ---------------- HOME ----------------
 def build_home():
     p = ""
-    popular = ["fpsc", "css", "ppsc", "kppsc", "spsc", "bpsc", "nts", "police"]
+    lib = [
+      ("note", "Study Notes", f"{len(notes)} revision notes plus {len(topics)} topic-wise explanations with key points, examples and common mistakes.", "study-notes/index.html", "Read study notes"),
+      ("bolt", "One-Liner Q&A", f"{len(questions)} short question → answer lines grouped by subject for memorisation and last-day revision.", "one-liners/index.html", "Read one-liners"),
+      ("check", "MCQs & Explanations", f"{len(questions)} important MCQs shown with options, correct answers and explanations — readable, no test session needed.", "mcqs/index.html", "Read MCQs with answers"),
+      ("archive", "Solved Past Papers", "Only verifiably sourced papers, with source and verification status shown. Nothing fabricated.", "past-papers/index.html", "Past papers library"),
+      ("news", "Current Affairs", "Dated, sourced current-affairs notes by category, plus the concepts behind the news.", "current-affairs/index.html", "Current affairs notes"),
+      ("landmark", "Competitive Exams", f"{len(exams)} examination categories — FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services and more — with syllabus outlines.", "exams/index.html", "Explore exams"),
+    ]
+    lib_cards = "".join(
+        f'<div class="card cat-card">{icon(ic)}<h3>{esc(t)}</h3><p>{esc(d)}</p>'
+        f'<p style="margin-top:12px"><a class="btn small" href="{u}">{esc(b)}</a></p></div>'
+        for ic, t, d, u, b in lib)
+    if notifications:
+        notif = '<section class="block"><div class="wrap"><h2>Latest verified notifications</h2><div class="grid">' + "".join(
+            f'<div class="card"><span class="badge">{esc(n.get("organization",""))}</span><h3>{esc(n["title"])}</h3>'
+            f'<p class="meta">Announced {esc(n.get("announcement_date",""))}'
+            + (f' · Last date {esc(n["last_date"])}' if n.get("last_date") else "")
+            + f' · {esc(n.get("verification_status",""))}</p>'
+            + (f'<p><a href="{esc(n["official_url"])}" target="_blank" rel="noopener">Official source</a></p>' if n.get("official_url") else "")
+            + "</div>" for n in notifications[:6]) + "</div></div></section>"
+    else:
+        notif = ""
     body = f'''<div class="hero"><div class="wrap">
-<h1>Prepare for Pakistan's competitive exams — free, in one place</h1>
-<p>FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS, OTS, PTS, police, banking, teaching and other government job tests. Study topic modules, practise {len(questions)} original MCQs with explanations, and take timed online mock tests.</p>
+<h1>Pakistan's competitive exam study library</h1>
+<p>Notes, one-liners, important facts and MCQs with answers and explanations for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS and other government job tests. Prepare by reading — no timed test session needed to learn.</p>
 <form class="hero-search" action="search/index.html" method="get" role="search">
-<label class="skip" for="hq">Search examinations, subjects and MCQs</label>
-<input id="hq" name="q" type="search" placeholder="Search exams, subjects, topics, MCQs…">
+<label class="skip" for="hq">Search subjects, topics, notes and MCQs</label>
+<input id="hq" name="q" type="search" placeholder="Search subjects, topics, notes, MCQs…">
 <button class="btn" type="submit">Search</button></form>
 <div class="hero-stats">
-<div><b>{len(exams)}</b>examination categories</div>
 <div><b>{len(subjects)}</b>subjects</div>
-<div><b>{len(topics)}</b>topic modules</div>
-<div><b>{len(questions)}</b>practice MCQs</div>
+<div><b>{len(topics)}</b>topic notes</div>
+<div><b>{len(questions)}</b>MCQs with answers</div>
+<div><b>{len(questions)}</b>one-liner Q&amp;A</div>
 <div><b>{len(notes)}</b>study notes</div></div></div></div>
 
-<section class="block"><div class="wrap"><h2>Popular examinations</h2>
-<p class="lead">Start with your commission or test type. Each page gives an indicative preparation outline, linked subjects, practice MCQs and a mock test. Official syllabus and eligibility are always confirmed on the official website.</p>
-<div class="grid">{''.join(exam_card(p, EXAM[s]) for s in popular)}</div>
-<p style="margin-top:16px"><a class="btn secondary" href="exams/index.html">Browse all examinations</a></p></div></section>
-
-<section class="block alt"><div class="wrap"><h2>Provincial public service commissions</h2>
-<p class="lead">PPSC (Punjab), KPPSC (Khyber Pakhtunkhwa), SPSC (Sindh) and BPSC (Balochistan) recruit for provincial government posts.</p>
-<div class="grid">{''.join(exam_card(p, EXAM[s]) for s in ["ppsc","kppsc","spsc","bpsc"])}</div></div></section>
-
-<div class="wrap">{ad_slot()}</div>
-
-<section class="block"><div class="wrap"><h2>Latest examination notifications</h2>
-<div class="empty"><h3>No verified notifications published yet</h3>
-<p>We only publish notifications we can verify against an official source — we never invent announcements or dates. Until verified notifications are added, check the official commission websites directly:</p>
-<p>{' · '.join(f'<a href="{e["official_url"]}" target="_blank" rel="noopener">{e["short_name"]}</a>' for e in exams if e["official_url"])}</p></div>
+<section class="block"><div class="wrap">
+<h2>Browse by category</h2>
+<p class="lead">Start with a main category, then move to its subjects, topic notes, one-liners and MCQs.</p>
+<div class="grid wide">{''.join(category_card(p, c) for c in CATEGORIES)}</div>
 </div></section>
 
-<section class="block alt"><div class="wrap"><h2>Study by subject</h2>
-<p class="lead">Topic-wise modules with explanations, key points, examples and common mistakes — each linked to practice MCQs.</p>
-<div class="grid">{''.join(subject_card(p, s) for s in subjects[:8])}</div>
-<p style="margin-top:16px"><a class="btn secondary" href="subjects/index.html">All {len(subjects)} subjects</a></p></div></section>
+<section class="block alt"><div class="wrap">
+<h2>The study library</h2>
+<div class="grid wide">{lib_cards}</div>
+</div></section>
+{notif}
+<div class="wrap">{ad_slot()}</div>
 
-<section class="block"><div class="wrap"><h2>Popular MCQ categories</h2>
-<p class="lead">Every question is an original practice or editorially prepared question with an explanation — clearly labelled, never presented as an official past-paper question.</p>
-<div class="chip-row">{''.join(f'<a class="chip" href="mcqs/index.html?subject={s["slug"]}">{esc(s["name"])} MCQs ({len(q_by_subject.get(s["slug"],[]))})</a>' for s in subjects if q_by_subject.get(s["slug"]))}</div>
-<p><a class="btn" href="mcqs/index.html">Open the MCQ Bank</a></p></div></section>
-
-<section class="block alt"><div class="wrap"><div class="two-col"><div>
-<h2>Online mock tests &amp; smart practice</h2>
-<p class="lead">Timed mock tests with a question navigator, mark-for-review, configurable negative marking, instant results and topic-wise analysis. Smart practice gives immediate feedback after every question. Your history is stored only in your browser.</p>
-<p><a class="btn" href="practice-tests/index.html">Start a mock test</a>
-<a class="btn secondary" href="practice-tests/index.html?mode=smart">Smart practice</a>
-<a class="btn ghost" href="daily-challenge/index.html">Daily challenge</a></p></div>
-<div class="card"><h3>How to prepare (first time here?)</h3><ol>
-<li>Find your examination and read its preparation outline.</li>
-<li>Study the linked subject modules topic by topic.</li>
-<li>Practise MCQs and read every explanation.</li>
-<li>Take a timed mock test and check your weak areas on the dashboard.</li>
-<li>Confirm the official advertisement, syllabus and dates on the commission website.</li></ol></div>
-</div></div></section>
-
-<section class="block"><div class="wrap"><h2>Recently added study material</h2>
-<div class="grid">{''.join(f'<a class="card" href="study-notes/{n["slug"]}.html"><span class="badge">{esc(n["type"])}</span><h3>{esc(n["title"])}</h3><p>{esc(n["summary"])}</p><span class="meta">{esc(SUB[n["subject_slug"]]["name"])}</span></a>' for n in notes[:6])}</div>
-<p style="margin-top:16px"><a class="btn secondary" href="study-notes/index.html">Study notes library</a></p></div></section>
-
-<section class="block alt"><div class="wrap"><div class="grid wide">
-<div class="card"><h3>Current affairs</h3><p>Dated, sourced current-affairs entries organised by category. We do not publish unverified news — the section is being built with a strict source policy.</p><p><a class="btn small secondary" href="current-affairs/index.html">Current affairs section</a></p></div>
-<div class="card"><h3>Past papers</h3><p>Our past-paper library structure is ready with commission, post, year and subject filters. No verified original papers are uploaded yet — we will never present an unofficial document as an authentic paper.</p><p><a class="btn small secondary" href="past-papers/index.html">Past papers library</a></p></div>
-<div class="card"><h3>Student resources</h3><p>Revision notes, formulas, timelines, important facts and a preparation guide — plus your browser-local dashboard with weak-area tracking.</p><p><a class="btn small secondary" href="dashboard/index.html">My dashboard</a> <a class="btn small ghost" href="study-notes/index.html">Resources</a></p></div>
+<section class="block"><div class="wrap"><div class="two-col"><div>
+<h2>How to prepare with this library</h2><ol>
+<li>Choose your category and subjects above.</li>
+<li>Read the topic notes — explanation, key points, examples, common mistakes.</li>
+<li>Memorise one-liners and important facts for each subject.</li>
+<li>Read MCQs with answers and explanations until concepts stick.</li>
+<li>Check your exam page for the syllabus outline, then confirm official details on the commission website.</li></ol></div>
+<div class="card"><h3>Honesty-first content</h3>
+<p>Practice MCQs are original and labelled. Syllabus pages are indicative outlines unless verified. Past papers, notifications and current affairs are only published with sources — empty sections stay honestly empty rather than filled with invented material.</p>
+<p class="meta">Optional self-check practice (mock tests) is available in the footer — reading always comes first here.</p></div>
 </div></div></section>'''
     ld = [{"@context": "https://schema.org", "@type": "Organization", "name": SITE, "url": BASE,
-           "description": TAGLINE + " — free competitive exam preparation for Pakistan."},
+           "description": TAGLINE + " — a notes-first study library for Pakistan competitive exams."},
           {"@context": "https://schema.org", "@type": "WebSite", "name": SITE, "url": BASE,
            "potentialAction": {"@type": "SearchAction",
                                "target": BASE + "search/index.html?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
-    page("index.html", "Pakistan Exam Hub — FPSC, PPSC, CSS & Government Job Test Preparation",
-         "Free preparation for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS and other Pakistan government job tests: topic modules, practice MCQs with explanations, online mock tests and study notes.",
+    page("index.html", "Pakistan Exam Hub — Notes, One-Liners & MCQs with Answers for FPSC, PPSC, CSS",
+         "Notes-first study library for Pakistan competitive exams: subject notes, topic explanations, one-liner Q&A, important facts and MCQs with answers and explanations for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS and NTS.",
          body, jsonld=ld)
+
+def build_categories():
+    p = "../"
+    for cslug, cname, desc, slugs, ic in CATEGORIES:
+        t, q, n = cat_counts(slugs)
+        sub_cards = ""
+        for slug in slugs:
+            s_ = SUB[slug]
+            sub_cards += (f'<div class="card"><h3>{esc(s_["name"])}</h3><p>{esc(s_["description"])}</p>'
+                          f'<span class="meta">{len(topics_by_subject.get(slug, []))} topic notes · '
+                          f'{len(q_by_subject.get(slug, []))} MCQs with answers · {len(q_by_subject.get(slug, []))} one-liners'
+                          + (f' · {len(notes_by_subject.get(slug, []))} study notes' if notes_by_subject.get(slug) else '') + '</span>'
+                          f'<p style="margin-top:12px"><a class="btn small" href="{p}subjects/{slug}.html">Explore {esc(s_["name"])}</a> '
+                          f'<a class="btn small ghost" href="{p}one-liners/{slug}.html">One-liners</a> '
+                          f'<a class="btn small ghost" href="{p}mcqs/{slug}.html">MCQs</a></p></div>')
+        topic_links = ""
+        for slug in slugs:
+            ts = topics_by_subject.get(slug, [])
+            if ts:
+                topic_links += f'<h3 style="margin-top:20px">{esc(SUB[slug]["name"])} topics</h3><div class="chip-row">' + \
+                    "".join(f'<a class="chip" href="{p}topics/{x["slug"]}.html">{esc(x["title"])}</a>' for x in ts) + "</div>"
+        body = head_block(f"{cname} — Notes, One-Liners & MCQs",
+                          f"{desc} {len(slugs)} subjects, {t} topic notes, {q} MCQs with answers and {q} one-liner Q&A.")
+        body += f'''<section class="block"><div class="wrap">
+<h2>Subjects in {esc(cname)}</h2><div class="grid wide">{sub_cards}</div>
+{topic_links}
+{ad_slot()}</div></section>'''
+        page(f"categories/{cslug}.html",
+             f"{cname} Category — Subjects, Notes, One-Liners & MCQs | Pakistan Exam Hub",
+             f"{desc} {t} topic notes, {q} MCQs with answers and explanations, and one-liner revision for Pakistan competitive exams.",
+             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"), (cname, None)])
+
 
 # ---------------- EXAMS ----------------
 def build_exams():
@@ -228,7 +306,7 @@ def build_exams():
               ("Agencies & forces", ["police", "fia", "asf", "anf", "armed-forces"]),
               ("Other recruitment", ["federal-government", "banking", "teaching", "other-public-sector"])]
     body = head_block("All Examinations — Pakistan Competitive Exam Directory",
-        "Every major competitive examination and recruitment test category in Pakistan. Open a category for its preparation outline, linked subjects, practice MCQs and mock test.")
+        "Every major competitive examination and recruitment test category in Pakistan. Open a category for its preparation outline, subjects to study, notes, one-liners and MCQs with answers.")
     body += '<section class="block"><div class="wrap">'
     for gname, slugs in groups:
         body += f'<h2 style="margin-top:26px">{esc(gname)}</h2><div class="grid">' + \
@@ -244,7 +322,7 @@ def build_exams():
     body += '<section class="block"><div class="wrap"><div class="grid">' + \
             "".join(exam_card(p, EXAM[s]) for s in ["nts", "ots", "pts", "sts"]) + "</div>" + ad_slot() + "</div></section>"
     page("exams/testing-services.html", "Testing Services Pakistan — NTS, OTS, PTS, STS Test Preparation | Pakistan Exam Hub",
-         "Prepare for NTS, OTS, PTS and STS recruitment tests in Pakistan with subject modules, practice MCQs and online mock tests.",
+         "Prepare for NTS, OTS, PTS and STS recruitment tests in Pakistan with subject notes, one-liners and MCQs with answers and explanations.",
          body, breadcrumbs=[("Home", "index.html"), ("Examinations", "exams/index.html"), ("Testing Services", None)])
     # detail pages
     for e in exams:
@@ -255,14 +333,14 @@ def build_exams():
         syllabus_rows = "".join(
             f'<tr><td><a href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a></td>'
             f'<td>{len(topics_by_subject.get(s["slug"], []))} modules</td>'
-            f'<td><a href="{p}mcqs/index.html?subject={s["slug"]}">{len(q_by_subject.get(s["slug"], []))} MCQs</a></td>'
-            f'<td><a href="{p}practice-tests/index.html?mode=smart&subject={s["slug"]}">Practise</a></td></tr>' for s in subs)
+            f'<td><a href="{p}mcqs/{s["slug"]}.html">{len(q_by_subject.get(s["slug"], []))} MCQs with answers</a></td>'
+            f'<td><a href="{p}one-liners/{s["slug"]}.html">One-liners</a></td></tr>' for s in subs)
         body = head_block(f'{e["name"]} ({e["short_name"]}) — Test Preparation',
                           esc(e["description"]))
         body += f'''<section class="block"><div class="wrap"><div class="two-col"><div>
 <h2>Syllabus &amp; preparation outline</h2>
 <div class="notice"><strong>{esc(e["syllabus_note"])}</strong> The subject areas below are typical preparation areas for this category, linked to our study modules and practice questions. They are not a substitute for the official syllabus.</div>
-<div class="table-scroll"><table><thead><tr><th>Preparation area</th><th>Modules</th><th>Practice MCQs</th><th>Smart practice</th></tr></thead>
+<div class="table-scroll"><table><thead><tr><th>Preparation area</th><th>Modules</th><th>MCQs with answers</th><th>One-liners</th></tr></thead>
 <tbody>{syllabus_rows}</tbody></table></div>
 <h2>Eligibility, marks &amp; duration</h2>
 <div class="table-scroll"><table><tbody>
@@ -272,23 +350,24 @@ def build_exams():
 <tr><th>Duration</th><td>{esc(e["duration"])}</td></tr>
 <tr><th>Official source</th><td>{official}</td></tr>
 </tbody></table></div>
-<h2>Practice for {esc(e["short_name"])}</h2>
-<p>{n_q} of our practice MCQs are tagged relevant to this category. Mock tests below are <strong>illustrative practice simulations</strong> with configurable questions, duration and marking — not the official pattern.</p>
-<p><a class="btn" href="{p}practice-tests/index.html?category={e["slug"]}&title={esc(e["short_name"])}+Practice+Mock">Start {esc(e["short_name"])} mock test</a>
-<a class="btn secondary" href="{p}mcqs/index.html?category={e["slug"]}">Browse related MCQs</a>
-<a class="btn ghost" href="{p}past-papers/index.html">Past papers</a></p>
+<h2>Study material for {esc(e["short_name"])}</h2>
+<p>{n_q} of our MCQs are tagged relevant to this category. Read them with answers and explanations, study the subject notes above, and revise the one-liners — no timed session needed.</p>
+<p><a class="btn" href="{p}mcqs/index.html?category={e["slug"]}">Read related MCQs with answers</a>
+<a class="btn secondary" href="{p}one-liners/index.html">One-liner revision</a>
+<a class="btn ghost" href="{p}past-papers/index.html">Solved past papers</a></p>
+<p class="meta">Optional self-check: <a href="{p}practice-tests/index.html?category={e["slug"]}&title={esc(e["short_name"])}+Practice+Mock">illustrative mock test</a> (configurable; not the official pattern).</p>
 {ad_slot()}
 </div><aside>
 <div class="card"><h3>Related subjects</h3><ul class="tight">
 {''.join(f'<li><a href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a></li>' for s in subs)}</ul></div>
 <div class="card" style="margin-top:16px"><h3>Notifications</h3>
-<p>No verified {esc(e["short_name"])} notifications are published here yet. Always confirm announcements and last dates on the official source above.</p></div>
+{''.join(f'<p><strong>{esc(n["title"])}</strong><br><span class="meta">Announced {esc(n.get("announcement_date",""))}' + (f' · Last date {esc(n["last_date"])}' if n.get("last_date") else "") + f' · {esc(n.get("verification_status",""))}</span>' + (f'<br><a href="{esc(n["official_url"])}" target="_blank" rel="noopener">Official source</a>' if n.get("official_url") else "") + '</p>' for n in notifications if n.get("exam_slug")==e["slug"]) or f'<p>No verified {esc(e["short_name"])} notifications are published here yet. Always confirm announcements and last dates on the official source above.</p>'}</div>
 <div class="card" style="margin-top:16px"><h3>Other examinations</h3><ul class="tight">
 {''.join(f'<li><a href="{x["slug"]}.html">{esc(x["short_name"])}</a></li>' for x in exams if x["slug"] != e["slug"])}</ul></div>
 </aside></div></div></section>'''
         page(f'exams/{e["slug"]}.html',
-             f'{e["short_name"]} Test Preparation — Syllabus Outline, MCQs & Mock Tests | Pakistan Exam Hub',
-             f'Prepare for {e["name"]} ({e["short_name"]}) tests: indicative syllabus outline, subject modules, {n_q} related practice MCQs with explanations and online mock tests. Confirm official details on the official website.',
+             f'{e["short_name"]} Preparation — Syllabus Outline, Notes, One-Liners & MCQs with Answers | Pakistan Exam Hub',
+             f'Prepare for {e["name"]} ({e["short_name"]}) by reading: indicative syllabus outline, subject notes, one-liners and {n_q} related MCQs with answers and explanations. Confirm official details on the official website.',
              body, breadcrumbs=[("Home", "index.html"), ("Examinations", "exams/index.html"), (e["short_name"], None)])
 
 # ---------------- SUBJECTS & TOPICS ----------------
@@ -298,7 +377,8 @@ def build_subjects():
     for s in subjects: groups.setdefault(s["group"], []).append(s)
     body = head_block("All Subjects — Subject-wise Exam Preparation",
         f"{len(subjects)} subjects covering English, Pakistan Affairs, General Knowledge, Islamic Studies, science, computer, mathematics and reasoning — with topic modules and practice MCQs.")
-    body += '<section class="block"><div class="wrap">'
+    body += '<section class="block"><div class="wrap"><h2>Browse by category</h2><div class="grid wide">' + \
+            "".join(category_card(p, c) for c in CATEGORIES) + "</div>"
     for g, items in groups.items():
         body += f'<h2 style="margin-top:26px">{esc(g)}</h2><div class="grid">' + \
                 "".join(subject_card(p, s) for s in items) + "</div>"
@@ -315,19 +395,20 @@ def build_subjects():
             '<div class="empty"><h3>Topic modules coming soon</h3><p>Use the practice MCQs and study notes below meanwhile.</p></div>'
         body = head_block(f'{s["name"]} — Preparation, Topics & MCQs', esc(s["description"]))
         body += f'''<section class="block"><div class="wrap">
-<p><a class="btn" href="{p}mcqs/index.html?subject={s["slug"]}">{len(q_by_subject.get(s["slug"], []))} {esc(s["name"])} MCQs</a>
-<a class="btn secondary" href="{p}practice-tests/index.html?mode=smart&subject={s["slug"]}">Smart practice</a>
-<a class="btn ghost" href="{p}practice-tests/index.html?subject={s["slug"]}&title={esc(s["name"].replace(" ", "+"))}+Mock">Mock test</a></p>
-<h2>Topic modules</h2><div class="grid">{topic_cards}</div>
+<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">Read {len(q_by_subject.get(s["slug"], []))} {esc(s["name"])} MCQs with answers</a>
+<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a>
+<a class="btn ghost" href="{p}study-notes/index.html">Study notes</a></p>
+<h2>Topic notes</h2><div class="grid">{topic_cards}</div>
 <h2 style="margin-top:30px">Revision guidance</h2><p>{esc(s["revision_guidance"])}</p>
 {('<h2>Study notes</h2><div class="grid">' + ''.join(f'<a class="card" href="{p}study-notes/{n["slug"]}.html"><span class="badge">{esc(n["type"])}</span><h3>{esc(n["title"])}</h3><p>{esc(n["summary"])}</p></a>' for n in ns) + '</div>') if ns else ''}
 <h2 style="margin-top:30px">Relevant examinations</h2>
 <div class="chip-row">{''.join(f'<a class="chip" href="{p}exams/{x}.html">{esc(EXAM[x]["short_name"])}</a>' for x in s["related_exams"] if x in EXAM)}</div>
 {ad_slot()}</div></section>'''
         page(f'subjects/{s["slug"]}.html',
-             f'{s["name"]} MCQs, Topics & Preparation for Pakistan Exams | Pakistan Exam Hub',
-             f'{s["description"]} {len(ts)} topic modules and {len(q_by_subject.get(s["slug"], []))} practice MCQs with explanations.',
-             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"), (s["name"], None)])
+             f'{s["name"]} Notes, One-Liners & MCQs with Answers | Pakistan Exam Hub',
+             f'{s["description"]} {len(ts)} topic notes, one-liner Q&A and {len(q_by_subject.get(s["slug"], []))} MCQs with answers and explanations to read and revise.',
+             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                                (CAT_OF[s["slug"]][1], f'categories/{CAT_OF[s["slug"]][0]}.html'), (s["name"], None)])
     # topic pages
     for t in topics:
         s = SUB[t["subject_slug"]]
@@ -350,10 +431,10 @@ def build_subjects():
 <h2>Examples</h2>{''.join(f'<div class="card" style="margin-bottom:12px"><h3>{esc(e["title"])}</h3><p>{esc(e["body"])}</p></div>' for e in t["examples"])}
 <h2>Common mistakes</h2><ul class="tight">{''.join(f'<li>{esc(x)}</li>' for x in t["common_mistakes"])}</ul>
 {ad_slot()}
-<h2>Practice questions on this topic ({len(qs)})</h2>
+<h2>Important MCQs on this topic — with answers ({len(qs)})</h2>
 {sample_html if sample_html else '<div class="empty"><h3>No practice questions for this topic yet</h3></div>'}
-<p><a class="btn" href="{p}mcqs/index.html?subject={s["slug"]}&topic={t["slug"]}">All {esc(t["title"])} MCQs</a>
-<a class="btn secondary" href="{p}practice-tests/index.html?mode=smart&subject={s["slug"]}&topic={t["slug"]}">Smart practice: this topic</a></p>
+<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">All {esc(s["name"])} MCQs with answers</a>
+<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>
 </article><aside>
 <div class="card"><h3>{esc(s["name"])} topics</h3><ul class="tight">
 <li><a href="{p}subjects/{s["slug"]}.html"><strong>← {esc(s["name"])} overview</strong></a></li>
@@ -367,6 +448,7 @@ def build_subjects():
              f'{t["summary"]} Key points, examples, common mistakes and {len(qs)} practice MCQs with explanations.',
              body, jsonld=ld,
              breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                          (CAT_OF[s["slug"]][1], f'categories/{CAT_OF[s["slug"]][0]}.html'),
                           (s["name"], f'subjects/{s["slug"]}.html'), (t["title"], None)])
 
 # ---------------- NOTES ----------------
@@ -391,8 +473,8 @@ def build_notes():
 {''.join(f'<p>{esc(x)}</p>' for x in n["body"])}
 <h2>Key points</h2><ul class="tight">{''.join(f'<li>{esc(x)}</li>' for x in n["items"])}</ul>
 <div class="notice info">{esc(n["source_note"])}</div>
-<p><a class="btn" href="{p}mcqs/index.html?subject={s["slug"]}">{esc(s["name"])} MCQs</a>
-<a class="btn secondary" href="{p}practice-tests/index.html?mode=smart&subject={s["slug"]}">Smart practice</a></p>
+<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">{esc(s["name"])} MCQs with answers</a>
+<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>
 {ad_slot()}</article></div></section>
 <script>document.addEventListener("DOMContentLoaded",function(){{if(window.ETStore)ETStore.addRecentNote({json.dumps(n["slug"])},{json.dumps(n["title"])});}});</script>'''
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": n["title"],
@@ -401,15 +483,40 @@ def build_notes():
              n["summary"], body, jsonld=ld,
              breadcrumbs=[("Home", "index.html"), ("Study Notes", "study-notes/index.html"), (n["title"], None)])
 
-# ---------------- MCQ BANK / PAST PAPERS / CURRENT AFFAIRS ----------------
+# ---------------- MCQ READING / ONE-LINERS / FACTS ----------------
+def mcq_reading_html(q, p, num=None):
+    letters = "ABCD"
+    opts = "".join(
+        f'<li class="{"correct" if i == q["answer_index"] else ""}"><span class="opt-letter">{letters[i]}.</span> {esc(o)}'
+        + (' <strong>✓ Correct answer</strong>' if i == q["answer_index"] else '') + "</li>"
+        for i, o in enumerate(q["options"]))
+    return (f'<article class="mcq"><p><span class="badge amber">{esc(q["label"])} question</span> '
+            f'<span class="badge grey">{esc(q.get("topic") or "")}</span> '
+            f'<span class="badge grey">{esc(q["difficulty"])}</span></p>'
+            f'<p class="q">{(str(num) + ". ") if num else ""}{esc(q["question"])}</p>'
+            f'<ul class="options-read">{opts}</ul>'
+            f'<div class="explain show"><strong>Explanation:</strong> {esc(q["explanation"])}'
+            f'<br><small>{esc(q.get("source_note") or "")}'
+            + (f' · Source: <a href="{esc(q["source_url"])}" target="_blank" rel="noopener">{esc(q["source_url"])}</a>' if q.get("source_url") else '')
+            + (f' · Verification: {esc(q["verification_status"])}' if q.get("verification_status") else '')
+            + f' · <a href="{p}topics/{esc(q["topic_slug"])}.html">Revise this topic</a></small></div></article>')
+
 def build_mcqs():
     p = "../"
     subj_opts = "".join(f'<option value="{s["slug"]}">{esc(s["name"])}</option>' for s in subjects)
     cat_opts = "".join(f'<option value="{e["slug"]}">{esc(e["short_name"])}</option>' for e in exams)
-    body = head_block("MCQ Bank — Practice Questions with Explanations",
-        f"{len(questions)} original practice and editorially prepared MCQs across {len(subjects)} subjects. Every question is labelled and explained. None of these is presented as an official past-paper question.")
+    cards = "".join(
+        f'<div class="card"><h3>{esc(s_["name"])} MCQs</h3><p>{esc(s_["description"])}</p>'
+        f'<span class="meta">{len(q_by_subject.get(s_["slug"], []))} questions with answers &amp; explanations</span>'
+        f'<p style="margin-top:12px"><a class="btn small" href="{s_["slug"]}.html">Read {esc(s_["name"])} MCQs</a></p></div>'
+        for s_ in subjects if q_by_subject.get(s_["slug"]))
+    body = head_block("MCQs & Explanations — Read Questions with Answers",
+        f"{len(questions)} important MCQs across {len(subjects)} subjects, shown with options, correct answers and explanations. Read and revise them like notes — no timed test session needed.")
     body += f'''<section class="block"><div class="wrap">
-<div class="notice info"><strong>Question labels:</strong> <span class="badge amber">Practice</span> and <span class="badge amber">Editorially Prepared</span> questions are written by us for practice. We do not label anything “Verified Past Paper” or “Officially Sourced” unless it genuinely is — currently no questions carry those labels.</div>
+<div class="notice info"><strong>Question labels:</strong> <span class="badge amber">Practice</span> and <span class="badge amber">Editorially Prepared</span> questions are original questions written by us. Nothing is labelled “Verified Past Paper” or “Officially Sourced” unless it genuinely is — currently no questions carry those labels.</div>
+<h2>Read MCQs by subject</h2><div class="grid wide">{cards}</div>
+<h2 style="margin-top:32px">Search &amp; filter all MCQs</h2>
+<p class="lead">Answers and explanations are visible by default. Use filters to build a revision list by subject, topic, difficulty or exam category.</p>
 <form class="filters" onsubmit="return false">
 <label>Subject <select id="f-subject"><option value="">All subjects</option>{subj_opts}</select></label>
 <label>Topic <select id="f-topic"><option value="">All topics</option></select></label>
@@ -420,18 +527,176 @@ def build_mcqs():
 <p id="mcq-count" aria-live="polite"></p>
 <div id="mcq-list"></div>
 <p style="text-align:center"><button class="btn secondary" id="mcq-more" type="button">Load more questions</button></p>
-<p><a class="btn" href="{p}practice-tests/index.html">Take a timed mock test</a>
-<a class="btn ghost" href="{p}practice-tests/index.html?mode=smart">Smart practice mode</a></p>
+<p class="meta">Prefer short revision lines? See <a href="{p}one-liners/index.html">one-liner Q&amp;A by subject</a>. Optional self-check: <a href="{p}practice-tests/index.html">practice area</a>.</p>
 </div></section>'''
-    page("mcqs/index.html", f"MCQ Bank — {len(questions)} Practice MCQs with Answers & Explanations | Pakistan Exam Hub",
-         "Free MCQ bank for FPSC, PPSC, CSS, NTS and government job tests in Pakistan: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths MCQs with explanations.",
+    page("mcqs/index.html", f"MCQs with Answers & Explanations — {len(questions)} Questions | Pakistan Exam Hub",
+         "Read MCQs with correct answers and explanations for FPSC, PPSC, CSS, NTS and government job tests: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths.",
          body, extra_scripts=("data-questions.js", "mcq.js"),
-         breadcrumbs=[("Home", "index.html"), ("MCQ Bank", None)])
+         breadcrumbs=[("Home", "index.html"), ("MCQs & Explanations", None)])
+    # per-subject static reading pages (answers in HTML, printable)
+    for s_ in subjects:
+        qs = q_by_subject.get(s_["slug"], [])
+        if not qs: continue
+        cslug, cname = CAT_OF[s_["slug"]]
+        grouped = ""
+        num = 0
+        for t in topics_by_subject.get(s_["slug"], []):
+            tqs = [q for q in qs if q["topic_slug"] == t["slug"]]
+            if not tqs: continue
+            grouped += f'<h2 style="margin-top:28px">{esc(t["title"])}</h2>'
+            for q in tqs:
+                num += 1; grouped += mcq_reading_html(q, p, num)
+        rest = [q for q in qs if q["topic_slug"] not in {t["slug"] for t in topics_by_subject.get(s_["slug"], [])}]
+        if rest:
+            grouped += '<h2 style="margin-top:28px">More questions</h2>'
+            for q in rest:
+                num += 1; grouped += mcq_reading_html(q, p, num)
+        body = head_block(f'{s_["name"]} MCQs with Answers & Explanations',
+            f'{len(qs)} {esc(s_["name"])} MCQs to read and revise — every question with its options, correct answer and explanation. Print-friendly: use your browser print option for offline revision.')
+        body += f'''<section class="block"><div class="wrap">
+<p><a class="btn secondary" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes &amp; topics</a>
+<a class="btn ghost" href="{p}one-liners/{s_["slug"]}.html">{esc(s_["name"])} one-liners</a></p>
+{grouped}
+{ad_slot()}</div></section>'''
+        page(f'mcqs/{s_["slug"]}.html',
+             f'{s_["name"]} MCQs with Answers & Explanations ({len(qs)} Questions) | Pakistan Exam Hub',
+             f'Read {len(qs)} {s_["name"]} MCQs with correct answers and explanations for Pakistan competitive exams. Original practice and editorially prepared questions, clearly labelled.',
+             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                                (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
+                                ("MCQs with Answers", None)])
+
+def build_oneliners():
+    p = "../"
+    authored_by_subject = {}
+    for a in authored_oneliners:
+        authored_by_subject.setdefault(a.get("subject_slug", ""), []).append(a)
+    total = len(questions) + len(authored_oneliners)
+    cards = "".join(
+        f'<div class="card"><h3>{esc(s_["name"])} one-liners</h3>'
+        f'<span class="meta">{len(q_by_subject.get(s_["slug"], [])) + len(authored_by_subject.get(s_["slug"], []))} one-liner Q&amp;A</span>'
+        f'<p style="margin-top:12px"><a class="btn small" href="{s_["slug"]}.html">Read one-liners</a></p></div>'
+        for s_ in subjects if q_by_subject.get(s_["slug"]) or authored_by_subject.get(s_["slug"]))
+    body = head_block("One-Liner Questions & Answers — Fast Revision",
+        f"{total} one-liner Q&A grouped by subject. Each line is a question with its correct answer, derived from our labelled practice/editorial MCQ bank"
+        + (f" plus {len(authored_oneliners)} authored one-liners with sources" if authored_oneliners else "")
+        + " — no invented facts.")
+    body += f'''<section class="block"><div class="wrap">
+<div class="notice info">One-liners below are derived from our original <strong>Practice</strong> / <strong>Editorially Prepared</strong> MCQs (question → correct answer). For the full options and explanation, open the subject MCQ reading page. Authored one-liners, when added, carry their own source and verification status.</div>
+<div class="grid wide">{cards}</div>
+{ad_slot()}</div></section>'''
+    page("one-liners/index.html", f"One-Liner Q&A for Pakistan Competitive Exams ({total}) | Pakistan Exam Hub",
+         "One-liner questions and answers by subject for FPSC, PPSC, CSS and government job test revision: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths.",
+         body, breadcrumbs=[("Home", "index.html"), ("One-Liners", None)])
+    for s_ in subjects:
+        qs = q_by_subject.get(s_["slug"], [])
+        auth = authored_by_subject.get(s_["slug"], [])
+        if not qs and not auth: continue
+        cslug, cname = CAT_OF[s_["slug"]]
+        items = ""
+        for a in auth:
+            items += (f'<li><strong>{esc(a["question"])}</strong> — <span class="answer">{esc(a["answer"])}</span> '
+                      f'<span class="meta">Authored one-liner'
+                      + (f' · <a href="{esc(a["source_url"])}" target="_blank" rel="noopener">source</a>' if a.get("source_url") else '')
+                      + (f' · {esc(a["verification_status"])}' if a.get("verification_status") else '') + '</span></li>')
+        for q in qs:
+            items += (f'<li><strong>{esc(q["question"])}</strong> — <span class="answer">{esc(q["options"][q["answer_index"]])}</span> '
+                      f'<span class="meta">{esc(q["label"])} · {esc(q.get("topic") or "")}</span></li>')
+        body = head_block(f'{s_["name"]} One-Liner Questions & Answers',
+            f'{len(qs) + len(auth)} {esc(s_["name"])} one-liners for memorisation and last-day revision. Derived from our labelled MCQ bank; full explanations are on the MCQ reading page.')
+        body += f'''<section class="block"><div class="wrap">
+<p><a class="btn secondary" href="{p}mcqs/{s_["slug"]}.html">{esc(s_["name"])} MCQs with explanations</a>
+<a class="btn ghost" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes</a></p>
+<ol class="one-liners">{items}</ol>
+{ad_slot()}</div></section>'''
+        page(f'one-liners/{s_["slug"]}.html',
+             f'{s_["name"]} One-Liner Q&A ({len(qs) + len(auth)}) — Revision | Pakistan Exam Hub',
+             f'{len(qs) + len(auth)} {s_["name"]} one-liner questions and answers for Pakistan competitive exam revision, derived from labelled practice MCQs.',
+             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                                (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
+                                ("One-Liners", None)])
+
+FACT_CATS = [
+ ("important-dates", "Important Dates", "Key dates and timelines from our study notes.", ["Timeline"]),
+ ("personalities", "Important Personalities", "Personalities students must know — added only with sources.", []),
+ ("definitions", "Important Definitions", "Definitions and abbreviations from our study notes.", ["Definitions"]),
+ ("facts-and-figures", "Facts & Figures", "Important facts collected from our study notes.", ["Important Facts", "Formulas"]),
+]
+def build_facts():
+    p = "../"
+    authored_by_cat = {}
+    for a in authored_facts:
+        authored_by_cat.setdefault(a.get("category", ""), []).append(a)
+    def entries_for(cat_slug, note_types):
+        out = []
+        for a in authored_by_cat.get(cat_slug, []):
+            out.append((a["fact"], a.get("source_note") or "Authored fact", a.get("source_url"), a.get("verification_status")))
+        for n in notes:
+            if n["type"] in note_types:
+                for it in n["items"]:
+                    out.append((it, f'From study note: {n["title"]}', f'{p}study-notes/{n["slug"]}.html', None))
+        return out
+    cards = ""
+    for slug, name, desc, types in FACT_CATS:
+        n = len(entries_for(slug, types))
+        cards += (f'<div class="card"><h3>{esc(name)}</h3><p>{esc(desc)}</p>'
+                  f'<span class="meta">{n} entries' + ("" if n else " yet — honest empty section") + '</span>'
+                  f'<p style="margin-top:12px"><a class="btn small" href="{slug}.html">Explore {esc(name)}</a></p></div>')
+    body = head_block("Important Facts & Figures",
+        "Dates, personalities, definitions and facts for competitive-exam revision — seeded only from our existing study notes, with the source note shown for every entry. Nothing is invented to fill a section.")
+    body += f'<section class="block"><div class="wrap"><div class="grid wide">{cards}</div>{ad_slot()}</div></section>'
+    page("facts/index.html", "Important Facts & Figures for Pakistan Competitive Exams | Pakistan Exam Hub",
+         "Important dates, personalities, definitions and facts for FPSC, PPSC and CSS revision, sourced from study notes with verification status.",
+         body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", None)])
+    for slug, name, desc, types in FACT_CATS:
+        entries = entries_for(slug, types)
+        if entries:
+            listing = '<ol class="one-liners">' + "".join(
+                f'<li>{esc(fact)} <span class="meta">— {esc(src)}'
+                + (f' · <a href="{esc(url)}" target="_blank" rel="noopener">source</a>' if url and url.startswith("http") else (f' · <a href="{esc(url)}">read note</a>' if url else ''))
+                + (f' · {esc(vs)}' if vs else '') + '</span></li>'
+                for fact, src, url, vs in entries) + "</ol>"
+        else:
+            listing = f'''<div class="empty"><h3>No verified {esc(name.lower())} entries yet</h3>
+<p>This section is ready in our content system (with source URL, dates and verification-status fields) and will be filled only from reliable sources — we do not invent facts to fill pages.</p>
+<p><a class="btn secondary" href="{p}one-liners/index.html">Revise one-liners meanwhile</a>
+<a class="btn ghost" href="{p}study-notes/index.html">Study notes</a></p></div>'''
+        body = head_block(name, f"{desc} {len(entries)} entries, each with its source shown.")
+        body += f'<section class="block"><div class="wrap">{listing}{ad_slot()}</div></section>'
+        page(f"facts/{slug}.html", f"{name} for Pakistan Competitive Exams | Pakistan Exam Hub",
+             f"{desc} {len(entries)} sourced entries for competitive-exam revision in Pakistan.",
+             body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", "facts/index.html"), (name, None)])
+
+# ---------------- PAST PAPERS / CURRENT AFFAIRS ----------------
 
 def build_past():
     p = "../"
-    body = head_block("Past Papers Library",
-        "A verified past-paper library organised by commission, examination, post, subject and year — built on an honesty-first policy.")
+    cards = ""
+    for it in past:
+        cards += (f'<div class="card past-item" data-commission="{esc(it.get("commission",""))}" '
+                  f'data-exam="{esc(it.get("exam_slug",""))}" data-post="{esc((it.get("post") or "").lower())}" '
+                  f'data-subject="{esc(it.get("subject_slug",""))}" data-year="{esc(it.get("year") or "")}" '
+                  f'data-topic="{esc((it.get("topic") or "").lower())}">'
+                  f'<span class="badge">{esc(it.get("commission") or it.get("organization") or "")}</span>'
+                  f'<span class="badge grey">{esc(it.get("verification_status") or "")}</span>'
+                  f'<span class="badge amber">Answer key: {esc(it.get("answer_key_status") or "none")}</span>'
+                  f'<h3>{esc(it.get("title") or it["id"])}</h3>'
+                  f'<p class="meta">{esc(it.get("post") or "")}'
+                  + (f' · {esc(it["year"])}' if it.get("year") else '')
+                  + (f' · {esc(SUB[it["subject_slug"]]["name"])}' if it.get("subject_slug") in SUB else '')
+                  + (f' · {len(it["questions"])} solved questions' if it.get("questions") else '') + '</p>'
+                  f'<p><a class="btn small" href="{esc(it["id"])}.html">Read solved paper</a>'
+                  + (f' <a class="btn small ghost" href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">PDF</a>' if it.get("pdf_url") else '')
+                  + '</p></div>')
+    if past:
+        listing = f'<p id="pp-count" aria-live="polite">{len(past)} verified past paper(s)</p><div class="grid wide" id="pp-list">{cards}</div>'
+    else:
+        listing = f'''<div class="empty"><h3>No verified past papers available yet (0 papers)</h3>
+<p>The library, filters and record system are ready and render records automatically once verifiably sourced papers are added with source and verification status. Meanwhile, read clearly labelled practice material:</p>
+<p><a class="btn" href="{p}mcqs/index.html">Read MCQs with answers</a>
+<a class="btn secondary" href="{p}one-liners/index.html">One-liner revision</a></p>
+<p class="meta">Our practice MCQs are original questions. They are <strong>not</strong> official past papers and are never labelled as such.</p></div>'''
+    body = head_block("Solved Past Papers Library",
+        "Verified past papers organised by commission, examination, post, subject and year — read solved questions with answers and explanations, built on an honesty-first policy.")
     body += f'''<section class="block"><div class="wrap">
 <div class="notice"><h3>Authenticity policy</h3>
 <p>We never fabricate past papers and never present an unofficial or recreated document as an authentic original paper. A paper is only listed here when we have a verifiable source for it, with its source and verification status shown. Answer keys are labelled verified or unverified.</p></div>
@@ -443,15 +708,56 @@ def build_past():
 <label>Year <input id="pp-year" type="number" placeholder="e.g. 2024"></label>
 <label>Topic <input id="pp-topic" type="text" placeholder="Topic"></label>
 </form>
-<div class="empty"><h3>No verified past papers available yet (0 papers)</h3>
-<p>The library structure, filters and record system are ready. Verified papers will appear here with PDF availability, online-practice option, answer-key status and source attribution as soon as they can be properly sourced.</p>
-<p>Meanwhile, practise with clearly labelled practice material:</p>
-<p><a class="btn" href="{p}practice-tests/index.html?title=Practice+Paper&count=50&duration=60">Generate a practice paper (50 MCQs)</a></p>
-<p class="meta">A practice paper is generated from our original MCQ bank. It is <strong>not</strong> an official past paper and is never labelled as one.</p></div>
-{ad_slot()}</div></section>'''
-    page("past-papers/index.html", "Past Papers — FPSC, PPSC, CSS Verified Past Paper Library | Pakistan Exam Hub",
-         "Past papers library for Pakistan competitive exams with commission, post, subject and year filters. Only verified papers with sources are listed; practice papers are clearly labelled.",
+{listing}
+{ad_slot()}</div></section>
+<script>(function(){{var items=[].slice.call(document.querySelectorAll(".past-item"));if(!items.length)return;
+function v(id){{return document.getElementById(id).value.trim().toLowerCase();}}
+function apply(){{var n=0;items.forEach(function(el){{var ok=
+(!v("pp-commission")||el.dataset.commission.toLowerCase()===v("pp-commission"))&&
+(!v("pp-exam")||el.dataset.exam===v("pp-exam"))&&
+(!v("pp-post")||el.dataset.post.indexOf(v("pp-post"))>-1)&&
+(!v("pp-subject")||el.dataset.subject===v("pp-subject"))&&
+(!v("pp-year")||el.dataset.year===v("pp-year"))&&
+(!v("pp-topic")||el.dataset.topic.indexOf(v("pp-topic"))>-1);
+el.style.display=ok?"":"none";if(ok)n++;}});
+var c=document.getElementById("pp-count");if(c)c.textContent=n+" past paper(s) match";}}
+["pp-commission","pp-exam","pp-post","pp-subject","pp-year","pp-topic"].forEach(function(id){{
+var el=document.getElementById(id);el.addEventListener("input",apply);el.addEventListener("change",apply);}});}})();</script>'''
+    page("past-papers/index.html", "Solved Past Papers — FPSC, PPSC, CSS Verified Past Paper Library | Pakistan Exam Hub",
+         "Solved past papers library for Pakistan competitive exams with commission, post, subject and year filters. Only verified papers with sources are listed; practice MCQs are clearly labelled.",
          body, breadcrumbs=[("Home", "index.html"), ("Past Papers", None)])
+    # detail pages: solved questions in reading mode
+    for it in past:
+        qs_html = ""
+        for i, q in enumerate(it.get("questions") or [], 1):
+            qq = dict(q); qq.setdefault("label", "Verified Past Paper"); qq.setdefault("difficulty", "Moderate")
+            qq.setdefault("topic", it.get("post") or ""); qq.setdefault("topic_slug", "")
+            qq.setdefault("source_note", it.get("authenticity_note") or "")
+            letters = "ABCD"
+            opts = "".join(f'<li class="{"correct" if j == qq["answer_index"] else ""}"><span class="opt-letter">{letters[j]}.</span> {esc(o)}'
+                           + (' <strong>✓ Correct answer</strong>' if j == qq["answer_index"] else '') + "</li>"
+                           for j, o in enumerate(qq["options"]))
+            qs_html += (f'<article class="mcq"><p class="q">{i}. {esc(qq["question"])}</p><ul class="options-read">{opts}</ul>'
+                        + (f'<div class="explain show"><strong>Explanation:</strong> {esc(qq["explanation"])}</div>' if qq.get("explanation") else '')
+                        + "</article>")
+        body = head_block(it.get("title") or it["id"],
+            f'{esc(it.get("organization") or it.get("commission") or "")}'
+            + (f' · {esc(it["post"])}' if it.get("post") else '')
+            + (f' · {esc(it["year"])}' if it.get("year") else ''))
+        body += f'''<section class="block"><div class="wrap">
+<p><span class="badge">{esc(it.get("verification_status") or "")}</span>
+<span class="badge amber">Answer key: {esc(it.get("answer_key_status") or "none")}</span></p>
+{('<p>' + esc(it["authenticity_note"]) + '</p>') if it.get("authenticity_note") else ''}
+{('<p>Source: <a href="' + esc(it["source_url"]) + '" target="_blank" rel="noopener">' + esc(it["source_url"]) + '</a></p>') if it.get("source_url") else ''}
+{('<p><a class="btn secondary" href="' + esc(it["pdf_url"]) + '" target="_blank" rel="noopener">Original PDF</a></p>') if it.get("pdf_url") else ''}
+<h2>Solved questions</h2>
+{qs_html or '<div class="empty"><h3>Solved questions not added for this paper yet</h3><p>The paper record and source are listed above; solved questions will appear here once transcribed and verified.</p></div>'}
+{ad_slot()}</div></section>'''
+        page(f'past-papers/{it["id"]}.html',
+             f'{it.get("title") or it["id"]} — Solved Past Paper | Pakistan Exam Hub',
+             f'Solved past paper: {it.get("title") or it["id"]}. Verification status {it.get("verification_status") or "shown on page"}, answer key {it.get("answer_key_status") or "none"}.',
+             body, breadcrumbs=[("Home", "index.html"), ("Past Papers", "past-papers/index.html"),
+                                (it.get("title") or it["id"], None)])
 
 CA_CATS = [("pakistan-current-affairs", "Pakistan Current Affairs", "National politics, government, economy and important national developments."),
  ("international-current-affairs", "International Current Affairs", "Global developments affecting Pakistan and the region."),
@@ -462,29 +768,70 @@ CA_CATS = [("pakistan-current-affairs", "Pakistan Current Affairs", "National po
  ("environment", "Environment", "Climate change, natural disasters and conservation."),
  ("important-national-events", "Important National Events", "Significant dated events inside Pakistan."),
  ("important-international-events", "Important International Events", "Significant dated events worldwide.")]
+def affairs_card(it):
+    return (f'<div class="card"><span class="badge">{esc(it.get("event_date") or it.get("publication_date") or "")}</span>'
+            f'<span class="badge grey">{esc(it.get("verification_status") or "")}</span>'
+            f'<h3>{esc(it["headline"])}</h3><p>{esc((it.get("explanation") or "")[:180])}</p>'
+            f'<p><a class="btn small" href="{esc(it["id"])}.html">Read notes</a></p></div>')
 def build_affairs():
     p = "../"
-    body = head_block("Current Affairs for Competitive Exams",
-        "Current affairs organised by category. Every entry must carry a date and a reliable source link — we do not publish invented or undated news.")
+    by_cat = {}
+    for it in affairs: by_cat.setdefault(it.get("category", ""), []).append(it)
+    latest = ""
+    if affairs:
+        latest = '<h2>Latest verified entries</h2><div class="grid wide">' + \
+            "".join(affairs_card(it) for it in affairs[:9]) + "</div>"
+    else:
+        latest = f'''<div class="notice"><h3>No verified current-affairs entries published yet</h3>
+<p>The category system below is ready and renders entries automatically once dated, sourced records are added. Until then, prepare the stable concepts behind the news in our <a href="{p}topics/current-affairs-concepts.html">Current Affairs Concepts module</a> and follow official sources.</p></div>'''
+    body = head_block("Current Affairs Notes for Competitive Exams",
+        "Current affairs organised by category. Every entry carries a date and a reliable source link — we do not publish invented or undated news.")
     body += f'''<section class="block"><div class="wrap">
-<div class="notice"><h3>No verified current-affairs entries published yet</h3>
-<p>The category system below is ready. Entries will be added with headline, explanation, event and publication dates, key facts, exam relevance and source links. Until then, prepare the stable concepts behind the news in our <a href="{p}topics/current-affairs-concepts.html">Current Affairs Concepts module</a> and follow official sources.</p></div>
-<div class="grid">{''.join(f'<a class="card" href="{slug}.html"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="meta">0 verified entries yet</span></a>' for slug, name, desc in CA_CATS)}</div>
+{latest}
+<h2 style="margin-top:28px">Categories</h2>
+<div class="grid">{''.join(f'<a class="card" href="{slug}.html"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="meta">{len(by_cat.get(slug, []))} verified entries</span></a>' for slug, name, desc in CA_CATS)}</div>
 {ad_slot()}</div></section>'''
-    page("current-affairs/index.html", "Current Affairs Pakistan — Dated, Sourced Entries for CSS, PMS & FPSC | Pakistan Exam Hub",
-         "Current affairs for Pakistan competitive exams by category: Pakistan, international, world politics, organisations, economy, science, environment and important events — dated and sourced only.",
+    page("current-affairs/index.html", "Current Affairs Pakistan — Dated, Sourced Notes for CSS, PMS & FPSC | Pakistan Exam Hub",
+         "Current affairs notes for Pakistan competitive exams by category: Pakistan, international, world politics, organisations, economy, science, environment and important events — dated and sourced only.",
          body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", None)])
     for slug, name, desc in CA_CATS:
-        body = head_block(name, esc(desc))
-        body += f'''<section class="block"><div class="wrap">
-<div class="empty"><h3>No verified entries in {esc(name)} yet</h3>
+        entries = by_cat.get(slug, [])
+        if entries:
+            listing = '<div class="grid wide">' + "".join(affairs_card(it) for it in entries) + "</div>"
+        else:
+            listing = f'''<div class="empty"><h3>No verified entries in {esc(name)} yet</h3>
 <p>Entries will appear here with dates, key facts, exam relevance and source links once verified. We would rather show an honest empty section than invented news.</p>
 <p><a class="btn secondary" href="index.html">All current-affairs categories</a>
-<a class="btn ghost" href="{p}topics/current-affairs-concepts.html">Current affairs concepts module</a></p></div>
-</div></section>'''
-        page(f"current-affairs/{slug}.html", f"{name} — Current Affairs for Pakistan Exams | Pakistan Exam Hub",
-             f"{desc} Dated, sourced current-affairs entries for CSS, PMS, FPSC and other Pakistan competitive exams.",
+<a class="btn ghost" href="{p}topics/current-affairs-concepts.html">Current affairs concepts module</a></p></div>'''
+        body = head_block(name, f"{desc} {len(entries)} verified entries.")
+        body += f'<section class="block"><div class="wrap">{listing}{ad_slot()}</div></section>'
+        page(f"current-affairs/{slug}.html", f"{name} — Current Affairs Notes for Pakistan Exams | Pakistan Exam Hub",
+             f"{desc} Dated, sourced current-affairs notes for CSS, PMS, FPSC and other Pakistan competitive exams.",
              body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"), (name, None)])
+    # entry detail pages
+    cat_name = {slug: name for slug, name, _ in CA_CATS}
+    for it in affairs:
+        facts = "".join(f"<li>{esc(f)}</li>" for f in it.get("key_facts") or [])
+        sources = "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x.get("title") or x["url"])}</a></li>'
+                          for x in it.get("source_links") or [])
+        body = head_block(it["headline"], esc(it.get("exam_relevance") or ""))
+        body += f'''<section class="block"><div class="wrap"><article>
+<p><span class="badge">{esc(cat_name.get(it.get("category"), it.get("category") or ""))}</span>
+<span class="badge grey">Event: {esc(it.get("event_date") or "—")}</span>
+<span class="badge grey">Published: {esc(it.get("publication_date") or "—")}</span>
+<span class="badge amber">{esc(it.get("verification_status") or "")}</span></p>
+<p>{esc(it.get("explanation") or "")}</p>
+{('<h2>Key facts</h2><ul class="tight">' + facts + '</ul>') if facts else ''}
+{('<h2>Exam relevance</h2><p>' + esc(it["exam_relevance"]) + '</p>') if it.get("exam_relevance") else ''}
+{('<h2>Sources</h2><ul class="tight">' + sources + '</ul>') if sources else ''}
+{ad_slot()}</article></div></section>'''
+        page(f'current-affairs/{it["id"]}.html',
+             f'{it["headline"]} — Current Affairs Notes | Pakistan Exam Hub',
+             (it.get("explanation") or it["headline"])[:155],
+             body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
+                                (cat_name.get(it.get("category"), "Entry"), f'current-affairs/{it.get("category")}.html'),
+                                (it["headline"][:60], None)])
+
 
 # ---------------- PRACTICE / DASHBOARD / DAILY / LEADERBOARD / SEARCH ----------------
 TEMPLATES = [
@@ -502,8 +849,8 @@ def build_practice():
     subj_opts = "".join(f'<option value="{s["slug"]}">{esc(s["name"])} ({len(q_by_subject.get(s["slug"], []))})</option>' for s in subjects)
     cat_opts = "".join(f'<option value="{e["slug"]}">{esc(e["short_name"])}</option>' for e in exams)
     topic_opts = "".join(f'<option value="{t["slug"]}">{esc(t["title"])}</option>' for t in topics)
-    body = head_block("Online Mock Tests & Smart Practice",
-        "Build a timed mock test or smart-practice session from our original MCQ bank. Questions and options are randomised; marking is configurable; results include topic-wise analysis and explanations.")
+    body = head_block("Optional Practice — Mock Tests & Smart Practice",
+        "Pakistan Exam Hub is a notes-first study library; this optional area lets you self-check after reading. Build a timed mock test or smart-practice session from our MCQ bank — or simply read MCQs with answers in the library.")
     body += f'''<section class="block"><div class="wrap">
 <div id="setup-wrap">
 <div class="notice info"><strong>Honest labelling:</strong> templates below are <strong>illustrative practice simulations</strong>. They do not claim to reproduce any commission's official pattern, marks or negative-marking policy. You configure the count, duration and marking for every test.</div>
@@ -535,18 +882,18 @@ def build_practice():
 </form></div>
 <div id="exam-app" aria-live="polite"></div>
 </div></section>'''
-    page("practice-tests/index.html", "Online Mock Tests for FPSC, PPSC, NTS & Government Job Tests | Pakistan Exam Hub",
-         "Free online mock tests and smart practice for Pakistan competitive exams: timed tests, negative marking option, instant results, topic-wise analysis and explanations.",
+    page("practice-tests/index.html", "Optional Practice — Mock Tests & Smart Practice | Pakistan Exam Hub",
+         "Optional self-check practice for Pakistan competitive exams after studying the notes: mock tests, smart practice, instant results and explanations.",
          body, extra_scripts=("logic.js", "data-questions.js", "exam.js"),
-         breadcrumbs=[("Home", "index.html"), ("Mock Tests", None)])
+         breadcrumbs=[("Home", "index.html"), ("Optional Practice", None)])
 
 def build_dashboard():
     body = head_block("Student Dashboard",
         "Your attempts, accuracy, subject-wise performance and weak areas — computed only from tests you have taken in this browser.")
     body += '''<section class="block"><div class="wrap">
-<p><a class="btn" href="../practice-tests/index.html">New mock test</a>
-<a class="btn secondary" href="../practice-tests/index.html?mode=smart">Smart practice</a>
-<a class="btn ghost" href="../daily-challenge/index.html">Daily challenge</a></p>
+<p><a class="btn" href="../study-notes/index.html">Continue studying notes</a>
+<a class="btn secondary" href="../one-liners/index.html">Revise one-liners</a>
+<a class="btn ghost" href="../practice-tests/index.html">Optional practice</a></p>
 <div id="dashboard-app"></div></div></section>'''
     page("dashboard/index.html", "Student Dashboard | Pakistan Exam Hub",
          "Guest student dashboard: attempts, accuracy, weak and strong subjects from browser-local test history.",
@@ -622,7 +969,7 @@ def build_trust():
     trust_page("about.html", "About Pakistan Exam Hub — Competitive Exam Preparation",
         "About Pakistan Exam Hub: free competitive exam preparation with original practice MCQs, topic modules and mock tests, built on honesty-first content rules.",
         "About Us", "Pakistan Exam Hub — Competitive Exam Preparation — is a free educational platform for students preparing for competitive examinations and government job tests in Pakistan.",
-        [("What we offer", [f"Examination guides for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, FIA, ASF, ANF, banking, teaching and other public-sector recruitment; {len(subjects)} subjects with {len(topics)} topic modules; {len(questions)} original practice MCQs with explanations; timed online mock tests; study notes; and a browser-local student dashboard."]),
+        [("What we offer", [f"A notes-first study library: examination guides for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, FIA, ASF, ANF, banking, teaching and other public-sector recruitment; {len(subjects)} subjects with {len(topics)} topic notes; one-liner Q&A; important facts; {len(questions)} MCQs readable with answers and explanations; solved past papers and current-affairs notes as verified material is added; and an optional practice area for self-checking after study."]),
          ("Our content rules", ["We never invent official announcements, examination dates, eligibility rules, marks, past papers, statistics or testimonials. Practice questions are original and labelled as Practice or Editorially Prepared. Syllabus pages show indicative preparation outlines unless an official syllabus is verified. Current-affairs and notification entries are only published with dates and sources. Past papers are only listed when verifiably sourced."]),
          ("Who we are not", ["Pakistan Exam Hub is an independent educational website. It is not affiliated with, endorsed by, or connected to FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS or any government department. Always confirm advertisements, eligibility, syllabus and dates on the official commission or department website."]),
          ("Cost", ["The platform is free for students and is built and hosted with free tools. If advertising is introduced in future, it will be clearly labelled and will never be disguised as navigation or buttons."])])
@@ -653,7 +1000,7 @@ location.href="mailto:{EMAIL}?subject="+encodeURIComponent(f.subject.value)+"&bo
         "Terms of use for Pakistan Exam Hub educational practice material.",
         "Terms and Conditions", "By using Pakistan Exam Hub you agree to these terms.",
         [("Educational use", ["All material is provided free for personal study and examination preparation. You may not republish our question bank, notes or modules as your own commercial product."]),
-         ("No guarantee", ["Practice material is prepared carefully but may contain errors. Using this website does not guarantee selection, marks or success in any examination. Official advertisements, syllabus and rules of the relevant commission or department always prevail over anything on this site."]),
+         ("No guarantee", ["Study material is prepared carefully but may contain errors. Using this website does not guarantee selection, marks or success in any examination. Official advertisements, syllabus and rules of the relevant commission or department always prevail over anything on this site."]),
          ("Acceptable use", ["Do not attempt to disrupt the website, misrepresent our practice material as official papers, or use the site for unlawful purposes."]),
          ("Changes", ["Content and these terms may be updated as the platform grows. Continued use means acceptance of the updated terms."])])
     trust_page("disclaimer.html", "Disclaimer | Pakistan Exam Hub",
@@ -661,7 +1008,7 @@ location.href="mailto:{EMAIL}?subject="+encodeURIComponent(f.subject.value)+"&bo
         "Disclaimer", "Please read this before relying on any information here for an application or examination.",
         [("Independent website", ["Pakistan Exam Hub is not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS, any police or armed-forces organisation, or any government body. Names of commissions and examinations are used only to describe what students are preparing for."]),
          ("Verify official information", ["Eligibility, syllabus, marks, pattern, dates and fees change by advertisement. Our examination pages show indicative preparation outlines and mark unverified fields as “See official advertisement”. Always confirm on the official website before applying."]),
-         ("Practice material", ["MCQs labelled Practice or Editorially Prepared are original questions written for practice; they are not official past-paper questions. Mock-test templates are illustrative simulations with configurable marking, not official patterns. Past papers are only listed when verifiably sourced, with verification status shown."]),
+         ("Practice material", ["MCQs labelled Practice or Editorially Prepared are original questions written for study; they are not official past-paper questions, and one-liners derived from them carry the same labels. Optional mock-test templates are illustrative simulations with configurable marking, not official patterns. Past papers are only listed when verifiably sourced, with verification status shown."]),
          ("Errors and corrections", [f'If you find an error, please email <a href="mailto:{EMAIL}">{EMAIL}</a> with the page and, if possible, a reliable source. Corrections are reviewed and applied through our content workflow.'])])
 
 def build_404_admin():
@@ -722,8 +1069,25 @@ def build_data_js():
     for x in questions:
         idx.append({"type": "mcq", "title": x["question"],
                     "text": SUB[x["subject_slug"]]["name"] + " " + (x["topic"] or ""),
-                    "url": f'../mcqs/index.html?subject={x["subject_slug"]}&topic={x["topic_slug"]}'})
-    for title, url, text in [("Past Papers Library", "../past-papers/index.html", "verified past papers filters"),
+                    "url": f'../mcqs/{x["subject_slug"]}.html'})
+    for cslug, cname, desc, slugs, ic in CATEGORIES:
+        idx.append({"type": "subject", "title": cname + " category", "text": desc,
+                    "url": f"../categories/{cslug}.html"})
+    for s_ in subjects:
+        if q_by_subject.get(s_["slug"]):
+            idx.append({"type": "page", "title": s_["name"] + " one-liner Q&A",
+                        "text": "one liners revision " + s_["name"], "url": f'../one-liners/{s_["slug"]}.html'})
+            idx.append({"type": "page", "title": s_["name"] + " MCQs with answers",
+                        "text": "mcqs explanations " + s_["name"], "url": f'../mcqs/{s_["slug"]}.html'})
+    for it in past:
+        idx.append({"type": "page", "title": it.get("title") or it["id"],
+                    "text": "solved past paper " + (it.get("post") or ""), "url": f'../past-papers/{it["id"]}.html'})
+    for it in affairs:
+        idx.append({"type": "page", "title": it["headline"],
+                    "text": "current affairs " + (it.get("category") or ""), "url": f'../current-affairs/{it["id"]}.html'})
+    for title, url, text in [("One-Liner Q&A", "../one-liners/index.html", "one liners revision"),
+                             ("Important Facts & Figures", "../facts/index.html", "important dates definitions facts"),
+                             ("Past Papers Library", "../past-papers/index.html", "verified past papers filters"),
                              ("Current Affairs", "../current-affairs/index.html", "current affairs categories"),
                              ("Online Mock Tests", "../practice-tests/index.html", "mock test smart practice"),
                              ("Daily Challenge", "../daily-challenge/index.html", "daily mcq challenge"),
@@ -759,7 +1123,8 @@ def build_seo_files():
     return len(urls)
 
 def main():
-    build_home(); build_exams(); build_subjects(); build_notes(); build_mcqs()
+    build_home(); build_categories(); build_exams(); build_subjects(); build_notes(); build_mcqs()
+    build_oneliners(); build_facts()
     build_past(); build_affairs(); build_practice(); build_dashboard(); build_daily()
     build_leaderboard(); build_search(); build_trust(); build_404_admin()
     n_idx = build_data_js(); n_sm = build_seo_files()

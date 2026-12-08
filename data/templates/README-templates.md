@@ -35,3 +35,40 @@ Type: Revision Note | Important Facts | Formulas | Timeline | Definitions | Prep
 
 ## Exam category (add to data/examinations.json, or edit tools/make_core_data.py and re-run it)
 Copy an existing exam object; keep eligibility/marks/duration as "See official advertisement" unless verified from the official source, and syllabus_status "indicative-outline" unless the official syllabus is verified.
+
+## Content metadata (ALL content types)
+Every record may/should carry: `"source_url"`, `"published_date"` (YYYY-MM-DD),
+`"review_date"` (YYYY-MM-DD), `"verification_status"` (`verified` | `to-verify` | `unverified`),
+`"source_note"`. Workflow: research multiple reliable sources → verify → write an ORIGINAL
+explanation in your own words. Never copy copyrighted books/coaching material verbatim.
+The validator checks these fields when present.
+
+## One-liner (authored; add to items[] in data/one-liners.json)
+Derived one-liners are generated automatically from the MCQ bank. Authored one-liners:
+```json
+{"id":"ol-001","subject_slug":"pakistan-affairs","topic_slug":null,"question":"...?","answer":"...","explanation":"Optional short note.","source_url":"https://reliable-source.example","published_date":"2026-01-01","review_date":"2026-07-01","verification_status":"verified","source_note":"How it was verified."}
+```
+
+## Fact / date / personality / definition (add to items[] in data/facts.json)
+```json
+{"id":"fact-001","category":"important-dates","subject_slug":"pakistan-affairs","fact":"...","source_url":"https://reliable-source.example","published_date":"2026-01-01","review_date":"2026-07-01","verification_status":"verified","source_note":"..."}
+```
+Category: important-dates | personalities | definitions | facts-and-figures
+
+## Article / study note with metadata
+Study-note template above, plus optional `source_url`, `published_date`, `review_date`,
+`verification_status` fields.
+
+## Solved past paper (questions render in reading mode on the detail page)
+Past-paper template above, plus optional:
+`"questions":[{"question":"...?","options":["A","B","C","D"],"answer_index":0,"explanation":"..."}]`,
+`"topic"`, `"published_date"`, `"review_date"`. Listing + detail pages render automatically.
+
+## Current affairs / notification
+Templates above; entries render automatically on category + detail pages (current affairs)
+and homepage + exam page (notifications). Current affairs REQUIRE event_date + source_links.
+
+## Official syllabus information
+Only mark an exam `syllabus_status` as official when verified from the commission's own
+published syllabus; record `source_url` + `review_date` in the exam record and keep
+eligibility/marks/duration as "See official advertisement" until verified per advertisement.

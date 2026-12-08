@@ -13,7 +13,11 @@
   "answer_key_status": "verified|unverified|none",
   "source_url": "string|null",
   "verification_status": "verified|unverified",
-  "authenticity_note": "string"
+  "authenticity_note": "string",
+  "topic": "string|null",
+  "questions": "[{question,options[4],answer_index,explanation}]|null",
+  "published_date": "YYYY-MM-DD|null",
+  "review_date": "YYYY-MM-DD|null"
  },
  "items": []
 }

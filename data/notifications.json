@@ -7,7 +7,10 @@
   "announcement_date": "YYYY-MM-DD",
   "last_date": "YYYY-MM-DD|null",
   "official_url": "string",
-  "verification_status": "verified|to-verify"
+  "verification_status": "verified|to-verify",
+  "source_url": "string|null",
+  "published_date": "YYYY-MM-DD|null",
+  "review_date": "YYYY-MM-DD|null"
  },
  "items": []
 }

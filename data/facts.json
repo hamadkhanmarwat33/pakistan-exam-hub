@@ -1,0 +1,14 @@
+{
+ "schema": {
+  "id": "string",
+  "category": "important-dates|personalities|definitions|facts-and-figures",
+  "subject_slug": "string|null",
+  "fact": "string",
+  "source_url": "string|null",
+  "published_date": "YYYY-MM-DD|null",
+  "review_date": "YYYY-MM-DD|null",
+  "verification_status": "verified|to-verify|unverified",
+  "source_note": "string"
+ },
+ "items": []
+}

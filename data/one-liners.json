@@ -1,0 +1,16 @@
+{
+ "schema": {
+  "id": "string",
+  "subject_slug": "string",
+  "topic_slug": "string|null",
+  "question": "string",
+  "answer": "string",
+  "explanation": "string|null",
+  "source_url": "string|null",
+  "published_date": "YYYY-MM-DD|null",
+  "review_date": "YYYY-MM-DD|null",
+  "verification_status": "verified|to-verify|unverified",
+  "source_note": "string"
+ },
+ "items": []
+}

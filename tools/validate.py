@@ -54,6 +54,49 @@ for e in exams:
     for s in e["typical_preparation_subjects"]:
         if s not in SUB: errors.append(f'exam {e["slug"]}: unknown subject {s}')
 
+
+# --- content-system records: past papers / current affairs / notifications / one-liners / facts ---
+import datetime as _dt
+def _check_meta(kind, it):
+    vs = it.get("verification_status")
+    if vs is not None and vs not in ("verified", "to-verify", "unverified"):
+        errors.append(f'{kind} {it.get("id")}: bad verification_status {vs}')
+    for f in ("published_date", "review_date", "event_date", "announcement_date", "last_date"):
+        v = it.get(f)
+        if v:
+            try: _dt.date.fromisoformat(str(v))
+            except ValueError: errors.append(f'{kind} {it.get("id")}: bad {f} {v}')
+    for f in ("source_url", "official_url", "pdf_url"):
+        v = it.get(f)
+        if v and not str(v).startswith(("http://", "https://")):
+            errors.append(f'{kind} {it.get("id")}: {f} not a URL')
+for name in ("past-papers", "current-affairs", "notifications", "one-liners", "facts"):
+    try: items = load(name + ".json")["items"]
+    except FileNotFoundError: items = []
+    ids = [x.get("id") for x in items]
+    dup = [i for i, c in collections.Counter(ids).items() if c > 1]
+    if dup: errors.append(f"duplicate {name} ids: {dup}")
+    for it in items:
+        _check_meta(name, it)
+        if it.get("exam_slug") and it["exam_slug"] not in EXAM:
+            errors.append(f'{name} {it.get("id")}: unknown exam_slug')
+        if it.get("subject_slug") and it["subject_slug"] not in SUB:
+            errors.append(f'{name} {it.get("id")}: unknown subject_slug')
+        if name == "current-affairs" and not (it.get("event_date") and it.get("source_links")):
+            errors.append(f'current-affairs {it.get("id")}: needs event_date + source_links')
+        if name == "past-papers":
+            if it.get("answer_key_status") not in ("verified", "unverified", "none", None):
+                errors.append(f'past-papers {it.get("id")}: bad answer_key_status')
+            for q in it.get("questions") or []:
+                if len(q.get("options", [])) != 4 or q.get("answer_index") not in (0, 1, 2, 3):
+                    errors.append(f'past-papers {it.get("id")}: solved question malformed')
+        if name == "one-liners" and not (it.get("question") and it.get("answer")):
+            errors.append(f'one-liners {it.get("id")}: needs question + answer')
+        if name == "facts" and it.get("category") not in ("important-dates", "personalities", "definitions", "facts-and-figures"):
+            errors.append(f'facts {it.get("id")}: bad category')
+for q in questions:
+    _check_meta("question", q)
+
 # HTML checks
 html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts]
 titles = {}

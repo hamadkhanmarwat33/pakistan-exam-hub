@@ -17,7 +17,9 @@
     "url": "string"
    }
   ],
-  "verification_status": "verified|to-verify"
+  "verification_status": "verified|to-verify",
+  "source_url": "string|null",
+  "review_date": "YYYY-MM-DD|null"
  },
  "items": []
 }

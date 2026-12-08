@@ -116,3 +116,18 @@ footer.site h3{color:#fff;font-size:1rem}footer.site a{color:#cfe0f7;display:blo
  .exam-top{top:64px}
 }
 @media(max-width:400px){.grid,.grid.wide{grid-template-columns:1fr}.bar-row{grid-template-columns:96px 1fr 46px}.hero{padding:30px 0}}
+/* Notes-first pivot: category cards, one-liners, MCQ reading, print */
+.cat-card{position:relative}
+.cat-icon{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:12px;background:var(--light);color:var(--navy);margin-bottom:12px}
+.card{transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+a.card:hover,.cat-card:hover{border-color:var(--blue);box-shadow:0 6px 18px rgba(11,42,91,.12);transform:translateY(-2px)}
+.one-liners{padding-left:22px}
+.one-liners li{margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.one-liners .answer{font-weight:700;color:var(--green)}
+.one-liners .meta{font-size:.82rem;color:var(--muted)}
+.options-read{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.options-read li{border:1.5px solid var(--line);border-radius:10px;padding:10px 14px}
+.options-read li.correct{border-color:var(--green);background:var(--green-bg)}
+.page-head .lead{margin-bottom:0}
+@media print{header.site,footer.site,.burger,.ad-slot,.mcq-actions,.filters,.hero-search{display:none!important}
+body{font-size:12pt}.mcq,.card{box-shadow:none;break-inside:avoid}main{padding:0}}

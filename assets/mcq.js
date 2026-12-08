@@ -36,10 +36,10 @@
           return '<button type="button" data-q="' + idx + '" data-opt="' + i + '"><span class="opt-letter">' +
             letters[i] + ".</span><span>" + esc(o) + "</span></button>";
         }).join("") + "</div>" +
-        '<div class="explain" id="ex-' + idx + '"><strong>Correct answer: ' + letters[x.answer_index] + ". " +
+        '<div class="explain show" id="ex-' + idx + '"><strong>Correct answer: ' + letters[x.answer_index] + ". " +
         esc(x.options[x.answer_index]) + "</strong><br>" + esc(x.explanation) +
         '<br><small>' + esc(x.source_note || "") + ' · <a href="../topics/' + esc(x.topic_slug) + '.html">Revise this topic</a></small></div>' +
-        '<div class="mcq-actions"><button type="button" class="btn ghost small" data-reveal="' + idx + '">Show answer &amp; explanation</button>' +
+        '<div class="mcq-actions"><button type="button" class="btn ghost small" data-reveal="' + idx + '">Hide answer &amp; explanation</button>' +
         '<button type="button" class="btn ghost small" data-bookmark="' + esc(x.id) + '">' +
         (S.bookmarks().indexOf(x.id) >= 0 ? "🔖 Bookmarked" : "🔖 Bookmark") + "</button></div></article>";
     }).join("") || '<div class="empty"><h3>No questions match these filters</h3><p>Try removing a filter.</p></div>';
@@ -47,7 +47,9 @@
     more.style.display = items.length > shown ? "" : "none";
     list.querySelectorAll("[data-reveal]").forEach(function (b) {
       b.addEventListener("click", function () {
-        document.getElementById("ex-" + b.dataset.reveal).classList.toggle("show");
+        var ex = document.getElementById("ex-" + b.dataset.reveal);
+        ex.classList.toggle("show");
+        b.innerHTML = ex.classList.contains("show") ? "Hide answer &amp; explanation" : "Show answer &amp; explanation";
       });
     });
     list.querySelectorAll("[data-bookmark]").forEach(function (b) {

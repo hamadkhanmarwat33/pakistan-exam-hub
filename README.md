@@ -1,9 +1,12 @@
 # Pakistan Exam Hub — Competitive Exam Preparation
 
-Free, fully static competitive-exam preparation platform for Pakistan (FPSC, PPSC, KPPSC,
-SPSC, BPSC, CSS, PMS, NTS/OTS/PTS/STS, police, FIA, ASF, ANF, banking, teaching, other
-public-sector recruitment). Zero budget: no backend, no accounts, no external fonts/CDNs/APIs.
-Student history/dashboard is browser-local (localStorage) only.
+Free, fully static, **notes-first study library** for Pakistan competitive exams (FPSC, PPSC,
+KPPSC, SPSC, BPSC, CSS, PMS, NTS/OTS/PTS/STS, police, FIA, ASF, ANF, banking, teaching,
+other public-sector recruitment). Students prepare by reading subject notes, topic
+explanations, one-liner Q&A, important facts and MCQs with answers/explanations; solved
+past papers and current-affairs notes are added only when verifiably sourced. Mock tests are
+an optional, secondary self-check area — not the core experience. Zero budget: no backend,
+no accounts, no external fonts/CDNs/APIs. Student history is browser-local (localStorage).
 
 > **Content status:** education material is at quality seed level and will be added later in
 > bulk. The system (structure, search, MCQ bank, mock tests, dashboard, analytics) is complete
@@ -54,12 +57,14 @@ python3 -m http.server 8000
 2. **MCQs / topic lessons / study notes (by hand):** copy a template from
    `data/templates/README-templates.md` into the matching `data/parts/*.json` array
    (or use the `admin-local/` helper form to generate the JSON snippet).
-3. **Past papers / current affairs / notifications:** add records to `items[]` in
-   `data/past-papers.json` / `data/current-affairs.json` / `data/notifications.json`
-   using the templates. Only add verifiably sourced material, with source URL and
-   verification status. (Note: listing pages currently show honest empty states; when the
-   first verified records are added, extend `tools/build.py` to render them — the schemas
-   and filters are already in place.)
+3. **Past papers / current affairs / notifications / authored one-liners / facts:** add
+   records to `items[]` in `data/past-papers.json`, `data/current-affairs.json`,
+   `data/notifications.json`, `data/one-liners.json`, `data/facts.json` using the templates
+   in `data/templates/README-templates.md`. Listing, category, detail and homepage/exam
+   rendering is automatic (filters wired); empty sections show honest empty states.
+   Every record should carry `source_url`, `published_date`, `review_date` and
+   `verification_status`. Research multiple reliable sources, verify, then write original
+   explanations — never copy copyrighted material verbatim.
 4. **Validate + rebuild + test:**
    ```bash
    python3 tools/build.py && python3 tools/validate.py && node tools/test_logic.js

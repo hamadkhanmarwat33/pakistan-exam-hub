@@ -72,3 +72,27 @@ and homepage + exam page (notifications). Current affairs REQUIRE event_date + s
 Only mark an exam `syllabus_status` as official when verified from the commission's own
 published syllabus; record `source_url` + `review_date` in the exam record and keep
 eligibility/marks/duration as "See official advertisement" until verified per advertisement.
+
+## Resource schema (reader system — ALL study resources)
+Every resource that opens in the study reader supports:
+```json
+{"id":"unique-id","title":"...","category":"main category","subcategory":"...",
+ "subject_slug":"english-grammar","topic_slug":"prepositions",
+ "published_date":"2026-01-01","updated_date":"2026-01-01",
+ "content":"structured fields per type (explanation/body/items/questions/...)",
+ "source_url":"https://reliable-source.example","verification_status":"verified|to-verify|unverified",
+ "source_note":"How it was verified."}
+```
+Rules:
+- `published_date` is set ONCE when first published and is NEVER changed on later
+  updates — bump `updated_date` instead (validator rejects updated < published).
+- New/updated resources automatically appear in their category, subject page and the
+  homepage "Recently updated" section (latest first) after validate + rebuild.
+- Long resources paginate automatically in the reader: MCQ/solved-paper pages 15
+  questions/page, one-liner/fact pages 25 lines/page, topic/note pages split by whole
+  section only above ~700 words. Short resources stay on one page. Never split a
+  paragraph, table or explanation to force pagination.
+- NO PDF: never add `pdf_url`, download buttons or external PDF viewers. All material
+  is structured HTML read online inside Pakistan Exam Hub (validator enforces this).
+- Seed-library material without its own dates shows the honest seed date
+  (8 Dec 2026, labelled "seed library") — do not invent per-resource dates.

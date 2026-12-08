@@ -131,3 +131,56 @@ a.card:hover,.cat-card:hover{border-color:var(--blue);box-shadow:0 6px 18px rgba
 .page-head .lead{margin-bottom:0}
 @media print{header.site,footer.site,.burger,.ad-slot,.mcq-actions,.filters,.hero-search{display:none!important}
 body{font-size:12pt}.mcq,.card{box-shadow:none;break-inside:avoid}main{padding:0}}
+/* Study reader + pagination */
+.reader-toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:var(--light2);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin-bottom:14px}
+.reader-toolbar .rt-label{font-weight:800;color:var(--navy);font-size:.9rem}
+.reader-toolbar button{background:#fff;border:1.5px solid var(--line);border-radius:9px;padding:8px 14px;min-height:44px;font:inherit;font-weight:700;color:var(--navy);cursor:pointer}
+.reader-toolbar button:hover{border-color:var(--blue)}
+.rt-search{display:flex;gap:6px;align-items:center;margin-left:auto;flex-wrap:wrap}
+.rt-search input{min-height:44px}
+#reader-q-count{font-size:.88rem;color:var(--muted)}
+.reader-meta{color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.reader-toc{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 20px;margin-bottom:20px;box-shadow:var(--shadow)}
+.reader-toc h2{font-size:1.05rem;margin-bottom:6px}
+.reader-toc ol{margin:0;padding-left:22px}
+.reader-toc li{margin:4px 0}
+.reader-body{font-size:18px;line-height:1.75;max-width:820px}
+.reader-body h2{margin-top:30px}
+.reader-body p{margin:0 0 14px}
+.key-facts li{background:var(--green-bg);border-left:4px solid var(--green);border-radius:6px;padding:8px 12px;margin-bottom:8px;list-style:none}
+ul.key-facts{padding-left:0}
+.reader-source{max-width:820px;background:var(--light);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px;margin:26px 0}
+.reader-source h2{font-size:1.05rem}
+.reader-source p{margin:0;color:var(--muted);font-size:.94rem}
+mark.reader-hit{background:#ffe58a;color:inherit;padding:0 2px;border-radius:3px}
+mark.reader-hit.active{background:#f2b705}
+.reader-resume{background:var(--amber-bg);border:1px solid #f0d48a;border-radius:10px;padding:10px 14px;font-size:.92rem}
+.reader-resume button{background:none;border:0;color:var(--blue);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+body.reader-comfort{background:#f7f1e3}
+body.reader-comfort .reader-body,body.reader-comfort .reader-toc{color:#3d3428}
+body.reader-comfort .reader-toc,body.reader-comfort .mcq,body.reader-comfort .card{background:#fffaf0}
+body.reader-comfort .reader-toolbar,body.reader-comfort .page-head{background:#f1e7d0}
+.pagination{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0}
+.pagination .pg{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:9px;background:#fff;font-weight:700;color:var(--navy)}
+.pagination a.pg:hover{border-color:var(--blue);text-decoration:none}
+.pagination .pg.current{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pagination .pg.disabled{color:var(--muted);opacity:.55}
+.pagination .pg-nums{display:inline-flex;gap:6px;flex-wrap:wrap}
+.pagination .pg-of{color:var(--muted);font-size:.92rem;font-weight:700}
+.reader-prevnext{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0;max-width:820px}
+.reader-prevnext a{border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;background:#fff;color:var(--muted);font-size:.92rem}
+.reader-prevnext a strong{color:var(--navy)}
+.reader-prevnext a.next{text-align:right}
+.reader-prevnext a:hover{border-color:var(--blue);text-decoration:none}
+.sort-row{margin:10px 0 14px;font-weight:700;color:var(--navy)}
+.sort-row select{margin-left:8px}
+@media(max-width:640px){
+ .reader-body{font-size:17px}
+ .rt-search{margin-left:0;width:100%}
+ .rt-search input{flex:1;min-width:140px}
+ .pagination .pg{min-width:40px;padding:8px 9px}
+ .pagination .pg-of{order:5;width:100%}
+ .reader-prevnext{grid-template-columns:1fr}
+ .reader-prevnext a.next{text-align:left}
+}
+@media print{.reader-toolbar,.pagination,.reader-prevnext,.reader-resume,.sort-row{display:none!important}}

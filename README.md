@@ -103,3 +103,18 @@ python3 -m http.server 8000
   shift), never inside exam controls. To hide them until ads exist, add `.ad-slot{display:none}`
   to `assets/style.css`. No AdSense code is included; approval is not guaranteed and content
   volume is seed-level until more material is added.
+
+## Study reader & pagination
+Every study resource (topic notes, study notes, one-liner collections, MCQ explanation
+pages, facts, solved past papers, current-affairs entries) opens in a dedicated online
+reader page: title, category/subject, real published/updated dates, table of contents,
+highlighted key facts, source & verification block, Previous/Next resource, Back to
+Contents, adjustable font size + comfort theme + search-within-resource (persisted in
+localStorage), and reading-position restore. Pagination is static generated pages
+(page 1 keeps the original URL; `-page-2.html`, `-page-3.html`, …) so links work
+without JavaScript and are indexable with rel=prev/next: 15 questions/page for
+MCQ/solved-paper reading, 25 lines/page for one-liners/facts, section-based splitting
+for topic/note pages above ~700 words. Short resources are never artificially split.
+Homepage/category/subject pages show "Recently updated" (latest first) and listings
+offer Latest / Oldest / A–Z sorting. There are no PDF downloads or external viewers —
+online HTML reading only.

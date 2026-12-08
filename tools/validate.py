@@ -61,12 +61,18 @@ def _check_meta(kind, it):
     vs = it.get("verification_status")
     if vs is not None and vs not in ("verified", "to-verify", "unverified"):
         errors.append(f'{kind} {it.get("id")}: bad verification_status {vs}')
-    for f in ("published_date", "review_date", "event_date", "announcement_date", "last_date"):
+    for f in ("published_date", "publication_date", "updated_date", "review_date", "event_date", "announcement_date", "last_date"):
         v = it.get(f)
         if v:
             try: _dt.date.fromisoformat(str(v))
             except ValueError: errors.append(f'{kind} {it.get("id")}: bad {f} {v}')
-    for f in ("source_url", "official_url", "pdf_url"):
+    if it.get("pdf_url"):
+        errors.append(f'{kind} {it.get("id")}: pdf_url not allowed — online reading only, no PDF download/viewer')
+    pub = it.get("published_date") or it.get("publication_date")
+    upd = it.get("updated_date")
+    if pub and upd and str(upd) < str(pub):
+        errors.append(f'{kind} {it.get("id")}: updated_date before published_date (never rewrite publication date)')
+    for f in ("source_url", "official_url"):
         v = it.get(f)
         if v and not str(v).startswith(("http://", "https://")):
             errors.append(f'{kind} {it.get("id")}: {f} not a URL')
@@ -96,6 +102,10 @@ for name in ("past-papers", "current-affairs", "notifications", "one-liners", "f
             errors.append(f'facts {it.get("id")}: bad category')
 for q in questions:
     _check_meta("question", q)
+for t in topics:
+    _check_meta("topic", t)
+for n in notes:
+    _check_meta("note", n)
 
 # HTML checks
 html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts]
@@ -109,6 +119,8 @@ for f in html_files:
     elif m.group(1) in titles: errors.append(f"{rel}: duplicate title with {titles[m.group(1)]}")
     else: titles[m.group(1)] = rel
     if 'name="description"' not in text: errors.append(f"{rel}: missing meta description")
+    if re.search(r'href="[^"]+\.pdf"', text, re.I) or ">PDF<" in text or "Original PDF" in text:
+        errors.append(f"{rel}: PDF download/viewer link present — online reading only")
     h1 = len(re.findall(r"<h1[ >]", text))
     if h1 != 1: errors.append(f"{rel}: h1 count {h1}")
     for href in re.findall(r'(?:href|src)="([^"]+)"', text):

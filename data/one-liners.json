@@ -10,7 +10,10 @@
   "published_date": "YYYY-MM-DD|null",
   "review_date": "YYYY-MM-DD|null",
   "verification_status": "verified|to-verify|unverified",
-  "source_note": "string"
+  "source_note": "string",
+  "updated_date": "YYYY-MM-DD|null",
+  "category": "string|null",
+  "subcategory": "string|null"
  },
  "items": []
 }

@@ -19,7 +19,10 @@
   ],
   "verification_status": "verified|to-verify",
   "source_url": "string|null",
-  "review_date": "YYYY-MM-DD|null"
+  "review_date": "YYYY-MM-DD|null",
+  "updated_date": "YYYY-MM-DD|null",
+  "subject_slug": "string|null",
+  "topic_slug": "string|null"
  },
  "items": []
 }

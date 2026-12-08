@@ -8,6 +8,13 @@ BASE = "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/"  # live canonica
 SITE = "Pakistan Exam Hub"
 TAGLINE = "Competitive Exam Preparation"
 EMAIL = "hamadkhanmarwat33@gmail.com"
+# Honest seed date: the whole seed library was first published 8 Dec 2026 (git history).
+# Resources without their own dates show this, labelled as the seed-library date.
+SEED_DATE = "2026-12-08"
+# Pagination thresholds (readability only, never pageview farming):
+MCQ_PER_PAGE = 15        # MCQ-reading / solved-paper questions per reader page
+LINES_PER_PAGE = 25      # one-liners / fact entries per reader page
+READER_WORD_LIMIT = 700  # topic/note pages longer than this split by section (~450 words/page)
 
 def load(name):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
@@ -93,7 +100,8 @@ def ad_slot():
     return ('<div class="ad-slot" aria-hidden="true" style="min-height:90px">Advertisement space — reserved for future ads. '
             'No advertisement is shown here yet.</div>')
 
-def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None, breadcrumbs=None):
+def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None, breadcrumbs=None,
+         rel_prev=None, rel_next=None):
     depth = path.count("/")
     p = "../" * depth
     crumbs = ""
@@ -115,6 +123,7 @@ def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None,
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{BASE}{path}">
+{f'<link rel="prev" href="{BASE}{rel_prev}">' if rel_prev else ''}{f'<link rel="next" href="{BASE}{rel_next}">' if rel_next else ''}
 {'<meta name="robots" content="noindex, follow">' if not indexable else ''}
 <meta property="og:type" content="website"><meta property="og:site_name" content="{SITE}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
@@ -122,7 +131,7 @@ def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None,
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{p}assets/style.css">{ld}</head>
 <body>{header(p)}{crumbs}<main id="main">{body}</main>{footer(p)}
-<script src="{p}assets/app.js" defer></script>{scripts}</body></html>'''
+<script src="{p}assets/app.js" defer></script><script src="{p}assets/reader.js" defer></script><script src="{p}assets/listing.js" defer></script>{scripts}</body></html>'''
     out = ROOT / path
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(doc, encoding="utf-8")
@@ -192,6 +201,203 @@ def category_card(p, c):
             + (f' · {n} study notes' if n else '') + '</span>'
             f'<p style="margin-top:12px"><a class="btn small" href="{p}categories/{cslug}.html">Explore {esc(cname)}</a></p></div>')
 
+# ---------------- READER / PAGINATION / LATEST ----------------
+def fmt_date(iso):
+    try:
+        return datetime.date.fromisoformat(str(iso)).strftime("%d %b %Y")
+    except Exception:
+        return str(iso or "")
+
+def res_dates(item):
+    """(published, updated, is_seed) — real record dates only; seed fallback labelled."""
+    pub = item.get("published_date") or item.get("publication_date")
+    upd = item.get("updated_date") or item.get("review_date") or pub
+    if not pub:
+        return SEED_DATE, SEED_DATE, True
+    return pub, upd or pub, False
+
+def date_line(item):
+    pub, upd, seed = res_dates(item)
+    if seed:
+        return f'Published {fmt_date(pub)} (seed library) · Last updated {fmt_date(upd)}'
+    s = f'Published {fmt_date(pub)}'
+    if upd != pub:
+        s += f' · Last updated {fmt_date(upd)}'
+    return s
+
+def chunks(items, per):
+    return [items[i:i + per] for i in range(0, len(items), per)] or [[]]
+
+def page_path(base, n):
+    """base = 'one-liners/english-grammar' -> page 1 .html, page n -page-n.html"""
+    return f"{base}.html" if n == 1 else f"{base}-page-{n}.html"
+
+def pagination_nav(p, base, current, total, contents_url, contents_label="Contents"):
+    if total <= 1:
+        return (f'<nav class="pagination" aria-label="Reader pages">'
+                f'<a href="{p}{contents_url}">← Back to {esc(contents_label)}</a></nav>')
+    nums = ""
+    for n in range(1, total + 1):
+        if n == current:
+            nums += f'<span class="pg current" aria-current="page">{n}</span>'
+        else:
+            nums += f'<a class="pg" href="{p}{page_path(base, n)}">{n}</a>'
+    prev = (f'<a class="pg wide" href="{p}{page_path(base, current - 1)}" rel="prev">← Previous</a>'
+            if current > 1 else '<span class="pg wide disabled">← Previous</span>')
+    nxt = (f'<a class="pg wide" href="{p}{page_path(base, current + 1)}" rel="next">Next →</a>'
+           if current < total else '<span class="pg wide disabled">Next →</span>')
+    return (f'<nav class="pagination" aria-label="Reader pages">{prev}'
+            f'<span class="pg-nums">{nums}</span>'
+            f'<span class="pg-of">Page {current} of {total}</span>{nxt}'
+            f'<a class="pg wide" href="{p}{contents_url}">Back to {esc(contents_label)}</a></nav>')
+
+def reader_toolbar():
+    return '''<div class="reader-toolbar" role="toolbar" aria-label="Reading tools">
+<span class="rt-label">Reading tools</span>
+<button type="button" data-reader="font-dec" aria-label="Decrease font size">A−</button>
+<button type="button" data-reader="font-inc" aria-label="Increase font size">A+</button>
+<button type="button" data-reader="theme" aria-label="Toggle comfortable reading theme">Comfort theme</button>
+<span class="rt-search"><label class="skip" for="reader-q">Search within this resource</label>
+<input id="reader-q" type="search" placeholder="Search in this resource…">
+<button type="button" data-reader="search">Find</button>
+<button type="button" data-reader="search-next" aria-label="Next match">↓</button>
+<span id="reader-q-count" aria-live="polite"></span></span></div>'''
+
+def reader_shell(p, *, meta_html, toc, content_html, source_html="",
+                 prev_res=None, next_res=None, pagination_html=""):
+    """prev_res/next_res: (url_path, label) or None. toc: [(anchor_id, label)]."""
+    toc_html = ""
+    if len(toc) > 1:
+        toc_html = ('<nav class="reader-toc" aria-label="Table of contents"><h2>Contents</h2><ol>'
+                    + "".join(f'<li><a href="#{esc(a)}">{esc(t)}</a></li>' for a, t in toc)
+                    + "</ol></nav>")
+    pn = ""
+    if prev_res or next_res:
+        pn = '<nav class="reader-prevnext" aria-label="Previous and next resource">'
+        pn += (f'<a href="{p}{prev_res[0]}">← Previous resource<br><strong>{esc(prev_res[1])}</strong></a>'
+               if prev_res else "<span></span>")
+        pn += (f'<a class="next" href="{p}{next_res[0]}">Next resource →<br><strong>{esc(next_res[1])}</strong></a>'
+               if next_res else "<span></span>")
+        pn += "</nav>"
+    return f'''<section class="block"><div class="wrap">
+{reader_toolbar()}
+<p class="reader-meta">{meta_html}</p>
+{toc_html}
+<article class="reader-body" id="reader-body">
+{content_html}
+</article>
+{source_html}
+{pagination_html}
+{pn}
+{ad_slot()}
+</div></section>'''
+
+def source_block(item, default_note=""):
+    bits = []
+    note = item.get("source_note") or default_note
+    if note:
+        bits.append(esc(note))
+    if item.get("source_url"):
+        bits.append(f'Source: <a href="{esc(item["source_url"])}" target="_blank" rel="noopener">{esc(item["source_url"])}</a>')
+    if item.get("verification_status"):
+        bits.append(f'Verification status: {esc(item["verification_status"])}')
+    bits.append(date_line(item))
+    return ('<aside class="reader-source"><h2>Source &amp; verification</h2><p>'
+            + " · ".join(bits) + "</p></aside>")
+
+def sort_control(target_id):
+    return (f'<p class="sort-row"><label>Sort by <select data-sort-for="{target_id}">'
+            '<option value="latest" selected>Latest first</option>'
+            '<option value="oldest">Oldest first</option>'
+            '<option value="az">A–Z</option></select></label></p>')
+
+def card_attrs(title, item):
+    pub, upd, _ = res_dates(item)
+    return f'data-title="{esc(title.lower())}" data-published="{pub}" data-updated="{upd}"'
+
+# Resource registry for Recently Updated / latest-first listings.
+# Each: id, type, title, category, subject_slug, url, published, updated, seed
+def build_resources():
+    out = []
+    def add(rid, rtype, title, subject_slug, url, item):
+        pub, upd, seed = res_dates(item)
+        cat = CAT_OF.get(subject_slug, ("", ""))[1] if subject_slug else ""
+        out.append({"id": rid, "type": rtype, "title": title, "category": cat,
+                    "subject_slug": subject_slug, "url": url,
+                    "published": pub, "updated": upd, "seed": seed})
+    for t in topics:
+        add("topic-" + t["slug"], "Topic notes", t["title"], t["subject_slug"],
+            f'topics/{t["slug"]}.html', t)
+    for n in notes:
+        add("note-" + n["slug"], "Study note", n["title"], n["subject_slug"],
+            f'study-notes/{n["slug"]}.html', n)
+    for s_ in subjects:
+        if q_by_subject.get(s_["slug"]):
+            add("mcqs-" + s_["slug"], "MCQs with answers", s_["name"] + " MCQs with answers",
+                s_["slug"], f'mcqs/{s_["slug"]}.html', {})
+            add("oneliners-" + s_["slug"], "One-liner Q&A", s_["name"] + " one-liner Q&A",
+                s_["slug"], f'one-liners/{s_["slug"]}.html', {})
+    for it in past:
+        add("past-" + str(it["id"]), "Solved past paper", it.get("title") or str(it["id"]),
+            it.get("subject_slug"), f'past-papers/{it["id"]}.html', it)
+    for it in affairs:
+        add("ca-" + str(it["id"]), "Current affairs", it["headline"],
+            "current-affairs", f'current-affairs/{it["id"]}.html', it)
+    # Latest first; seed items share one honest date, so keep stable type/title order within it.
+    out.sort(key=lambda r: (r["updated"], r["published"]), reverse=True)
+    return out
+
+RESOURCES = build_resources()
+
+def emit_reader_pages(p, base, title, desc, h1, lead, meta_html, sections, item,
+                      prev_res, next_res, contents_url, contents_label,
+                      breadcrumbs, jsonld=None, default_source_note=""):
+    """sections: [(anchor, label, html, word_count)]. Splits by whole sections only
+    when total words exceed READER_WORD_LIMIT; short resources stay one page."""
+    total_words = sum(w for _, _, _, w in sections)
+    groups = [sections]
+    if total_words > READER_WORD_LIMIT:
+        groups, cur, cur_w = [], [], 0
+        for sec in sections:
+            if cur and cur_w + sec[3] > 450:
+                groups.append(cur); cur, cur_w = [], 0
+            cur.append(sec); cur_w += sec[3]
+        if cur:
+            groups.append(cur)
+    total = len(groups)
+    for i, group in enumerate(groups, 1):
+        content = "".join(f'<h2 id="{esc(a)}">{esc(label)}</h2>{html_}'
+                          for a, label, html_, _ in group)
+        body = head_block(h1 + (f" — Page {i} of {total}" if total > 1 else ""), lead)
+        body += reader_shell(
+            p, meta_html=meta_html + (f' · Page {i} of {total}' if total > 1 else ""),
+            toc=[(a, label) for a, label, _, _ in group],
+            content_html=content,
+            source_html=source_block(item, default_source_note),
+            prev_res=prev_res, next_res=next_res,
+            pagination_html=pagination_nav(p, base, i, total, contents_url, contents_label))
+        page(page_path(base, i),
+             title + (f" — Page {i} of {total}" if total > 1 else ""),
+             desc + (f" Page {i} of {total}." if total > 1 else ""),
+             body, jsonld=jsonld if i == 1 else None, breadcrumbs=breadcrumbs,
+             rel_prev=page_path(base, i - 1) if i > 1 else None,
+             rel_next=page_path(base, i + 1) if i < total else None)
+    return total
+
+def latest_cards(p, n=8, subject_slugs=None):
+    items = [r for r in RESOURCES
+             if subject_slugs is None or r["subject_slug"] in subject_slugs][:n]
+    cards = ""
+    for r in items:
+        cards += (f'<a class="card" href="{p}{r["url"]}" data-title="{esc(r["title"].lower())}" '
+                  f'data-published="{r["published"]}" data-updated="{r["updated"]}">'
+                  f'<span class="badge">{esc(r["type"])}</span>'
+                  + (f'<span class="badge grey">{esc(r["category"])}</span>' if r["category"] else "")
+                  + f'<h3>{esc(r["title"])}</h3>'
+                  f'<span class="meta">{"Seed library · " if r["seed"] else ""}'
+                  f'Published {fmt_date(r["published"])} · Updated {fmt_date(r["updated"])}</span></a>')
+    return cards
+
 # ---------------- HOME ----------------
 def build_home():
     p = ""
@@ -238,6 +444,12 @@ def build_home():
 </div></section>
 
 <section class="block alt"><div class="wrap">
+<h2>Recently updated</h2>
+<p class="lead">Latest study material first. New notes, one-liners, MCQs and solved papers appear here as soon as they are published — with their real publication and update dates. Seed-library material was first published {fmt_date(SEED_DATE)}.</p>
+<div class="grid wide">{latest_cards(p, 8)}</div>
+</div></section>
+
+<section class="block"><div class="wrap">
 <h2>The study library</h2>
 <div class="grid wide">{lib_cards}</div>
 </div></section>
@@ -288,7 +500,9 @@ def build_categories():
         body = head_block(f"{cname} — Notes, One-Liners & MCQs",
                           f"{desc} {len(slugs)} subjects, {t} topic notes, {q} MCQs with answers and {q} one-liner Q&A.")
         body += f'''<section class="block"><div class="wrap">
-<h2>Subjects in {esc(cname)}</h2><div class="grid wide">{sub_cards}</div>
+<h2>Recently updated in {esc(cname)}</h2>
+<div class="grid wide">{latest_cards(p, 6, set(slugs))}</div>
+<h2 style="margin-top:28px">Subjects in {esc(cname)}</h2><div class="grid wide">{sub_cards}</div>
 {topic_links}
 {ad_slot()}</div></section>'''
         page(f"categories/{cslug}.html",
@@ -390,15 +604,17 @@ def build_subjects():
         ts = topics_by_subject.get(s["slug"], [])
         ns = notes_by_subject.get(s["slug"], [])
         topic_cards = "".join(
-            f'<a class="card" href="{p}topics/{t["slug"]}.html"><h3>{esc(t["title"])}</h3><p>{esc(t["summary"])}</p>'
-            f'<span class="meta">{len(q_by_topic.get(t["slug"], []))} practice MCQs</span></a>' for t in ts) or \
+            f'<a class="card" href="{p}topics/{t["slug"]}.html" {card_attrs(t["title"], t)}><h3>{esc(t["title"])}</h3><p>{esc(t["summary"])}</p>'
+            f'<span class="meta">{len(q_by_topic.get(t["slug"], []))} practice MCQs · {date_line(t)}</span></a>' for t in ts) or \
             '<div class="empty"><h3>Topic modules coming soon</h3><p>Use the practice MCQs and study notes below meanwhile.</p></div>'
         body = head_block(f'{s["name"]} — Preparation, Topics & MCQs', esc(s["description"]))
         body += f'''<section class="block"><div class="wrap">
 <p><a class="btn" href="{p}mcqs/{s["slug"]}.html">Read {len(q_by_subject.get(s["slug"], []))} {esc(s["name"])} MCQs with answers</a>
 <a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a>
 <a class="btn ghost" href="{p}study-notes/index.html">Study notes</a></p>
-<h2>Topic notes</h2><div class="grid">{topic_cards}</div>
+<h2>Topic notes</h2>{sort_control("topic-grid")}<div class="grid" id="topic-grid" data-sortable>{topic_cards}</div>
+<h2 style="margin-top:30px">Recently updated in {esc(s["name"])}</h2>
+<div class="grid wide">{latest_cards(p, 6, {s["slug"]})}</div>
 <h2 style="margin-top:30px">Revision guidance</h2><p>{esc(s["revision_guidance"])}</p>
 {('<h2>Study notes</h2><div class="grid">' + ''.join(f'<a class="card" href="{p}study-notes/{n["slug"]}.html"><span class="badge">{esc(n["type"])}</span><h3>{esc(n["title"])}</h3><p>{esc(n["summary"])}</p></a>' for n in ns) + '</div>') if ns else ''}
 <h2 style="margin-top:30px">Relevant examinations</h2>
@@ -409,79 +625,101 @@ def build_subjects():
              f'{s["description"]} {len(ts)} topic notes, one-liner Q&A and {len(q_by_subject.get(s["slug"], []))} MCQs with answers and explanations to read and revise.',
              body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
                                 (CAT_OF[s["slug"]][1], f'categories/{CAT_OF[s["slug"]][0]}.html'), (s["name"], None)])
-    # topic pages
-    for t in topics:
+    # topic pages — dedicated reader pages, section-paginated when long
+    for idx, t in enumerate(topics):
         s = SUB[t["subject_slug"]]
         qs = q_by_topic.get(t["slug"], [])
-        sample = qs[:5]
-        letters = "ABCD"
-        sample_html = ""
-        for q in sample:
-            opts = "".join(f'<li>{"✓ " if i == q["answer_index"] else ""}<strong>{letters[i]}.</strong> {esc(o)}</li>'
-                           for i, o in enumerate(q["options"]))
-            sample_html += (f'<div class="mcq"><p><span class="badge amber">{esc(q["label"])} question</span> '
-                            f'<span class="badge grey">{esc(q["difficulty"])}</span></p><p class="q">{esc(q["question"])}</p>'
-                            f'<ul class="tight" style="list-style:none;padding-left:4px">{opts}</ul>'
-                            f'<div class="explain show"><strong>Explanation:</strong> {esc(q["explanation"])}</div></div>')
-        siblings = [x for x in topics_by_subject[t["subject_slug"]] if x["slug"] != t["slug"]]
-        body = head_block(f'{t["title"]} — {s["name"]}', esc(t["summary"]))
-        body += f'''<section class="block"><div class="wrap"><div class="two-col"><article>
-<h2>Explanation</h2>{''.join(f'<p>{esc(x)}</p>' for x in t["explanation"])}
-<h2>Key points to remember</h2><ul class="tight">{''.join(f'<li>{esc(x)}</li>' for x in t["key_points"])}</ul>
-<h2>Examples</h2>{''.join(f'<div class="card" style="margin-bottom:12px"><h3>{esc(e["title"])}</h3><p>{esc(e["body"])}</p></div>' for e in t["examples"])}
-<h2>Common mistakes</h2><ul class="tight">{''.join(f'<li>{esc(x)}</li>' for x in t["common_mistakes"])}</ul>
-{ad_slot()}
-<h2>Important MCQs on this topic — with answers ({len(qs)})</h2>
-{sample_html if sample_html else '<div class="empty"><h3>No practice questions for this topic yet</h3></div>'}
-<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">All {esc(s["name"])} MCQs with answers</a>
-<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>
-</article><aside>
-<div class="card"><h3>{esc(s["name"])} topics</h3><ul class="tight">
-<li><a href="{p}subjects/{s["slug"]}.html"><strong>← {esc(s["name"])} overview</strong></a></li>
-{''.join(f'<li><a href="{x["slug"]}.html">{esc(x["title"])}</a></li>' for x in siblings)}</ul></div>
-</aside></div></div></section>'''
+        sample_html = "".join(mcq_reading_html(q, p, i + 1) for i, q in enumerate(qs[:5]))
+        sibs = topics_by_subject[t["subject_slug"]]
+        pos = sibs.index(t)
+        prev_res = (f'topics/{sibs[pos-1]["slug"]}.html', sibs[pos-1]["title"]) if pos > 0 else None
+        next_res = (f'topics/{sibs[pos+1]["slug"]}.html', sibs[pos+1]["title"]) if pos < len(sibs) - 1 else None
+        def wc(*parts): return len(" ".join(parts).split())
+        sections = [
+            ("explanation", "Explanation",
+             "".join(f"<p>{esc(x)}</p>" for x in t["explanation"]), wc(*t["explanation"])),
+            ("key-points", "Key points to remember",
+             '<ul class="tight key-facts">' + "".join(f"<li>{esc(x)}</li>" for x in t["key_points"]) + "</ul>",
+             wc(*t["key_points"])),
+            ("examples", "Examples",
+             "".join(f'<div class="card" style="margin-bottom:12px"><h3>{esc(e["title"])}</h3><p>{esc(e["body"])}</p></div>' for e in t["examples"]),
+             wc(*[e["body"] for e in t["examples"]])),
+            ("common-mistakes", "Common mistakes",
+             '<ul class="tight">' + "".join(f"<li>{esc(x)}</li>" for x in t["common_mistakes"]) + "</ul>",
+             wc(*t["common_mistakes"])),
+            ("mcqs", f'Important MCQs on this topic — with answers ({len(qs)})',
+             (sample_html or '<div class="empty"><h3>No practice questions for this topic yet</h3></div>')
+             + f'<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">All {esc(s["name"])} MCQs with answers</a> '
+               f'<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>',
+             60 * min(len(qs), 5)),
+        ]
         ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": t["title"],
               "description": t["summary"], "educationalLevel": "Competitive examination preparation",
               "inLanguage": "en", "isAccessibleForFree": True}
-        page(f'topics/{t["slug"]}.html',
-             f'{t["title"]} — {s["name"]} Notes & MCQs | Pakistan Exam Hub',
-             f'{t["summary"]} Key points, examples, common mistakes and {len(qs)} practice MCQs with explanations.',
-             body, jsonld=ld,
-             breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
-                          (CAT_OF[s["slug"]][1], f'categories/{CAT_OF[s["slug"]][0]}.html'),
-                          (s["name"], f'subjects/{s["slug"]}.html'), (t["title"], None)])
+        emit_reader_pages(
+            p, f'topics/{t["slug"]}',
+            f'{t["title"]} — {s["name"]} Notes & MCQs | Pakistan Exam Hub',
+            f'{t["summary"]} Key points, examples, common mistakes and {len(qs)} practice MCQs with explanations.',
+            f'{t["title"]} — {s["name"]}', esc(t["summary"]),
+            f'<span class="badge">{esc(CAT_OF[s["slug"]][1])}</span> '
+            f'<a class="badge grey" href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a> '
+            f'<span class="badge grey">Topic notes</span> {date_line(t)}',
+            sections, t, prev_res, next_res,
+            f'subjects/{s["slug"]}.html', s["name"] + " contents",
+            [("Home", "index.html"), ("Subjects", "subjects/index.html"),
+             (CAT_OF[s["slug"]][1], f'categories/{CAT_OF[s["slug"]][0]}.html'),
+             (s["name"], f'subjects/{s["slug"]}.html'), (t["title"], None)],
+            jsonld=ld,
+            default_source_note="Original topic notes written for Pakistan Exam Hub — verify against standard textbooks.")
 
 # ---------------- NOTES ----------------
 def build_notes():
     p = "../"
+    ordered = sorted(notes, key=lambda n: res_dates(n)[1], reverse=True)
     body = head_block("Study Notes Library — Revision Notes, Formulas & Timelines",
-        "Short, original revision notes tied to our subject modules: important facts, formulas, timelines, definitions and preparation guides.")
-    body += '<section class="block"><div class="wrap"><div class="grid wide">'
-    for n in notes:
-        body += (f'<a class="card" href="{n["slug"]}.html"><span class="badge">{esc(n["type"])}</span>'
+        "Short, original revision notes tied to our subject modules: important facts, formulas, timelines, definitions and preparation guides. Latest first; open any note in the study reader.")
+    body += '<section class="block"><div class="wrap">' + sort_control("notes-grid") + '<div class="grid wide" id="notes-grid" data-sortable>'
+    for n in ordered:
+        body += (f'<a class="card" href="{n["slug"]}.html" {card_attrs(n["title"], n)}><span class="badge">{esc(n["type"])}</span>'
                  f'<span class="badge grey">{esc(SUB[n["subject_slug"]]["name"])}</span><h3>{esc(n["title"])}</h3>'
-                 f'<p>{esc(n["summary"])}</p></a>')
+                 f'<p>{esc(n["summary"])}</p><span class="meta">{date_line(n)}</span></a>')
     body += "</div>" + ad_slot() + "</div></section>"
     page("study-notes/index.html", "Study Notes for Pakistan Competitive Exams — Revision Notes & Formulas | Pakistan Exam Hub",
          "Free study notes for FPSC, PPSC, CSS and government job tests: revision notes, maths formulas, Pakistan timeline, important facts and preparation guides.",
          body, breadcrumbs=[("Home", "index.html"), ("Study Notes", None)])
-    for n in notes:
+    for pos, n in enumerate(ordered):
         s = SUB[n["subject_slug"]]
-        body = head_block(n["title"], esc(n["summary"]))
-        body += f'''<section class="block"><div class="wrap"><article>
-<p><span class="badge">{esc(n["type"])}</span> <a class="badge grey" href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a></p>
-{''.join(f'<p>{esc(x)}</p>' for x in n["body"])}
-<h2>Key points</h2><ul class="tight">{''.join(f'<li>{esc(x)}</li>' for x in n["items"])}</ul>
-<div class="notice info">{esc(n["source_note"])}</div>
-<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">{esc(s["name"])} MCQs with answers</a>
-<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>
-{ad_slot()}</article></div></section>
-<script>document.addEventListener("DOMContentLoaded",function(){{if(window.ETStore)ETStore.addRecentNote({json.dumps(n["slug"])},{json.dumps(n["title"])});}});</script>'''
+        prev_res = (f'study-notes/{ordered[pos-1]["slug"]}.html', ordered[pos-1]["title"]) if pos > 0 else None
+        next_res = (f'study-notes/{ordered[pos+1]["slug"]}.html', ordered[pos+1]["title"]) if pos < len(ordered) - 1 else None
+        def wc(*parts): return len(" ".join(parts).split())
+        sections = [
+            ("note", n["title"],
+             "".join(f"<p>{esc(x)}</p>" for x in n["body"]), wc(*n["body"])),
+            ("key-points", "Key points",
+             '<ul class="tight key-facts">' + "".join(f"<li>{esc(x)}</li>" for x in n["items"]) + "</ul>"
+             + f'<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">{esc(s["name"])} MCQs with answers</a> '
+               f'<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>',
+             wc(*n["items"])),
+        ]
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": n["title"],
-              "description": n["summary"], "inLanguage": "en", "isAccessibleForFree": True}
-        page(f'study-notes/{n["slug"]}.html', f'{n["title"]} | Pakistan Exam Hub',
-             n["summary"], body, jsonld=ld,
-             breadcrumbs=[("Home", "index.html"), ("Study Notes", "study-notes/index.html"), (n["title"], None)])
+              "description": n["summary"], "inLanguage": "en", "isAccessibleForFree": True,
+              "datePublished": res_dates(n)[0], "dateModified": res_dates(n)[1]}
+        emit_reader_pages(
+            p, f'study-notes/{n["slug"]}',
+            f'{n["title"]} | Pakistan Exam Hub', n["summary"],
+            n["title"], esc(n["summary"]),
+            f'<span class="badge">{esc(n["type"])}</span> '
+            f'<a class="badge grey" href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a> {date_line(n)}',
+            sections, n, prev_res, next_res,
+            "study-notes/index.html", "Study Notes",
+            [("Home", "index.html"), ("Study Notes", "study-notes/index.html"), (n["title"], None)],
+            jsonld=ld)
+        # keep browser-local recent-notes behaviour
+        path = ROOT / f'study-notes/{n["slug"]}.html'
+        html_ = path.read_text(encoding="utf-8")
+        script = ('<script>document.addEventListener("DOMContentLoaded",function(){if(window.ETStore)'
+                  f'ETStore.addRecentNote({json.dumps(n["slug"])},{json.dumps(n["title"])});}});</script>')
+        path.write_text(html_.replace("</body>", script + "</body>"), encoding="utf-8")
 
 # ---------------- MCQ READING / ONE-LINERS / FACTS ----------------
 def mcq_reading_html(q, p, num=None):
@@ -506,7 +744,7 @@ def build_mcqs():
     subj_opts = "".join(f'<option value="{s["slug"]}">{esc(s["name"])}</option>' for s in subjects)
     cat_opts = "".join(f'<option value="{e["slug"]}">{esc(e["short_name"])}</option>' for e in exams)
     cards = "".join(
-        f'<div class="card"><h3>{esc(s_["name"])} MCQs</h3><p>{esc(s_["description"])}</p>'
+        f'<div class="card" {card_attrs(s_["name"] + " MCQs", {})}><h3>{esc(s_["name"])} MCQs</h3><p>{esc(s_["description"])}</p>'
         f'<span class="meta">{len(q_by_subject.get(s_["slug"], []))} questions with answers &amp; explanations</span>'
         f'<p style="margin-top:12px"><a class="btn small" href="{s_["slug"]}.html">Read {esc(s_["name"])} MCQs</a></p></div>'
         for s_ in subjects if q_by_subject.get(s_["slug"]))
@@ -514,7 +752,7 @@ def build_mcqs():
         f"{len(questions)} important MCQs across {len(subjects)} subjects, shown with options, correct answers and explanations. Read and revise them like notes — no timed test session needed.")
     body += f'''<section class="block"><div class="wrap">
 <div class="notice info"><strong>Question labels:</strong> <span class="badge amber">Practice</span> and <span class="badge amber">Editorially Prepared</span> questions are original questions written by us. Nothing is labelled “Verified Past Paper” or “Officially Sourced” unless it genuinely is — currently no questions carry those labels.</div>
-<h2>Read MCQs by subject</h2><div class="grid wide">{cards}</div>
+<h2>Read MCQs by subject</h2>{sort_control("mcq-subject-grid")}<div class="grid wide" id="mcq-subject-grid" data-sortable>{cards}</div>
 <h2 style="margin-top:32px">Search &amp; filter all MCQs</h2>
 <p class="lead">Answers and explanations are visible by default. Use filters to build a revision list by subject, topic, difficulty or exam category.</p>
 <form class="filters" onsubmit="return false">
@@ -533,37 +771,48 @@ def build_mcqs():
          "Read MCQs with correct answers and explanations for FPSC, PPSC, CSS, NTS and government job tests: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths.",
          body, extra_scripts=("data-questions.js", "mcq.js"),
          breadcrumbs=[("Home", "index.html"), ("MCQs & Explanations", None)])
-    # per-subject static reading pages (answers in HTML, printable)
-    for s_ in subjects:
-        qs = q_by_subject.get(s_["slug"], [])
-        if not qs: continue
+    # per-subject reader pages, paginated 15 questions/page (never split a question)
+    subj_with_q = [s_ for s_ in subjects if q_by_subject.get(s_["slug"])]
+    for pos, s_ in enumerate(subj_with_q):
+        qs = q_by_subject[s_["slug"]]
         cslug, cname = CAT_OF[s_["slug"]]
-        grouped = ""
-        num = 0
+        seq, num = [], 0  # (topic_title, question, number) in reading order
         for t in topics_by_subject.get(s_["slug"], []):
-            tqs = [q for q in qs if q["topic_slug"] == t["slug"]]
-            if not tqs: continue
-            grouped += f'<h2 style="margin-top:28px">{esc(t["title"])}</h2>'
-            for q in tqs:
-                num += 1; grouped += mcq_reading_html(q, p, num)
-        rest = [q for q in qs if q["topic_slug"] not in {t["slug"] for t in topics_by_subject.get(s_["slug"], [])}]
-        if rest:
-            grouped += '<h2 style="margin-top:28px">More questions</h2>'
-            for q in rest:
-                num += 1; grouped += mcq_reading_html(q, p, num)
-        body = head_block(f'{s_["name"]} MCQs with Answers & Explanations',
-            f'{len(qs)} {esc(s_["name"])} MCQs to read and revise — every question with its options, correct answer and explanation. Print-friendly: use your browser print option for offline revision.')
-        body += f'''<section class="block"><div class="wrap">
-<p><a class="btn secondary" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes &amp; topics</a>
-<a class="btn ghost" href="{p}one-liners/{s_["slug"]}.html">{esc(s_["name"])} one-liners</a></p>
-{grouped}
-{ad_slot()}</div></section>'''
-        page(f'mcqs/{s_["slug"]}.html',
-             f'{s_["name"]} MCQs with Answers & Explanations ({len(qs)} Questions) | Pakistan Exam Hub',
-             f'Read {len(qs)} {s_["name"]} MCQs with correct answers and explanations for Pakistan competitive exams. Original practice and editorially prepared questions, clearly labelled.',
-             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
-                                (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
-                                ("MCQs with Answers", None)])
+            for q in [x for x in qs if x["topic_slug"] == t["slug"]]:
+                num += 1; seq.append((t["title"], q, num))
+        for q in [x for x in qs if x["topic_slug"] not in {t["slug"] for t in topics_by_subject.get(s_["slug"], [])}]:
+            num += 1; seq.append(("More questions", q, num))
+        pages_ = chunks(seq, MCQ_PER_PAGE)
+        total = len(pages_)
+        prev_res = (f'mcqs/{subj_with_q[pos-1]["slug"]}.html', subj_with_q[pos-1]["name"] + " MCQs") if pos > 0 else None
+        next_res = (f'mcqs/{subj_with_q[pos+1]["slug"]}.html', subj_with_q[pos+1]["name"] + " MCQs") if pos < len(subj_with_q) - 1 else None
+        for i, chunk in enumerate(pages_, 1):
+            content, toc, last_topic = "", [], None
+            for topic_title, q, n in chunk:
+                if topic_title != last_topic:
+                    anchor = "t-" + re.sub(r"[^a-z0-9]+", "-", topic_title.lower()).strip("-")
+                    label = topic_title + (" (continued)" if i > 1 and chunk[0][0] == topic_title and pages_[i-2][-1][0] == topic_title else "")
+                    content += f'<h2 id="{anchor}">{esc(label)}</h2>'
+                    toc.append((anchor, label)); last_topic = topic_title
+                content += mcq_reading_html(q, p, n)
+            body = head_block(f'{s_["name"]} MCQs with Answers & Explanations' + (f' — Page {i} of {total}' if total > 1 else ''),
+                f'{len(qs)} {esc(s_["name"])} MCQs to read and revise — every question with its options, correct answer and explanation, {MCQ_PER_PAGE} questions per reader page.')
+            body += reader_shell(
+                p, meta_html=(f'<span class="badge">{esc(cname)}</span> '
+                              f'<a class="badge grey" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])}</a> '
+                              f'<span class="badge grey">MCQs with answers</span> {date_line({})} · Questions {chunk[0][2]}–{chunk[-1][2]} of {len(qs)}'),
+                toc=toc, content_html=content,
+                source_html=source_block({}, "Original Practice / Editorially Prepared questions written for Pakistan Exam Hub — not official past-paper questions. Verify against standard textbooks."),
+                prev_res=prev_res, next_res=next_res,
+                pagination_html=pagination_nav(p, f'mcqs/{s_["slug"]}', i, total, "mcqs/index.html", "MCQ contents"))
+            page(page_path(f'mcqs/{s_["slug"]}', i),
+                 f'{s_["name"]} MCQs with Answers & Explanations ({len(qs)} Questions)' + (f' — Page {i} of {total}' if total > 1 else '') + ' | Pakistan Exam Hub',
+                 f'Read {len(qs)} {s_["name"]} MCQs with correct answers and explanations for Pakistan competitive exams.' + (f' Page {i} of {total}, questions {chunk[0][2]}–{chunk[-1][2]}.' if total > 1 else ''),
+                 body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                                    (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
+                                    ("MCQs with Answers", None)],
+                 rel_prev=page_path(f'mcqs/{s_["slug"]}', i - 1) if i > 1 else None,
+                 rel_next=page_path(f'mcqs/{s_["slug"]}', i + 1) if i < total else None)
 
 def build_oneliners():
     p = "../"
@@ -572,7 +821,7 @@ def build_oneliners():
         authored_by_subject.setdefault(a.get("subject_slug", ""), []).append(a)
     total = len(questions) + len(authored_oneliners)
     cards = "".join(
-        f'<div class="card"><h3>{esc(s_["name"])} one-liners</h3>'
+        f'<div class="card" {card_attrs(s_["name"] + " one-liners", {})}><h3>{esc(s_["name"])} one-liners</h3>'
         f'<span class="meta">{len(q_by_subject.get(s_["slug"], [])) + len(authored_by_subject.get(s_["slug"], []))} one-liner Q&amp;A</span>'
         f'<p style="margin-top:12px"><a class="btn small" href="{s_["slug"]}.html">Read one-liners</a></p></div>'
         for s_ in subjects if q_by_subject.get(s_["slug"]) or authored_by_subject.get(s_["slug"]))
@@ -582,38 +831,54 @@ def build_oneliners():
         + " — no invented facts.")
     body += f'''<section class="block"><div class="wrap">
 <div class="notice info">One-liners below are derived from our original <strong>Practice</strong> / <strong>Editorially Prepared</strong> MCQs (question → correct answer). For the full options and explanation, open the subject MCQ reading page. Authored one-liners, when added, carry their own source and verification status.</div>
-<div class="grid wide">{cards}</div>
+{sort_control("ol-subject-grid")}<div class="grid wide" id="ol-subject-grid" data-sortable>{cards}</div>
 {ad_slot()}</div></section>'''
     page("one-liners/index.html", f"One-Liner Q&A for Pakistan Competitive Exams ({total}) | Pakistan Exam Hub",
          "One-liner questions and answers by subject for FPSC, PPSC, CSS and government job test revision: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths.",
          body, breadcrumbs=[("Home", "index.html"), ("One-Liners", None)])
-    for s_ in subjects:
+    subj_with = [s_ for s_ in subjects if q_by_subject.get(s_["slug"]) or authored_by_subject.get(s_["slug"])]
+    for pos, s_ in enumerate(subj_with):
         qs = q_by_subject.get(s_["slug"], [])
-        auth = authored_by_subject.get(s_["slug"], [])
-        if not qs and not auth: continue
+        auth = sorted(authored_by_subject.get(s_["slug"], []),
+                      key=lambda a: res_dates(a)[1], reverse=True)
         cslug, cname = CAT_OF[s_["slug"]]
-        items = ""
+        lis = []
         for a in auth:
-            items += (f'<li><strong>{esc(a["question"])}</strong> — <span class="answer">{esc(a["answer"])}</span> '
-                      f'<span class="meta">Authored one-liner'
+            lis.append(f'<li><strong>{esc(a["question"])}</strong> — <span class="answer">{esc(a["answer"])}</span> '
+                      f'<span class="meta">Authored one-liner · {date_line(a)}'
                       + (f' · <a href="{esc(a["source_url"])}" target="_blank" rel="noopener">source</a>' if a.get("source_url") else '')
                       + (f' · {esc(a["verification_status"])}' if a.get("verification_status") else '') + '</span></li>')
         for q in qs:
-            items += (f'<li><strong>{esc(q["question"])}</strong> — <span class="answer">{esc(q["options"][q["answer_index"]])}</span> '
+            lis.append(f'<li><strong>{esc(q["question"])}</strong> — <span class="answer">{esc(q["options"][q["answer_index"]])}</span> '
                       f'<span class="meta">{esc(q["label"])} · {esc(q.get("topic") or "")}</span></li>')
-        body = head_block(f'{s_["name"]} One-Liner Questions & Answers',
-            f'{len(qs) + len(auth)} {esc(s_["name"])} one-liners for memorisation and last-day revision. Derived from our labelled MCQ bank; full explanations are on the MCQ reading page.')
-        body += f'''<section class="block"><div class="wrap">
-<p><a class="btn secondary" href="{p}mcqs/{s_["slug"]}.html">{esc(s_["name"])} MCQs with explanations</a>
-<a class="btn ghost" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes</a></p>
-<ol class="one-liners">{items}</ol>
-{ad_slot()}</div></section>'''
-        page(f'one-liners/{s_["slug"]}.html',
-             f'{s_["name"]} One-Liner Q&A ({len(qs) + len(auth)}) — Revision | Pakistan Exam Hub',
-             f'{len(qs) + len(auth)} {s_["name"]} one-liner questions and answers for Pakistan competitive exam revision, derived from labelled practice MCQs.',
-             body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
-                                (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
-                                ("One-Liners", None)])
+        pages_ = chunks(lis, LINES_PER_PAGE); total_p = len(pages_)
+        prev_res = (f'one-liners/{subj_with[pos-1]["slug"]}.html', subj_with[pos-1]["name"] + " one-liners") if pos > 0 else None
+        next_res = (f'one-liners/{subj_with[pos+1]["slug"]}.html', subj_with[pos+1]["name"] + " one-liners") if pos < len(subj_with) - 1 else None
+        for i, chunk in enumerate(pages_, 1):
+            start_n = (i - 1) * LINES_PER_PAGE + 1
+            content = (f'<h2 id="one-liners">{esc(s_["name"])} one-liners {start_n}–{start_n + len(chunk) - 1}</h2>'
+                       f'<ol class="one-liners" start="{start_n}">' + "".join(chunk) + "</ol>"
+                       f'<p><a class="btn secondary" href="{p}mcqs/{s_["slug"]}.html">{esc(s_["name"])} MCQs with explanations</a> '
+                       f'<a class="btn ghost" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes</a></p>')
+            body = head_block(f'{s_["name"]} One-Liner Questions & Answers' + (f' — Page {i} of {total_p}' if total_p > 1 else ''),
+                f'{len(lis)} {esc(s_["name"])} one-liners for memorisation and last-day revision, {LINES_PER_PAGE} per reader page. Derived from our labelled MCQ bank; full explanations are on the MCQ reading page.')
+            body += reader_shell(
+                p, meta_html=(f'<span class="badge">{esc(cname)}</span> '
+                              f'<a class="badge grey" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])}</a> '
+                              f'<span class="badge grey">One-liner Q&amp;A</span> {date_line({})}'),
+                toc=[("one-liners", f'One-liners {start_n}–{start_n + len(chunk) - 1}')],
+                content_html=content,
+                source_html=source_block({}, "Derived from original Practice / Editorially Prepared MCQs (question → correct answer). Authored one-liners carry their own source and verification status."),
+                prev_res=prev_res, next_res=next_res,
+                pagination_html=pagination_nav(p, f'one-liners/{s_["slug"]}', i, total_p, "one-liners/index.html", "One-liner contents"))
+            page(page_path(f'one-liners/{s_["slug"]}', i),
+                 f'{s_["name"]} One-Liner Q&A ({len(lis)}) — Revision' + (f' — Page {i} of {total_p}' if total_p > 1 else '') + ' | Pakistan Exam Hub',
+                 f'{len(lis)} {s_["name"]} one-liner questions and answers for Pakistan competitive exam revision.' + (f' Page {i} of {total_p}.' if total_p > 1 else ''),
+                 body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
+                                    (cname, f"categories/{cslug}.html"), (s_["name"], f'subjects/{s_["slug"]}.html'),
+                                    ("One-Liners", None)],
+                 rel_prev=page_path(f'one-liners/{s_["slug"]}', i - 1) if i > 1 else None,
+                 rel_next=page_path(f'one-liners/{s_["slug"]}', i + 1) if i < total_p else None)
 
 FACT_CATS = [
  ("important-dates", "Important Dates", "Key dates and timelines from our study notes.", ["Timeline"]),
@@ -638,41 +903,66 @@ def build_facts():
     cards = ""
     for slug, name, desc, types in FACT_CATS:
         n = len(entries_for(slug, types))
-        cards += (f'<div class="card"><h3>{esc(name)}</h3><p>{esc(desc)}</p>'
+        cards += (f'<div class="card" {card_attrs(name, {})}><h3>{esc(name)}</h3><p>{esc(desc)}</p>'
                   f'<span class="meta">{n} entries' + ("" if n else " yet — honest empty section") + '</span>'
                   f'<p style="margin-top:12px"><a class="btn small" href="{slug}.html">Explore {esc(name)}</a></p></div>')
     body = head_block("Important Facts & Figures",
         "Dates, personalities, definitions and facts for competitive-exam revision — seeded only from our existing study notes, with the source note shown for every entry. Nothing is invented to fill a section.")
-    body += f'<section class="block"><div class="wrap"><div class="grid wide">{cards}</div>{ad_slot()}</div></section>'
+    body += f'<section class="block"><div class="wrap">{sort_control("facts-grid")}<div class="grid wide" id="facts-grid" data-sortable>{cards}</div>{ad_slot()}</div></section>'
     page("facts/index.html", "Important Facts & Figures for Pakistan Competitive Exams | Pakistan Exam Hub",
          "Important dates, personalities, definitions and facts for FPSC, PPSC and CSS revision, sourced from study notes with verification status.",
          body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", None)])
-    for slug, name, desc, types in FACT_CATS:
+    for pos, (slug, name, desc, types) in enumerate(FACT_CATS):
         entries = entries_for(slug, types)
-        if entries:
-            listing = '<ol class="one-liners">' + "".join(
-                f'<li>{esc(fact)} <span class="meta">— {esc(src)}'
-                + (f' · <a href="{esc(url)}" target="_blank" rel="noopener">source</a>' if url and url.startswith("http") else (f' · <a href="{esc(url)}">read note</a>' if url else ''))
-                + (f' · {esc(vs)}' if vs else '') + '</span></li>'
-                for fact, src, url, vs in entries) + "</ol>"
-        else:
-            listing = f'''<div class="empty"><h3>No verified {esc(name.lower())} entries yet</h3>
-<p>This section is ready in our content system (with source URL, dates and verification-status fields) and will be filled only from reliable sources — we do not invent facts to fill pages.</p>
-<p><a class="btn secondary" href="{p}one-liners/index.html">Revise one-liners meanwhile</a>
-<a class="btn ghost" href="{p}study-notes/index.html">Study notes</a></p></div>'''
-        body = head_block(name, f"{desc} {len(entries)} entries, each with its source shown.")
-        body += f'<section class="block"><div class="wrap">{listing}{ad_slot()}</div></section>'
-        page(f"facts/{slug}.html", f"{name} for Pakistan Competitive Exams | Pakistan Exam Hub",
-             f"{desc} {len(entries)} sourced entries for competitive-exam revision in Pakistan.",
-             body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", "facts/index.html"), (name, None)])
+        prev_res = (f'facts/{FACT_CATS[pos-1][0]}.html', FACT_CATS[pos-1][1]) if pos > 0 else None
+        next_res = (f'facts/{FACT_CATS[pos+1][0]}.html', FACT_CATS[pos+1][1]) if pos < len(FACT_CATS) - 1 else None
+        if not entries:
+            content = (f'<div class="empty"><h3>No verified {esc(name.lower())} entries yet</h3>'
+                       '<p>This section is ready in our content system (with source URL, dates and verification-status fields) and will be filled only from reliable sources — we do not invent facts to fill pages.</p>'
+                       f'<p><a class="btn secondary" href="{p}one-liners/index.html">Revise one-liners meanwhile</a> '
+                       f'<a class="btn ghost" href="{p}study-notes/index.html">Study notes</a></p></div>')
+            body = head_block(name, f"{desc} 0 entries yet — honest empty section.")
+            body += reader_shell(p, meta_html=f'<span class="badge">Facts &amp; Figures</span> {date_line({})}',
+                                 toc=[], content_html=content,
+                                 source_html=source_block({}, "No entries yet; nothing is invented to fill this section."),
+                                 prev_res=prev_res, next_res=next_res,
+                                 pagination_html=pagination_nav(p, f"facts/{slug}", 1, 1, "facts/index.html", "Facts contents"))
+            page(f"facts/{slug}.html", f"{name} for Pakistan Competitive Exams | Pakistan Exam Hub",
+                 f"{desc} Sourced entries for competitive-exam revision in Pakistan.",
+                 body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", "facts/index.html"), (name, None)])
+            continue
+        lis = [f'<li>{esc(fact)} <span class="meta">— {esc(src)}'
+               + (f' · <a href="{esc(url)}" target="_blank" rel="noopener">source</a>' if url and url.startswith("http") else (f' · <a href="{esc(url)}">read note</a>' if url else ''))
+               + (f' · {esc(vs)}' if vs else '') + '</span></li>'
+               for fact, src, url, vs in entries]
+        pages_ = chunks(lis, LINES_PER_PAGE); total_p = len(pages_)
+        for i, chunk in enumerate(pages_, 1):
+            start_n = (i - 1) * LINES_PER_PAGE + 1
+            content = (f'<h2 id="entries">{esc(name)} {start_n}–{start_n + len(chunk) - 1}</h2>'
+                       f'<ol class="one-liners" start="{start_n}">' + "".join(chunk) + "</ol>")
+            body = head_block(name + (f' — Page {i} of {total_p}' if total_p > 1 else ''),
+                              f"{desc} {len(entries)} entries, each with its source shown, {LINES_PER_PAGE} per reader page.")
+            body += reader_shell(p, meta_html=f'<span class="badge">Facts &amp; Figures</span> {date_line({})}',
+                                 toc=[("entries", f'Entries {start_n}–{start_n + len(chunk) - 1}')],
+                                 content_html=content,
+                                 source_html=source_block({}, "Seeded only from existing study notes / authored facts; every entry shows its source."),
+                                 prev_res=prev_res, next_res=next_res,
+                                 pagination_html=pagination_nav(p, f"facts/{slug}", i, total_p, "facts/index.html", "Facts contents"))
+            page(page_path(f"facts/{slug}", i),
+                 f"{name} for Pakistan Competitive Exams" + (f' — Page {i} of {total_p}' if total_p > 1 else '') + " | Pakistan Exam Hub",
+                 f"{desc} {len(entries)} sourced entries for competitive-exam revision in Pakistan." + (f' Page {i} of {total_p}.' if total_p > 1 else ''),
+                 body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", "facts/index.html"), (name, None)],
+                 rel_prev=page_path(f"facts/{slug}", i - 1) if i > 1 else None,
+                 rel_next=page_path(f"facts/{slug}", i + 1) if i < total_p else None)
 
 # ---------------- PAST PAPERS / CURRENT AFFAIRS ----------------
 
 def build_past():
     p = "../"
+    ordered = sorted(past, key=lambda it: res_dates(it)[1], reverse=True)
     cards = ""
-    for it in past:
-        cards += (f'<div class="card past-item" data-commission="{esc(it.get("commission",""))}" '
+    for it in ordered:
+        cards += (f'<div class="card past-item" {card_attrs(it.get("title") or str(it["id"]), it)} data-commission="{esc(it.get("commission",""))}" '
                   f'data-exam="{esc(it.get("exam_slug",""))}" data-post="{esc((it.get("post") or "").lower())}" '
                   f'data-subject="{esc(it.get("subject_slug",""))}" data-year="{esc(it.get("year") or "")}" '
                   f'data-topic="{esc((it.get("topic") or "").lower())}">'
@@ -683,12 +973,12 @@ def build_past():
                   f'<p class="meta">{esc(it.get("post") or "")}'
                   + (f' · {esc(it["year"])}' if it.get("year") else '')
                   + (f' · {esc(SUB[it["subject_slug"]]["name"])}' if it.get("subject_slug") in SUB else '')
-                  + (f' · {len(it["questions"])} solved questions' if it.get("questions") else '') + '</p>'
-                  f'<p><a class="btn small" href="{esc(it["id"])}.html">Read solved paper</a>'
-                  + (f' <a class="btn small ghost" href="{esc(it["pdf_url"])}" target="_blank" rel="noopener">PDF</a>' if it.get("pdf_url") else '')
-                  + '</p></div>')
+                  + (f' · {len(it["questions"])} solved questions' if it.get("questions") else '')
+                  + f'<br>{date_line(it)}</p>'
+                  f'<p><a class="btn small" href="{esc(it["id"])}.html">Read solved paper online</a></p></div>')
     if past:
-        listing = f'<p id="pp-count" aria-live="polite">{len(past)} verified past paper(s)</p><div class="grid wide" id="pp-list">{cards}</div>'
+        listing = (f'<p id="pp-count" aria-live="polite">{len(past)} verified past paper(s), latest first</p>'
+                   + sort_control("pp-list") + f'<div class="grid wide" id="pp-list" data-sortable>{cards}</div>')
     else:
         listing = f'''<div class="empty"><h3>No verified past papers available yet (0 papers)</h3>
 <p>The library, filters and record system are ready and render records automatically once verifiably sourced papers are added with source and verification status. Meanwhile, read clearly labelled practice material:</p>
@@ -726,38 +1016,49 @@ var el=document.getElementById(id);el.addEventListener("input",apply);el.addEven
     page("past-papers/index.html", "Solved Past Papers — FPSC, PPSC, CSS Verified Past Paper Library | Pakistan Exam Hub",
          "Solved past papers library for Pakistan competitive exams with commission, post, subject and year filters. Only verified papers with sources are listed; practice MCQs are clearly labelled.",
          body, breadcrumbs=[("Home", "index.html"), ("Past Papers", None)])
-    # detail pages: solved questions in reading mode
-    for it in past:
-        qs_html = ""
+    # detail reader pages: solved questions paginated, online reading only (no PDF)
+    for pos, it in enumerate(ordered):
+        q_htmls = []
         for i, q in enumerate(it.get("questions") or [], 1):
-            qq = dict(q); qq.setdefault("label", "Verified Past Paper"); qq.setdefault("difficulty", "Moderate")
-            qq.setdefault("topic", it.get("post") or ""); qq.setdefault("topic_slug", "")
-            qq.setdefault("source_note", it.get("authenticity_note") or "")
             letters = "ABCD"
-            opts = "".join(f'<li class="{"correct" if j == qq["answer_index"] else ""}"><span class="opt-letter">{letters[j]}.</span> {esc(o)}'
-                           + (' <strong>✓ Correct answer</strong>' if j == qq["answer_index"] else '') + "</li>"
-                           for j, o in enumerate(qq["options"]))
-            qs_html += (f'<article class="mcq"><p class="q">{i}. {esc(qq["question"])}</p><ul class="options-read">{opts}</ul>'
-                        + (f'<div class="explain show"><strong>Explanation:</strong> {esc(qq["explanation"])}</div>' if qq.get("explanation") else '')
-                        + "</article>")
-        body = head_block(it.get("title") or it["id"],
-            f'{esc(it.get("organization") or it.get("commission") or "")}'
-            + (f' · {esc(it["post"])}' if it.get("post") else '')
-            + (f' · {esc(it["year"])}' if it.get("year") else ''))
-        body += f'''<section class="block"><div class="wrap">
-<p><span class="badge">{esc(it.get("verification_status") or "")}</span>
-<span class="badge amber">Answer key: {esc(it.get("answer_key_status") or "none")}</span></p>
-{('<p>' + esc(it["authenticity_note"]) + '</p>') if it.get("authenticity_note") else ''}
-{('<p>Source: <a href="' + esc(it["source_url"]) + '" target="_blank" rel="noopener">' + esc(it["source_url"]) + '</a></p>') if it.get("source_url") else ''}
-{('<p><a class="btn secondary" href="' + esc(it["pdf_url"]) + '" target="_blank" rel="noopener">Original PDF</a></p>') if it.get("pdf_url") else ''}
-<h2>Solved questions</h2>
-{qs_html or '<div class="empty"><h3>Solved questions not added for this paper yet</h3><p>The paper record and source are listed above; solved questions will appear here once transcribed and verified.</p></div>'}
-{ad_slot()}</div></section>'''
-        page(f'past-papers/{it["id"]}.html',
-             f'{it.get("title") or it["id"]} — Solved Past Paper | Pakistan Exam Hub',
-             f'Solved past paper: {it.get("title") or it["id"]}. Verification status {it.get("verification_status") or "shown on page"}, answer key {it.get("answer_key_status") or "none"}.',
-             body, breadcrumbs=[("Home", "index.html"), ("Past Papers", "past-papers/index.html"),
-                                (it.get("title") or it["id"], None)])
+            opts = "".join(f'<li class="{"correct" if j == q["answer_index"] else ""}"><span class="opt-letter">{letters[j]}.</span> {esc(o)}'
+                           + (' <strong>✓ Correct answer</strong>' if j == q["answer_index"] else '') + "</li>"
+                           for j, o in enumerate(q["options"]))
+            q_htmls.append(f'<article class="mcq"><p class="q">{i}. {esc(q["question"])}</p><ul class="options-read">{opts}</ul>'
+                           + (f'<div class="explain show"><strong>Explanation:</strong> {esc(q["explanation"])}</div>' if q.get("explanation") else '')
+                           + "</article>")
+        prev_res = (f'past-papers/{ordered[pos-1]["id"]}.html', ordered[pos-1].get("title") or str(ordered[pos-1]["id"])) if pos > 0 else None
+        next_res = (f'past-papers/{ordered[pos+1]["id"]}.html', ordered[pos+1].get("title") or str(ordered[pos+1]["id"])) if pos < len(ordered) - 1 else None
+        pages_ = chunks(q_htmls, MCQ_PER_PAGE) if q_htmls else [[]]
+        total_p = len(pages_)
+        for i, chunk in enumerate(pages_, 1):
+            intro = ""
+            if i == 1:
+                intro = (f'<p><span class="badge">{esc(it.get("verification_status") or "")}</span> '
+                         f'<span class="badge amber">Answer key: {esc(it.get("answer_key_status") or "none")}</span></p>'
+                         + (f'<p>{esc(it["authenticity_note"])}</p>' if it.get("authenticity_note") else ''))
+            content = intro + f'<h2 id="solved">Solved questions' + (f' — page {i} of {total_p}' if total_p > 1 else '') + '</h2>' + (
+                "".join(chunk) if chunk else
+                '<div class="empty"><h3>Solved questions not added for this paper yet</h3><p>The paper record and source are listed above; solved questions will appear here once transcribed and verified.</p></div>')
+            body = head_block((it.get("title") or str(it["id"])) + (f' — Page {i} of {total_p}' if total_p > 1 else ''),
+                f'{esc(it.get("organization") or it.get("commission") or "")}'
+                + (f' · {esc(it["post"])}' if it.get("post") else '')
+                + (f' · {esc(it["year"])}' if it.get("year") else '')
+                + ' · Read online in the study reader — no download needed.')
+            body += reader_shell(
+                p, meta_html=(f'<span class="badge">Solved past paper</span> {date_line(it)}'),
+                toc=[("solved", "Solved questions")], content_html=content,
+                source_html=source_block(it, it.get("authenticity_note") or ""),
+                prev_res=prev_res, next_res=next_res,
+                pagination_html=pagination_nav(p, f'past-papers/{it["id"]}', i, total_p,
+                                               "past-papers/index.html", "Past papers contents"))
+            page(page_path(f'past-papers/{it["id"]}', i),
+                 f'{it.get("title") or it["id"]} — Solved Past Paper' + (f' — Page {i} of {total_p}' if total_p > 1 else '') + ' | Pakistan Exam Hub',
+                 f'Solved past paper read online: {it.get("title") or it["id"]}. Verification status {it.get("verification_status") or "shown on page"}, answer key {it.get("answer_key_status") or "none"}.',
+                 body, breadcrumbs=[("Home", "index.html"), ("Past Papers", "past-papers/index.html"),
+                                    (it.get("title") or str(it["id"]), None)],
+                 rel_prev=page_path(f'past-papers/{it["id"]}', i - 1) if i > 1 else None,
+                 rel_next=page_path(f'past-papers/{it["id"]}', i + 1) if i < total_p else None)
 
 CA_CATS = [("pakistan-current-affairs", "Pakistan Current Affairs", "National politics, government, economy and important national developments."),
  ("international-current-affairs", "International Current Affairs", "Global developments affecting Pakistan and the region."),
@@ -769,18 +1070,21 @@ CA_CATS = [("pakistan-current-affairs", "Pakistan Current Affairs", "National po
  ("important-national-events", "Important National Events", "Significant dated events inside Pakistan."),
  ("important-international-events", "Important International Events", "Significant dated events worldwide.")]
 def affairs_card(it):
-    return (f'<div class="card"><span class="badge">{esc(it.get("event_date") or it.get("publication_date") or "")}</span>'
+    return (f'<div class="card" {card_attrs(it["headline"], it)}><span class="badge">{esc(it.get("event_date") or it.get("publication_date") or "")}</span>'
             f'<span class="badge grey">{esc(it.get("verification_status") or "")}</span>'
             f'<h3>{esc(it["headline"])}</h3><p>{esc((it.get("explanation") or "")[:180])}</p>'
+            f'<p class="meta">{date_line(it)}</p>'
             f'<p><a class="btn small" href="{esc(it["id"])}.html">Read notes</a></p></div>')
 def build_affairs():
     p = "../"
+    ordered = sorted(affairs, key=lambda it: res_dates(it)[1], reverse=True)
     by_cat = {}
-    for it in affairs: by_cat.setdefault(it.get("category", ""), []).append(it)
+    for it in ordered: by_cat.setdefault(it.get("category", ""), []).append(it)
     latest = ""
     if affairs:
-        latest = '<h2>Latest verified entries</h2><div class="grid wide">' + \
-            "".join(affairs_card(it) for it in affairs[:9]) + "</div>"
+        latest = ('<h2>Recently updated — latest verified entries</h2>' + sort_control("ca-latest")
+                  + '<div class="grid wide" id="ca-latest" data-sortable>'
+                  + "".join(affairs_card(it) for it in ordered[:9]) + "</div>")
     else:
         latest = f'''<div class="notice"><h3>No verified current-affairs entries published yet</h3>
 <p>The category system below is ready and renders entries automatically once dated, sourced records are added. Until then, prepare the stable concepts behind the news in our <a href="{p}topics/current-affairs-concepts.html">Current Affairs Concepts module</a> and follow official sources.</p></div>'''
@@ -797,7 +1101,8 @@ def build_affairs():
     for slug, name, desc in CA_CATS:
         entries = by_cat.get(slug, [])
         if entries:
-            listing = '<div class="grid wide">' + "".join(affairs_card(it) for it in entries) + "</div>"
+            listing = (sort_control("ca-cat-list") + '<div class="grid wide" id="ca-cat-list" data-sortable>'
+                       + "".join(affairs_card(it) for it in entries) + "</div>")
         else:
             listing = f'''<div class="empty"><h3>No verified entries in {esc(name)} yet</h3>
 <p>Entries will appear here with dates, key facts, exam relevance and source links once verified. We would rather show an honest empty section than invented news.</p>
@@ -808,30 +1113,38 @@ def build_affairs():
         page(f"current-affairs/{slug}.html", f"{name} — Current Affairs Notes for Pakistan Exams | Pakistan Exam Hub",
              f"{desc} Dated, sourced current-affairs notes for CSS, PMS, FPSC and other Pakistan competitive exams.",
              body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"), (name, None)])
-    # entry detail pages
+    # entry reader pages
     cat_name = {slug: name for slug, name, _ in CA_CATS}
-    for it in affairs:
-        facts = "".join(f"<li>{esc(f)}</li>" for f in it.get("key_facts") or [])
+    for pos, it in enumerate(ordered):
+        facts = "".join(f"<li>{esc(x)}</li>" for x in it.get("key_facts") or [])
         sources = "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x.get("title") or x["url"])}</a></li>'
                           for x in it.get("source_links") or [])
-        body = head_block(it["headline"], esc(it.get("exam_relevance") or ""))
-        body += f'''<section class="block"><div class="wrap"><article>
-<p><span class="badge">{esc(cat_name.get(it.get("category"), it.get("category") or ""))}</span>
-<span class="badge grey">Event: {esc(it.get("event_date") or "—")}</span>
-<span class="badge grey">Published: {esc(it.get("publication_date") or "—")}</span>
-<span class="badge amber">{esc(it.get("verification_status") or "")}</span></p>
-<p>{esc(it.get("explanation") or "")}</p>
-{('<h2>Key facts</h2><ul class="tight">' + facts + '</ul>') if facts else ''}
-{('<h2>Exam relevance</h2><p>' + esc(it["exam_relevance"]) + '</p>') if it.get("exam_relevance") else ''}
-{('<h2>Sources</h2><ul class="tight">' + sources + '</ul>') if sources else ''}
-{ad_slot()}</article></div></section>'''
-        page(f'current-affairs/{it["id"]}.html',
-             f'{it["headline"]} — Current Affairs Notes | Pakistan Exam Hub',
-             (it.get("explanation") or it["headline"])[:155],
-             body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
-                                (cat_name.get(it.get("category"), "Entry"), f'current-affairs/{it.get("category")}.html'),
-                                (it["headline"][:60], None)])
-
+        def wc(*parts): return len(" ".join(parts).split())
+        sections = [("notes", "Notes", f'<p>{esc(it.get("explanation") or "")}</p>',
+                     wc(it.get("explanation") or ""))]
+        if facts:
+            sections.append(("key-facts", "Key facts",
+                             f'<ul class="tight key-facts">{facts}</ul>', wc(*(it.get("key_facts") or []))))
+        if it.get("exam_relevance"):
+            sections.append(("exam-relevance", "Exam relevance",
+                             f'<p>{esc(it["exam_relevance"])}</p>', wc(it["exam_relevance"])))
+        if sources:
+            sections.append(("sources", "Sources", f'<ul class="tight">{sources}</ul>', 20))
+        prev_res = (f'current-affairs/{ordered[pos-1]["id"]}.html', ordered[pos-1]["headline"]) if pos > 0 else None
+        next_res = (f'current-affairs/{ordered[pos+1]["id"]}.html', ordered[pos+1]["headline"]) if pos < len(ordered) - 1 else None
+        emit_reader_pages(
+            p, f'current-affairs/{it["id"]}',
+            f'{it["headline"]} — Current Affairs Notes | Pakistan Exam Hub',
+            (it.get("explanation") or it["headline"])[:155],
+            it["headline"], esc(it.get("exam_relevance") or ""),
+            (f'<span class="badge">{esc(cat_name.get(it.get("category"), it.get("category") or ""))}</span> '
+             f'<span class="badge grey">Event: {esc(it.get("event_date") or "—")}</span> '
+             f'<span class="badge amber">{esc(it.get("verification_status") or "")}</span> {date_line(it)}'),
+            sections, it, prev_res, next_res,
+            "current-affairs/index.html", "Current affairs contents",
+            [("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
+             (cat_name.get(it.get("category"), "Entry"), f'current-affairs/{it.get("category")}.html'),
+             (it["headline"][:60], None)])
 
 # ---------------- PRACTICE / DASHBOARD / DAILY / LEADERBOARD / SEARCH ----------------
 TEMPLATES = [

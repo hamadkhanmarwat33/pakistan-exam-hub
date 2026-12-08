@@ -1,4 +1,4 @@
-# ExamTayari Pakistan — Pakistan Exam Preparation Hub
+# Pakistan Exam Hub — Competitive Exam Preparation
 
 Free, fully static competitive-exam preparation platform for Pakistan (FPSC, PPSC, KPPSC,
 SPSC, BPSC, CSS, PMS, NTS/OTS/PTS/STS, police, FIA, ASF, ANF, banking, teaching, other
@@ -85,7 +85,7 @@ python3 -m http.server 8000
   staleness before each exam season.
 
 ## SEO / AdSense notes
-- Canonical base is the placeholder `https://examtayari.pages.dev/` (in `tools/build.py`).
+- Canonical base is the placeholder `https://pakistanexamhub.pages.dev/` (in `tools/build.py`).
   **Change `BASE` there and rebuild if the real domain differs.**
 - Unique title/meta per page, breadcrumbs + BreadcrumbList JSON-LD, Organization/WebSite
   (+ working SearchAction) on home, LearningResource/Article where apt. No fake reviews/ratings.

@@ -13,7 +13,7 @@
     var q = input.value.trim().toLowerCase();
     var type = filter ? filter.value : "";
     if (q.length < 2) {
-      out.innerHTML = '<div class="empty"><h3>Search ExamTayari</h3><p>Type at least 2 characters to search examinations, subjects, topic modules, study notes and MCQs.</p></div>';
+      out.innerHTML = '<div class="empty"><h3>Search Pakistan Exam Hub</h3><p>Type at least 2 characters to search examinations, subjects, topic modules, study notes and MCQs.</p></div>';
       return;
     }
     var terms = q.split(/\s+/);

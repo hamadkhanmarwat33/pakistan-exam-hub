@@ -95,7 +95,7 @@
     el.innerHTML = html;
     var btn = document.getElementById("clear-data");
     if (btn) btn.addEventListener("click", function () {
-      if (window.confirm("Delete all ExamTayari data stored in this browser? This cannot be undone.")) {
+      if (window.confirm("Delete all Pakistan Exam Hub data stored in this browser? This cannot be undone.")) {
         S.clearAll(); render();
       }
     });

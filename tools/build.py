@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""ExamTayari Pakistan static site generator. Data in ../data, output = site root.
+"""Pakistan Exam Hub static site generator. Data in ../data, output = site root.
 Usage: python3 tools/build.py   (from site/)"""
 import json, pathlib, html, re, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-BASE = "https://hamadkhanmarwat33.github.io/examtayari/"  # live canonical base (GitHub Pages); switch to examtayari.pages.dev if Cloudflare Pages is connected (see README)
-SITE = "ExamTayari Pakistan"
-TAGLINE = "Pakistan Exam Preparation Hub"
+BASE = "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/"  # live canonical base (GitHub Pages); switch to pakistanexamhub.pages.dev if Cloudflare Pages is connected (see README)
+SITE = "Pakistan Exam Hub"
+TAGLINE = "Competitive Exam Preparation"
 EMAIL = "hamadkhanmarwat33@gmail.com"
 
 def load(name):
@@ -48,7 +48,7 @@ def header(p):
                          for s in ["english-grammar","pakistan-affairs","general-knowledge","islamic-studies","everyday-science","computer-science","mathematics","current-affairs"])
     return f'''<a class="skip" href="#main">Skip to content</a>
 <header class="site"><div class="wrap header-in">
-<a class="logo" href="{p}index.html">{LOGO}<span>ExamTayari Pakistan<small>{TAGLINE}</small></span></a>
+<a class="logo" href="{p}index.html">{LOGO}<span>Pakistan Exam Hub<small>{TAGLINE}</small></span></a>
 <button class="burger" aria-label="Open navigation menu" aria-expanded="false">☰</button>
 <nav class="main" aria-label="Main navigation"><ul>
 <li><a href="{p}index.html">Home</a></li>
@@ -74,7 +74,7 @@ def footer(p):
     exam_links = "".join(f'<a href="{p}exams/{e["slug"]}.html">{esc(e["short_name"])}</a>' for e in exams[:10])
     subj_links = "".join(f'<a href="{p}subjects/{s["slug"]}.html">{esc(s["name"])}</a>' for s in subjects[:10])
     return f'''<footer class="site"><div class="wrap"><div class="footer-grid">
-<div><h3>ExamTayari Pakistan</h3><p>{TAGLINE}. Free preparation for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, banking, teaching and other government job tests in Pakistan.</p>
+<div><h3>Pakistan Exam Hub</h3><p>{TAGLINE}. Free preparation for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, banking, teaching and other government job tests in Pakistan.</p>
 <p>Practice questions are original and labelled. Always confirm official advertisements, syllabus and dates on the official commission website.</p></div>
 <div><h3>Examinations</h3>{exam_links}<a href="{p}exams/index.html">All examinations</a></div>
 <div><h3>Subjects</h3>{subj_links}<a href="{p}subjects/index.html">All subjects</a></div>
@@ -87,7 +87,7 @@ def footer(p):
 <a href="{p}about.html">About Us</a><a href="{p}contact.html">Contact Us</a>
 <a href="{p}privacy-policy.html">Privacy Policy</a><a href="{p}terms.html">Terms and Conditions</a>
 <a href="{p}disclaimer.html">Disclaimer</a><a href="{p}leaderboard/index.html">Leaderboard</a></div>
-</div><div class="footer-bottom">© {datetime.date.today().year} ExamTayari Pakistan. Educational practice material only — not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS or any government body.</div>
+</div><div class="footer-bottom">© {datetime.date.today().year} Pakistan Exam Hub. Educational practice material only — not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS or any government body.</div>
 </div></footer>'''
 
 def ad_slot():
@@ -215,7 +215,7 @@ def build_home():
            "potentialAction": {"@type": "SearchAction",
                                "target": BASE + "search/index.html?q={search_term_string}",
                                "query-input": "required name=search_term_string"}}]
-    page("index.html", "ExamTayari Pakistan — FPSC, PPSC, CSS & Government Job Test Preparation",
+    page("index.html", "Pakistan Exam Hub — FPSC, PPSC, CSS & Government Job Test Preparation",
          "Free preparation for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS and other Pakistan government job tests: topic modules, practice MCQs with explanations, online mock tests and study notes.",
          body, jsonld=ld)
 
@@ -235,7 +235,7 @@ def build_exams():
                 "".join(exam_card(p, EXAM[s]) for s in slugs) + "</div>"
     body += f'''<div class="notice info"><h3>Testing services hub</h3><p>NTS, OTS, PTS and STS conduct tests on behalf of government departments. See the <a href="testing-services.html">testing services hub</a> to compare them.</p></div>
     {ad_slot()}</div></section>'''
-    page("exams/index.html", "All Examinations in Pakistan — FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS | ExamTayari",
+    page("exams/index.html", "All Examinations in Pakistan — FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS | Pakistan Exam Hub",
          "Directory of Pakistan competitive examinations: FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, NTS, OTS, PTS, STS, police, FIA, ASF, ANF, banking and teaching recruitment tests.",
          body, breadcrumbs=[("Home", "index.html"), ("Examinations", None)])
     # testing services hub
@@ -243,7 +243,7 @@ def build_exams():
         "Testing services conduct recruitment and admission tests for government departments and organisations. The test pattern depends on the client organisation and the official advertisement.")
     body += '<section class="block"><div class="wrap"><div class="grid">' + \
             "".join(exam_card(p, EXAM[s]) for s in ["nts", "ots", "pts", "sts"]) + "</div>" + ad_slot() + "</div></section>"
-    page("exams/testing-services.html", "Testing Services Pakistan — NTS, OTS, PTS, STS Test Preparation | ExamTayari",
+    page("exams/testing-services.html", "Testing Services Pakistan — NTS, OTS, PTS, STS Test Preparation | Pakistan Exam Hub",
          "Prepare for NTS, OTS, PTS and STS recruitment tests in Pakistan with subject modules, practice MCQs and online mock tests.",
          body, breadcrumbs=[("Home", "index.html"), ("Examinations", "exams/index.html"), ("Testing Services", None)])
     # detail pages
@@ -287,7 +287,7 @@ def build_exams():
 {''.join(f'<li><a href="{x["slug"]}.html">{esc(x["short_name"])}</a></li>' for x in exams if x["slug"] != e["slug"])}</ul></div>
 </aside></div></div></section>'''
         page(f'exams/{e["slug"]}.html',
-             f'{e["short_name"]} Test Preparation — Syllabus Outline, MCQs & Mock Tests | ExamTayari Pakistan',
+             f'{e["short_name"]} Test Preparation — Syllabus Outline, MCQs & Mock Tests | Pakistan Exam Hub',
              f'Prepare for {e["name"]} ({e["short_name"]}) tests: indicative syllabus outline, subject modules, {n_q} related practice MCQs with explanations and online mock tests. Confirm official details on the official website.',
              body, breadcrumbs=[("Home", "index.html"), ("Examinations", "exams/index.html"), (e["short_name"], None)])
 
@@ -303,7 +303,7 @@ def build_subjects():
         body += f'<h2 style="margin-top:26px">{esc(g)}</h2><div class="grid">' + \
                 "".join(subject_card(p, s) for s in items) + "</div>"
     body += ad_slot() + "</div></section>"
-    page("subjects/index.html", "All Subjects for Competitive Exam Preparation in Pakistan | ExamTayari",
+    page("subjects/index.html", "All Subjects for Competitive Exam Preparation in Pakistan | Pakistan Exam Hub",
          "Subject-wise preparation for Pakistan competitive exams: English, Pakistan Affairs, GK, Islamic Studies, Everyday Science, Computer, Maths and reasoning modules with MCQs.",
          body, breadcrumbs=[("Home", "index.html"), ("Subjects", None)])
     for s in subjects:
@@ -325,7 +325,7 @@ def build_subjects():
 <div class="chip-row">{''.join(f'<a class="chip" href="{p}exams/{x}.html">{esc(EXAM[x]["short_name"])}</a>' for x in s["related_exams"] if x in EXAM)}</div>
 {ad_slot()}</div></section>'''
         page(f'subjects/{s["slug"]}.html',
-             f'{s["name"]} MCQs, Topics & Preparation for Pakistan Exams | ExamTayari',
+             f'{s["name"]} MCQs, Topics & Preparation for Pakistan Exams | Pakistan Exam Hub',
              f'{s["description"]} {len(ts)} topic modules and {len(q_by_subject.get(s["slug"], []))} practice MCQs with explanations.',
              body, breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"), (s["name"], None)])
     # topic pages
@@ -363,7 +363,7 @@ def build_subjects():
               "description": t["summary"], "educationalLevel": "Competitive examination preparation",
               "inLanguage": "en", "isAccessibleForFree": True}
         page(f'topics/{t["slug"]}.html',
-             f'{t["title"]} — {s["name"]} Notes & MCQs | ExamTayari Pakistan',
+             f'{t["title"]} — {s["name"]} Notes & MCQs | Pakistan Exam Hub',
              f'{t["summary"]} Key points, examples, common mistakes and {len(qs)} practice MCQs with explanations.',
              body, jsonld=ld,
              breadcrumbs=[("Home", "index.html"), ("Subjects", "subjects/index.html"),
@@ -380,7 +380,7 @@ def build_notes():
                  f'<span class="badge grey">{esc(SUB[n["subject_slug"]]["name"])}</span><h3>{esc(n["title"])}</h3>'
                  f'<p>{esc(n["summary"])}</p></a>')
     body += "</div>" + ad_slot() + "</div></section>"
-    page("study-notes/index.html", "Study Notes for Pakistan Competitive Exams — Revision Notes & Formulas | ExamTayari",
+    page("study-notes/index.html", "Study Notes for Pakistan Competitive Exams — Revision Notes & Formulas | Pakistan Exam Hub",
          "Free study notes for FPSC, PPSC, CSS and government job tests: revision notes, maths formulas, Pakistan timeline, important facts and preparation guides.",
          body, breadcrumbs=[("Home", "index.html"), ("Study Notes", None)])
     for n in notes:
@@ -397,7 +397,7 @@ def build_notes():
 <script>document.addEventListener("DOMContentLoaded",function(){{if(window.ETStore)ETStore.addRecentNote({json.dumps(n["slug"])},{json.dumps(n["title"])});}});</script>'''
         ld = {"@context": "https://schema.org", "@type": "Article", "headline": n["title"],
               "description": n["summary"], "inLanguage": "en", "isAccessibleForFree": True}
-        page(f'study-notes/{n["slug"]}.html', f'{n["title"]} | ExamTayari Pakistan',
+        page(f'study-notes/{n["slug"]}.html', f'{n["title"]} | Pakistan Exam Hub',
              n["summary"], body, jsonld=ld,
              breadcrumbs=[("Home", "index.html"), ("Study Notes", "study-notes/index.html"), (n["title"], None)])
 
@@ -423,7 +423,7 @@ def build_mcqs():
 <p><a class="btn" href="{p}practice-tests/index.html">Take a timed mock test</a>
 <a class="btn ghost" href="{p}practice-tests/index.html?mode=smart">Smart practice mode</a></p>
 </div></section>'''
-    page("mcqs/index.html", f"MCQ Bank — {len(questions)} Practice MCQs with Answers & Explanations | ExamTayari",
+    page("mcqs/index.html", f"MCQ Bank — {len(questions)} Practice MCQs with Answers & Explanations | Pakistan Exam Hub",
          "Free MCQ bank for FPSC, PPSC, CSS, NTS and government job tests in Pakistan: English, Pakistan Affairs, GK, Islamic Studies, science, computer and maths MCQs with explanations.",
          body, extra_scripts=("data-questions.js", "mcq.js"),
          breadcrumbs=[("Home", "index.html"), ("MCQ Bank", None)])
@@ -449,7 +449,7 @@ def build_past():
 <p><a class="btn" href="{p}practice-tests/index.html?title=Practice+Paper&count=50&duration=60">Generate a practice paper (50 MCQs)</a></p>
 <p class="meta">A practice paper is generated from our original MCQ bank. It is <strong>not</strong> an official past paper and is never labelled as one.</p></div>
 {ad_slot()}</div></section>'''
-    page("past-papers/index.html", "Past Papers — FPSC, PPSC, CSS Verified Past Paper Library | ExamTayari Pakistan",
+    page("past-papers/index.html", "Past Papers — FPSC, PPSC, CSS Verified Past Paper Library | Pakistan Exam Hub",
          "Past papers library for Pakistan competitive exams with commission, post, subject and year filters. Only verified papers with sources are listed; practice papers are clearly labelled.",
          body, breadcrumbs=[("Home", "index.html"), ("Past Papers", None)])
 
@@ -471,7 +471,7 @@ def build_affairs():
 <p>The category system below is ready. Entries will be added with headline, explanation, event and publication dates, key facts, exam relevance and source links. Until then, prepare the stable concepts behind the news in our <a href="{p}topics/current-affairs-concepts.html">Current Affairs Concepts module</a> and follow official sources.</p></div>
 <div class="grid">{''.join(f'<a class="card" href="{slug}.html"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="meta">0 verified entries yet</span></a>' for slug, name, desc in CA_CATS)}</div>
 {ad_slot()}</div></section>'''
-    page("current-affairs/index.html", "Current Affairs Pakistan — Dated, Sourced Entries for CSS, PMS & FPSC | ExamTayari",
+    page("current-affairs/index.html", "Current Affairs Pakistan — Dated, Sourced Entries for CSS, PMS & FPSC | Pakistan Exam Hub",
          "Current affairs for Pakistan competitive exams by category: Pakistan, international, world politics, organisations, economy, science, environment and important events — dated and sourced only.",
          body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", None)])
     for slug, name, desc in CA_CATS:
@@ -482,7 +482,7 @@ def build_affairs():
 <p><a class="btn secondary" href="index.html">All current-affairs categories</a>
 <a class="btn ghost" href="{p}topics/current-affairs-concepts.html">Current affairs concepts module</a></p></div>
 </div></section>'''
-        page(f"current-affairs/{slug}.html", f"{name} — Current Affairs for Pakistan Exams | ExamTayari",
+        page(f"current-affairs/{slug}.html", f"{name} — Current Affairs for Pakistan Exams | Pakistan Exam Hub",
              f"{desc} Dated, sourced current-affairs entries for CSS, PMS, FPSC and other Pakistan competitive exams.",
              body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"), (name, None)])
 
@@ -535,7 +535,7 @@ def build_practice():
 </form></div>
 <div id="exam-app" aria-live="polite"></div>
 </div></section>'''
-    page("practice-tests/index.html", "Online Mock Tests for FPSC, PPSC, NTS & Government Job Tests | ExamTayari",
+    page("practice-tests/index.html", "Online Mock Tests for FPSC, PPSC, NTS & Government Job Tests | Pakistan Exam Hub",
          "Free online mock tests and smart practice for Pakistan competitive exams: timed tests, negative marking option, instant results, topic-wise analysis and explanations.",
          body, extra_scripts=("logic.js", "data-questions.js", "exam.js"),
          breadcrumbs=[("Home", "index.html"), ("Mock Tests", None)])
@@ -548,7 +548,7 @@ def build_dashboard():
 <a class="btn secondary" href="../practice-tests/index.html?mode=smart">Smart practice</a>
 <a class="btn ghost" href="../daily-challenge/index.html">Daily challenge</a></p>
 <div id="dashboard-app"></div></div></section>'''
-    page("dashboard/index.html", "Student Dashboard | ExamTayari Pakistan",
+    page("dashboard/index.html", "Student Dashboard | Pakistan Exam Hub",
          "Guest student dashboard: attempts, accuracy, weak and strong subjects from browser-local test history.",
          body, indexable=False, extra_scripts=("logic.js", "data-questions.js", "dashboard.js"),
          breadcrumbs=[("Home", "index.html"), ("Dashboard", None)])
@@ -577,7 +577,7 @@ var d=(window.ETStore?ETStore.daily():{});
 var r=d[today+"|"+k];var el=document.getElementById("daily-status-"+k);
 if(el)el.textContent=r?("✓ Completed today: "+r.correct+"/"+r.total+" ("+r.percentage+"%)"):"Not attempted today yet.";});
 });</script>'''
-    page("daily-challenge/index.html", "Daily MCQ Challenge for Pakistan Exam Preparation | ExamTayari",
+    page("daily-challenge/index.html", "Daily MCQ Challenge for Pakistan Exam Preparation | Pakistan Exam Hub",
          "Daily MCQ, GK, English, Pakistan Affairs and science challenge sets for competitive exam preparation in Pakistan.",
          body, breadcrumbs=[("Home", "index.html"), ("Daily Challenge", None)])
 
@@ -585,17 +585,17 @@ def build_leaderboard():
     body = head_block("Leaderboard", "Why there is no leaderboard yet — and what it would take to add one honestly.")
     body += '''<section class="block"><div class="wrap">
 <div class="empty"><h3>Leaderboard is disabled</h3>
-<p>ExamTayari is a free static website with no shared database and no user accounts. A leaderboard needs a server to store and compare scores fairly. Rather than showing fabricated names, scores or rankings, we have disabled this feature until a real, privacy-respecting backend exists.</p>
+<p>Pakistan Exam Hub is a free static website with no shared database and no user accounts. A leaderboard needs a server to store and compare scores fairly. Rather than showing fabricated names, scores or rankings, we have disabled this feature until a real, privacy-respecting backend exists.</p>
 <p>Your own progress, best score and improvement trend are available on your dashboard.</p>
 <p><a class="btn" href="../dashboard/index.html">View my dashboard</a>
 <a class="btn secondary" href="../practice-tests/index.html">Take a mock test</a></p></div>
 </div></section>'''
-    page("leaderboard/index.html", "Leaderboard | ExamTayari Pakistan",
+    page("leaderboard/index.html", "Leaderboard | Pakistan Exam Hub",
          "Leaderboard status: disabled because there is no shared database; no fabricated rankings.",
          body, indexable=False, breadcrumbs=[("Home", "index.html"), ("Leaderboard", None)])
 
 def build_search():
-    body = head_block("Search ExamTayari", "Search examinations, subjects, topic modules, study notes and MCQs.")
+    body = head_block("Search Pakistan Exam Hub", "Search examinations, subjects, topic modules, study notes and MCQs.")
     body += '''<section class="block"><div class="wrap">
 <form class="filters" onsubmit="return false" role="search">
 <label style="flex:1;min-width:220px">Search <input id="search-input" type="search" placeholder="e.g. FPSC, percentages, Lahore Resolution…"></label>
@@ -604,8 +604,8 @@ def build_search():
 <option value="topic">Topic modules</option><option value="note">Study notes</option>
 <option value="mcq">MCQs</option><option value="page">Pages</option></select></label>
 </form><div id="search-results" aria-live="polite"></div></div></section>'''
-    page("search/index.html", "Search | ExamTayari Pakistan",
-         "Search examinations, subjects, topics, notes and MCQs on ExamTayari Pakistan.",
+    page("search/index.html", "Search | Pakistan Exam Hub",
+         "Search examinations, subjects, topics, notes and MCQs on Pakistan Exam Hub.",
          body, indexable=False, extra_scripts=("search-index.js", "search.js"),
          breadcrumbs=[("Home", "index.html"), ("Search", None)])
 
@@ -619,12 +619,12 @@ def trust_page(path, title, desc, h1, lead, sections):
     page(path, title, desc, body, breadcrumbs=[("Home", "index.html"), (h1, None)])
 
 def build_trust():
-    trust_page("about.html", "About ExamTayari Pakistan — Pakistan Exam Preparation Hub",
-        "About ExamTayari Pakistan: free competitive exam preparation with original practice MCQs, topic modules and mock tests, built on honesty-first content rules.",
-        "About Us", "ExamTayari Pakistan — Pakistan Exam Preparation Hub — is a free educational platform for students preparing for competitive examinations and government job tests in Pakistan.",
+    trust_page("about.html", "About Pakistan Exam Hub — Competitive Exam Preparation",
+        "About Pakistan Exam Hub: free competitive exam preparation with original practice MCQs, topic modules and mock tests, built on honesty-first content rules.",
+        "About Us", "Pakistan Exam Hub — Competitive Exam Preparation — is a free educational platform for students preparing for competitive examinations and government job tests in Pakistan.",
         [("What we offer", [f"Examination guides for FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services, police, FIA, ASF, ANF, banking, teaching and other public-sector recruitment; {len(subjects)} subjects with {len(topics)} topic modules; {len(questions)} original practice MCQs with explanations; timed online mock tests; study notes; and a browser-local student dashboard."]),
          ("Our content rules", ["We never invent official announcements, examination dates, eligibility rules, marks, past papers, statistics or testimonials. Practice questions are original and labelled as Practice or Editorially Prepared. Syllabus pages show indicative preparation outlines unless an official syllabus is verified. Current-affairs and notification entries are only published with dates and sources. Past papers are only listed when verifiably sourced."]),
-         ("Who we are not", ["ExamTayari Pakistan is an independent educational website. It is not affiliated with, endorsed by, or connected to FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS or any government department. Always confirm advertisements, eligibility, syllabus and dates on the official commission or department website."]),
+         ("Who we are not", ["Pakistan Exam Hub is an independent educational website. It is not affiliated with, endorsed by, or connected to FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS or any government department. Always confirm advertisements, eligibility, syllabus and dates on the official commission or department website."]),
          ("Cost", ["The platform is free for students and is built and hosted with free tools. If advertising is introduced in future, it will be clearly labelled and will never be disguised as navigation or buttons."])])
     body = head_block("Contact Us", "Questions, corrections or content suggestions — email us. We especially welcome corrections to any question or note, with a source if possible.")
     body += f'''<section class="block"><div class="wrap"><article>
@@ -639,27 +639,27 @@ def build_trust():
 <script>document.getElementById("contact-form").addEventListener("submit",function(e){{e.preventDefault();
 var f=e.target.elements;
 location.href="mailto:{EMAIL}?subject="+encodeURIComponent(f.subject.value)+"&body="+encodeURIComponent(f.message.value+"\\n\\n— "+f.name.value);}});</script>'''
-    page("contact.html", "Contact ExamTayari Pakistan", "Contact ExamTayari Pakistan by email for questions and content corrections.",
+    page("contact.html", "Contact Pakistan Exam Hub", "Contact Pakistan Exam Hub by email for questions and content corrections.",
          body, breadcrumbs=[("Home", "index.html"), ("Contact Us", None)])
-    trust_page("privacy-policy.html", "Privacy Policy | ExamTayari Pakistan",
+    trust_page("privacy-policy.html", "Privacy Policy | Pakistan Exam Hub",
         "Privacy policy: no accounts, no personal data collection, browser-local storage for test history, and future advertising/cookies disclosure.",
-        "Privacy Policy", "This policy explains what data ExamTayari Pakistan does and does not collect.",
+        "Privacy Policy", "This policy explains what data Pakistan Exam Hub does and does not collect.",
         [("No accounts, no personal data collection", ["You can use every feature without creating an account. We do not ask for your name, CNIC, phone number or any personal information, and this static website has no server database collecting your data."]),
          ("Browser-local storage (localStorage)", ["Mock-test attempts, scores, bookmarks, incorrect-question collections, recently viewed notes and daily-challenge completion are stored only in your own browser using localStorage, so your dashboard can show your progress. This data never leaves your device, is not sent to us, and does not sync between devices. You can delete it at any time from the dashboard (“Delete all my local data”) or by clearing your browser data."]),
          ("Cookies and advertising", ["The site currently sets no advertising cookies and shows no advertisements; clearly labelled empty advertisement spaces are reserved in the layout. If Google AdSense or similar advertising is added in future, third-party vendors including Google may use cookies to serve ads based on prior visits, and this policy will be updated before ads go live. You will be able to opt out of personalised advertising through Google Ads Settings."]),
          ("External links", ["Links to official commission websites and other external sites are provided for verification. We are not responsible for the privacy practices of external websites."]),
          ("Contact", [f'Privacy questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.'])])
-    trust_page("terms.html", "Terms and Conditions | ExamTayari Pakistan",
-        "Terms of use for ExamTayari Pakistan educational practice material.",
-        "Terms and Conditions", "By using ExamTayari Pakistan you agree to these terms.",
+    trust_page("terms.html", "Terms and Conditions | Pakistan Exam Hub",
+        "Terms of use for Pakistan Exam Hub educational practice material.",
+        "Terms and Conditions", "By using Pakistan Exam Hub you agree to these terms.",
         [("Educational use", ["All material is provided free for personal study and examination preparation. You may not republish our question bank, notes or modules as your own commercial product."]),
          ("No guarantee", ["Practice material is prepared carefully but may contain errors. Using this website does not guarantee selection, marks or success in any examination. Official advertisements, syllabus and rules of the relevant commission or department always prevail over anything on this site."]),
          ("Acceptable use", ["Do not attempt to disrupt the website, misrepresent our practice material as official papers, or use the site for unlawful purposes."]),
          ("Changes", ["Content and these terms may be updated as the platform grows. Continued use means acceptance of the updated terms."])])
-    trust_page("disclaimer.html", "Disclaimer | ExamTayari Pakistan",
+    trust_page("disclaimer.html", "Disclaimer | Pakistan Exam Hub",
         "Disclaimer: independent educational site, practice questions labelled, always verify official information.",
         "Disclaimer", "Please read this before relying on any information here for an application or examination.",
-        [("Independent website", ["ExamTayari Pakistan is not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS, any police or armed-forces organisation, or any government body. Names of commissions and examinations are used only to describe what students are preparing for."]),
+        [("Independent website", ["Pakistan Exam Hub is not affiliated with FPSC, PPSC, KPPSC, SPSC, BPSC, NTS, OTS, PTS, STS, any police or armed-forces organisation, or any government body. Names of commissions and examinations are used only to describe what students are preparing for."]),
          ("Verify official information", ["Eligibility, syllabus, marks, pattern, dates and fees change by advertisement. Our examination pages show indicative preparation outlines and mark unverified fields as “See official advertisement”. Always confirm on the official website before applying."]),
          ("Practice material", ["MCQs labelled Practice or Editorially Prepared are original questions written for practice; they are not official past-paper questions. Mock-test templates are illustrative simulations with configurable marking, not official patterns. Past papers are only listed when verifiably sourced, with verification status shown."]),
          ("Errors and corrections", [f'If you find an error, please email <a href="mailto:{EMAIL}">{EMAIL}</a> with the page and, if possible, a reliable source. Corrections are reviewed and applied through our content workflow.'])])
@@ -669,7 +669,7 @@ def build_404_admin():
     body += '''<section class="block"><div class="wrap">
 <p><a class="btn" href="index.html">Go to homepage</a> <a class="btn secondary" href="search/index.html">Search the site</a>
 <a class="btn ghost" href="exams/index.html">Browse examinations</a></p></div></section>'''
-    page("404.html", "Page Not Found | ExamTayari Pakistan", "Page not found on ExamTayari Pakistan.",
+    page("404.html", "Page Not Found | Pakistan Exam Hub", "Page not found on Pakistan Exam Hub.",
          body, indexable=False)
     # local-only admin helper (not linked publicly, noindex, robots-disallowed)
     body = head_block("Local Content Helper (not a public admin panel)",
@@ -694,7 +694,7 @@ answer_index:parseInt(v("a-ans"),10)||0,explanation:v("a-ex"),difficulty:"Modera
 label:"Practice",exam_categories:["ppsc"],source_note:"Original practice question — verify against standard textbooks"};
 document.getElementById("a-out").value=JSON.stringify(obj,null,1);});</script>
 </div></section>'''
-    page("admin-local/index.html", "Local Content Helper | ExamTayari Pakistan",
+    page("admin-local/index.html", "Local Content Helper | Pakistan Exam Hub",
          "Local-only JSON snippet helper. Not a public admin panel.", body, indexable=False)
 
 # ---------------- DATA JS / SITEMAP / MAIN ----------------

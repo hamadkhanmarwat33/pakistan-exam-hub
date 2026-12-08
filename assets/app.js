@@ -1,4 +1,4 @@
-/* ExamTayari shared UI + browser-local storage helpers. No data leaves the browser. */
+/* Pakistan Exam Hub shared UI + browser-local storage helpers. No data leaves the browser. */
 (function () {
   "use strict";
   var burger = document.querySelector(".burger");

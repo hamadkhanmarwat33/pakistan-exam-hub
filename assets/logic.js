@@ -1,4 +1,4 @@
-/* ExamTayari pure logic — testable in Node and browser. No DOM here. */
+/* Pakistan Exam Hub pure logic — testable in Node and browser. No DOM here. */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.ETLogic = factory();

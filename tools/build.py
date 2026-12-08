@@ -4,7 +4,7 @@ Usage: python3 tools/build.py   (from site/)"""
 import json, pathlib, html, re, datetime
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
-BASE = "https://examtayari.pages.dev/"  # placeholder canonical base — change if domain differs (see README)
+BASE = "https://hamadkhanmarwat33.github.io/examtayari/"  # live canonical base (GitHub Pages); switch to examtayari.pages.dev if Cloudflare Pages is connected (see README)
 SITE = "ExamTayari Pakistan"
 TAGLINE = "Pakistan Exam Preparation Hub"
 EMAIL = "hamadkhanmarwat33@gmail.com"

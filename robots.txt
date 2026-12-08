@@ -4,4 +4,4 @@ Disallow: /admin-local/
 Disallow: /search/
 Disallow: /dashboard/
 Disallow: /leaderboard/
-Sitemap: https://examtayari.pages.dev/sitemap.xml
+Sitemap: https://hamadkhanmarwat33.github.io/examtayari/sitemap.xml

@@ -1,0 +1,746 @@
+[
+  {
+    "slug": "basic-beliefs",
+    "subject_slug": "islamic-studies",
+    "title": "Basic Beliefs of Islam",
+    "summary": "Tawhid, prophethood, revelation, angels, the Last Day and divine decree as the core articles of faith.",
+    "explanation": [
+      "Islam rests on belief in the oneness of Allah (Tawhid): He alone is Creator and worthy of worship, without partner or equal. The Shahadah, 'There is no god but Allah and Muhammad is His Messenger,' expresses this foundation and is the first pillar of Islam.",
+      "Belief (Iman) also includes Allah's angels, His revealed books, His messengers, the Last Day, and divine decree (Qadr). Prophets were sent to different nations with guidance; Muhammad (peace be upon him) is the final Prophet, and the Quran is the final revelation preserved for all humanity."
+    ],
+    "key_points": [
+      "Tawhid means the absolute oneness of Allah",
+      "Six articles of Iman: Allah, angels, books, messengers, Last Day, divine decree",
+      "Muhammad (PBUH) is the final Prophet",
+      "Angels are created from light and obey Allah",
+      "The Last Day includes resurrection, accountability and judgement"
+    ],
+    "examples": [
+      {
+        "title": "Shahadah",
+        "body": "Declaring Allah's oneness and Muhammad's (PBUH) messengership is the entry into Islam."
+      },
+      {
+        "title": "Qadr",
+        "body": "Believing in divine decree encourages patience in hardship and gratitude in ease, while still acting responsibly."
+      }
+    ],
+    "common_mistakes": [
+      "Confusing the five pillars of Islam (actions) with the six articles of Iman (beliefs)",
+      "Treating earlier prophets as rivals rather than honoured messengers of the same message"
+    ]
+  },
+  {
+    "slug": "quran",
+    "subject_slug": "islamic-studies",
+    "title": "The Holy Quran",
+    "summary": "Structure, revelation and major themes of the Quran: 114 surahs revealed over about 23 years.",
+    "explanation": [
+      "The Quran is the word of Allah revealed to Prophet Muhammad (PBUH) through Angel Jibreel (Gabriel), beginning in the cave of Hira in Ramadan with the command 'Iqra' (Read). Revelation continued over about 23 years, first in Makkah and then in Madinah, addressing faith, worship, morality, law and social justice.",
+      "The Quran contains 114 surahs (chapters) and is commonly divided into 30 ajza (parts) for recitation. Al-Fatiha is the opening surah and Al-Baqarah the longest. Makki surahs generally emphasise faith and the Hereafter, while Madani surahs also lay down community laws and social guidance."
+    ],
+    "key_points": [
+      "114 surahs, 30 ajza",
+      "First revealed verses: opening of Surah Al-Alaq",
+      "Revelation period: about 23 years",
+      "Longest surah: Al-Baqarah; opening surah: Al-Fatiha",
+      "Ya-Sin is commonly called the heart of the Quran"
+    ],
+    "examples": [
+      {
+        "title": "Makki and Madani",
+        "body": "Surah Al-Ikhlas (Makki) focuses on Allah's oneness; Surah Al-Baqarah (Madani) includes laws on fasting, charity and family life."
+      },
+      {
+        "title": "Recitation portions",
+        "body": "Reading one juz a day completes the Quran in a month, a common Ramadan practice."
+      }
+    ],
+    "common_mistakes": [
+      "Saying the Quran was revealed all at once in one night as a book, rather than over 23 years (its first revelation was in Laylat al-Qadr)",
+      "Confusing the number of surahs (114) with the number of ajza (30)"
+    ]
+  },
+  {
+    "slug": "seerah",
+    "subject_slug": "islamic-studies",
+    "title": "Seerah of Prophet Muhammad (PBUH)",
+    "summary": "Key events of the Prophet's life from birth in Makkah to the establishment of the Madinan community.",
+    "explanation": [
+      "Prophet Muhammad (PBUH) was born in Makkah in 570 CE, the Year of the Elephant, into the tribe of Quraysh. Known for honesty, he was called Al-Amin (the Trustworthy). At forty, he received the first revelation, and for thirteen years he called the people of Makkah to worship Allah alone despite opposition.",
+      "In 622 CE he migrated to Madinah (the Hijrah), which marks the start of the Islamic calendar. There he built the Prophet's Mosque, established brotherhood between the Muhajirun and Ansar, and made agreements with other communities. Major events include Badr (2 AH), the Treaty of Hudaybiyyah (6 AH) and the peaceful conquest of Makkah (8 AH)."
+    ],
+    "key_points": [
+      "Born 570 CE in Makkah, Year of the Elephant",
+      "First wife: Khadijah (RA), first believer",
+      "Hijrah to Madinah in 622 CE = 1 AH",
+      "First mosque: Masjid Quba",
+      "Conquest of Makkah: 8 AH, with a general amnesty"
+    ],
+    "examples": [
+      {
+        "title": "Al-Amin",
+        "body": "Even before prophethood, Makkans entrusted their valuables to him because of his honesty."
+      },
+      {
+        "title": "Charter of Madinah",
+        "body": "The Prophet (PBUH) made a written agreement defining rights and duties of Madinah's communities."
+      }
+    ],
+    "common_mistakes": [
+      "Placing the Hijrah in the year of the first revelation; about thirteen years separate them",
+      "Confusing Badr (2 AH) with Uhud (3 AH)"
+    ]
+  },
+  {
+    "slug": "pillars-of-islam",
+    "subject_slug": "islamic-studies",
+    "title": "Pillars of Islam",
+    "summary": "The five pillars: Shahadah, Salah, Zakat, Sawm and Hajj, and what each requires.",
+    "explanation": [
+      "The five pillars are the basic acts of worship that structure a Muslim's life. The Shahadah is the declaration of faith. Salah, the five daily prayers, keeps the believer connected to Allah throughout the day. Zakat is obligatory charity on qualifying wealth, purifying it and supporting the poor.",
+      "Sawm is fasting during Ramadan from dawn to sunset, teaching self-discipline and empathy. Hajj, the pilgrimage to Makkah in Dhul-Hijjah, is required once in a lifetime for those physically and financially able. Together the pillars combine belief, worship, charity, discipline and unity."
+    ],
+    "key_points": [
+      "Order: Shahadah, Salah, Zakat, Sawm, Hajj",
+      "Salah: five obligatory prayers daily",
+      "Zakat: obligatory charity on qualifying wealth above nisab",
+      "Sawm: fasting in Ramadan",
+      "Hajj: once in a lifetime if able, in Dhul-Hijjah"
+    ],
+    "examples": [
+      {
+        "title": "Zakat",
+        "body": "A person holding qualifying savings above the nisab for a lunar year gives 2.5% of it to eligible recipients."
+      },
+      {
+        "title": "Hajj",
+        "body": "Pilgrims from every nation wear simple clothing, emphasising equality before Allah."
+      }
+    ],
+    "common_mistakes": [
+      "Listing Jihad or Iman among the five pillars",
+      "Treating Zakat as optional charity; Sadaqah is voluntary, Zakat is obligatory"
+    ]
+  },
+  {
+    "slug": "caliphate-rashidun",
+    "subject_slug": "islamic-studies",
+    "title": "The Rashidun Caliphate",
+    "summary": "The first four caliphs (632-661 CE) and their major contributions to governance and preservation of Islam.",
+    "explanation": [
+      "After the Prophet's (PBUH) death in 632 CE, Abu Bakr (RA) became the first caliph, uniting Arabia and beginning the compilation of the Quran into one collection. Umar ibn al-Khattab (RA), known as Al-Farooq, expanded the state and organised administration, courts, and the Hijri calendar.",
+      "Uthman ibn Affan (RA) standardised the written text of the Quran and sent official copies to major cities. Ali ibn Abi Talib (RA), the fourth caliph, was renowned for knowledge and justice and moved the capital to Kufa. This period is called the Rashidun (rightly guided) Caliphate."
+    ],
+    "key_points": [
+      "Abu Bakr (RA): first caliph, 632-634 CE",
+      "Umar (RA): administration, Hijri calendar, title Al-Farooq",
+      "Uthman (RA): standardised Quranic text",
+      "Ali (RA): fourth caliph, capital at Kufa",
+      "Period: 632-661 CE"
+    ],
+    "examples": [
+      {
+        "title": "Quran compilation",
+        "body": "Abu Bakr (RA) had the Quran collected; Uthman (RA) later produced standard copies from it."
+      },
+      {
+        "title": "Umar's administration",
+        "body": "Umar (RA) set up registers (diwan) and appointed judges in provinces."
+      }
+    ],
+    "common_mistakes": [
+      "Confusing the order of the caliphs, especially Uthman and Ali",
+      "Attributing the standardised Quran copies to Abu Bakr rather than Uthman"
+    ]
+  },
+  {
+    "slug": "islamic-history",
+    "subject_slug": "islamic-studies",
+    "title": "Islamic History: Key Periods",
+    "summary": "Umayyads, Abbasids, Andalusia and the spread of learning across the Muslim world.",
+    "explanation": [
+      "After the Rashidun period, the Umayyad Caliphate (661-750 CE) ruled from Damascus and extended Muslim rule from Spain to Central Asia and Sindh, where Muhammad bin Qasim arrived in 712 CE. The Abbasids (from 750 CE) made Baghdad a centre of learning, translation and science.",
+      "Muslim Spain (Al-Andalus), centred on Cordoba, became famous for libraries, medicine and architecture, while later powers such as the Ottomans governed large regions for centuries. Throughout, trade, scholarship and cities linked distant parts of the Muslim world."
+    ],
+    "key_points": [
+      "Umayyad capital: Damascus",
+      "Abbasid capital: Baghdad",
+      "Muhammad bin Qasim reached Sindh in 712 CE",
+      "Cordoba was a great centre of learning in Al-Andalus",
+      "Baghdad's House of Wisdom translated Greek, Persian and Indian works"
+    ],
+    "examples": [
+      {
+        "title": "House of Wisdom",
+        "body": "In Baghdad, scholars translated and then advanced works in mathematics, astronomy and medicine."
+      },
+      {
+        "title": "Sindh",
+        "body": "The arrival in Sindh in 712 CE began sustained Muslim presence in the subcontinent."
+      }
+    ],
+    "common_mistakes": [
+      "Placing Baghdad as the Umayyad capital instead of Damascus",
+      "Dating Muhammad bin Qasim's arrival to the Abbasid period; it was Umayyad-era"
+    ]
+  },
+  {
+    "slug": "islamic-ethics",
+    "subject_slug": "islamic-studies",
+    "title": "Islamic Ethics and Character",
+    "summary": "Honesty, trustworthiness, patience, kindness and excellence (Ihsan) in daily conduct.",
+    "explanation": [
+      "Islam links worship with character: the Prophet (PBUH) described himself as sent to perfect good character. Core virtues include sidq (truthfulness), amanah (trustworthiness), sabr (patience), shukr (gratitude), humility and mercy toward people and animals.",
+      "Ihsan means excellence: worshipping Allah as though you see Him, and doing every task well and sincerely. Ethics also govern speech (avoiding backbiting and lying), earning (honest trade, no cheating), and family life (kindness to parents and spouse)."
+    ],
+    "key_points": [
+      "Sidq: truthfulness; Amanah: trustworthiness",
+      "Ihsan: excellence and sincerity in worship and work",
+      "Sabr: patience; Shukr: gratitude",
+      "Backbiting (ghibah) and lying are prohibited",
+      "Kindness to parents is repeatedly emphasised"
+    ],
+    "examples": [
+      {
+        "title": "Honest trade",
+        "body": "A shopkeeper who discloses a defect in goods practises amanah even at personal cost."
+      },
+      {
+        "title": "Ihsan at work",
+        "body": "Completing a task carefully when no supervisor is watching reflects Ihsan."
+      }
+    ],
+    "common_mistakes": [
+      "Treating ethics as separate from religion rather than part of faith",
+      "Confusing Ihsan with Iman; Iman is belief, Ihsan is excellence in worship and conduct"
+    ]
+  },
+  {
+    "slug": "rights-in-islam",
+    "subject_slug": "islamic-studies",
+    "title": "Rights in Islam",
+    "summary": "Huquq Allah and Huquq al-Ibad: rights of Allah, family, neighbours, women and society.",
+    "explanation": [
+      "Islam divides duties into Huquq Allah (rights of Allah, such as prayer and fasting) and Huquq al-Ibad (rights of people, such as honesty, justice and fulfilling trusts). Neglecting people's rights is not excused by worship alone; wrongs against people must be put right with them.",
+      "The Quran grants women defined shares in inheritance, the right to own property and to consent in marriage, and it commands kindness to parents and care for orphans, the poor and neighbours. Justice ('adl) is required even toward those one dislikes, and life and property are protected."
+    ],
+    "key_points": [
+      "Huquq al-Ibad: rights of people",
+      "Women have fixed inheritance shares in the Quran",
+      "Neighbours' rights are strongly emphasised in Hadith",
+      "Justice is required even against oneself or relatives",
+      "Orphans' property must be protected"
+    ],
+    "examples": [
+      {
+        "title": "Neighbour's right",
+        "body": "The Prophet (PBUH) stressed neighbours' rights so much that companions thought neighbours might inherit."
+      },
+      {
+        "title": "Inheritance",
+        "body": "A daughter's Quranic share cannot be denied by custom; it is a legal right."
+      }
+    ],
+    "common_mistakes": [
+      "Assuming worship cancels debts or wrongs owed to people",
+      "Claiming women have no property or inheritance rights in Islam"
+    ]
+  },
+  {
+    "slug": "islam-and-science",
+    "subject_slug": "islamic-studies",
+    "title": "Islam and Science",
+    "summary": "The Quranic encouragement of knowledge and Muslim contributions to mathematics, medicine and astronomy.",
+    "explanation": [
+      "The first revealed word, 'Iqra' (Read), and repeated Quranic calls to reflect on creation encouraged Muslims to seek knowledge. Seeking beneficial knowledge is praised in Hadith, and early Muslim societies funded libraries, observatories and hospitals.",
+      "Muslim scholars advanced algebra, optics, medicine, astronomy and chemistry, preserving Greek and Indian learning and adding original discoveries. Their works, translated into Latin, influenced European universities for centuries, showing faith and inquiry working together."
+    ],
+    "key_points": [
+      "First revealed word: Iqra (Read)",
+      "Knowledge-seeking is encouraged in Quran and Hadith",
+      "Baghdad and Cordoba were scientific centres",
+      "Works translated into Latin influenced Europe",
+      "Observatories, hospitals and libraries were endowed institutions"
+    ],
+    "examples": [
+      {
+        "title": "Algebra",
+        "body": "Al-Khwarizmi's book on al-jabr gave the subject its name and methods."
+      },
+      {
+        "title": "Optics",
+        "body": "Ibn al-Haytham used experiments to explain vision and light."
+      }
+    ],
+    "common_mistakes": [
+      "Claiming Islam discourages science; early Muslim civilisation led in many sciences",
+      "Crediting Muslim scholars only with translation and no original work"
+    ]
+  },
+  {
+    "slug": "muslim-scholars",
+    "subject_slug": "islamic-studies",
+    "title": "Famous Muslim Scholars",
+    "summary": "Al-Khwarizmi, Ibn Sina, Ibn al-Haytham, Al-Razi and others and their lasting contributions.",
+    "explanation": [
+      "Al-Khwarizmi (9th century) founded algebra and gave his name to 'algorithm'. Ibn al-Haytham transformed optics through experiment. Al-Razi wrote influential medical works and distinguished smallpox from measles, while Ibn Sina's Canon of Medicine was a standard textbook in Europe for centuries.",
+      "Other luminaries include Al-Biruni in astronomy and geography, Ibn Khaldun in history and sociology, and Jabir ibn Hayyan in chemistry. Their common method combined observation, experiment and careful recording."
+    ],
+    "key_points": [
+      "Al-Khwarizmi: algebra, algorithm",
+      "Ibn Sina: Canon of Medicine",
+      "Ibn al-Haytham: optics and experimental method",
+      "Al-Razi: medicine, smallpox vs measles",
+      "Ibn Khaldun: history and sociology (Muqaddimah)"
+    ],
+    "examples": [
+      {
+        "title": "Algorithm",
+        "body": "The word derives from Al-Khwarizmi's Latinised name, reflecting his work on calculation."
+      },
+      {
+        "title": "Canon of Medicine",
+        "body": "Ibn Sina's Canon organised medical knowledge and was taught in Europe into the 17th century."
+      }
+    ],
+    "common_mistakes": [
+      "Swapping Ibn Sina (medicine) with Al-Khwarizmi (mathematics)",
+      "Placing these scholars in the modern era; most worked in the 9th-14th centuries"
+    ]
+  },
+  {
+    "slug": "islam-in-pakistan",
+    "subject_slug": "islamic-studies",
+    "title": "Islam in Pakistan",
+    "summary": "Islam's role in Pakistan's founding, the Objectives Resolution and constitutional provisions.",
+    "explanation": [
+      "Pakistan was created in 1947 as a homeland for the Muslims of British India, inspired by the two-nation theory and the vision of Quaid-e-Azam Muhammad Ali Jinnah and Allama Iqbal. Islam has remained central to the country's identity, culture and law.",
+      "The Objectives Resolution of 1949 declared that sovereignty belongs to Allah and that the state would enable Muslims to live according to Islam while protecting minorities' rights. Pakistan became an Islamic Republic under the 1956 Constitution, and the 1973 Constitution declares Islam the state religion."
+    ],
+    "key_points": [
+      "Pakistan created 14 August 1947",
+      "Objectives Resolution: 1949",
+      "Islamic Republic under 1956 Constitution",
+      "1973 Constitution: Islam is the state religion",
+      "Minorities' rights are protected in the Objectives Resolution"
+    ],
+    "examples": [
+      {
+        "title": "Objectives Resolution",
+        "body": "It became the preamble of later constitutions, linking Islamic principles with democracy and minority rights."
+      },
+      {
+        "title": "State religion",
+        "body": "Article 2 of the 1973 Constitution declares Islam the state religion of Pakistan."
+      }
+    ],
+    "common_mistakes": [
+      "Dating the Objectives Resolution to 1947 instead of 1949",
+      "Saying Pakistan was declared an Islamic Republic in 1947; it was 1956"
+    ]
+  },
+  {
+    "slug": "world-geography-basics",
+    "subject_slug": "general-knowledge",
+    "title": "World Geography Basics",
+    "summary": "Oceans, continents, major rivers, mountains, deserts and straits that recur in GK papers.",
+    "explanation": [
+      "Earth's surface is mostly ocean: the Pacific is the largest ocean, followed by the Atlantic and Indian Oceans. There are seven continents, with Asia the largest by both area and population. The Equator divides the Earth into Northern and Southern Hemispheres.",
+      "Landmarks frequently asked include Mount Everest in the Himalayas, the Sahara as the largest hot desert, the Nile in Africa, the Amazon in South America, and straits such as Gibraltar between Spain and Morocco and Malacca in Southeast Asia."
+    ],
+    "key_points": [
+      "Largest ocean: Pacific",
+      "Largest continent: Asia",
+      "Equator divides Northern and Southern Hemispheres",
+      "Everest: Himalayas, on Nepal-China border",
+      "Sahara: largest hot desert"
+    ],
+    "examples": [
+      {
+        "title": "Strait of Gibraltar",
+        "body": "It links the Atlantic Ocean with the Mediterranean Sea between Spain and Morocco."
+      },
+      {
+        "title": "Amazon",
+        "body": "The Amazon river system in South America carries the greatest volume of water of any river."
+      }
+    ],
+    "common_mistakes": [
+      "Calling the Atlantic the largest ocean",
+      "Placing Everest in the Andes; the Andes' highest peak is Aconcagua"
+    ]
+  },
+  {
+    "slug": "capitals-currencies",
+    "subject_slug": "general-knowledge",
+    "title": "Capitals and Currencies",
+    "summary": "Stable capital cities and currency names of major countries.",
+    "explanation": [
+      "Capital cities are not always the largest city: Canberra (not Sydney) is Australia's capital, Ottawa (not Toronto) is Canada's, and Ankara (not Istanbul) is Turkiye's. Such distinctions are favourite exam traps.",
+      "Currencies to know include the yen (Japan), yuan (China), pound sterling (United Kingdom), euro (much of the EU), rupee (Pakistan, India, Nepal, Sri Lanka), taka (Bangladesh), rial (Saudi Arabia, Iran, Oman, Qatar) and dinar (Kuwait, Iraq, Jordan and others)."
+    ],
+    "key_points": [
+      "Australia: Canberra, Australian dollar",
+      "Canada: Ottawa, Canadian dollar",
+      "Japan: Tokyo, yen",
+      "China: Beijing, yuan (renminbi)",
+      "Bangladesh: Dhaka, taka"
+    ],
+    "examples": [
+      {
+        "title": "Canberra",
+        "body": "Purpose-built as a compromise capital between Sydney and Melbourne."
+      },
+      {
+        "title": "Euro",
+        "body": "Used by many EU states, but not by all; for example Poland uses the zloty."
+      }
+    ],
+    "common_mistakes": [
+      "Naming Sydney, Toronto or Istanbul as capitals",
+      "Assuming every EU country uses the euro"
+    ]
+  },
+  {
+    "slug": "international-organizations",
+    "subject_slug": "general-knowledge",
+    "title": "International Organizations",
+    "summary": "UN, OIC, SAARC, WHO and other bodies: purposes and headquarters.",
+    "explanation": [
+      "International organizations let states cooperate on peace, health, trade and development. The United Nations, founded in 1945 and headquartered in New York, is the largest. The Organisation of Islamic Cooperation (OIC), headquartered in Jeddah, represents Muslim-majority states.",
+      "Regional bodies include SAARC (South Asia, secretariat in Kathmandu), ASEAN (Southeast Asia, Jakarta) and the European Union (Brussels). Specialised agencies such as WHO (Geneva) and UNESCO (Paris) work under the wider UN system."
+    ],
+    "key_points": [
+      "UN founded 1945, HQ New York",
+      "OIC HQ: Jeddah, Saudi Arabia",
+      "SAARC secretariat: Kathmandu, Nepal",
+      "WHO HQ: Geneva, Switzerland",
+      "ASEAN secretariat: Jakarta, Indonesia"
+    ],
+    "examples": [
+      {
+        "title": "OIC",
+        "body": "Founded in 1969 after the Al-Aqsa Mosque fire, it coordinates Muslim states' positions."
+      },
+      {
+        "title": "SAARC",
+        "body": "Its eight members include Pakistan, India, Bangladesh, Nepal and Sri Lanka."
+      }
+    ],
+    "common_mistakes": [
+      "Placing WHO headquarters in New York instead of Geneva",
+      "Confusing SAARC (South Asia) with ASEAN (Southeast Asia)"
+    ]
+  },
+  {
+    "slug": "un-system",
+    "subject_slug": "general-knowledge",
+    "title": "The UN System",
+    "summary": "General Assembly, Security Council, and agencies such as UNICEF, UNESCO and FAO.",
+    "explanation": [
+      "The UN has six principal organs, including the General Assembly, where all member states are represented, and the Security Council, responsible for international peace and security. The Council has 15 members, five of them permanent with veto power: China, France, Russia, the United Kingdom and the United States.",
+      "Specialised agencies and funds include UNICEF for children, UNESCO for education, science and culture, WHO for health, FAO for food and agriculture, and UNHCR for refugees. The International Court of Justice sits in The Hague, Netherlands."
+    ],
+    "key_points": [
+      "Security Council: 15 members, 5 permanent with veto",
+      "General Assembly: all member states represented",
+      "UNICEF: children; UNESCO: education, science, culture",
+      "FAO: food and agriculture, HQ Rome",
+      "ICJ: The Hague, Netherlands"
+    ],
+    "examples": [
+      {
+        "title": "Veto",
+        "body": "A single permanent member's negative vote can block a Security Council resolution."
+      },
+      {
+        "title": "UNICEF",
+        "body": "It works on child health, nutrition, education and protection worldwide."
+      }
+    ],
+    "common_mistakes": [
+      "Saying the Security Council has 10 or 20 members; it has 15",
+      "Placing the International Court of Justice in New York"
+    ]
+  },
+  {
+    "slug": "world-history-basics",
+    "subject_slug": "general-knowledge",
+    "title": "World History Basics",
+    "summary": "Turning points from ancient civilisations to the Cold War that GK papers repeatedly test.",
+    "explanation": [
+      "Ancient civilisations arose along rivers: Egypt on the Nile, Mesopotamia between the Tigris and Euphrates, the Indus Valley, and China on the Yellow River. Greece and Rome shaped law, philosophy and governance; the Western Roman Empire fell in 476 CE, and Magna Carta (1215) limited English royal power.",
+      "The modern era saw the printing press, European colonisation, the French Revolution (1789), the Industrial Revolution beginning in Britain, and two world wars (1914-1918 and 1939-1945). The Cold War between the US-led and Soviet-led blocs ended around the fall of the Berlin Wall in 1989."
+    ],
+    "key_points": [
+      "Western Roman Empire fell 476 CE",
+      "Magna Carta: 1215, England",
+      "French Revolution began 1789",
+      "World War I: 1914-1918; World War II: 1939-1945",
+      "Berlin Wall fell in 1989"
+    ],
+    "examples": [
+      {
+        "title": "Printing press",
+        "body": "Gutenberg's movable-type press in the 15th century spread books and literacy across Europe."
+      },
+      {
+        "title": "Industrial Revolution",
+        "body": "Steam power and factories began in Britain in the late 18th century."
+      }
+    ],
+    "common_mistakes": [
+      "Dating World War II as 1914-1918",
+      "Placing the French Revolution in the 20th century"
+    ]
+  },
+  {
+    "slug": "famous-personalities",
+    "subject_slug": "general-knowledge",
+    "title": "Famous Personalities",
+    "summary": "Scientists, leaders and reformers whose achievements are standard GK material.",
+    "explanation": [
+      "Science owes much to figures such as Marie Curie, pioneer of radioactivity research and a two-time Nobel laureate, and Isaac Newton, who formulated laws of motion and gravitation. In medicine, Alexander Fleming discovered penicillin.",
+      "Leaders remembered for justice and freedom include Nelson Mandela, who led South Africa out of apartheid, and Quaid-e-Azam Muhammad Ali Jinnah, founder of Pakistan. Knowing each person's field and country prevents most mix-ups."
+    ],
+    "key_points": [
+      "Marie Curie: radioactivity, two Nobel Prizes",
+      "Newton: laws of motion and gravitation",
+      "Fleming: penicillin",
+      "Mandela: anti-apartheid leader, South Africa",
+      "Jinnah: founder of Pakistan"
+    ],
+    "examples": [
+      {
+        "title": "Marie Curie",
+        "body": "She won Nobel Prizes in both Physics and Chemistry, a rare distinction."
+      },
+      {
+        "title": "Mandela",
+        "body": "After 27 years in prison, he became South Africa's first Black president in 1994."
+      }
+    ],
+    "common_mistakes": [
+      "Crediting penicillin to Marie Curie instead of Fleming",
+      "Placing Mandela in Nigeria or Kenya rather than South Africa"
+    ]
+  },
+  {
+    "slug": "inventions-discoveries",
+    "subject_slug": "general-knowledge",
+    "title": "Inventions and Discoveries",
+    "summary": "Who invented or discovered what: telephone, penicillin, the Web and more.",
+    "explanation": [
+      "Many GK questions pair an invention with its inventor: Alexander Graham Bell with the telephone, Thomas Edison with the practical electric light bulb and phonograph, and the Wright brothers with the first powered aeroplane flight in 1903.",
+      "Discoveries include penicillin by Alexander Fleming (1928), radioactivity by Henri Becquerel and the Curies, and the structure of DNA by Watson, Crick and Rosalind Franklin's work. Tim Berners-Lee invented the World Wide Web in 1989."
+    ],
+    "key_points": [
+      "Telephone: Alexander Graham Bell",
+      "First powered flight: Wright brothers, 1903",
+      "Penicillin: Alexander Fleming, 1928",
+      "World Wide Web: Tim Berners-Lee, 1989",
+      "Practical light bulb: Thomas Edison"
+    ],
+    "examples": [
+      {
+        "title": "World Wide Web",
+        "body": "Berners-Lee created the Web at CERN; the internet itself is the wider network beneath it."
+      },
+      {
+        "title": "Wright brothers",
+        "body": "Their 1903 flight at Kitty Hawk lasted only seconds but began powered aviation."
+      }
+    ],
+    "common_mistakes": [
+      "Crediting the World Wide Web to Bill Gates",
+      "Saying Edison invented electricity rather than practical devices using it"
+    ]
+  },
+  {
+    "slug": "sports-general",
+    "subject_slug": "general-knowledge",
+    "title": "Sports: General Knowledge",
+    "summary": "Olympics, World Cups, playing fields and governing bodies.",
+    "explanation": [
+      "The modern Olympic Games are held every four years, alternating Summer and Winter Games two years apart; the International Olympic Committee is based in Lausanne, Switzerland. The FIFA World Cup is also held every four years.",
+      "Cricket's pitch is 22 yards long, and the ICC governs world cricket. Other stable facts: a football match has two halves of 45 minutes, a marathon is about 42 kilometres, and badminton and table tennis originated as racket sports with very different balls and courts."
+    ],
+    "key_points": [
+      "Olympics: every four years",
+      "FIFA World Cup: every four years",
+      "Cricket pitch: 22 yards",
+      "Football halves: 45 minutes each",
+      "Marathon: about 42 km"
+    ],
+    "examples": [
+      {
+        "title": "Olympic cycle",
+        "body": "Summer and Winter Games alternate so an Olympics occurs every two years, each edition every four."
+      },
+      {
+        "title": "22 yards",
+        "body": "The cricket pitch length explains the term '22 yards' used for the playing strip."
+      }
+    ],
+    "common_mistakes": [
+      "Saying the FIFA World Cup is held every two years",
+      "Giving the cricket pitch as 20 or 24 yards"
+    ]
+  },
+  {
+    "slug": "awards-honours",
+    "subject_slug": "general-knowledge",
+    "title": "Awards and Honours",
+    "summary": "Nobel Prizes, Oscars, Pulitzers and what each honours.",
+    "explanation": [
+      "The Nobel Prizes, established by Alfred Nobel's will, honour achievements in Physics, Chemistry, Medicine, Literature, Peace and Economics. Most are presented in Stockholm, Sweden, while the Peace Prize is presented in Oslo, Norway.",
+      "Film's best-known honours are the Academy Awards (Oscars) in the United States. The Pulitzer Prizes honour American journalism, literature and music, and the Booker Prize honours English-language fiction."
+    ],
+    "key_points": [
+      "Nobel Prizes: presented in Stockholm, Peace Prize in Oslo",
+      "Oscars: Academy Awards for film",
+      "Pulitzer: journalism, literature, music (USA)",
+      "Booker Prize: English-language fiction",
+      "Alfred Nobel founded the Nobel Prizes"
+    ],
+    "examples": [
+      {
+        "title": "Peace Prize in Oslo",
+        "body": "Nobel's will assigned the Peace Prize to a Norwegian committee, hence Oslo."
+      },
+      {
+        "title": "Oscars",
+        "body": "The Academy Awards ceremony is held in Los Angeles, California."
+      }
+    ],
+    "common_mistakes": [
+      "Placing all Nobel Prizes including Peace in Stockholm",
+      "Calling the Pulitzer a film award"
+    ]
+  },
+  {
+    "slug": "books-authors",
+    "subject_slug": "general-knowledge",
+    "title": "Books and Authors",
+    "summary": "Classic books and their writers frequently asked in competitive exams.",
+    "explanation": [
+      "English literature staples include Shakespeare's plays Hamlet, Macbeth and Othello; Jane Austen's Pride and Prejudice; and Charles Dickens's Oliver Twist and A Tale of Two Cities. Lewis Carroll wrote Alice's Adventures in Wonderland.",
+      "In Urdu literature, Mirza Ghalib is famed for his ghazals, Allama Iqbal for poetry such as Bang-e-Dara and Bal-e-Jibril, and Deputy Nazir Ahmad is regarded as an early Urdu novelist. Pairing title, author and language is the safest way to answer."
+    ],
+    "key_points": [
+      "Hamlet, Macbeth: William Shakespeare",
+      "Pride and Prejudice: Jane Austen",
+      "Oliver Twist: Charles Dickens",
+      "Alice's Adventures in Wonderland: Lewis Carroll",
+      "Bang-e-Dara: Allama Iqbal"
+    ],
+    "examples": [
+      {
+        "title": "Ghalib",
+        "body": "His Urdu and Persian ghazals remain central to Urdu literary study."
+      },
+      {
+        "title": "A Tale of Two Cities",
+        "body": "Dickens set this novel in London and Paris during the French Revolution."
+      }
+    ],
+    "common_mistakes": [
+      "Attributing Pride and Prejudice to Charlotte Bronte (Jane Eyre)",
+      "Confusing Dickens with Austen as near-contemporaries; Austen wrote earlier"
+    ]
+  },
+  {
+    "slug": "science-general-knowledge",
+    "subject_slug": "general-knowledge",
+    "title": "Science: General Knowledge",
+    "summary": "Everyday physics, chemistry and biology facts for GK papers.",
+    "explanation": [
+      "Basic chemistry: water is H2O, common salt is sodium chloride, and the chemical symbol for gold is Au. The speed of light in vacuum is about 300,000 kilometres per second, and sound travels much slower, which is why lightning is seen before thunder is heard.",
+      "In biology, DNA carries genetic information and is shaped as a double helix; mitochondria produce most of a cell's energy; and photosynthesis in green plants releases oxygen. The human body has 206 bones in a typical adult skeleton."
+    ],
+    "key_points": [
+      "Water: H2O; gold symbol: Au",
+      "Speed of light: about 300,000 km/s",
+      "DNA: double helix carrying genetic information",
+      "Adult human skeleton: 206 bones",
+      "Photosynthesis releases oxygen"
+    ],
+    "examples": [
+      {
+        "title": "Lightning and thunder",
+        "body": "Light reaches the eye almost instantly, while sound lags, so the flash comes first."
+      },
+      {
+        "title": "Mitochondria",
+        "body": "Called the powerhouse of the cell because they generate most of its usable energy."
+      }
+    ],
+    "common_mistakes": [
+      "Giving gold's symbol as Gd or Go instead of Au",
+      "Saying sound travels faster than light"
+    ]
+  },
+  {
+    "slug": "environment-basics",
+    "subject_slug": "general-knowledge",
+    "title": "Environment Basics",
+    "summary": "Greenhouse gases, the ozone layer, pollution and conservation fundamentals.",
+    "explanation": [
+      "Greenhouse gases such as carbon dioxide and methane trap heat in the atmosphere; burning fossil fuels increases their concentration and warms the climate. The ozone layer, in the stratosphere, absorbs much of the Sun's harmful ultraviolet radiation.",
+      "Deforestation, air and water pollution, and plastic waste harm ecosystems and health. Responses include renewable energy, tree plantation, recycling and protecting wetlands and forests, which store carbon and shelter wildlife."
+    ],
+    "key_points": [
+      "Main greenhouse gas from fossil fuels: carbon dioxide",
+      "Ozone layer: in the stratosphere, absorbs UV radiation",
+      "Deforestation worsens climate change and habitat loss",
+      "Renewables: solar, wind, hydro",
+      "Wetlands store carbon and support biodiversity"
+    ],
+    "examples": [
+      {
+        "title": "Ozone layer",
+        "body": "It shields living things from most ultraviolet radiation from the Sun."
+      },
+      {
+        "title": "Tree plantation",
+        "body": "Trees absorb carbon dioxide and provide habitat, shade and soil protection."
+      }
+    ],
+    "common_mistakes": [
+      "Placing the ozone layer in the troposphere",
+      "Calling oxygen the main greenhouse gas"
+    ]
+  },
+  {
+    "slug": "abbreviations",
+    "subject_slug": "general-knowledge",
+    "title": "Abbreviations",
+    "summary": "Common abbreviations in computing, economics, health and government.",
+    "explanation": [
+      "Abbreviations are tested by expanding them correctly: CPU is Central Processing Unit, GDP is Gross Domestic Product, and WHO is World Health Organization. Context matters, as some abbreviations have different meanings in different fields.",
+      "Others to know include UNICEF (United Nations Children's Fund), NATO (North Atlantic Treaty Organization), ATM (Automated Teller Machine), and CNIC (Computerised National Identity Card) in Pakistan."
+    ],
+    "key_points": [
+      "CPU: Central Processing Unit",
+      "GDP: Gross Domestic Product",
+      "WHO: World Health Organization",
+      "NATO: North Atlantic Treaty Organization",
+      "CNIC: Computerised National Identity Card"
+    ],
+    "examples": [
+      {
+        "title": "GDP",
+        "body": "It measures the total value of goods and services produced within a country in a period."
+      },
+      {
+        "title": "ATM",
+        "body": "Automated Teller Machines let bank customers withdraw cash and check balances."
+      }
+    ],
+    "common_mistakes": [
+      "Expanding CPU as Central Program Unit",
+      "Expanding GDP as Gross Domestic Production"
+    ]
+  }
+]

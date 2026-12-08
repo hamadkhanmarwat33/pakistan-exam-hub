@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "eng-001",
+    "subject_slug": "english-grammar",
+    "topic_slug": "parts-of-speech",
+    "topic": "Parts of Speech",
+    "question": "In 'She gave a quick reply', the word 'quick' is:",
+    "options": [
+      "an adverb",
+      "an adjective",
+      "a noun",
+      "a verb"
+    ],
+    "answer_index": 1,
+    "explanation": "Quick modifies the noun reply, so it is an adjective.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-002",
+    "subject_slug": "english-grammar",
+    "topic_slug": "parts-of-speech",
+    "topic": "Parts of Speech",
+    "question": "In 'He ran fast to catch the bus', the word 'fast' is:",
+    "options": [
+      "an adjective",
+      "a preposition",
+      "a conjunction",
+      "an adverb"
+    ],
+    "answer_index": 3,
+    "explanation": "Fast modifies the verb ran, showing how he ran, so it is an adverb.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-003",
+    "subject_slug": "english-grammar",
+    "topic_slug": "parts-of-speech",
+    "topic": "Parts of Speech",
+    "question": "Which word is a conjunction in 'Ali stayed home because he was ill'?",
+    "options": [
+      "because",
+      "stayed",
+      "home",
+      "ill"
+    ],
+    "answer_index": 0,
+    "explanation": "Because joins the main clause to the reason clause.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-004",
+    "subject_slug": "english-grammar",
+    "topic_slug": "nouns",
+    "topic": "Nouns",
+    "question": "Which noun is uncountable?",
+    "options": [
+      "chair",
+      "student",
+      "information",
+      "city"
+    ],
+    "answer_index": 2,
+    "explanation": "Information has no plural form and is not used with a/an directly.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-005",
+    "subject_slug": "english-grammar",
+    "topic_slug": "nouns",
+    "topic": "Nouns",
+    "question": "Choose the correct sentence about the furniture in a room.",
+    "options": [
+      "The furnitures in this room are new.",
+      "A furniture in this room is new.",
+      "The furniture in this room is new.",
+      "The furniture in this room are new."
+    ],
+    "answer_index": 2,
+    "explanation": "Furniture is uncountable and takes a singular verb.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-006",
+    "subject_slug": "english-grammar",
+    "topic_slug": "nouns",
+    "topic": "Nouns",
+    "question": "'Honesty' in 'Honesty is the best policy' is:",
+    "options": [
+      "an abstract noun",
+      "a collective noun",
+      "a proper noun",
+      "a material noun"
+    ],
+    "answer_index": 0,
+    "explanation": "Honesty names a quality that cannot be seen or touched.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-007",
+    "subject_slug": "english-grammar",
+    "topic_slug": "pronouns",
+    "topic": "Pronouns",
+    "question": "Choose the correct sentence about speaking to Sara and the speaker.",
+    "options": [
+      "The teacher spoke to Sara and I.",
+      "The teacher spoke to Sara and myself.",
+      "The teacher spoke to Sara and mine.",
+      "The teacher spoke to Sara and me."
+    ],
+    "answer_index": 3,
+    "explanation": "After the preposition to, the object pronoun me is required.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-008",
+    "subject_slug": "english-grammar",
+    "topic_slug": "pronouns",
+    "topic": "Pronouns",
+    "question": "'Everyone has completed ___ work.' Choose the correct option for formal English.",
+    "options": [
+      "their own selves",
+      "his or her",
+      "them",
+      "theirs"
+    ],
+    "answer_index": 1,
+    "explanation": "Everyone is singular, so formal agreement uses his or her.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-009",
+    "subject_slug": "english-grammar",
+    "topic_slug": "pronouns",
+    "topic": "Pronouns",
+    "question": "Which sentence uses 'whose' correctly?",
+    "options": [
+      "Whose notebook is this?",
+      "Who's notebook is this?",
+      "Whose going to the library?",
+      "Whose is your name spelled?"
+    ],
+    "answer_index": 0,
+    "explanation": "Whose shows possession; who's means who is.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-010",
+    "subject_slug": "english-grammar",
+    "topic_slug": "verbs",
+    "topic": "Verbs",
+    "question": "Choose the correct question about going to the office yesterday.",
+    "options": [
+      "Did you went to the office yesterday?",
+      "Did you goes to the office yesterday?",
+      "Did you go to the office yesterday?",
+      "Did you gone to the office yesterday?"
+    ],
+    "answer_index": 2,
+    "explanation": "After did, the base form go is used.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-011",
+    "subject_slug": "english-grammar",
+    "topic_slug": "verbs",
+    "topic": "Verbs",
+    "question": "The past participle of 'write' is:",
+    "options": [
+      "wrote",
+      "writing",
+      "writes",
+      "written"
+    ],
+    "answer_index": 3,
+    "explanation": "Write–wrote–written are the principal parts.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-012",
+    "subject_slug": "english-grammar",
+    "topic_slug": "verbs",
+    "topic": "Verbs",
+    "question": "In 'She opened the window', the verb 'opened' is:",
+    "options": [
+      "intransitive",
+      "transitive",
+      "linking",
+      "auxiliary"
+    ],
+    "answer_index": 1,
+    "explanation": "Opened takes the object the window, so it is transitive.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-013",
+    "subject_slug": "english-grammar",
+    "topic_slug": "tenses",
+    "topic": "Tenses",
+    "question": "'I have lived in Lahore ___ 2019.'",
+    "options": [
+      "for",
+      "since",
+      "from since",
+      "until since"
+    ],
+    "answer_index": 1,
+    "explanation": "Since is used with a starting point in time.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-014",
+    "subject_slug": "english-grammar",
+    "topic_slug": "tenses",
+    "topic": "Tenses",
+    "question": "Choose the correct sentence about seeing a man yesterday.",
+    "options": [
+      "I have seen him yesterday.",
+      "I have saw him yesterday.",
+      "I am seeing him yesterday.",
+      "I saw him yesterday."
+    ],
+    "answer_index": 3,
+    "explanation": "Yesterday is a finished time, so the past simple is used.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-015",
+    "subject_slug": "english-grammar",
+    "topic_slug": "tenses",
+    "topic": "Tenses",
+    "question": "'The train ___ before we reached the station.'",
+    "options": [
+      "had left",
+      "has leave",
+      "leaves yesterday",
+      "is leave"
+    ],
+    "answer_index": 0,
+    "explanation": "Past perfect had left shows the earlier of two past actions.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-016",
+    "subject_slug": "english-grammar",
+    "topic_slug": "tenses",
+    "topic": "Tenses",
+    "question": "'Water ___ at 100 degrees Celsius.'",
+    "options": [
+      "is boil",
+      "boiling",
+      "boils",
+      "has boil"
+    ],
+    "answer_index": 2,
+    "explanation": "A general truth takes the present simple.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-017",
+    "subject_slug": "english-grammar",
+    "topic_slug": "subject-verb-agreement",
+    "topic": "Subject–Verb Agreement",
+    "question": "'The quality of these mangoes ___ excellent.'",
+    "options": [
+      "are",
+      "were being",
+      "is",
+      "have"
+    ],
+    "answer_index": 2,
+    "explanation": "The subject is quality (singular), not mangoes.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-018",
+    "subject_slug": "english-grammar",
+    "topic_slug": "subject-verb-agreement",
+    "topic": "Subject–Verb Agreement",
+    "question": "'Neither the teacher nor the students ___ present.'",
+    "options": [
+      "were",
+      "was",
+      "is",
+      "has"
+    ],
+    "answer_index": 0,
+    "explanation": "With neither…nor the verb agrees with the nearer subject, students.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-019",
+    "subject_slug": "english-grammar",
+    "topic_slug": "subject-verb-agreement",
+    "topic": "Subject–Verb Agreement",
+    "question": "Choose the correct sentence about several absent students.",
+    "options": [
+      "A number of students was absent.",
+      "A number of student were absent.",
+      "A number of students is absent yesterday.",
+      "A number of students were absent."
+    ],
+    "answer_index": 3,
+    "explanation": "A number of means several and takes a plural verb.",
+    "difficulty": "Advanced",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-020",
+    "subject_slug": "english-grammar",
+    "topic_slug": "adjectives-adverbs",
+    "topic": "Adjectives and Adverbs",
+    "question": "'She speaks English ___.'",
+    "options": [
+      "good",
+      "well",
+      "better then",
+      "bestly"
+    ],
+    "answer_index": 1,
+    "explanation": "Well is the adverb modifying speaks.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-021",
+    "subject_slug": "english-grammar",
+    "topic_slug": "adjectives-adverbs",
+    "topic": "Adjectives and Adverbs",
+    "question": "Choose the correct sentence comparing two routes.",
+    "options": [
+      "This route is shorter than that one.",
+      "This route is more shorter than that one.",
+      "This route is shortest than that one.",
+      "This route is more short than that one."
+    ],
+    "answer_index": 0,
+    "explanation": "Shorter is the comparative form used with than.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-022",
+    "subject_slug": "english-grammar",
+    "topic_slug": "adjectives-adverbs",
+    "topic": "Adjectives and Adverbs",
+    "question": "'He ___ ever visits us now' means he almost never visits.",
+    "options": [
+      "hard",
+      "harder",
+      "hardly",
+      "hardest"
+    ],
+    "answer_index": 2,
+    "explanation": "Hardly means almost not; hard means with effort.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-023",
+    "subject_slug": "english-grammar",
+    "topic_slug": "prepositions",
+    "topic": "Prepositions",
+    "question": "'She is good ___ mathematics.'",
+    "options": [
+      "in to",
+      "on of",
+      "with at",
+      "at"
+    ],
+    "answer_index": 3,
+    "explanation": "The fixed combination is good at a subject or skill.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-024",
+    "subject_slug": "english-grammar",
+    "topic_slug": "prepositions",
+    "topic": "Prepositions",
+    "question": "'The meeting will be held ___ Monday.'",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "by of"
+    ],
+    "answer_index": 1,
+    "explanation": "On is used before days of the week.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-025",
+    "subject_slug": "english-grammar",
+    "topic_slug": "prepositions",
+    "topic": "Prepositions",
+    "question": "Choose the correct sentence about discussing an issue in detail.",
+    "options": [
+      "We discussed about the issue in detail.",
+      "We discussed the issue in detail.",
+      "We discussed on the issue in detail.",
+      "We discussed for the issue in detail."
+    ],
+    "answer_index": 1,
+    "explanation": "Discuss takes a direct object without about.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-026",
+    "subject_slug": "english-grammar",
+    "topic_slug": "conjunctions",
+    "topic": "Conjunctions",
+    "question": "Choose the correct sentence about going out despite rain.",
+    "options": [
+      "Although it rained, but we went out.",
+      "Although it rained, so we went out.",
+      "Although it rained, because we went out.",
+      "Although it rained, we went out."
+    ],
+    "answer_index": 3,
+    "explanation": "Although already shows contrast, so but is not added.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-027",
+    "subject_slug": "english-grammar",
+    "topic_slug": "conjunctions",
+    "topic": "Conjunctions",
+    "question": "'You will fail ___ you work harder' means if you do not work harder.",
+    "options": [
+      "unless",
+      "until",
+      "lest not",
+      "so that"
+    ],
+    "answer_index": 0,
+    "explanation": "Unless means if…not.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-028",
+    "subject_slug": "english-grammar",
+    "topic_slug": "articles",
+    "topic": "Articles",
+    "question": "'He is ___ honest man.'",
+    "options": [
+      "a",
+      "the a",
+      "an",
+      "no article is possible in any context"
+    ],
+    "answer_index": 2,
+    "explanation": "Honest begins with a vowel sound, so an is used.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-029",
+    "subject_slug": "english-grammar",
+    "topic_slug": "articles",
+    "topic": "Articles",
+    "question": "'She studies at ___ university in Islamabad.'",
+    "options": [
+      "an",
+      "the a",
+      "a",
+      "an the"
+    ],
+    "answer_index": 2,
+    "explanation": "University begins with a /juː/ consonant sound, so a is used.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-030",
+    "subject_slug": "english-grammar",
+    "topic_slug": "articles",
+    "topic": "Articles",
+    "question": "Choose the correct sentence about the Indus river.",
+    "options": [
+      "The Indus is a major river of Pakistan.",
+      "Indus is the major river of the Pakistan.",
+      "A Indus is major river of Pakistan.",
+      "The Indus is major river of a Pakistan."
+    ],
+    "answer_index": 0,
+    "explanation": "Rivers take the, and Pakistan as a country name takes no article here.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-031",
+    "subject_slug": "english-grammar",
+    "topic_slug": "sentence-structure",
+    "topic": "Sentence Structure",
+    "question": "Which is a complex sentence?",
+    "options": [
+      "The road was closed and we took another route.",
+      "We took another route.",
+      "The closed road; another route.",
+      "Because the road was closed, we took another route."
+    ],
+    "answer_index": 3,
+    "explanation": "It has an independent clause plus a dependent because-clause.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-032",
+    "subject_slug": "english-grammar",
+    "topic_slug": "sentence-structure",
+    "topic": "Sentence Structure",
+    "question": "Which option is a sentence fragment?",
+    "options": [
+      "We were running late.",
+      "Running late for the examination.",
+      "She arrived late.",
+      "The examination began at nine."
+    ],
+    "answer_index": 1,
+    "explanation": "It has no subject and no finite verb.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-033",
+    "subject_slug": "english-grammar",
+    "topic_slug": "sentence-structure",
+    "topic": "Sentence Structure",
+    "question": "Choose the correctly punctuated compound sentence.",
+    "options": [
+      "The paper was long, but most candidates finished it.",
+      "The paper was long most candidates finished it.",
+      "The paper was long, most candidates finished it.",
+      "The paper was long but, most candidates finished it."
+    ],
+    "answer_index": 0,
+    "explanation": "A comma plus but correctly joins two independent clauses.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-034",
+    "subject_slug": "english-grammar",
+    "topic_slug": "active-passive-voice",
+    "topic": "Active and Passive Voice",
+    "question": "Passive form of 'The committee approved the plan' is:",
+    "options": [
+      "The plan is approve by the committee.",
+      "The plan has approve the committee.",
+      "The plan was approved by the committee.",
+      "The committee was approved by the plan."
+    ],
+    "answer_index": 2,
+    "explanation": "Object becomes subject; was approved keeps the past tense.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-035",
+    "subject_slug": "english-grammar",
+    "topic_slug": "active-passive-voice",
+    "topic": "Active and Passive Voice",
+    "question": "Passive form of 'You must check the form' is:",
+    "options": [
+      "The form must checked.",
+      "The form must be check.",
+      "The form is must checked.",
+      "The form must be checked."
+    ],
+    "answer_index": 3,
+    "explanation": "Modal passive is modal + be + past participle.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-036",
+    "subject_slug": "english-grammar",
+    "topic_slug": "active-passive-voice",
+    "topic": "Active and Passive Voice",
+    "question": "'The bridge ___ in 1990.' Choose the passive form.",
+    "options": [
+      "built by",
+      "was built",
+      "is build",
+      "has build"
+    ],
+    "answer_index": 1,
+    "explanation": "Was built is past simple passive.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-037",
+    "subject_slug": "english-grammar",
+    "topic_slug": "direct-indirect-speech",
+    "topic": "Direct and Indirect Speech",
+    "question": "Indirect form of: She said, 'I am busy.'",
+    "options": [
+      "She said that I am busy.",
+      "She said that she was busy.",
+      "She told that she is busy.",
+      "She said that she is busy yesterday."
+    ],
+    "answer_index": 1,
+    "explanation": "Pronoun changes to she and present am backshifts to was.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-038",
+    "subject_slug": "english-grammar",
+    "topic_slug": "direct-indirect-speech",
+    "topic": "Direct and Indirect Speech",
+    "question": "Indirect form of: He asked, 'Where do you live?'",
+    "options": [
+      "He asked where did I live.",
+      "He asked where do I live?",
+      "He asked that where I live.",
+      "He asked where I lived."
+    ],
+    "answer_index": 3,
+    "explanation": "Reported questions use statement word order and backshift.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-039",
+    "subject_slug": "english-grammar",
+    "topic_slug": "direct-indirect-speech",
+    "topic": "Direct and Indirect Speech",
+    "question": "Indirect form of: The teacher said to the students, 'Submit your forms today.'",
+    "options": [
+      "The teacher told the students to submit their forms that day.",
+      "The teacher told the students submit your forms today.",
+      "The teacher said the students to submit forms today.",
+      "The teacher told to students that submit forms that day."
+    ],
+    "answer_index": 0,
+    "explanation": "Commands use told + object + to-infinitive; today becomes that day.",
+    "difficulty": "Advanced",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-040",
+    "subject_slug": "english-grammar",
+    "topic_slug": "conditional-sentences",
+    "topic": "Conditional Sentences",
+    "question": "'If it rains tomorrow, we ___ at home.'",
+    "options": [
+      "would have stayed",
+      "stayed yesterday",
+      "will stay",
+      "had stay"
+    ],
+    "answer_index": 2,
+    "explanation": "First conditional: if + present simple, will + base verb.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-041",
+    "subject_slug": "english-grammar",
+    "topic_slug": "conditional-sentences",
+    "topic": "Conditional Sentences",
+    "question": "'If she had left earlier, she ___ the bus.'",
+    "options": [
+      "will catch",
+      "catches",
+      "would have caught",
+      "would catch yesterday"
+    ],
+    "answer_index": 2,
+    "explanation": "Third conditional uses would have + past participle for an unreal past result.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-042",
+    "subject_slug": "english-grammar",
+    "topic_slug": "punctuation",
+    "topic": "Punctuation",
+    "question": "Choose the correct sentence about a dog wagging its tail.",
+    "options": [
+      "The dog wagged its tail.",
+      "The dog wagged it's tail.",
+      "The dog wagged its' tail.",
+      "The dog wagged it tail's."
+    ],
+    "answer_index": 0,
+    "explanation": "Its is the possessive form without an apostrophe.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-043",
+    "subject_slug": "english-grammar",
+    "topic_slug": "punctuation",
+    "topic": "Punctuation",
+    "question": "Which sentence is correctly punctuated?",
+    "options": [
+      "Lahore which is in Punjab is a historic city.",
+      "Lahore, which is in Punjab is a historic city.",
+      "Lahore which, is in Punjab, is a historic city.",
+      "Lahore, which is in Punjab, is a historic city."
+    ],
+    "answer_index": 3,
+    "explanation": "A non-defining relative clause is set off by a pair of commas.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-044",
+    "subject_slug": "english-grammar",
+    "topic_slug": "common-grammar-errors",
+    "topic": "Common Grammar Errors",
+    "question": "Choose the correct sentence beginning with 'No sooner'.",
+    "options": [
+      "No sooner had he arrived when the meeting began.",
+      "No sooner had he arrived than the meeting began.",
+      "No sooner he arrived than the meeting began.",
+      "No sooner had he arrive then the meeting began."
+    ],
+    "answer_index": 1,
+    "explanation": "The fixed pair is no sooner…than with inversion.",
+    "difficulty": "Advanced",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-045",
+    "subject_slug": "english-grammar",
+    "topic_slug": "common-grammar-errors",
+    "topic": "Common Grammar Errors",
+    "question": "Choose the correct sentence about one absent student.",
+    "options": [
+      "One of the students was absent.",
+      "One of the student were absent.",
+      "One of the students were absent.",
+      "One of the student was absent."
+    ],
+    "answer_index": 0,
+    "explanation": "One of the + plural noun takes a singular verb for the one.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-046",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "synonyms",
+    "topic": "Synonyms",
+    "question": "Choose the synonym of 'rapid'.",
+    "options": [
+      "slow",
+      "weak",
+      "swift",
+      "silent"
+    ],
+    "answer_index": 2,
+    "explanation": "Rapid and swift both mean fast.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-047",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "synonyms",
+    "topic": "Synonyms",
+    "question": "Choose the synonym of 'candid'.",
+    "options": [
+      "secretive",
+      "rude",
+      "uncertain",
+      "frank"
+    ],
+    "answer_index": 3,
+    "explanation": "Candid means honest and direct in speech.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-048",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "synonyms",
+    "topic": "Synonyms",
+    "question": "Choose the synonym of 'scarce'.",
+    "options": [
+      "plentiful",
+      "rare",
+      "common",
+      "cheap"
+    ],
+    "answer_index": 1,
+    "explanation": "Scarce means in short supply, hence rare.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-049",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "synonyms",
+    "topic": "Synonyms",
+    "question": "Choose the synonym of 'diligent'.",
+    "options": [
+      "careless",
+      "hardworking",
+      "lazy",
+      "proud"
+    ],
+    "answer_index": 1,
+    "explanation": "A diligent person works carefully and steadily.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-050",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "synonyms",
+    "topic": "Synonyms",
+    "question": "Choose the synonym of 'inevitable'.",
+    "options": [
+      "unlikely",
+      "optional",
+      "unexpected",
+      "unavoidable"
+    ],
+    "answer_index": 3,
+    "explanation": "Inevitable means certain to happen and unavoidable.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-051",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "antonyms",
+    "topic": "Antonyms",
+    "question": "Choose the antonym of 'expand'.",
+    "options": [
+      "contract",
+      "extend",
+      "enlarge",
+      "spread"
+    ],
+    "answer_index": 0,
+    "explanation": "Expand means grow larger; contract means become smaller.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-052",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "antonyms",
+    "topic": "Antonyms",
+    "question": "Choose the antonym of 'transparent'.",
+    "options": [
+      "clear",
+      "bright",
+      "opaque",
+      "fragile"
+    ],
+    "answer_index": 2,
+    "explanation": "Transparent allows light through; opaque does not.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-053",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "antonyms",
+    "topic": "Antonyms",
+    "question": "Choose the antonym of 'ancient'.",
+    "options": [
+      "old",
+      "antique",
+      "modern",
+      "historic"
+    ],
+    "answer_index": 2,
+    "explanation": "Ancient contrasts with modern in time.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-054",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "antonyms",
+    "topic": "Antonyms",
+    "question": "Choose the antonym of 'victory'.",
+    "options": [
+      "defeat",
+      "triumph",
+      "success",
+      "glory"
+    ],
+    "answer_index": 0,
+    "explanation": "Victory and defeat are opposite outcomes.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-055",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "antonyms",
+    "topic": "Antonyms",
+    "question": "Choose the antonym of 'generous'.",
+    "options": [
+      "kind",
+      "wealthy",
+      "humble",
+      "stingy"
+    ],
+    "answer_index": 3,
+    "explanation": "Generous means willing to give; stingy means unwilling to give.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-056",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "idioms-phrases",
+    "topic": "Idioms and Phrases",
+    "question": "'Once in a blue moon' means:",
+    "options": [
+      "every night",
+      "very rarely",
+      "very soon",
+      "without warning"
+    ],
+    "answer_index": 1,
+    "explanation": "The idiom describes something that happens very rarely.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-057",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "idioms-phrases",
+    "topic": "Idioms and Phrases",
+    "question": "'To break the ice' means:",
+    "options": [
+      "to ease initial awkwardness",
+      "to start a quarrel",
+      "to end a friendship",
+      "to reveal a secret"
+    ],
+    "answer_index": 0,
+    "explanation": "Breaking the ice makes people feel relaxed at a first meeting.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-058",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "idioms-phrases",
+    "topic": "Idioms and Phrases",
+    "question": "'A blessing in disguise' is:",
+    "options": [
+      "an obvious reward",
+      "a serious loss",
+      "a hidden benefit",
+      "a false promise"
+    ],
+    "answer_index": 2,
+    "explanation": "It is something that seems bad but proves beneficial.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-059",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "idioms-phrases",
+    "topic": "Idioms and Phrases",
+    "question": "'The meeting was put off' means it was:",
+    "options": [
+      "cancelled forever",
+      "started early",
+      "moved indoors",
+      "postponed"
+    ],
+    "answer_index": 3,
+    "explanation": "Put off is a phrasal verb meaning postpone.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-060",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "idioms-phrases",
+    "topic": "Idioms and Phrases",
+    "question": "'To burn the midnight oil' means:",
+    "options": [
+      "to waste resources",
+      "to work late into the night",
+      "to sleep early",
+      "to celebrate loudly"
+    ],
+    "answer_index": 1,
+    "explanation": "The idiom describes studying or working late.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-061",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "one-word-substitution",
+    "topic": "One-Word Substitution",
+    "question": "A person who cannot read or write is:",
+    "options": [
+      "ignorant",
+      "illiterate",
+      "ineligible",
+      "illegible"
+    ],
+    "answer_index": 1,
+    "explanation": "Illiterate means unable to read or write.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-062",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "one-word-substitution",
+    "topic": "One-Word Substitution",
+    "question": "A speech delivered without preparation is:",
+    "options": [
+      "eloquent",
+      "formal",
+      "memorised",
+      "extempore"
+    ],
+    "answer_index": 3,
+    "explanation": "Extempore speech is spoken without prior preparation.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-063",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "one-word-substitution",
+    "topic": "One-Word Substitution",
+    "question": "A place where birds are kept is an:",
+    "options": [
+      "aviary",
+      "apiary",
+      "aquarium",
+      "archive"
+    ],
+    "answer_index": 0,
+    "explanation": "An aviary houses birds; an apiary houses bees.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-064",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "one-word-substitution",
+    "topic": "One-Word Substitution",
+    "question": "That which cannot be heard is:",
+    "options": [
+      "invisible",
+      "incredible",
+      "inaudible",
+      "inedible"
+    ],
+    "answer_index": 2,
+    "explanation": "Inaudible means not able to be heard.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-065",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "one-word-substitution",
+    "topic": "One-Word Substitution",
+    "question": "A life story written by the person himself or herself is an:",
+    "options": [
+      "biography",
+      "bibliography",
+      "autobiography",
+      "obituary"
+    ],
+    "answer_index": 2,
+    "explanation": "Auto- indicates the subject is also the writer.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-066",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "spelling",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling of the word meaning lodging or rooms provided for staying.",
+    "options": [
+      "accommodation",
+      "accomodation",
+      "accommadation",
+      "acommodation"
+    ],
+    "answer_index": 0,
+    "explanation": "Accommodation has double c and double m.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-067",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "spelling",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling of the word meaning to divide into parts.",
+    "options": [
+      "seperate",
+      "seprate",
+      "separite",
+      "separate"
+    ],
+    "answer_index": 3,
+    "explanation": "Separate is spelled with -par- in the middle.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-068",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "spelling",
+    "topic": "Spelling",
+    "question": "Choose the correct British spelling.",
+    "options": [
+      "favorite",
+      "favourite",
+      "favourit",
+      "favouret"
+    ],
+    "answer_index": 1,
+    "explanation": "British spelling keeps the u in favourite.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-069",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "spelling",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling of the word meaning an event or incident.",
+    "options": [
+      "occurrence",
+      "occurence",
+      "occurrance",
+      "ocurrence"
+    ],
+    "answer_index": 0,
+    "explanation": "Occurrence has double c, double r and ends -ence.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-070",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "spelling",
+    "topic": "Spelling",
+    "question": "Choose the correct spelling of the word meaning a written set of survey questions.",
+    "options": [
+      "questionaire",
+      "questionnair",
+      "questionnaire",
+      "questonnaire"
+    ],
+    "answer_index": 2,
+    "explanation": "Questionnaire has double n and ends -aire.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "ppsc",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-071",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "vocabulary-building",
+    "topic": "Vocabulary Building",
+    "question": "The root 'port' in transport, import and portable means:",
+    "options": [
+      "write",
+      "look",
+      "say",
+      "carry"
+    ],
+    "answer_index": 3,
+    "explanation": "Port comes from a root meaning carry.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "spsc",
+      "bpsc",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-072",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "vocabulary-building",
+    "topic": "Vocabulary Building",
+    "question": "Which is the correct collocation?",
+    "options": [
+      "do a decision",
+      "make a decision",
+      "make a homework",
+      "do a mistake"
+    ],
+    "answer_index": 1,
+    "explanation": "English uses make a decision as a fixed collocation.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-073",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "vocabulary-building",
+    "topic": "Vocabulary Building",
+    "question": "In 'a heavy rain', the word 'heavy' most nearly means:",
+    "options": [
+      "difficult to lift",
+      "intense",
+      "serious in mood",
+      "slow"
+    ],
+    "answer_index": 1,
+    "explanation": "Heavy rain means rain falling in large quantity.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-074",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "vocabulary-building",
+    "topic": "Vocabulary Building",
+    "question": "Which word family is correct?",
+    "options": [
+      "decide – decidement – decidely",
+      "decide – decidence – decidal",
+      "decide – decisor – decisionly",
+      "decide – decision – decisive"
+    ],
+    "answer_index": 3,
+    "explanation": "Decision is the noun and decisive the adjective from decide.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-075",
+    "subject_slug": "english-vocabulary",
+    "topic_slug": "vocabulary-building",
+    "topic": "Vocabulary Building",
+    "question": "The prefix 'un-' in 'unhappy' means:",
+    "options": [
+      "not",
+      "again",
+      "before",
+      "under"
+    ],
+    "answer_index": 0,
+    "explanation": "Un- here negates the adjective happy.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-076",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "reading-comprehension",
+    "topic": "Reading Comprehension",
+    "question": "In comprehension, an inference is best described as:",
+    "options": [
+      "a fact copied word for word",
+      "the reader's personal opinion",
+      "a conclusion supported by evidence in the passage",
+      "information from outside the passage"
+    ],
+    "answer_index": 2,
+    "explanation": "Inference goes beyond copying but must rest on textual evidence.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-077",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "reading-comprehension",
+    "topic": "Reading Comprehension",
+    "question": "The main idea of a passage is:",
+    "options": [
+      "the most interesting detail",
+      "the first sentence in every case",
+      "the central point the whole passage develops",
+      "a single example given by the writer"
+    ],
+    "answer_index": 2,
+    "explanation": "Main idea covers the whole passage, not one detail.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "spsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-078",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "reading-comprehension",
+    "topic": "Reading Comprehension",
+    "question": "A vocabulary-in-context question asks for:",
+    "options": [
+      "the meaning of the word as used in that passage",
+      "the first dictionary meaning in all cases",
+      "a synonym for every context",
+      "the word's origin only"
+    ],
+    "answer_index": 0,
+    "explanation": "Context fixes which sense of the word is intended.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-079",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "reading-comprehension",
+    "topic": "Reading Comprehension",
+    "question": "Which option should usually be treated with caution in comprehension unless the passage is absolute?",
+    "options": [
+      "An option paraphrasing the passage",
+      "An option naming the writer's purpose",
+      "An option supported by a detail",
+      "An option using always or never"
+    ],
+    "answer_index": 3,
+    "explanation": "Extreme wording often goes beyond what the passage claims.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-080",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "precis-writing",
+    "topic": "Precis Writing",
+    "question": "A precis should normally be about what fraction of the original passage?",
+    "options": [
+      "One-half",
+      "One-third",
+      "Two-thirds",
+      "The same length"
+    ],
+    "answer_index": 1,
+    "explanation": "Standard precis length is roughly one-third of the original.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-081",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "precis-writing",
+    "topic": "Precis Writing",
+    "question": "Which should be omitted from a precis?",
+    "options": [
+      "Examples and repetitions",
+      "The main argument",
+      "Key supporting reasons",
+      "The writer's conclusion"
+    ],
+    "answer_index": 0,
+    "explanation": "Examples and repetition add length without new main points.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-082",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "precis-writing",
+    "topic": "Precis Writing",
+    "question": "A precis should be written:",
+    "options": [
+      "by copying key sentences",
+      "with your personal criticism added",
+      "in your own words and the third person",
+      "in dialogue form"
+    ],
+    "answer_index": 2,
+    "explanation": "Precis requires own words, third person and no added opinion.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-083",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "precis-writing",
+    "topic": "Precis Writing",
+    "question": "The title of a precis should:",
+    "options": [
+      "repeat the first line exactly",
+      "be a full sentence summary",
+      "mention an example only",
+      "capture the central idea of the passage"
+    ],
+    "answer_index": 3,
+    "explanation": "A good title names the passage's central idea briefly.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-084",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "essay-writing",
+    "topic": "Essay Writing",
+    "question": "The thesis statement of an essay:",
+    "options": [
+      "lists every example to be used",
+      "states the writer's main position or argument",
+      "repeats the question word for word",
+      "belongs only in the conclusion"
+    ],
+    "answer_index": 1,
+    "explanation": "The thesis gives the controlling argument the essay develops.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "kppsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-085",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "essay-writing",
+    "topic": "Essay Writing",
+    "question": "Each body paragraph of an essay should normally:",
+    "options": [
+      "introduce several unrelated ideas",
+      "develop one main idea linked to the thesis",
+      "avoid examples entirely",
+      "repeat the introduction"
+    ],
+    "answer_index": 1,
+    "explanation": "One developed idea per paragraph keeps the essay organised.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "spsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-086",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "essay-writing",
+    "topic": "Essay Writing",
+    "question": "An essay conclusion should:",
+    "options": [
+      "introduce a new argument",
+      "add fresh statistics",
+      "apologise for the writer's view",
+      "restate the judgement without adding new points"
+    ],
+    "answer_index": 3,
+    "explanation": "New material in the conclusion weakens the essay's structure.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-087",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "essay-writing",
+    "topic": "Essay Writing",
+    "question": "If a question asks you to 'evaluate' a policy, you should:",
+    "options": [
+      "judge its strengths and weaknesses with reasons",
+      "only describe the policy",
+      "only praise the policy",
+      "list unrelated policies"
+    ],
+    "answer_index": 0,
+    "explanation": "Evaluate requires a balanced judgement supported by reasons.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "bpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-088",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "paragraph-writing",
+    "topic": "Paragraph Writing",
+    "question": "A topic sentence:",
+    "options": [
+      "ends every paragraph",
+      "must be a question",
+      "states the controlling idea of the paragraph",
+      "lists all linking words"
+    ],
+    "answer_index": 2,
+    "explanation": "The topic sentence announces what the paragraph will develop.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-089",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "paragraph-writing",
+    "topic": "Paragraph Writing",
+    "question": "Coherence in a paragraph means:",
+    "options": [
+      "every sentence is the same length",
+      "no linking words are used",
+      "ideas flow in a logical, connected order",
+      "each sentence changes the topic"
+    ],
+    "answer_index": 2,
+    "explanation": "Coherence is logical flow supported by clear links.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  },
+  {
+    "id": "eng-090",
+    "subject_slug": "precis-and-composition",
+    "topic_slug": "paragraph-writing",
+    "topic": "Paragraph Writing",
+    "question": "Unity in a paragraph means:",
+    "options": [
+      "every sentence supports the central idea",
+      "the paragraph has only one sentence",
+      "all words are repeated",
+      "the paragraph avoids examples"
+    ],
+    "answer_index": 0,
+    "explanation": "Unity keeps all sentences serving one main idea.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard English grammar references"
+  }
+]

@@ -1,0 +1,2100 @@
+[
+ {
+  "id": "islgk-001",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "basic-beliefs",
+  "topic": "Basic Beliefs",
+  "question": "What does Tawhid mean?",
+  "options": [
+   "Belief in angels",
+   "Oneness of Allah",
+   "Fasting in Ramadan",
+   "Charity to the poor"
+  ],
+  "answer_index": 1,
+  "explanation": "Tawhid is the belief in the absolute oneness of Allah.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-002",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "basic-beliefs",
+  "topic": "Basic Beliefs",
+  "question": "According to Islamic teaching, angels are created from what?",
+  "options": [
+   "Clay",
+   "Fire",
+   "Light (Nur)",
+   "Water"
+  ],
+  "answer_index": 2,
+  "explanation": "A well-known Hadith states angels were created from light, jinn from fire and Adam from clay.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-003",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "basic-beliefs",
+  "topic": "Basic Beliefs",
+  "question": "Who is the final Prophet in Islam?",
+  "options": [
+   "Prophet Musa (AS)",
+   "Prophet Isa (AS)",
+   "Prophet Ibrahim (AS)",
+   "Prophet Muhammad (PBUH)"
+  ],
+  "answer_index": 3,
+  "explanation": "Muslims believe Muhammad (PBUH) is the final Prophet and Messenger.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-004",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "basic-beliefs",
+  "topic": "Basic Beliefs",
+  "question": "Which of the following is one of the six articles of Iman?",
+  "options": [
+   "Belief in divine decree (Qadr)",
+   "Paying Zakat",
+   "Performing Hajj",
+   "Fasting in Ramadan"
+  ],
+  "answer_index": 0,
+  "explanation": "Belief in Qadr is an article of Iman; Zakat, Hajj and fasting are pillars (actions).",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-005",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "quran",
+  "topic": "The Holy Quran",
+  "question": "Which is the longest surah of the Quran?",
+  "options": [
+   "Al-Imran",
+   "Al-Baqarah",
+   "An-Nisa",
+   "Al-Ma'idah"
+  ],
+  "answer_index": 1,
+  "explanation": "Surah Al-Baqarah, with 286 verses, is the longest surah.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-006",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "quran",
+  "topic": "The Holy Quran",
+  "question": "The first revealed verses belong to which surah?",
+  "options": [
+   "Al-Fatiha",
+   "Al-Ikhlas",
+   "Al-Alaq",
+   "Ya-Sin"
+  ],
+  "answer_index": 2,
+  "explanation": "The first revelation was the opening verses of Surah Al-Alaq, beginning with 'Iqra'.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-007",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "quran",
+  "topic": "The Holy Quran",
+  "question": "How many surahs are there in the Quran?",
+  "options": [
+   "110",
+   "112",
+   "116",
+   "114"
+  ],
+  "answer_index": 3,
+  "explanation": "The Quran contains 114 surahs.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-008",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "quran",
+  "topic": "The Holy Quran",
+  "question": "Which surah is commonly called the heart of the Quran?",
+  "options": [
+   "Ya-Sin",
+   "Al-Mulk",
+   "Ar-Rahman",
+   "Al-Kahf"
+  ],
+  "answer_index": 0,
+  "explanation": "Surah Ya-Sin is commonly described in Hadith as the heart of the Quran.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-009",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "quran",
+  "topic": "The Holy Quran",
+  "question": "Over approximately how many years was the Quran revealed?",
+  "options": [
+   "10 years",
+   "23 years",
+   "33 years",
+   "40 years"
+  ],
+  "answer_index": 1,
+  "explanation": "Revelation continued for about 23 years, in Makkah and then Madinah.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-010",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "seerah",
+  "topic": "Seerah",
+  "question": "Prophet Muhammad (PBUH) was born in which year?",
+  "options": [
+   "550 CE",
+   "590 CE",
+   "570 CE",
+   "610 CE"
+  ],
+  "answer_index": 2,
+  "explanation": "He was born in 570 CE, known as the Year of the Elephant.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-011",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "seerah",
+  "topic": "Seerah",
+  "question": "Who was the first wife of Prophet Muhammad (PBUH) and the first believer?",
+  "options": [
+   "Aisha (RA)",
+   "Hafsah (RA)",
+   "Fatima (RA)",
+   "Khadijah (RA)"
+  ],
+  "answer_index": 3,
+  "explanation": "Khadijah (RA) was his first wife and the first to believe in his message.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-012",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "seerah",
+  "topic": "Seerah",
+  "question": "The Hijrah (migration to Madinah) took place in which year?",
+  "options": [
+   "622 CE",
+   "610 CE",
+   "632 CE",
+   "570 CE"
+  ],
+  "answer_index": 0,
+  "explanation": "The Hijrah in 622 CE marks year 1 of the Islamic (Hijri) calendar.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-013",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "seerah",
+  "topic": "Seerah",
+  "question": "Which was the first mosque established in Islam?",
+  "options": [
+   "Masjid al-Haram",
+   "Masjid Quba",
+   "Masjid an-Nabawi",
+   "Masjid al-Aqsa"
+  ],
+  "answer_index": 1,
+  "explanation": "Masjid Quba, built on the Prophet's (PBUH) arrival near Madinah, was the first mosque.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-014",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "seerah",
+  "topic": "Seerah",
+  "question": "The Treaty of Hudaybiyyah was concluded in which Hijri year?",
+  "options": [
+   "2 AH",
+   "8 AH",
+   "6 AH",
+   "10 AH"
+  ],
+  "answer_index": 2,
+  "explanation": "The Treaty of Hudaybiyyah was made in 6 AH between the Muslims and Quraysh.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-015",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "pillars-of-islam",
+  "topic": "Pillars of Islam",
+  "question": "Which is the first pillar of Islam?",
+  "options": [
+   "Salah",
+   "Zakat",
+   "Sawm",
+   "Shahadah"
+  ],
+  "answer_index": 3,
+  "explanation": "The Shahadah, declaration of faith, is the first pillar.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-016",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "pillars-of-islam",
+  "topic": "Pillars of Islam",
+  "question": "How many obligatory (Fard) prayers are offered daily?",
+  "options": [
+   "Five",
+   "Three",
+   "Four",
+   "Seven"
+  ],
+  "answer_index": 0,
+  "explanation": "Muslims offer five obligatory prayers each day.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-017",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "pillars-of-islam",
+  "topic": "Pillars of Islam",
+  "question": "Zakat is best described as:",
+  "options": [
+   "Voluntary gift",
+   "Obligatory charity on qualifying wealth",
+   "A tax on trade only",
+   "Charity given only in Ramadan"
+  ],
+  "answer_index": 1,
+  "explanation": "Zakat is obligatory charity on qualifying wealth above the nisab; voluntary charity is Sadaqah.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-018",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "pillars-of-islam",
+  "topic": "Pillars of Islam",
+  "question": "Hajj is performed in which Islamic month?",
+  "options": [
+   "Ramadan",
+   "Muharram",
+   "Dhul-Hijjah",
+   "Rajab"
+  ],
+  "answer_index": 2,
+  "explanation": "Hajj rites take place in Dhul-Hijjah, mainly from 8 to 13 Dhul-Hijjah.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-019",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "pillars-of-islam",
+  "topic": "Pillars of Islam",
+  "question": "Fasting (Sawm) is obligatory during which month?",
+  "options": [
+   "Shawwal",
+   "Shaban",
+   "Muharram",
+   "Ramadan"
+  ],
+  "answer_index": 3,
+  "explanation": "Fasting from dawn to sunset is obligatory throughout Ramadan.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-020",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "caliphate-rashidun",
+  "topic": "Rashidun Caliphate",
+  "question": "Who was the first caliph after Prophet Muhammad (PBUH)?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Umar (RA)",
+   "Uthman (RA)",
+   "Ali (RA)"
+  ],
+  "answer_index": 0,
+  "explanation": "Abu Bakr (RA) became the first caliph in 632 CE.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-021",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "caliphate-rashidun",
+  "topic": "Rashidun Caliphate",
+  "question": "Which caliph is known by the title Al-Farooq?",
+  "options": [
+   "Abu Bakr (RA)",
+   "Umar ibn al-Khattab (RA)",
+   "Uthman (RA)",
+   "Ali (RA)"
+  ],
+  "answer_index": 1,
+  "explanation": "Umar (RA) was given the title Al-Farooq, the one who distinguishes truth from falsehood.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-022",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "caliphate-rashidun",
+  "topic": "Rashidun Caliphate",
+  "question": "Which caliph standardised the written text of the Quran and sent official copies to major cities?",
+  "options": [
+   "Umar (RA)",
+   "Ali (RA)",
+   "Uthman (RA)",
+   "Abu Bakr (RA)"
+  ],
+  "answer_index": 2,
+  "explanation": "Uthman (RA) produced standard copies of the Quran, hence 'Jami al-Quran'.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-023",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "caliphate-rashidun",
+  "topic": "Rashidun Caliphate",
+  "question": "Ali ibn Abi Talib (RA), the fourth caliph, made which city his capital?",
+  "options": [
+   "Damascus",
+   "Baghdad",
+   "Madinah",
+   "Kufa"
+  ],
+  "answer_index": 3,
+  "explanation": "Ali (RA) moved the capital to Kufa in Iraq.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-024",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-history",
+  "topic": "Islamic History",
+  "question": "The Umayyad Caliphate ruled from which capital?",
+  "options": [
+   "Damascus",
+   "Baghdad",
+   "Cordoba",
+   "Cairo"
+  ],
+  "answer_index": 0,
+  "explanation": "The Umayyads (661-750 CE) ruled from Damascus.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-025",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-history",
+  "topic": "Islamic History",
+  "question": "The Abbasid Caliphate made which city its capital and centre of learning?",
+  "options": [
+   "Damascus",
+   "Baghdad",
+   "Istanbul",
+   "Delhi"
+  ],
+  "answer_index": 1,
+  "explanation": "Baghdad, founded by the Abbasids, became a great centre of learning.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-026",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-history",
+  "topic": "Islamic History",
+  "question": "The Battle of Badr took place in which Hijri year?",
+  "options": [
+   "1 AH",
+   "3 AH",
+   "2 AH",
+   "5 AH"
+  ],
+  "answer_index": 2,
+  "explanation": "Badr, the first major battle, was fought in Ramadan 2 AH.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-027",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-history",
+  "topic": "Islamic History",
+  "question": "Makkah was conquered peacefully by the Muslims in which year?",
+  "options": [
+   "2 AH",
+   "6 AH",
+   "10 AH",
+   "8 AH"
+  ],
+  "answer_index": 3,
+  "explanation": "The conquest of Makkah took place in 8 AH, followed by a general amnesty.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-028",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-history",
+  "topic": "Islamic History",
+  "question": "Muhammad bin Qasim arrived in Sindh in which year?",
+  "options": [
+   "712 CE",
+   "750 CE",
+   "622 CE",
+   "1000 CE"
+  ],
+  "answer_index": 0,
+  "explanation": "Muhammad bin Qasim reached Sindh in 712 CE during the Umayyad period.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-029",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-ethics",
+  "topic": "Islamic Ethics",
+  "question": "What does Ihsan mean?",
+  "options": [
+   "Belief in angels",
+   "Excellence in worship and conduct",
+   "Obligatory charity",
+   "Migration for faith"
+  ],
+  "answer_index": 1,
+  "explanation": "Ihsan is excellence: worshipping Allah as though you see Him, and doing tasks well.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-030",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-ethics",
+  "topic": "Islamic Ethics",
+  "question": "Amanah means:",
+  "options": [
+   "Patience",
+   "Gratitude",
+   "Trustworthiness",
+   "Humility"
+  ],
+  "answer_index": 2,
+  "explanation": "Amanah is trustworthiness: faithfully keeping trusts and responsibilities.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-031",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islamic-ethics",
+  "topic": "Islamic Ethics",
+  "question": "Before prophethood, Prophet Muhammad (PBUH) was known in Makkah as:",
+  "options": [
+   "Al-Farooq",
+   "As-Siddiq",
+   "Zun-Nurayn",
+   "Al-Amin"
+  ],
+  "answer_index": 3,
+  "explanation": "He was called Al-Amin, the Trustworthy, for his honesty.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-032",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "rights-in-islam",
+  "topic": "Rights in Islam",
+  "question": "Huquq al-Ibad refers to:",
+  "options": [
+   "Rights of people",
+   "Rights of Allah",
+   "Rights of rulers",
+   "Rights of travellers only"
+  ],
+  "answer_index": 0,
+  "explanation": "Huquq al-Ibad are the rights of people, such as justice, honesty and fulfilling trusts.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-033",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "rights-in-islam",
+  "topic": "Rights in Islam",
+  "question": "Regarding women's inheritance, the Quran:",
+  "options": [
+   "Gives no share",
+   "Fixes defined shares for women",
+   "Leaves it entirely to custom",
+   "Gives shares only to widows"
+  ],
+  "answer_index": 1,
+  "explanation": "The Quran fixes defined inheritance shares for women, including daughters and mothers.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-034",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "rights-in-islam",
+  "topic": "Rights in Islam",
+  "question": "Whose rights did the Prophet (PBUH) emphasise so strongly that companions thought they might inherit?",
+  "options": [
+   "Traders",
+   "Neighbours",
+   "Soldiers",
+   "Guests"
+  ],
+  "answer_index": 1,
+  "explanation": "Hadith stress neighbours' rights so much that companions thought neighbours might be made heirs.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-035",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islam-and-science",
+  "topic": "Islam and Science",
+  "question": "The first revealed word of the Quran, 'Iqra', means:",
+  "options": [
+   "Write",
+   "Pray",
+   "Read",
+   "Listen"
+  ],
+  "answer_index": 2,
+  "explanation": "'Iqra' means Read, underlining the importance of knowledge.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-036",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "muslim-scholars",
+  "topic": "Muslim Scholars",
+  "question": "Who is regarded as the founder of algebra?",
+  "options": [
+   "Ibn Sina",
+   "Al-Razi",
+   "Ibn Khaldun",
+   "Al-Khwarizmi"
+  ],
+  "answer_index": 3,
+  "explanation": "Al-Khwarizmi's work on al-jabr founded algebra; 'algorithm' derives from his name.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-037",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "muslim-scholars",
+  "topic": "Muslim Scholars",
+  "question": "The Canon of Medicine was written by:",
+  "options": [
+   "Ibn Sina",
+   "Al-Khwarizmi",
+   "Al-Biruni",
+   "Jabir ibn Hayyan"
+  ],
+  "answer_index": 0,
+  "explanation": "Ibn Sina's Canon of Medicine was a standard medical text for centuries.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-038",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "muslim-scholars",
+  "topic": "Muslim Scholars",
+  "question": "Ibn al-Haytham is best known for contributions to:",
+  "options": [
+   "Algebra",
+   "Optics",
+   "Geography",
+   "Chemistry"
+  ],
+  "answer_index": 1,
+  "explanation": "Ibn al-Haytham transformed optics through experimental study of light and vision.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-039",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islam-in-pakistan",
+  "topic": "Islam in Pakistan",
+  "question": "The Objectives Resolution was passed in which year?",
+  "options": [
+   "1947",
+   "1956",
+   "1949",
+   "1973"
+  ],
+  "answer_index": 2,
+  "explanation": "The Objectives Resolution was passed in 1949 and later became the constitution's preamble.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-040",
+  "subject_slug": "islamic-studies",
+  "topic_slug": "islam-in-pakistan",
+  "topic": "Islam in Pakistan",
+  "question": "Pakistan became an Islamic Republic under which constitution?",
+  "options": [
+   "1973 Constitution",
+   "1962 Constitution",
+   "1949 Objectives Resolution",
+   "1956 Constitution"
+  ],
+  "answer_index": 3,
+  "explanation": "Pakistan became the Islamic Republic of Pakistan under the 1956 Constitution.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-041",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-geography-basics",
+  "topic": "World Geography",
+  "question": "Which is the largest ocean on Earth?",
+  "options": [
+   "Pacific Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
+  ],
+  "answer_index": 0,
+  "explanation": "The Pacific is the largest and deepest ocean.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-042",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-geography-basics",
+  "topic": "World Geography",
+  "question": "The Sahara, the largest hot desert, is located in:",
+  "options": [
+   "Asia",
+   "Africa",
+   "Australia",
+   "South America"
+  ],
+  "answer_index": 1,
+  "explanation": "The Sahara covers much of North Africa.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-043",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-geography-basics",
+  "topic": "World Geography",
+  "question": "Mount Everest lies in which mountain range?",
+  "options": [
+   "Andes",
+   "Alps",
+   "Himalayas",
+   "Rockies"
+  ],
+  "answer_index": 2,
+  "explanation": "Everest is in the Himalayas on the Nepal-China border.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-044",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-geography-basics",
+  "topic": "World Geography",
+  "question": "The Strait of Gibraltar separates Spain from which country?",
+  "options": [
+   "Algeria",
+   "Tunisia",
+   "Italy",
+   "Morocco"
+  ],
+  "answer_index": 3,
+  "explanation": "Gibraltar strait lies between Spain and Morocco, linking Atlantic and Mediterranean.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-045",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals and Currencies",
+  "question": "What is the capital of Australia?",
+  "options": [
+   "Canberra",
+   "Sydney",
+   "Melbourne",
+   "Perth"
+  ],
+  "answer_index": 0,
+  "explanation": "Canberra is Australia's capital; Sydney is its largest city.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-046",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals and Currencies",
+  "question": "The currency of Japan is the:",
+  "options": [
+   "Won",
+   "Yen",
+   "Yuan",
+   "Ringgit"
+  ],
+  "answer_index": 1,
+  "explanation": "Japan's currency is the yen.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-047",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals and Currencies",
+  "question": "What is the capital of Canada?",
+  "options": [
+   "Toronto",
+   "Vancouver",
+   "Ottawa",
+   "Montreal"
+  ],
+  "answer_index": 2,
+  "explanation": "Ottawa is Canada's capital; Toronto is its largest city.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-048",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals and Currencies",
+  "question": "The currency of Bangladesh is the:",
+  "options": [
+   "Rupee",
+   "Rial",
+   "Kyat",
+   "Taka"
+  ],
+  "answer_index": 3,
+  "explanation": "Bangladesh's currency is the taka.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-049",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals and Currencies",
+  "question": "What is the capital of Turkiye?",
+  "options": [
+   "Ankara",
+   "Istanbul",
+   "Izmir",
+   "Antalya"
+  ],
+  "answer_index": 0,
+  "explanation": "Ankara is Turkiye's capital; Istanbul is its largest city.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-050",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "international-organizations",
+  "topic": "International Organizations",
+  "question": "The headquarters of the United Nations is in:",
+  "options": [
+   "Geneva",
+   "New York",
+   "Paris",
+   "Vienna"
+  ],
+  "answer_index": 1,
+  "explanation": "The UN headquarters is in New York City, USA.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-051",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "international-organizations",
+  "topic": "International Organizations",
+  "question": "The headquarters of the World Health Organization (WHO) is in:",
+  "options": [
+   "New York",
+   "Rome",
+   "Geneva",
+   "London"
+  ],
+  "answer_index": 2,
+  "explanation": "WHO is headquartered in Geneva, Switzerland.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-052",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "international-organizations",
+  "topic": "International Organizations",
+  "question": "The headquarters of the Organisation of Islamic Cooperation (OIC) is in:",
+  "options": [
+   "Riyadh",
+   "Cairo",
+   "Islamabad",
+   "Jeddah"
+  ],
+  "answer_index": 3,
+  "explanation": "The OIC general secretariat is in Jeddah, Saudi Arabia.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-053",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "international-organizations",
+  "topic": "International Organizations",
+  "question": "The SAARC secretariat is located in:",
+  "options": [
+   "Kathmandu",
+   "Dhaka",
+   "Colombo",
+   "New Delhi"
+  ],
+  "answer_index": 0,
+  "explanation": "SAARC's secretariat is in Kathmandu, Nepal.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-054",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "un-system",
+  "topic": "UN System",
+  "question": "How many members does the UN Security Council have?",
+  "options": [
+   "10",
+   "15",
+   "20",
+   "5"
+  ],
+  "answer_index": 1,
+  "explanation": "The Security Council has 15 members, five of them permanent.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-055",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "un-system",
+  "topic": "UN System",
+  "question": "How many permanent members of the Security Council hold veto power?",
+  "options": [
+   "Three",
+   "Seven",
+   "Five",
+   "Ten"
+  ],
+  "answer_index": 2,
+  "explanation": "China, France, Russia, the UK and the USA are the five permanent members.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-056",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "un-system",
+  "topic": "UN System",
+  "question": "UNICEF works primarily for:",
+  "options": [
+   "Refugees",
+   "Farmers",
+   "Workers",
+   "Children"
+  ],
+  "answer_index": 3,
+  "explanation": "UNICEF is the UN agency for children's welfare.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-057",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "un-system",
+  "topic": "UN System",
+  "question": "UNESCO deals with:",
+  "options": [
+   "Education, science and culture",
+   "Military security",
+   "Trade tariffs",
+   "Oil production"
+  ],
+  "answer_index": 0,
+  "explanation": "UNESCO stands for UN Educational, Scientific and Cultural Organization.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-058",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "World War II ended in which year?",
+  "options": [
+   "1918",
+   "1945",
+   "1939",
+   "1950"
+  ],
+  "answer_index": 1,
+  "explanation": "World War II ended in 1945.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-059",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "World War I began in which year?",
+  "options": [
+   "1905",
+   "1939",
+   "1914",
+   "1929"
+  ],
+  "answer_index": 2,
+  "explanation": "World War I began in 1914 and ended in 1918.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-060",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The French Revolution began in:",
+  "options": [
+   "1688",
+   "1776",
+   "1848",
+   "1789"
+  ],
+  "answer_index": 3,
+  "explanation": "The French Revolution began in 1789.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-061",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "Magna Carta was signed in England in:",
+  "options": [
+   "1215",
+   "1066",
+   "1415",
+   "1603"
+  ],
+  "answer_index": 0,
+  "explanation": "Magna Carta (1215) limited the English king's power.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-062",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The Western Roman Empire fell in:",
+  "options": [
+   "1453 CE",
+   "476 CE",
+   "800 CE",
+   "27 BCE"
+  ],
+  "answer_index": 1,
+  "explanation": "The Western Roman Empire fell in 476 CE; 1453 saw Constantinople fall.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-063",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The movable-type printing press in Europe is associated with:",
+  "options": [
+   "Leonardo da Vinci",
+   "Isaac Newton",
+   "Johannes Gutenberg",
+   "Galileo Galilei"
+  ],
+  "answer_index": 2,
+  "explanation": "Gutenberg developed movable-type printing in the 15th century.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-064",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The United States declared independence in:",
+  "options": [
+   "1789",
+   "1865",
+   "1492",
+   "1776"
+  ],
+  "answer_index": 3,
+  "explanation": "The US Declaration of Independence was adopted in 1776.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-065",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The Berlin Wall fell in which year?",
+  "options": [
+   "1989",
+   "1979",
+   "1999",
+   "1961"
+  ],
+  "answer_index": 0,
+  "explanation": "The Berlin Wall fell in 1989, near the end of the Cold War; it was built in 1961.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-066",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The Industrial Revolution began in which country?",
+  "options": [
+   "France",
+   "Britain",
+   "Germany",
+   "United States"
+  ],
+  "answer_index": 1,
+  "explanation": "Industrialisation began in Britain in the late 18th century.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-067",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "world-history-basics",
+  "topic": "World History",
+  "question": "The League of Nations was created after which event?",
+  "options": [
+   "World War II",
+   "The Cold War",
+   "World War I",
+   "The French Revolution"
+  ],
+  "answer_index": 2,
+  "explanation": "The League of Nations was founded after World War I and preceded the UN.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-068",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "famous-personalities",
+  "topic": "Famous Personalities",
+  "question": "Marie Curie is famous for research on:",
+  "options": [
+   "Gravity",
+   "Evolution",
+   "Relativity",
+   "Radioactivity"
+  ],
+  "answer_index": 3,
+  "explanation": "Marie Curie pioneered research on radioactivity and won two Nobel Prizes.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-069",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "famous-personalities",
+  "topic": "Famous Personalities",
+  "question": "Nelson Mandela led the struggle against apartheid in:",
+  "options": [
+   "South Africa",
+   "Nigeria",
+   "Kenya",
+   "Ghana"
+  ],
+  "answer_index": 0,
+  "explanation": "Mandela fought apartheid in South Africa and became its president in 1994.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-070",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "famous-personalities",
+  "topic": "Famous Personalities",
+  "question": "Alexander Fleming is known for discovering:",
+  "options": [
+   "Insulin",
+   "Penicillin",
+   "X-rays",
+   "Vaccination"
+  ],
+  "answer_index": 1,
+  "explanation": "Fleming discovered penicillin in 1928.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-071",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "inventions-discoveries",
+  "topic": "Inventions",
+  "question": "The telephone is associated with which inventor?",
+  "options": [
+   "Thomas Edison",
+   "Wright brothers",
+   "Alexander Graham Bell",
+   "Tim Berners-Lee"
+  ],
+  "answer_index": 2,
+  "explanation": "Alexander Graham Bell is credited with the first practical telephone patent.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-072",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "inventions-discoveries",
+  "topic": "Inventions",
+  "question": "The first powered aeroplane flight (1903) was made by:",
+  "options": [
+   "The Montgolfier brothers",
+   "Charles Lindbergh",
+   "Amelia Earhart",
+   "The Wright brothers"
+  ],
+  "answer_index": 3,
+  "explanation": "Orville and Wilbur Wright made the first powered flight in 1903.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-073",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "inventions-discoveries",
+  "topic": "Inventions",
+  "question": "The World Wide Web was invented by:",
+  "options": [
+   "Tim Berners-Lee",
+   "Bill Gates",
+   "Steve Jobs",
+   "Alan Turing"
+  ],
+  "answer_index": 0,
+  "explanation": "Tim Berners-Lee invented the Web at CERN in 1989.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-074",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "inventions-discoveries",
+  "topic": "Inventions",
+  "question": "Thomas Edison is best known for:",
+  "options": [
+   "The telephone",
+   "The practical electric light bulb",
+   "The aeroplane",
+   "Penicillin"
+  ],
+  "answer_index": 1,
+  "explanation": "Edison developed a practical, long-lasting electric light bulb and power system.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-075",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "sports-general",
+  "topic": "Sports",
+  "question": "The Olympic Games (each Summer edition) are held every:",
+  "options": [
+   "Two years",
+   "Three years",
+   "Four years",
+   "Five years"
+  ],
+  "answer_index": 2,
+  "explanation": "Each edition of the Summer Olympics is held every four years.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-076",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "sports-general",
+  "topic": "Sports",
+  "question": "The length of a cricket pitch is:",
+  "options": [
+   "20 yards",
+   "24 yards",
+   "18 yards",
+   "22 yards"
+  ],
+  "answer_index": 3,
+  "explanation": "A cricket pitch is 22 yards (20.12 metres) long.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-077",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "sports-general",
+  "topic": "Sports",
+  "question": "A standard football match consists of two halves of:",
+  "options": [
+   "45 minutes",
+   "40 minutes",
+   "30 minutes",
+   "50 minutes"
+  ],
+  "answer_index": 0,
+  "explanation": "Each half of a standard football match lasts 45 minutes.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-078",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "awards-honours",
+  "topic": "Awards",
+  "question": "The Nobel Peace Prize is presented in which city?",
+  "options": [
+   "Stockholm",
+   "Oslo",
+   "Copenhagen",
+   "Helsinki"
+  ],
+  "answer_index": 1,
+  "explanation": "The Peace Prize is presented in Oslo; other Nobel Prizes in Stockholm.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-079",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "awards-honours",
+  "topic": "Awards",
+  "question": "The Academy Awards are also known as:",
+  "options": [
+   "Grammys",
+   "Emmys",
+   "Oscars",
+   "Tonys"
+  ],
+  "answer_index": 2,
+  "explanation": "The Academy Awards for film are popularly called the Oscars.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-080",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "awards-honours",
+  "topic": "Awards",
+  "question": "Pulitzer Prizes are awarded mainly for:",
+  "options": [
+   "Film",
+   "Sport",
+   "Architecture",
+   "Journalism and literature"
+  ],
+  "answer_index": 3,
+  "explanation": "Pulitzers honour American journalism, literature and music.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-081",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "books-authors",
+  "topic": "Books and Authors",
+  "question": "Who wrote Pride and Prejudice?",
+  "options": [
+   "Jane Austen",
+   "Charlotte Bronte",
+   "Charles Dickens",
+   "Virginia Woolf"
+  ],
+  "answer_index": 0,
+  "explanation": "Jane Austen wrote Pride and Prejudice (1813).",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-082",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "books-authors",
+  "topic": "Books and Authors",
+  "question": "Hamlet is a play by:",
+  "options": [
+   "John Milton",
+   "William Shakespeare",
+   "Geoffrey Chaucer",
+   "Oscar Wilde"
+  ],
+  "answer_index": 1,
+  "explanation": "Hamlet is one of Shakespeare's famous tragedies.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "banking",
+   "nts",
+   "fpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-083",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "books-authors",
+  "topic": "Books and Authors",
+  "question": "Alice's Adventures in Wonderland was written by:",
+  "options": [
+   "J.R.R. Tolkien",
+   "C.S. Lewis",
+   "Lewis Carroll",
+   "Roald Dahl"
+  ],
+  "answer_index": 2,
+  "explanation": "Lewis Carroll wrote Alice's Adventures in Wonderland (1865).",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-084",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "science-general-knowledge",
+  "topic": "Science GK",
+  "question": "The chemical symbol for gold is:",
+  "options": [
+   "Gd",
+   "Go",
+   "Ag",
+   "Au"
+  ],
+  "answer_index": 3,
+  "explanation": "Au, from Latin 'aurum', is gold's symbol; Ag is silver.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-085",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "science-general-knowledge",
+  "topic": "Science GK",
+  "question": "The speed of light in vacuum is approximately:",
+  "options": [
+   "300,000 km per second",
+   "300 km per second",
+   "3,000 km per second",
+   "30,000 km per second"
+  ],
+  "answer_index": 0,
+  "explanation": "Light travels at about 300,000 km/s in vacuum.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-086",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "science-general-knowledge",
+  "topic": "Science GK",
+  "question": "A typical adult human skeleton has how many bones?",
+  "options": [
+   "106",
+   "206",
+   "306",
+   "256"
+  ],
+  "answer_index": 1,
+  "explanation": "The adult human skeleton typically has 206 bones.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "federal-government",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-087",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "environment-basics",
+  "topic": "Environment",
+  "question": "Which gas is the main greenhouse gas released by burning fossil fuels?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Carbon dioxide",
+   "Hydrogen"
+  ],
+  "answer_index": 2,
+  "explanation": "Burning fossil fuels releases carbon dioxide, the main long-lived greenhouse gas.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-088",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "environment-basics",
+  "topic": "Environment",
+  "question": "The ozone layer, which absorbs ultraviolet radiation, lies in the:",
+  "options": [
+   "Troposphere",
+   "Exosphere",
+   "Mesosphere",
+   "Stratosphere"
+  ],
+  "answer_index": 3,
+  "explanation": "Most ozone is in the stratosphere.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "police",
+   "armed-forces",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ },
+ {
+  "id": "islgk-090",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "abbreviations",
+  "topic": "Abbreviations",
+  "question": "GDP stands for:",
+  "options": [
+   "Gross Domestic Production",
+   "Gross Domestic Product",
+   "General Domestic Product",
+   "Gross Development Product"
+  ],
+  "answer_index": 1,
+  "explanation": "GDP is Gross Domestic Product, the value of goods and services produced in a country.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "ppsc",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks/references"
+ }
+]

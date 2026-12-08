@@ -1,0 +1,19 @@
+{
+ "schema": {
+  "id": "string",
+  "commission": "string",
+  "organization": "string",
+  "exam_slug": "string",
+  "post": "string",
+  "subject_slug": "string",
+  "year": "number|null",
+  "title": "string",
+  "pdf_url": "string|null",
+  "online_practice": false,
+  "answer_key_status": "verified|unverified|none",
+  "source_url": "string|null",
+  "verification_status": "verified|unverified",
+  "authenticity_note": "string"
+ },
+ "items": []
+}

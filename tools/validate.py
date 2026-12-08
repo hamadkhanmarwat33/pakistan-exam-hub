@@ -1,0 +1,91 @@
+#!/usr/bin/env python3
+"""Validate data integrity + generated HTML (links, titles, meta, h1). Exit 1 on errors."""
+import json, pathlib, re, sys, collections
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA = ROOT / "data"
+errors, warnings = [], []
+
+def load(name): return json.loads((DATA / name).read_text(encoding="utf-8"))
+def parts(pattern):
+    out = []
+    for f in sorted((DATA / "parts").glob(pattern)):
+        out += json.loads(f.read_text(encoding="utf-8"))
+    return out
+
+subjects = load("subjects.json"); exams = load("examinations.json")
+topics = parts("topics-*.json"); questions = parts("questions-*.json"); notes = parts("notes-*.json")
+SUB = {s["slug"] for s in subjects}; EXAM = {e["slug"] for e in exams}
+TOPIC = {t["slug"]: t for t in topics}
+
+for name, items in [("subjects", subjects), ("exams", exams), ("topics", topics), ("notes", notes)]:
+    slugs = [x["slug"] for x in items]
+    dup = [s for s, c in collections.Counter(slugs).items() if c > 1]
+    if dup: errors.append(f"duplicate {name} slugs: {dup}")
+ids = [q["id"] for q in questions]
+dup = [s for s, c in collections.Counter(ids).items() if c > 1]
+if dup: errors.append(f"duplicate question ids: {dup[:10]}")
+norm = [re.sub(r"[^a-z0-9 ]", "", q["question"].lower()).strip() for q in questions]
+dup = [s for s, c in collections.Counter(norm).items() if c > 1]
+if dup: errors.append(f"duplicate question texts: {dup[:5]}")
+
+LABELS = {"Verified Past Paper", "Officially Sourced", "Practice", "Editorially Prepared"}
+DIFF = {"Easy", "Moderate", "Difficult", "Advanced"}
+for q in questions:
+    if len(q.get("options", [])) != 4: errors.append(f'{q["id"]}: not 4 options')
+    if len(set(q.get("options", []))) != 4: errors.append(f'{q["id"]}: duplicate options')
+    if q.get("answer_index") not in (0, 1, 2, 3): errors.append(f'{q["id"]}: bad answer_index')
+    if not q.get("explanation"): errors.append(f'{q["id"]}: missing explanation')
+    if q.get("label") not in LABELS: errors.append(f'{q["id"]}: bad label {q.get("label")}')
+    if q.get("difficulty") not in DIFF: errors.append(f'{q["id"]}: bad difficulty')
+    if q.get("subject_slug") not in SUB: errors.append(f'{q["id"]}: unknown subject')
+    t = TOPIC.get(q.get("topic_slug"))
+    if not t: errors.append(f'{q["id"]}: unknown topic {q.get("topic_slug")}')
+    elif t["subject_slug"] != q["subject_slug"]:
+        errors.append(f'{q["id"]}: topic/subject mismatch')
+    for c in q.get("exam_categories", []):
+        if c not in EXAM: errors.append(f'{q["id"]}: unknown exam category {c}')
+for t in topics:
+    if t["subject_slug"] not in SUB: errors.append(f'topic {t["slug"]}: unknown subject')
+    for f in ("summary", "explanation", "key_points", "examples", "common_mistakes"):
+        if not t.get(f): errors.append(f'topic {t["slug"]}: missing {f}')
+for n in notes:
+    if n["subject_slug"] not in SUB: errors.append(f'note {n["slug"]}: unknown subject')
+for e in exams:
+    for s in e["typical_preparation_subjects"]:
+        if s not in SUB: errors.append(f'exam {e["slug"]}: unknown subject {s}')
+
+# HTML checks
+html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts]
+titles = {}
+broken = []
+for f in html_files:
+    text = f.read_text(encoding="utf-8")
+    rel = str(f.relative_to(ROOT))
+    m = re.search(r"<title>(.*?)</title>", text, re.S)
+    if not m or not m.group(1).strip(): errors.append(f"{rel}: missing title")
+    elif m.group(1) in titles: errors.append(f"{rel}: duplicate title with {titles[m.group(1)]}")
+    else: titles[m.group(1)] = rel
+    if 'name="description"' not in text: errors.append(f"{rel}: missing meta description")
+    h1 = len(re.findall(r"<h1[ >]", text))
+    if h1 != 1: errors.append(f"{rel}: h1 count {h1}")
+    for href in re.findall(r'(?:href|src)="([^"]+)"', text):
+        if href.startswith(("http://", "https://", "mailto:", "#", "data:")): continue
+        target = href.split("?")[0].split("#")[0]
+        if not target: continue
+        resolved = (f.parent / target).resolve()
+        if target.endswith("/"): resolved = resolved / "index.html"
+        if not resolved.exists(): broken.append(f"{rel} -> {href}")
+if broken: errors.append(f"broken internal links ({len(broken)}): " + "; ".join(broken[:20]))
+
+print(f"subjects={len(subjects)} exams={len(exams)} topics={len(topics)} questions={len(questions)} notes={len(notes)}")
+print("labels:", dict(collections.Counter(q["label"] for q in questions)))
+print("difficulty:", dict(collections.Counter(q["difficulty"] for q in questions)))
+print("answer_index:", dict(sorted(collections.Counter(q["answer_index"] for q in questions).items())))
+print("questions per subject:", dict(sorted(collections.Counter(q["subject_slug"] for q in questions).items())))
+print(f"html_pages={len(html_files)} broken_links={len(broken)}")
+for w in warnings: print("WARN:", w)
+if errors:
+    print(f"\n{len(errors)} ERROR(S):")
+    for e in errors[:60]: print(" -", e)
+    sys.exit(1)
+print("VALIDATION PASSED")

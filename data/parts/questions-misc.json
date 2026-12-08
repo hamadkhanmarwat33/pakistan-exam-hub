@@ -1,0 +1,2118 @@
+[
+ {
+  "id": "misc-002",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "Which river is generally regarded as the longest river in the world?",
+  "options": [
+   "Amazon",
+   "Yangtze",
+   "Nile",
+   "Mississippi"
+  ],
+  "answer_index": 2,
+  "explanation": "Standard references generally list the Nile as the longest river, at about 6,650 km.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-004",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "Which is the largest hot desert in the world?",
+  "options": [
+   "Gobi",
+   "Kalahari",
+   "Thar",
+   "Sahara"
+  ],
+  "answer_index": 3,
+  "explanation": "The Sahara in North Africa is the world's largest hot desert.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-006",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Equator is the line of latitude at:",
+  "options": [
+   "66.5 degrees north",
+   "23.5 degrees north",
+   "0 degrees",
+   "90 degrees"
+  ],
+  "answer_index": 2,
+  "explanation": "The Equator is defined as 0 degrees latitude.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-007",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Tropic of Cancer lies at approximately:",
+  "options": [
+   "0 degrees",
+   "23.5 degrees north",
+   "23.5 degrees south",
+   "66.5 degrees north"
+  ],
+  "answer_index": 1,
+  "explanation": "The Tropic of Cancer is at about 23.5 degrees north latitude.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-008",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Strait of Malacca separates the Malay Peninsula from:",
+  "options": [
+   "Borneo",
+   "Sulawesi",
+   "Java",
+   "Sumatra"
+  ],
+  "answer_index": 3,
+  "explanation": "The Strait of Malacca lies between the Malay Peninsula and the Indonesian island of Sumatra.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-009",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Panama Canal connects which two oceans?",
+  "options": [
+   "Atlantic and Pacific",
+   "Pacific and Indian",
+   "Arctic and Atlantic",
+   "Atlantic and Indian"
+  ],
+  "answer_index": 0,
+  "explanation": "The Panama Canal links the Atlantic and Pacific Oceans through Panama.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-010",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "Which is the smallest continent by land area?",
+  "options": [
+   "Europe",
+   "Antarctica",
+   "Australia",
+   "South America"
+  ],
+  "answer_index": 2,
+  "explanation": "Australia is the smallest of the seven continents by land area.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-011",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Indus River originates in:",
+  "options": [
+   "The Hindu Kush",
+   "The Tibetan Plateau",
+   "The Pamir Mountains",
+   "The Deccan Plateau"
+  ],
+  "answer_index": 1,
+  "explanation": "The Indus rises in the Tibetan Plateau region near Mount Kailash.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-012",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "K2, the world's second-highest mountain, is in which range?",
+  "options": [
+   "Himalayas",
+   "Hindu Kush",
+   "Tien Shan",
+   "Karakoram"
+  ],
+  "answer_index": 3,
+  "explanation": "K2 lies in the Karakoram range.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-013",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "The Prime Meridian (0 degrees longitude) passes through:",
+  "options": [
+   "Greenwich, London",
+   "Paris",
+   "New York",
+   "Cairo"
+  ],
+  "answer_index": 0,
+  "explanation": "The Prime Meridian is defined through the Royal Observatory at Greenwich, London.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-014",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "Which country is the largest in the world by land area?",
+  "options": [
+   "Canada",
+   "China",
+   "Russia",
+   "United States"
+  ],
+  "answer_index": 2,
+  "explanation": "Russia is the largest country in the world by total area.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-015",
+  "subject_slug": "geography",
+  "topic_slug": "geography-basics",
+  "topic": "Geography Basics",
+  "question": "Which sea lies between Europe and Africa?",
+  "options": [
+   "Red Sea",
+   "Mediterranean Sea",
+   "Caspian Sea",
+   "Black Sea"
+  ],
+  "answer_index": 1,
+  "explanation": "The Mediterranean Sea separates southern Europe from North Africa.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-016",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "In which year did the Second World War end?",
+  "options": [
+   "1943",
+   "1944",
+   "1947",
+   "1945"
+  ],
+  "answer_index": 3,
+  "explanation": "The Second World War ended in 1945 with the surrender of Germany and then Japan.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-017",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The First World War began in:",
+  "options": [
+   "1914",
+   "1912",
+   "1916",
+   "1918"
+  ],
+  "answer_index": 0,
+  "explanation": "The First World War began in 1914.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-018",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The Western Roman Empire is conventionally said to have fallen in:",
+  "options": [
+   "410 CE",
+   "565 CE",
+   "476 CE",
+   "800 CE"
+  ],
+  "answer_index": 2,
+  "explanation": "The deposition of Romulus Augustulus in 476 CE is conventionally taken as the fall of the Western Roman Empire.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-021",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The United States Declaration of Independence was adopted in:",
+  "options": [
+   "1776",
+   "1783",
+   "1789",
+   "1801"
+  ],
+  "answer_index": 0,
+  "explanation": "The Declaration of Independence was adopted on 4 July 1776.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-022",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The United Nations was founded in:",
+  "options": [
+   "1919",
+   "1939",
+   "1945",
+   "1950"
+  ],
+  "answer_index": 2,
+  "explanation": "The UN Charter was signed in 1945 and the organisation came into existence that year.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-023",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "During the Cold War, the two superpowers were:",
+  "options": [
+   "Britain and France",
+   "The United States and the Soviet Union",
+   "China and Japan",
+   "Germany and Italy"
+  ],
+  "answer_index": 1,
+  "explanation": "The Cold War was primarily a rivalry between the United States and the Soviet Union.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-024",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "Magna Carta was sealed in England in:",
+  "options": [
+   "1066",
+   "1649",
+   "1348",
+   "1215"
+  ],
+  "answer_index": 3,
+  "explanation": "Magna Carta was sealed by King John in 1215.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-025",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The first human to walk on the Moon, in 1969, was:",
+  "options": [
+   "Neil Armstrong",
+   "Buzz Aldrin",
+   "Yuri Gagarin",
+   "Michael Collins"
+  ],
+  "answer_index": 0,
+  "explanation": "Neil Armstrong of Apollo 11 was the first person to walk on the Moon in July 1969.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-026",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "Constantinople was captured by the Ottomans in 1453 under:",
+  "options": [
+   "Suleiman the Magnificent",
+   "Selim I",
+   "Mehmed II",
+   "Osman I"
+  ],
+  "answer_index": 2,
+  "explanation": "Sultan Mehmed II captured Constantinople in 1453.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-027",
+  "subject_slug": "world-history",
+  "topic_slug": "world-history-overview",
+  "topic": "World History Overview",
+  "question": "The Industrial Revolution began in:",
+  "options": [
+   "France",
+   "Britain",
+   "The United States",
+   "Germany"
+  ],
+  "answer_index": 1,
+  "explanation": "The Industrial Revolution began in Britain in the 18th century.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-028",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "How many permanent members does the UN Security Council have?",
+  "options": [
+   "Three",
+   "Ten",
+   "Seven",
+   "Five"
+  ],
+  "answer_index": 3,
+  "explanation": "The Security Council has five permanent members: China, France, Russia, the United Kingdom and the United States.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-029",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "The headquarters of NATO are in:",
+  "options": [
+   "Brussels",
+   "Paris",
+   "London",
+   "Geneva"
+  ],
+  "answer_index": 0,
+  "explanation": "NATO headquarters are in Brussels, Belgium.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-030",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "In international relations, diplomacy primarily means:",
+  "options": [
+   "Use of military force",
+   "Trade protection",
+   "Negotiation and communication between states",
+   "Espionage"
+  ],
+  "answer_index": 2,
+  "explanation": "Diplomacy is the conduct of relations between states through negotiation and communication.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-031",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "Sovereignty means a state has:",
+  "options": [
+   "No laws",
+   "Supreme authority within its territory",
+   "Authority over other states",
+   "No government"
+  ],
+  "answer_index": 1,
+  "explanation": "Sovereignty is a state's supreme authority over its own territory and affairs.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-032",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "In the UN General Assembly, each member state has:",
+  "options": [
+   "Votes proportional to population",
+   "Votes proportional to wealth",
+   "No vote",
+   "One vote"
+  ],
+  "answer_index": 3,
+  "explanation": "Each UN member state has one vote in the General Assembly.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-033",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "The International Court of Justice is seated in:",
+  "options": [
+   "The Hague",
+   "Geneva",
+   "New York",
+   "Vienna"
+  ],
+  "answer_index": 0,
+  "explanation": "The International Court of Justice sits at the Peace Palace in The Hague, Netherlands.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-034",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "A treaty is best defined as:",
+  "options": [
+   "A speech by a head of state",
+   "A newspaper editorial",
+   "A binding agreement between states under international law",
+   "A military alliance only"
+  ],
+  "answer_index": 2,
+  "explanation": "A treaty is a formal, binding agreement between states governed by international law.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-035",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "The concept of balance of power refers to:",
+  "options": [
+   "Equal wealth in all countries",
+   "Preventing any one state from dominating others",
+   "Balanced trade budgets",
+   "Equal population growth"
+  ],
+  "answer_index": 1,
+  "explanation": "Balance of power describes arrangements that prevent a single state from becoming dominant.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-036",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "SAARC stands for:",
+  "options": [
+   "South Asian Aviation Regulatory Commission",
+   "South Asia Alliance for Rural Credit",
+   "Southern Asian Arms Research Council",
+   "South Asian Association for Regional Cooperation"
+  ],
+  "answer_index": 3,
+  "explanation": "SAARC is the South Asian Association for Regional Cooperation.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-037",
+  "subject_slug": "international-relations",
+  "topic_slug": "international-relations-basics",
+  "topic": "International Relations Basics",
+  "question": "The Geneva Conventions mainly concern:",
+  "options": [
+   "Humanitarian protection in armed conflict",
+   "Trade tariffs",
+   "Space exploration",
+   "Currency exchange"
+  ],
+  "answer_index": 0,
+  "explanation": "The Geneva Conventions set rules for humanitarian treatment during armed conflict.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-038",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Other things being equal, when the price of a good rises, quantity demanded generally:",
+  "options": [
+   "Rises",
+   "Stays exactly the same",
+   "Falls",
+   "Becomes zero always"
+  ],
+  "answer_index": 2,
+  "explanation": "The law of demand states that, other things equal, a higher price leads to a lower quantity demanded.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-039",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Other things being equal, when the price of a good rises, quantity supplied generally:",
+  "options": [
+   "Falls",
+   "Rises",
+   "Becomes negative",
+   "Is unchanged"
+  ],
+  "answer_index": 1,
+  "explanation": "The law of supply states that, other things equal, producers supply more at higher prices.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-040",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Gross Domestic Product (GDP) measures:",
+  "options": [
+   "Only exports",
+   "The money supply",
+   "Government revenue only",
+   "The total value of final goods and services produced within a country in a period"
+  ],
+  "answer_index": 3,
+  "explanation": "GDP is the total market value of all final goods and services produced within a country over a period.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-041",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Inflation means:",
+  "options": [
+   "A general rise in the price level",
+   "A fall in all prices",
+   "A rise in unemployment only",
+   "A fall in currency notes printed"
+  ],
+  "answer_index": 0,
+  "explanation": "Inflation is a sustained general increase in prices, reducing purchasing power.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-042",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "A monopoly is a market with:",
+  "options": [
+   "Many sellers",
+   "Two sellers",
+   "A single seller",
+   "No buyers"
+  ],
+  "answer_index": 2,
+  "explanation": "A monopoly exists where a single seller dominates the market for a product.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-043",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Fiscal policy is conducted through:",
+  "options": [
+   "Interest rates only",
+   "Government taxation and spending",
+   "Printing currency by commercial banks",
+   "Exchange-rate fixing by traders"
+  ],
+  "answer_index": 1,
+  "explanation": "Fiscal policy uses government revenue (taxation) and expenditure to influence the economy.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-044",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Monetary policy is mainly the responsibility of:",
+  "options": [
+   "Commercial banks",
+   "Local governments",
+   "The stock exchange",
+   "The central bank"
+  ],
+  "answer_index": 3,
+  "explanation": "The central bank conducts monetary policy, influencing money supply and interest rates.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-045",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Opportunity cost is:",
+  "options": [
+   "The value of the next best alternative forgone",
+   "The money price of a good",
+   "Total production cost",
+   "A tax on imports"
+  ],
+  "answer_index": 0,
+  "explanation": "Opportunity cost is the benefit given up from the next best alternative not chosen.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-046",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Demand is elastic when quantity demanded is:",
+  "options": [
+   "Unresponsive to price change",
+   "Always fixed",
+   "Highly responsive to price change",
+   "Equal to supply"
+  ],
+  "answer_index": 2,
+  "explanation": "Elastic demand means quantity demanded changes proportionally more than price.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-047",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "A recession is generally characterised by:",
+  "options": [
+   "Rapid price rises",
+   "A sustained decline in economic activity",
+   "A trade surplus",
+   "Full employment"
+  ],
+  "answer_index": 1,
+  "explanation": "A recession is a period of declining economic activity, output and often employment.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-048",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Market equilibrium occurs where:",
+  "options": [
+   "Supply exceeds demand",
+   "Demand exceeds supply",
+   "Price is zero",
+   "Quantity supplied equals quantity demanded"
+  ],
+  "answer_index": 3,
+  "explanation": "Equilibrium is the price at which quantity supplied equals quantity demanded.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-049",
+  "subject_slug": "economics",
+  "topic_slug": "economics-basics",
+  "topic": "Economics Basics",
+  "question": "Comparative advantage means producing a good at:",
+  "options": [
+   "Lower opportunity cost than others",
+   "The highest price",
+   "Zero cost",
+   "The fastest speed only"
+  ],
+  "answer_index": 0,
+  "explanation": "A producer has comparative advantage when it can produce at a lower opportunity cost.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-050",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Democracy is a system of government in which power ultimately rests with:",
+  "options": [
+   "A monarch",
+   "The military",
+   "The people",
+   "The judiciary"
+  ],
+  "answer_index": 2,
+  "explanation": "In a democracy, authority derives from the people, exercised through elections and representation.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-051",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Separation of powers divides government into:",
+  "options": [
+   "Federal, provincial and local",
+   "Legislature, executive and judiciary",
+   "Army, police and courts",
+   "President, Senate and Assembly"
+  ],
+  "answer_index": 1,
+  "explanation": "The classic separation is between the legislative, executive and judicial branches.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-052",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Federalism means power is divided between:",
+  "options": [
+   "Two political parties",
+   "Courts and parliament only",
+   "The army and police",
+   "A central government and regional units"
+  ],
+  "answer_index": 3,
+  "explanation": "In a federation, constitutional power is shared between the centre and provinces or states.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-053",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "In a parliamentary system, the executive is:",
+  "options": [
+   "Accountable to the legislature",
+   "Independent of the legislature",
+   "Chosen by judges",
+   "Hereditary"
+  ],
+  "answer_index": 0,
+  "explanation": "In parliamentary systems the government depends on the confidence of the elected legislature.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-054",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "A constitution is best described as:",
+  "options": [
+   "An ordinary statute",
+   "A party manifesto",
+   "The supreme fundamental law of a state",
+   "A court judgment"
+  ],
+  "answer_index": 2,
+  "explanation": "The constitution is the supreme law that structures government and rights.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-055",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Universal suffrage means:",
+  "options": [
+   "Only property owners may vote",
+   "All adult citizens may vote, subject to law",
+   "Only men may vote",
+   "Voting is compulsory everywhere"
+  ],
+  "answer_index": 1,
+  "explanation": "Universal suffrage extends the vote to all adult citizens without discrimination such as property or sex.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-056",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Rule of law means:",
+  "options": [
+   "Rulers are above the law",
+   "Laws need not be published",
+   "Only courts make laws",
+   "Laws apply equally and govern everyone"
+  ],
+  "answer_index": 3,
+  "explanation": "Rule of law requires that everyone, including officials, is subject to the law.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-057",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "A bicameral legislature has:",
+  "options": [
+   "Two houses",
+   "One house",
+   "Three houses",
+   "No houses"
+  ],
+  "answer_index": 0,
+  "explanation": "Bicameral means the legislature consists of two chambers, such as a Senate and a National Assembly.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-058",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "Judicial review is the power of courts to:",
+  "options": [
+   "Make budgets",
+   "Elect the president",
+   "Examine whether laws conform to the constitution",
+   "Command the armed forces"
+  ],
+  "answer_index": 2,
+  "explanation": "Judicial review allows courts to test laws and official actions against the constitution.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-059",
+  "subject_slug": "political-science",
+  "topic_slug": "political-science-basics",
+  "topic": "Political Science Basics",
+  "question": "A political party is:",
+  "options": [
+   "A government department",
+   "An organised group seeking to gain and exercise government power",
+   "A court of law",
+   "A trade union only"
+  ],
+  "answer_index": 1,
+  "explanation": "Political parties organise people around programmes to contest elections and form governments.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-060",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "A writ of habeas corpus requires that a detained person be:",
+  "options": [
+   "Released without trial in all cases",
+   "Fined immediately",
+   "Sent abroad",
+   "Produced before a court"
+  ],
+  "answer_index": 3,
+  "explanation": "Habeas corpus compels authorities to bring a detained person before a court to justify the detention.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-061",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "In a criminal trial, the prosecution must generally prove guilt:",
+  "options": [
+   "Beyond reasonable doubt",
+   "On a balance of probabilities",
+   "By majority vote",
+   "Only by confession"
+  ],
+  "answer_index": 0,
+  "explanation": "The criminal standard of proof is proof beyond reasonable doubt.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-062",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "A valid contract generally requires offer, acceptance, consideration and:",
+  "options": [
+   "Registration in every case",
+   "A witness from abroad",
+   "Intention to create legal relations",
+   "Payment in cash only"
+  ],
+  "answer_index": 2,
+  "explanation": "Contract formation requires offer, acceptance, consideration and intention to be legally bound.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-063",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "A tort is:",
+  "options": [
+   "A criminal offence only",
+   "A civil wrong causing harm or loss",
+   "A type of tax",
+   "A court building"
+  ],
+  "answer_index": 1,
+  "explanation": "A tort is a civil wrong, such as negligence or defamation, for which compensation may be claimed.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-064",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "In a civil case, the person who brings the claim is the:",
+  "options": [
+   "Defendant",
+   "Witness",
+   "Judge",
+   "Plaintiff (claimant)"
+  ],
+  "answer_index": 3,
+  "explanation": "The plaintiff or claimant initiates a civil suit; the other party is the defendant.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-065",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "Due process of law means:",
+  "options": [
+   "Fair procedures before depriving a person of life, liberty or property",
+   "Punishment without hearing",
+   "Speedy execution of sentences",
+   "Trial by media"
+  ],
+  "answer_index": 0,
+  "explanation": "Due process requires fair notice, hearing and procedure under law.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-066",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "In law, a precedent is:",
+  "options": [
+   "A new statute",
+   "A police report",
+   "An earlier court decision that guides later similar cases",
+   "A legal fee"
+  ],
+  "answer_index": 2,
+  "explanation": "Precedent is a prior judicial decision used as authority in later similar cases.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-067",
+  "subject_slug": "basic-law",
+  "topic_slug": "basic-law-concepts",
+  "topic": "Basic Law Concepts",
+  "question": "Mens rea refers to:",
+  "options": [
+   "The physical act",
+   "The guilty mind or mental element of an offence",
+   "The sentence imposed",
+   "The court fee"
+  ],
+  "answer_index": 1,
+  "explanation": "Mens rea is the mental element, such as intention or knowledge, required for many offences.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "css",
+   "nts",
+   "police"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-068",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "What comes next in the series 2, 6, 12, 20, 30, ?",
+  "options": [
+   "36",
+   "40",
+   "44",
+   "42"
+  ],
+  "answer_index": 3,
+  "explanation": "Differences increase by 2 each time: +4, +6, +8, +10, so next +12 gives 42.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-069",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "Which is the odd one out?",
+  "options": [
+   "Carrot",
+   "Banana",
+   "Mango",
+   "Apple"
+  ],
+  "answer_index": 0,
+  "explanation": "Apple, banana and mango are fruits; carrot is a vegetable.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-070",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "Book is to Pages as Wall is to:",
+  "options": [
+   "Roof",
+   "Paint",
+   "Bricks",
+   "House"
+  ],
+  "answer_index": 2,
+  "explanation": "A book is made of pages just as a wall is made of bricks.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-071",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "If all A are B and all B are C, then:",
+  "options": [
+   "No A are C",
+   "All A are C",
+   "Some A are not C",
+   "All C are A"
+  ],
+  "answer_index": 1,
+  "explanation": "If every A is a B and every B is a C, then every A must be a C.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-072",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "If C = 3, A = 1 and T = 20 by alphabet position, DOG equals:",
+  "options": [
+   "4-15-8",
+   "4-14-7",
+   "5-15-7",
+   "4-15-7"
+  ],
+  "answer_index": 3,
+  "explanation": "D is the 4th letter, O the 15th and G the 7th.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-073",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "A person facing north turns right, then right again. Which direction do they now face?",
+  "options": [
+   "South",
+   "West",
+   "East",
+   "North"
+  ],
+  "answer_index": 0,
+  "explanation": "North, turn right to east, turn right again to south.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-074",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "Ali is twice as old as Sara. Their ages total 36 years. How old is Sara?",
+  "options": [
+   "10",
+   "14",
+   "12",
+   "18"
+  ],
+  "answer_index": 2,
+  "explanation": "If Sara is x, Ali is 2x; 3x = 36, so x = 12.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-075",
+  "subject_slug": "general-intelligence",
+  "topic_slug": "general-intelligence-basics",
+  "topic": "General Intelligence Basics",
+  "question": "What comes next: AZ, BY, CX, ?",
+  "options": [
+   "DV",
+   "DW",
+   "EW",
+   "DX"
+  ],
+  "answer_index": 1,
+  "explanation": "First letters move forward A, B, C, D; second letters move backward Z, Y, X, W.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "ots",
+   "pts",
+   "sts",
+   "police",
+   "armed-forces",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-076",
+  "subject_slug": "current-affairs",
+  "topic_slug": "current-affairs-concepts",
+  "topic": "Current Affairs Concepts",
+  "question": "The International Monetary Fund (IMF) mainly works to promote:",
+  "options": [
+   "Space research",
+   "Military alliances",
+   "Cultural festivals",
+   "International monetary cooperation and financial stability"
+  ],
+  "answer_index": 3,
+  "explanation": "The IMF promotes international monetary cooperation, exchange stability and financial stability.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-077",
+  "subject_slug": "current-affairs",
+  "topic_slug": "current-affairs-concepts",
+  "topic": "Current Affairs Concepts",
+  "question": "The World Health Organization (WHO) is the UN agency concerned with:",
+  "options": [
+   "Public health",
+   "Trade",
+   "Aviation",
+   "Agriculture"
+  ],
+  "answer_index": 0,
+  "explanation": "WHO is the United Nations specialised agency for international public health.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-078",
+  "subject_slug": "current-affairs",
+  "topic_slug": "current-affairs-concepts",
+  "topic": "Current Affairs Concepts",
+  "question": "UNESCO deals mainly with:",
+  "options": [
+   "Naval security",
+   "Oil prices",
+   "Education, science and culture",
+   "Currency printing"
+  ],
+  "answer_index": 2,
+  "explanation": "UNESCO is the UN Educational, Scientific and Cultural Organization.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-079",
+  "subject_slug": "current-affairs",
+  "topic_slug": "current-affairs-concepts",
+  "topic": "Current Affairs Concepts",
+  "question": "The World Bank primarily provides:",
+  "options": [
+   "Military aid",
+   "Development financing and advice to reduce poverty",
+   "Weather forecasts",
+   "Olympic funding"
+  ],
+  "answer_index": 1,
+  "explanation": "The World Bank provides loans, grants and expertise for development and poverty reduction.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ },
+ {
+  "id": "misc-080",
+  "subject_slug": "current-affairs",
+  "topic_slug": "current-affairs-concepts",
+  "topic": "Current Affairs Concepts",
+  "question": "UNICEF works mainly for:",
+  "options": [
+   "Postal services",
+   "Industrial patents",
+   "Fisheries",
+   "Children's welfare and rights"
+  ],
+  "answer_index": 3,
+  "explanation": "UNICEF is the UN agency dedicated to children's rights, health and education.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "nts",
+   "federal-government",
+   "banking"
+  ],
+  "source_note": "Original practice question — verify against standard textbooks"
+ }
+]

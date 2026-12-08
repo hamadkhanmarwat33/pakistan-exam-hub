@@ -1,0 +1,23 @@
+{
+ "schema": {
+  "id": "string",
+  "headline": "string",
+  "explanation": "string",
+  "category": "string",
+  "subcategory": "string",
+  "event_date": "YYYY-MM-DD|null",
+  "publication_date": "YYYY-MM-DD",
+  "key_facts": [
+   "string"
+  ],
+  "exam_relevance": "string",
+  "source_links": [
+   {
+    "title": "string",
+    "url": "string"
+   }
+  ],
+  "verification_status": "verified|to-verify"
+ },
+ "items": []
+}

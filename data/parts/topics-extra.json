@@ -1,0 +1,211 @@
+[
+ {
+  "slug": "geography-basics",
+  "subject_slug": "geography",
+  "title": "Geography Basics",
+  "summary": "Continents, oceans, latitude/longitude, climate zones and map skills.",
+  "explanation": [
+   "Geography studies the Earth's surface, its physical features and how people live on it. Physical geography covers landforms, rivers, oceans and climate; human geography covers population, cities, agriculture and industry. For competitive exams, the most tested areas are continents and oceans, major rivers and mountains, climate zones, and the geography of Pakistan.",
+   "Latitude lines run east-west and measure distance north or south of the Equator (0 degrees). Longitude lines run north-south and measure distance east or west of the Prime Meridian through Greenwich (0 degrees). Pakistan lies roughly between 24 and 37 degrees north latitude and 61 and 77 degrees east longitude."
+  ],
+  "key_points": [
+   "Seven continents; five oceans (Pacific is largest and deepest)",
+   "Equator = 0° latitude; Prime Meridian (Greenwich) = 0° longitude",
+   "Tropic of Cancer 23.5°N, Tropic of Capricorn 23.5°S",
+   "Mount Everest is the highest peak on Earth; K2 is Pakistan's highest",
+   "The Indus is Pakistan's longest river"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "A place at 30°N, 70°E is in the northern and eastern hemispheres — this describes much of Pakistan."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing latitude with longitude",
+   "Calling the Atlantic the largest ocean — it is the Pacific"
+  ]
+ },
+ {
+  "slug": "world-history-overview",
+  "subject_slug": "world-history",
+  "title": "World History Overview",
+  "summary": "Civilisations, empires and the world wars in outline.",
+  "explanation": [
+   "World history for competitive exams focuses on turning points: early civilisations (Indus Valley, Egypt, Mesopotamia, China), Greek and Roman empires, the rise and spread of Islam, the European Renaissance and colonial period, the two World Wars, and the creation of the United Nations in 1945.",
+   "The First World War (1914-1918) ended with the Treaty of Versailles. The Second World War (1939-1945) ended in 1945 and led directly to decolonisation across Asia and Africa, including the independence of Pakistan and India in 1947."
+  ],
+  "key_points": [
+   "WWI: 1914-1918; WWII: 1939-1945",
+   "United Nations founded in 1945",
+   "Indus Valley Civilisation: Mohenjo-daro and Harappa",
+   "Printing press associated with Johannes Gutenberg"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "The UN was founded in 1945, the same year WWII ended — a frequently tested pairing."
+   }
+  ],
+  "common_mistakes": [
+   "Mixing WWI and WWII dates",
+   "Placing the UN before WWII"
+  ]
+ },
+ {
+  "slug": "international-relations-basics",
+  "subject_slug": "international-relations",
+  "title": "International Relations Basics",
+  "summary": "States, diplomacy, sovereignty and international organisations.",
+  "explanation": [
+   "International relations studies how states interact through diplomacy, trade, alliances and international organisations. Core concepts include sovereignty (a state's authority within its territory), foreign policy, bilateral relations (between two states) and multilateral relations (among many states, often through bodies like the UN).",
+   "Pakistan is a member of the United Nations, the Organisation of Islamic Cooperation (OIC), the South Asian Association for Regional Cooperation (SAARC) and the Shanghai Cooperation Organisation (SCO). International law, treaties and diplomacy are the main peaceful tools for resolving disputes between states."
+  ],
+  "key_points": [
+   "Sovereignty = supreme authority of a state within its territory",
+   "UN founded 1945, headquarters New York",
+   "OIC headquarters: Jeddah; SAARC secretariat: Kathmandu",
+   "Bilateral = two states; multilateral = many states"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "Pakistan-India talks are bilateral; a UN General Assembly session is multilateral."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing OIC and SAARC headquarters",
+   "Treating the UN as a world government — it is an organisation of member states"
+  ]
+ },
+ {
+  "slug": "economics-basics",
+  "subject_slug": "economics",
+  "title": "Economics Basics",
+  "summary": "Demand, supply, markets, money and banking concepts.",
+  "explanation": [
+   "Economics studies how societies allocate scarce resources. The law of demand says that, other things equal, a higher price reduces quantity demanded; the law of supply says a higher price increases quantity supplied. Where demand and supply meet is the equilibrium price.",
+   "Gross Domestic Product (GDP) measures the total value of goods and services produced within a country in a period. Inflation is a general rise in prices. The State Bank of Pakistan is Pakistan's central bank: it issues currency and conducts monetary policy, while commercial banks accept deposits and give loans."
+  ],
+  "key_points": [
+   "Demand falls as price rises (other things equal)",
+   "GDP = value of production within a country in a period",
+   "Inflation = general rise in price level",
+   "State Bank of Pakistan = central bank; established 1948"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "If the price of mangoes rises sharply in winter, quantity demanded usually falls — the law of demand."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing GDP with national income",
+   "Calling a commercial bank the central bank"
+  ]
+ },
+ {
+  "slug": "political-science-basics",
+  "subject_slug": "political-science",
+  "title": "Political Science Basics",
+  "summary": "State, government, democracy and political systems.",
+  "explanation": [
+   "Political science studies power, government and political behaviour. A state has four essential elements: population, territory, government and sovereignty. Government is the machinery that runs the state; it can be parliamentary (executive drawn from and answerable to the legislature, as in Pakistan) or presidential (executive separate from the legislature, as in the USA).",
+   "Democracy means rule by the people, normally through elected representatives. Federal systems divide power between a central government and provinces/states; unitary systems concentrate power at the centre. Pakistan is a federal parliamentary republic."
+  ],
+  "key_points": [
+   "Four elements of a state: population, territory, government, sovereignty",
+   "Pakistan: federal, parliamentary, republic",
+   "USA: presidential and federal",
+   "Unitary = power concentrated at the centre"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "Pakistan's Prime Minister is head of government; the President is head of state."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing head of state with head of government",
+   "Calling Pakistan a unitary state"
+  ]
+ },
+ {
+  "slug": "basic-law-concepts",
+  "subject_slug": "basic-law",
+  "title": "Basic Law Concepts",
+  "summary": "Courts, rights, constitution and legal terminology.",
+  "explanation": [
+   "Law is a system of rules enforced by the state. A constitution is the supreme law of a country; in Pakistan the Constitution of 1973 is supreme, and any law inconsistent with it can be struck down by the superior courts. Fundamental rights (such as equality before law and freedom of speech, subject to reasonable restrictions) are protected in the Constitution.",
+   "Pakistan's court structure runs from district courts up to High Courts in each province and the Supreme Court of Pakistan at the apex. Civil law deals with disputes between persons; criminal law deals with offences against society, prosecuted by the state."
+  ],
+  "key_points": [
+   "Constitution of 1973 is Pakistan's supreme law",
+   "Supreme Court is the apex court",
+   "Civil = disputes between persons; criminal = offences against society",
+   "Fundamental rights are in the Constitution"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "A property dispute between two families is civil; theft prosecuted by the state is criminal."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing civil and criminal cases",
+   "Thinking ordinary law can override the Constitution"
+  ]
+ },
+ {
+  "slug": "general-intelligence-basics",
+  "subject_slug": "general-intelligence",
+  "title": "General Intelligence Basics",
+  "summary": "Analogies, odd-one-out, series and pattern questions.",
+  "explanation": [
+   "General intelligence tests measure reasoning speed rather than memorised knowledge. Common types are analogies (A is to B as C is to ?), odd-one-out, number and letter series, coding-decoding, and classification. The key is to find the rule connecting the given items before looking at the options.",
+   "Worked approach: for a series, check differences, ratios, squares and alternating patterns. For analogies, state the relationship in a sentence first ('a doctor works in a hospital, so a teacher works in a school'), then apply the same sentence to the options."
+  ],
+  "key_points": [
+   "State the relationship in words before choosing",
+   "Series: check differences, then ratios, then squares",
+   "Odd-one-out: find the property three items share",
+   "Accuracy first, then speed — guess only if no negative marking"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "2, 6, 12, 20, 30: differences are 4, 6, 8, 10, so the next difference is 12 and the next term is 42."
+   }
+  ],
+  "common_mistakes": [
+   "Choosing the first familiar-looking option",
+   "Ignoring negative marking when guessing"
+  ]
+ },
+ {
+  "slug": "current-affairs-concepts",
+  "subject_slug": "current-affairs",
+  "title": "Current Affairs Concepts",
+  "summary": "Stable institutions and concepts behind the news.",
+  "explanation": [
+   "Current affairs questions change every year, but the institutions behind the news are stable: the United Nations and its agencies (WHO for health, UNESCO for education and culture, UNICEF for children), the IMF and World Bank for finance and development, and regional bodies such as SAARC, OIC and SCO.",
+   "To prepare, learn what each organisation does, where it is headquartered and when it was founded, then follow dated, sourced news from official and reputable sources. On ExamTayari, current-affairs entries are only published with a date and source link — we do not invent news."
+  ],
+  "key_points": [
+   "WHO = health, HQ Geneva; UNESCO = education/culture, HQ Paris",
+   "IMF and World Bank HQ: Washington, D.C.",
+   "UNICEF works for children; HQ New York",
+   "Always check the date and source of current-affairs material"
+  ],
+  "examples": [
+   {
+    "title": "Example",
+    "body": "A question about a WHO health campaign is really testing: WHO = World Health Organization, Geneva."
+   }
+  ],
+  "common_mistakes": [
+   "Memorising undated 'latest' facts from old notes",
+   "Confusing IMF (monetary stability/loans) with World Bank (development)"
+  ]
+ }
+]

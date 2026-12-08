@@ -1,0 +1,2129 @@
+[
+  {
+    "id": "sci-001",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "Which is the largest organ of the human body?",
+    "options": [
+      "Liver",
+      "Skin",
+      "Heart",
+      "Lung"
+    ],
+    "answer_index": 1,
+    "explanation": "The skin covers the whole body and is its largest organ.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-002",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "How many chambers does the human heart have?",
+    "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+    ],
+    "answer_index": 2,
+    "explanation": "The heart has two atria and two ventricles, four chambers in total.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-003",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "Gas exchange in the lungs takes place mainly in the:",
+    "options": [
+      "Alveoli",
+      "Trachea",
+      "Bronchi",
+      "Diaphragm"
+    ],
+    "answer_index": 0,
+    "explanation": "Alveoli are tiny air sacs with thin walls and many capillaries for gas exchange.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-004",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "Insulin, which helps control blood glucose, is produced by the:",
+    "options": [
+      "Liver",
+      "Kidney",
+      "Thyroid gland",
+      "Pancreas"
+    ],
+    "answer_index": 3,
+    "explanation": "Insulin is made in the pancreas.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-005",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "The main function of the kidneys is to:",
+    "options": [
+      "Pump blood around the body",
+      "Digest proteins",
+      "Filter blood and form urine",
+      "Produce insulin"
+    ],
+    "answer_index": 2,
+    "explanation": "Kidneys filter waste and excess water from blood to form urine.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-006",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "Oxygen is carried in red blood cells mainly by:",
+    "options": [
+      "Plasma",
+      "Haemoglobin",
+      "Platelets",
+      "White blood cells"
+    ],
+    "answer_index": 1,
+    "explanation": "Haemoglobin in red blood cells binds and carries oxygen.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-007",
+    "subject_slug": "everyday-science",
+    "topic_slug": "human-body",
+    "topic": "Human Body",
+    "question": "The central nervous system consists of the:",
+    "options": [
+      "Heart and lungs",
+      "Liver and kidneys",
+      "Muscles and bones",
+      "Brain and spinal cord"
+    ],
+    "answer_index": 3,
+    "explanation": "The brain and spinal cord form the central nervous system.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-008",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "A severe lack of vitamin C can cause:",
+    "options": [
+      "Scurvy",
+      "Rickets",
+      "Anaemia from iron lack",
+      "Night blindness"
+    ],
+    "answer_index": 0,
+    "explanation": "Scurvy is the well-established deficiency disease of vitamin C.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-009",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Iron is an essential part of which substance in blood?",
+    "options": [
+      "Insulin",
+      "Haemoglobin",
+      "Bile",
+      "Keratin"
+    ],
+    "answer_index": 1,
+    "explanation": "Iron is a component of haemoglobin in red blood cells.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-010",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Which nutrient is most important for growth and repair of body tissues?",
+    "options": [
+      "Fibre",
+      "Water only",
+      "Protein",
+      "Vitamin C only"
+    ],
+    "answer_index": 2,
+    "explanation": "Proteins supply amino acids for building and repairing tissues.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-011",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Vitamin D mainly helps the body to:",
+    "options": [
+      "Use calcium for healthy bones",
+      "Make red blood cells directly",
+      "Digest fats in the stomach",
+      "Clot blood instantly"
+    ],
+    "answer_index": 0,
+    "explanation": "Vitamin D helps calcium absorption and bone health.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-012",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Dietary fibre is important mainly because it:",
+    "options": [
+      "Provides more energy than fat",
+      "Replaces the need for water",
+      "Builds muscle directly",
+      "Aids digestion and bowel movement"
+    ],
+    "answer_index": 3,
+    "explanation": "Fibre adds bulk and helps the digestive system work.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-013",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Food energy on labels is commonly measured in:",
+    "options": [
+      "Litres",
+      "Newtons",
+      "Kilocalories (kcal)",
+      "Ohms"
+    ],
+    "answer_index": 2,
+    "explanation": "Food energy is commonly stated in kilocalories.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-014",
+    "subject_slug": "everyday-science",
+    "topic_slug": "nutrition-health",
+    "topic": "Nutrition and Health",
+    "question": "Calcium is especially important for:",
+    "options": [
+      "Hair colour",
+      "Bones and teeth",
+      "Hearing pitch",
+      "Blood clotting only"
+    ],
+    "answer_index": 1,
+    "explanation": "Calcium is a major mineral in bones and teeth.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-015",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "Antibiotics are effective against infections caused by:",
+    "options": [
+      "Viruses",
+      "All pathogens equally",
+      "Mosquito bites",
+      "Bacteria"
+    ],
+    "answer_index": 3,
+    "explanation": "Antibiotics act against bacteria, not viruses.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-016",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "Malaria is spread to humans mainly through the bite of an infected:",
+    "options": [
+      "Mosquito",
+      "Housefly",
+      "Tick only",
+      "Ant"
+    ],
+    "answer_index": 0,
+    "explanation": "Malaria parasites are transmitted by infected Anopheles mosquitoes.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-017",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "Vaccination protects mainly by:",
+    "options": [
+      "Killing all germs on the skin",
+      "Preparing the immune system to recognise a pathogen",
+      "Replacing the need for hygiene",
+      "Lowering body temperature permanently"
+    ],
+    "answer_index": 1,
+    "explanation": "Vaccines train the immune system before natural infection.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-018",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "Washing hands with soap helps prevent disease by:",
+    "options": [
+      "Making hands sterile forever",
+      "Increasing immunity in the blood",
+      "Removing and destroying many germs on hands",
+      "Stopping mosquito breeding"
+    ],
+    "answer_index": 2,
+    "explanation": "Soap and water remove germs from hands and reduce spread.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-019",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "A pathogen is best defined as:",
+    "options": [
+      "A microorganism or agent that causes disease",
+      "Any vitamin in food",
+      "A type of white blood cell",
+      "A medicine for infection"
+    ],
+    "answer_index": 0,
+    "explanation": "Pathogens include certain bacteria, viruses, fungi and parasites.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-020",
+    "subject_slug": "everyday-science",
+    "topic_slug": "diseases-prevention",
+    "topic": "Diseases and Prevention",
+    "question": "Removing standing water around homes helps mainly by:",
+    "options": [
+      "Purifying drinking water",
+      "Killing viruses in the air",
+      "Increasing soil fertility",
+      "Reducing mosquito breeding sites"
+    ],
+    "answer_index": 3,
+    "explanation": "Mosquitoes lay eggs in standing water, so removing it reduces breeding.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-021",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "A cyclist travels 100 metres in 20 seconds. The average speed is:",
+    "options": [
+      "2 m/s",
+      "20 m/s",
+      "5 m/s",
+      "120 m/s"
+    ],
+    "answer_index": 2,
+    "explanation": "Speed = distance / time = 100 / 20 = 5 m/s.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-022",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "Pressure is calculated as:",
+    "options": [
+      "Force multiplied by area",
+      "Force divided by area",
+      "Mass divided by time",
+      "Distance divided by time"
+    ],
+    "answer_index": 1,
+    "explanation": "Pressure = force / area.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-023",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "Friction between surfaces generally acts to:",
+    "options": [
+      "Increase speed automatically",
+      "Cancel gravity completely",
+      "Create electric current",
+      "Oppose relative motion"
+    ],
+    "answer_index": 3,
+    "explanation": "Friction opposes sliding or attempted sliding.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-024",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "The SI unit of force is the:",
+    "options": [
+      "Newton",
+      "Joule",
+      "Watt",
+      "Pascal"
+    ],
+    "answer_index": 0,
+    "explanation": "Force is measured in newtons (N).",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-025",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "At sea level, pure water boils at approximately:",
+    "options": [
+      "80 degrees Celsius",
+      "100 degrees Celsius",
+      "90 degrees Celsius",
+      "120 degrees Celsius"
+    ],
+    "answer_index": 1,
+    "explanation": "At standard atmospheric pressure at sea level, water boils at 100 C.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-026",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "A metal spoon in hot tea becomes hot at the handle mainly by:",
+    "options": [
+      "Convection",
+      "Radiation only",
+      "Conduction",
+      "Evaporation"
+    ],
+    "answer_index": 2,
+    "explanation": "Heat travels through the solid metal by conduction.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-027",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "Inertia is the tendency of an object to:",
+    "options": [
+      "Resist a change in its motion",
+      "Fall faster than gravity",
+      "Lose mass when moving",
+      "Produce heat when at rest"
+    ],
+    "answer_index": 0,
+    "explanation": "Inertia resists changes in speed or direction.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-028",
+    "subject_slug": "everyday-science",
+    "topic_slug": "physics-everyday",
+    "topic": "Physics in Everyday Life",
+    "question": "A seesaw is an example of which simple machine?",
+    "options": [
+      "Pulley",
+      "Inclined plane",
+      "Screw",
+      "Lever"
+    ],
+    "answer_index": 3,
+    "explanation": "A seesaw works as a lever pivoting on a fulcrum.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-029",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "The chemical formula of water is:",
+    "options": [
+      "CO2",
+      "O2",
+      "H2O",
+      "NaCl"
+    ],
+    "answer_index": 2,
+    "explanation": "Water contains two hydrogen atoms and one oxygen atom: H2O.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-030",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "The chemical formula of carbon dioxide is:",
+    "options": [
+      "CO",
+      "CO2",
+      "C2O",
+      "CaCO3"
+    ],
+    "answer_index": 1,
+    "explanation": "Carbon dioxide is CO2; CO is carbon monoxide.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-031",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "Lemon juice is acidic, so its pH is:",
+    "options": [
+      "Exactly 7",
+      "Above 7",
+      "Always 14",
+      "Below 7"
+    ],
+    "answer_index": 3,
+    "explanation": "Acidic solutions have pH below 7.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-032",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "The chemical symbol Na stands for:",
+    "options": [
+      "Sodium",
+      "Nitrogen",
+      "Nickel",
+      "Sulfur"
+    ],
+    "answer_index": 0,
+    "explanation": "Na is the symbol for sodium.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-033",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "The chemical symbol Fe stands for:",
+    "options": [
+      "Fluorine",
+      "Iron",
+      "Lead",
+      "Zinc"
+    ],
+    "answer_index": 1,
+    "explanation": "Fe is the symbol for iron.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-034",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "When an acid reacts with a base in neutralisation, the products are generally:",
+    "options": [
+      "Only hydrogen gas",
+      "A metal and oxygen",
+      "A salt and water",
+      "Carbon dioxide only"
+    ],
+    "answer_index": 2,
+    "explanation": "Acid + base -> salt + water.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-035",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "Rust forms when iron reacts with:",
+    "options": [
+      "Oxygen and water",
+      "Nitrogen and sand",
+      "Carbon dioxide only",
+      "Salt and sugar"
+    ],
+    "answer_index": 0,
+    "explanation": "Rusting needs both oxygen (air) and water.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-036",
+    "subject_slug": "everyday-science",
+    "topic_slug": "chemistry-everyday",
+    "topic": "Chemistry in Everyday Life",
+    "question": "Which of the following is an element?",
+    "options": [
+      "Water",
+      "Carbon dioxide",
+      "Common salt",
+      "Oxygen"
+    ],
+    "answer_index": 3,
+    "explanation": "Oxygen contains only one type of atom; the others are compounds.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-037",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "The SI unit of energy is the:",
+    "options": [
+      "Newton",
+      "Ampere",
+      "Joule",
+      "Hertz"
+    ],
+    "answer_index": 2,
+    "explanation": "Energy is measured in joules (J).",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-038",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "Which of these is a renewable energy source?",
+    "options": [
+      "Coal",
+      "Solar energy",
+      "Natural gas",
+      "Petrol"
+    ],
+    "answer_index": 1,
+    "explanation": "Solar energy is replenished naturally and is renewable.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-039",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "Which of these is a fossil fuel?",
+    "options": [
+      "Wind",
+      "Sunlight",
+      "Flowing water",
+      "Coal"
+    ],
+    "answer_index": 3,
+    "explanation": "Coal is a fossil fuel formed from ancient plant material.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-040",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "A device takes in 100 J of energy and gives 50 J of useful output. Its efficiency is:",
+    "options": [
+      "50%",
+      "2%",
+      "150%",
+      "25%"
+    ],
+    "answer_index": 0,
+    "explanation": "Efficiency = useful output / total input x 100 = 50/100 x 100 = 50%.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-041",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "In a hydroelectric dam, the energy of stored water is mainly converted into:",
+    "options": [
+      "Chemical energy in coal",
+      "Electrical energy",
+      "Nuclear energy",
+      "Sound energy only"
+    ],
+    "answer_index": 1,
+    "explanation": "Potential energy of water becomes kinetic, then electrical energy.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-042",
+    "subject_slug": "everyday-science",
+    "topic_slug": "energy",
+    "topic": "Energy",
+    "question": "When muscles use food energy to move, chemical energy is converted mainly into:",
+    "options": [
+      "Light energy only",
+      "Nuclear energy",
+      "Kinetic and thermal energy",
+      "Electrical energy in wires"
+    ],
+    "answer_index": 2,
+    "explanation": "Muscles produce movement and heat from chemical energy in food.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-043",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "The speed of light in a vacuum is approximately:",
+    "options": [
+      "3 x 10^8 m/s",
+      "343 m/s",
+      "3 x 10^6 m/s",
+      "1500 m/s"
+    ],
+    "answer_index": 0,
+    "explanation": "Light travels at about 3 x 10^8 metres per second in a vacuum.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-044",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "Sound cannot travel through a vacuum because it:",
+    "options": [
+      "Is slower than light",
+      "Has no frequency",
+      "Is absorbed by gravity",
+      "Needs a medium of particles to vibrate"
+    ],
+    "answer_index": 3,
+    "explanation": "Sound is a vibration passed through matter, so it needs a medium.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-045",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "A convex lens generally:",
+    "options": [
+      "Diverges light rays apart",
+      "Blocks all light",
+      "Converges light rays to a focus",
+      "Changes light into sound"
+    ],
+    "answer_index": 2,
+    "explanation": "Convex lenses bend rays inwards, converging them.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-046",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "The pitch of a sound depends mainly on its:",
+    "options": [
+      "Amplitude",
+      "Frequency",
+      "Speed in air only",
+      "Echo time"
+    ],
+    "answer_index": 1,
+    "explanation": "Higher frequency gives higher pitch; frequency is measured in hertz.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-047",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "In reflection, the angle of incidence is:",
+    "options": [
+      "Always 90 degrees",
+      "Half the angle of reflection",
+      "Unrelated to reflection",
+      "Equal to the angle of reflection"
+    ],
+    "answer_index": 3,
+    "explanation": "The law of reflection states the two angles are equal.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-048",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "A straw in a glass of water looks bent mainly because of:",
+    "options": [
+      "Refraction of light",
+      "Reflection of sound",
+      "Dispersion in the straw",
+      "Diffraction of water"
+    ],
+    "answer_index": 0,
+    "explanation": "Light bends at the water surface due to refraction.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-049",
+    "subject_slug": "everyday-science",
+    "topic_slug": "light-sound",
+    "topic": "Light and Sound",
+    "question": "An echo is produced by the:",
+    "options": [
+      "Refraction of light",
+      "Reflection of sound",
+      "Absorption of heat",
+      "Vibration of a vacuum"
+    ],
+    "answer_index": 1,
+    "explanation": "Echoes are reflected sound waves.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-050",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "A 12 V battery is connected to a 4 ohm resistor. The current is:",
+    "options": [
+      "48 A",
+      "0.33 A",
+      "3 A",
+      "16 A"
+    ],
+    "answer_index": 2,
+    "explanation": "By Ohm's law I = V / R = 12 / 4 = 3 A.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-051",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "An appliance uses 12 V and draws 2 A. Its power is:",
+    "options": [
+      "24 W",
+      "6 W",
+      "14 W",
+      "0.5 W"
+    ],
+    "answer_index": 0,
+    "explanation": "Power P = V x I = 12 x 2 = 24 W.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-052",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "Electric current is measured in:",
+    "options": [
+      "Volts",
+      "Ohms",
+      "Watts",
+      "Amperes"
+    ],
+    "answer_index": 3,
+    "explanation": "Current is measured in amperes (A).",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-053",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "Household lamps are wired in parallel mainly so that:",
+    "options": [
+      "Current stops if one lamp fails",
+      "Voltage becomes zero",
+      "Each lamp can work independently",
+      "No fuse is ever needed"
+    ],
+    "answer_index": 2,
+    "explanation": "Parallel branches operate independently of one another.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-054",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "A fuse protects a circuit by:",
+    "options": [
+      "Increasing the voltage",
+      "Melting and breaking the circuit if current is too large",
+      "Storing electric charge",
+      "Converting AC to DC"
+    ],
+    "answer_index": 1,
+    "explanation": "Excess current melts the fuse wire and disconnects the circuit.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-055",
+    "subject_slug": "everyday-science",
+    "topic_slug": "electricity-basics",
+    "topic": "Electricity Basics",
+    "question": "Electrical resistance is measured in:",
+    "options": [
+      "Amperes",
+      "Joules",
+      "Hertz",
+      "Ohms"
+    ],
+    "answer_index": 3,
+    "explanation": "Resistance is measured in ohms.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-056",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "The products of photosynthesis are:",
+    "options": [
+      "Glucose and oxygen",
+      "Carbon dioxide and water",
+      "Protein and nitrogen",
+      "Glucose and carbon dioxide"
+    ],
+    "answer_index": 0,
+    "explanation": "Photosynthesis makes glucose and releases oxygen.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-057",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "Photosynthesis takes place in which part of a plant cell?",
+    "options": [
+      "Nucleus",
+      "Chloroplast",
+      "Cell membrane",
+      "Vacuole only"
+    ],
+    "answer_index": 1,
+    "explanation": "Chloroplasts contain chlorophyll and carry out photosynthesis.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-058",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "Energy is released from glucose in respiration mainly in the:",
+    "options": [
+      "Chloroplasts",
+      "Ribosomes",
+      "Mitochondria",
+      "Cell wall"
+    ],
+    "answer_index": 2,
+    "explanation": "Mitochondria are the main site of respiration.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-059",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "In most cells, DNA is found mainly in the:",
+    "options": [
+      "Nucleus",
+      "Cytoplasm only",
+      "Cell membrane",
+      "Chloroplast only"
+    ],
+    "answer_index": 0,
+    "explanation": "The nucleus contains most of the cell's DNA.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-060",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "Which structures are present in plant cells but not in typical animal cells?",
+    "options": [
+      "Nucleus and cytoplasm",
+      "Cell membrane and mitochondria",
+      "Ribosomes and vacuoles",
+      "Cell wall and chloroplasts"
+    ],
+    "answer_index": 3,
+    "explanation": "Plant cells have a cell wall and chloroplasts; animal cells do not.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-061",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "In a food chain, green plants are called:",
+    "options": [
+      "Consumers",
+      "Decomposers",
+      "Producers",
+      "Predators"
+    ],
+    "answer_index": 2,
+    "explanation": "Plants produce food by photosynthesis, so they are producers.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-062",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "Decomposers such as many bacteria and fungi help ecosystems by:",
+    "options": [
+      "Making sunlight",
+      "Breaking down dead matter and recycling nutrients",
+      "Eating only live plants",
+      "Stopping all decay"
+    ],
+    "answer_index": 1,
+    "explanation": "Decomposers recycle nutrients from dead organisms.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-063",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "A gene is best described as:",
+    "options": [
+      "A whole chromosome in every case",
+      "A type of protein in food",
+      "A cell organelle for movement",
+      "A section of DNA coding for a characteristic"
+    ],
+    "answer_index": 3,
+    "explanation": "Genes are sections of DNA that code for characteristics.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-064",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "The basic unit of biological classification is the:",
+    "options": [
+      "Species",
+      "Kingdom",
+      "Family",
+      "Phylum"
+    ],
+    "answer_index": 0,
+    "explanation": "Species is the basic unit of classification.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-065",
+    "subject_slug": "general-science",
+    "topic_slug": "biology-basics",
+    "topic": "Biology Basics",
+    "question": "Plant cells carry out respiration:",
+    "options": [
+      "Only at night",
+      "All the time, day and night",
+      "Only in sunlight",
+      "Never"
+    ],
+    "answer_index": 1,
+    "explanation": "Plants respire continuously and photosynthesise only in light.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-066",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "The largest planet in the solar system is:",
+    "options": [
+      "Saturn",
+      "Earth",
+      "Jupiter",
+      "Neptune"
+    ],
+    "answer_index": 2,
+    "explanation": "Jupiter is the largest planet.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-067",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "The planet closest to the Sun is:",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Earth"
+    ],
+    "answer_index": 0,
+    "explanation": "Mercury is nearest to the Sun.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-068",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "Seasons on Earth are caused mainly by:",
+    "options": [
+      "Earth being much closer to the Sun in summer",
+      "The Moon blocking sunlight",
+      "Changes in the Sun's size",
+      "The tilt of Earth's axis as it revolves around the Sun"
+    ],
+    "answer_index": 3,
+    "explanation": "Axial tilt of about 23.5 degrees causes the seasons.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-069",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "Day and night are caused by Earth's:",
+    "options": [
+      "Revolution around the Sun",
+      "Tilt alone",
+      "Rotation on its axis",
+      "Orbit of the Moon"
+    ],
+    "answer_index": 2,
+    "explanation": "Earth rotates once in about 24 hours, causing day and night.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-070",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "Earth takes about how long to revolve once around the Sun?",
+    "options": [
+      "24 hours",
+      "365.25 days",
+      "27.3 days",
+      "30 days"
+    ],
+    "answer_index": 1,
+    "explanation": "One revolution takes about 365.25 days, giving leap years.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-071",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "A solar eclipse occurs when:",
+    "options": [
+      "Earth passes between the Sun and Moon",
+      "The Moon is full",
+      "Earth is closest to the Sun",
+      "The Moon passes between the Sun and Earth"
+    ],
+    "answer_index": 3,
+    "explanation": "In a solar eclipse the Moon blocks sunlight reaching part of Earth.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-072",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "A lunar eclipse occurs when:",
+    "options": [
+      "Earth passes between the Sun and Moon",
+      "The Moon passes between the Sun and Earth",
+      "The Moon is new",
+      "Clouds cover the Moon"
+    ],
+    "answer_index": 0,
+    "explanation": "Earth's shadow falls on the Moon during a lunar eclipse.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-073",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "At full moon, we see:",
+    "options": [
+      "No sunlit part of the Moon",
+      "The whole sunlit face of the Moon",
+      "Exactly half the sunlit face",
+      "The Moon's shadow on Earth"
+    ],
+    "answer_index": 1,
+    "explanation": "At full moon the entire sunlit side faces Earth.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-074",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "Earth's core is composed mainly of:",
+    "options": [
+      "Oxygen and nitrogen",
+      "Silicon and sand only",
+      "Iron and nickel",
+      "Water and ice"
+    ],
+    "answer_index": 2,
+    "explanation": "The core is largely iron with some nickel.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-075",
+    "subject_slug": "general-science",
+    "topic_slug": "earth-space",
+    "topic": "Earth and Space",
+    "question": "Which planet comes immediately after Earth in order from the Sun?",
+    "options": [
+      "Mars",
+      "Venus",
+      "Jupiter",
+      "Mercury"
+    ],
+    "answer_index": 0,
+    "explanation": "The order is Mercury, Venus, Earth, Mars.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-076",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "The gas making up about 78% of Earth's atmosphere is:",
+    "options": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon",
+      "Nitrogen"
+    ],
+    "answer_index": 3,
+    "explanation": "Nitrogen is about 78% and oxygen about 21% of air.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-077",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Air pressure is measured with a:",
+    "options": [
+      "Thermometer",
+      "Rain gauge",
+      "Barometer",
+      "Anemometer"
+    ],
+    "answer_index": 2,
+    "explanation": "A barometer measures air pressure.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-078",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Wind speed is measured with an:",
+    "options": [
+      "Barometer",
+      "Anemometer",
+      "Hygrometer",
+      "Rain gauge"
+    ],
+    "answer_index": 1,
+    "explanation": "An anemometer measures wind speed.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-079",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Climate differs from weather because climate is:",
+    "options": [
+      "Only today's temperature",
+      "Rainfall in one hour",
+      "Wind direction at noon",
+      "The long-term pattern of weather in a region"
+    ],
+    "answer_index": 3,
+    "explanation": "Climate describes long-term weather patterns.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-080",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Evaporation is the change of a liquid into:",
+    "options": [
+      "A gas or vapour",
+      "A solid",
+      "Ice directly",
+      "A salt"
+    ],
+    "answer_index": 0,
+    "explanation": "Evaporation turns liquid water into water vapour.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-081",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Clouds form when water vapour in rising air:",
+    "options": [
+      "Evaporates further",
+      "Condenses into tiny droplets or ice crystals",
+      "Turns into nitrogen",
+      "Freezes into hail immediately"
+    ],
+    "answer_index": 1,
+    "explanation": "Cooling vapour condenses to form cloud droplets.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-082",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "Rainfall measured by a rain gauge is usually reported in:",
+    "options": [
+      "Litres per second",
+      "Degrees Celsius",
+      "Millimetres",
+      "Kilometres per hour"
+    ],
+    "answer_index": 2,
+    "explanation": "Rainfall depth is reported in millimetres.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-083",
+    "subject_slug": "general-science",
+    "topic_slug": "weather-climate",
+    "topic": "Weather and Climate",
+    "question": "As altitude increases, air temperature generally:",
+    "options": [
+      "Decreases",
+      "Increases steadily",
+      "Stays exactly the same",
+      "Becomes equal to sea temperature"
+    ],
+    "answer_index": 0,
+    "explanation": "Temperature generally falls with height in the lower atmosphere.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-084",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "A hypothesis in science is:",
+    "options": [
+      "A proven law that never changes",
+      "A guess that cannot be tested",
+      "The final result of an experiment",
+      "A testable explanation that can be checked"
+    ],
+    "answer_index": 3,
+    "explanation": "A hypothesis must be testable by observation or experiment.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts",
+      "sts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-085",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "In an experiment, the independent variable is the one that is:",
+    "options": [
+      "Measured as the result",
+      "Kept exactly the same",
+      "Deliberately changed by the investigator",
+      "Ignored completely"
+    ],
+    "answer_index": 2,
+    "explanation": "The investigator changes the independent variable.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "other-public-sector",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-086",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "The dependent variable in an experiment is the one that is:",
+    "options": [
+      "Deliberately changed",
+      "Measured to see the effect",
+      "Kept constant",
+      "Chosen after the conclusion"
+    ],
+    "answer_index": 1,
+    "explanation": "The dependent variable is measured as the outcome.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "police",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-087",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "A fair test requires changing:",
+    "options": [
+      "Every variable at once",
+      "No variables at all",
+      "The conclusion midway",
+      "Only one variable at a time"
+    ],
+    "answer_index": 3,
+    "explanation": "Changing one variable at a time makes the test fair.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-088",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "Repeating measurements and taking an average helps to:",
+    "options": [
+      "Reduce the effect of random errors",
+      "Guarantee the hypothesis is true",
+      "Remove the need for a control",
+      "Change the independent variable"
+    ],
+    "answer_index": 0,
+    "explanation": "Repeats and averages improve reliability.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "teaching",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-089",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "Temperature recorded every hour through a day is best shown on a:",
+    "options": [
+      "Bar chart of categories",
+      "Line graph",
+      "Pie chart",
+      "Pictogram only"
+    ],
+    "answer_index": 1,
+    "explanation": "Continuous data over time suits a line graph.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "teaching"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  },
+  {
+    "id": "sci-090",
+    "subject_slug": "general-science",
+    "topic_slug": "scientific-method",
+    "topic": "Scientific Method",
+    "question": "If experimental results do not support a hypothesis, a scientist should:",
+    "options": [
+      "Ignore the results",
+      "Change the data to fit",
+      "Revise or reject the hypothesis based on evidence",
+      "Claim the hypothesis is proven"
+    ],
+    "answer_index": 2,
+    "explanation": "Conclusions must follow evidence; hypotheses are revised or rejected if unsupported.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc",
+      "police"
+    ],
+    "source_note": "Original practice question — verify against standard science textbooks"
+  }
+]

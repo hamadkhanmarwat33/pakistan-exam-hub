@@ -1,0 +1,310 @@
+[
+ {
+  "slug": "english-grammar",
+  "name": "English Grammar",
+  "group": "English",
+  "description": "Sentence structure, tenses, voice, narration and correct usage — tested in almost every recruitment test in Pakistan.",
+  "related_exams": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts",
+   "police",
+   "banking"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "english-vocabulary",
+  "name": "English Vocabulary",
+  "group": "English",
+  "description": "Synonyms, antonyms, idioms, one-word substitution and spelling for verbal-ability sections.",
+  "related_exams": [
+   "fpsc",
+   "ppsc",
+   "css",
+   "nts",
+   "banking"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "precis-and-composition",
+  "name": "Precis and Composition",
+  "group": "English",
+  "description": "Precis writing, comprehension, essay and paragraph writing skills for CSS, PMS and other written examinations.",
+  "related_exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "general-knowledge",
+  "name": "General Knowledge",
+  "group": "General",
+  "description": "World geography, organisations, history, personalities, inventions and everyday facts.",
+  "related_exams": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts",
+   "police"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "pakistan-affairs",
+  "name": "Pakistan Affairs",
+  "group": "Pakistan",
+  "description": "Pakistan Movement, ideology, constitutions, foreign policy and national institutions.",
+  "related_exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "ppsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "pakistan-studies",
+  "name": "Pakistan Studies",
+  "group": "Pakistan",
+  "description": "Geography, provinces, rivers, agriculture, economy and national symbols of Pakistan.",
+  "related_exams": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "teaching"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "current-affairs",
+  "name": "Current Affairs",
+  "group": "General",
+  "description": "Pakistan and international current affairs, organisations, economy and important events — with dated, sourced entries only.",
+  "related_exams": [
+   "css",
+   "pms",
+   "fpsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "islamic-studies",
+  "name": "Islamic Studies",
+  "group": "General",
+  "description": "Basic beliefs, Quran, Seerah, pillars of Islam, Islamic history and ethics.",
+  "related_exams": [
+   "css",
+   "ppsc",
+   "kppsc",
+   "teaching"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "everyday-science",
+  "name": "Everyday Science",
+  "group": "Science",
+  "description": "Human body, health, physics and chemistry of daily life, energy, light, sound and electricity.",
+  "related_exams": [
+   "ppsc",
+   "kppsc",
+   "spsc",
+   "bpsc",
+   "nts"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "general-science",
+  "name": "General Science",
+  "group": "Science",
+  "description": "Biology basics, earth and space, weather, climate and the scientific method.",
+  "related_exams": [
+   "nts",
+   "ots",
+   "pts",
+   "teaching"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "computer-science",
+  "name": "Computer Science",
+  "group": "Computer",
+  "description": "Computer fundamentals, hardware, software, networking, databases and programming basics.",
+  "related_exams": [
+   "fpsc",
+   "ppsc",
+   "banking",
+   "federal-government"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "information-technology",
+  "name": "Information Technology",
+  "group": "Computer",
+  "description": "MS Office basics, internet, cyber security, abbreviations and digital literacy.",
+  "related_exams": [
+   "ppsc",
+   "nts",
+   "banking",
+   "teaching"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "mathematics",
+  "name": "Mathematics",
+  "group": "Maths & Reasoning",
+  "description": "Number system, fractions, algebra, geometry and mensuration.",
+  "related_exams": [
+   "nts",
+   "ots",
+   "pts",
+   "armed-forces",
+   "banking"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "quantitative-aptitude",
+  "name": "Quantitative Aptitude",
+  "group": "Maths & Reasoning",
+  "description": "Percentages, ratio, averages, profit and loss, interest, time-work and speed-distance.",
+  "related_exams": [
+   "banking",
+   "nts",
+   "fpsc",
+   "armed-forces"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "analytical-reasoning",
+  "name": "Analytical Reasoning",
+  "group": "Maths & Reasoning",
+  "description": "Number and letter series, coding-decoding and pattern recognition.",
+  "related_exams": [
+   "css",
+   "nts",
+   "banking",
+   "armed-forces"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "logical-reasoning",
+  "name": "Logical Reasoning",
+  "group": "Maths & Reasoning",
+  "description": "Blood relations, direction sense, statements and logical puzzles.",
+  "related_exams": [
+   "css",
+   "nts",
+   "banking"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "geography",
+  "name": "Geography",
+  "group": "General",
+  "description": "Physical and human geography basics, maps, continents, oceans and climate zones.",
+  "related_exams": [
+   "css",
+   "ppsc",
+   "teaching"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "world-history",
+  "name": "World History",
+  "group": "General",
+  "description": "Major civilisations, world wars and turning points in modern history.",
+  "related_exams": [
+   "css",
+   "fpsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "international-relations",
+  "name": "International Relations",
+  "group": "General",
+  "description": "States, diplomacy, international organisations and Pakistan's foreign relations concepts.",
+  "related_exams": [
+   "css",
+   "fpsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "economics",
+  "name": "Economics",
+  "group": "General",
+  "description": "Demand and supply, markets, money, banking and basic economic concepts.",
+  "related_exams": [
+   "css",
+   "banking",
+   "fpsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "political-science",
+  "name": "Political Science",
+  "group": "General",
+  "description": "State, government, democracy, political systems and ideologies.",
+  "related_exams": [
+   "css",
+   "pms"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "constitution-and-governance",
+  "name": "Constitution and Governance",
+  "group": "Pakistan",
+  "description": "Constitutions of Pakistan, federal system, parliament, judiciary and governance.",
+  "related_exams": [
+   "css",
+   "pms",
+   "fpsc",
+   "ppsc"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "basic-law",
+  "name": "Basic Law",
+  "group": "General",
+  "description": "Basic legal concepts, courts, rights and legal terminology for law-related posts.",
+  "related_exams": [
+   "fpsc",
+   "ppsc",
+   "police"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ },
+ {
+  "slug": "general-intelligence",
+  "name": "General Intelligence",
+  "group": "Maths & Reasoning",
+  "description": "Verbal and non-verbal intelligence, odd-one-out, analogies and pattern questions.",
+  "related_exams": [
+   "armed-forces",
+   "police",
+   "nts",
+   "sts"
+  ],
+  "revision_guidance": "Revise topic by topic: read the module, note the key points, then attempt the linked practice MCQs and review every explanation — including for questions you answered correctly."
+ }
+]

@@ -1,0 +1,312 @@
+[
+  {
+    "slug": "maths-formulas-quick-revision",
+    "subject_slug": "mathematics",
+    "title": "Maths Formulas — Quick Revision",
+    "type": "Formulas",
+    "summary": "Essential arithmetic, algebra and geometry formulas most often needed in competitive-exam MCQs.",
+    "body": [
+      "Most exam mathematics is arithmetic and basic algebra done quickly and accurately. Learn each formula with one worked example, then practise recognising which formula a question is asking for before you start calculating.",
+      "Percentage, ratio, average and profit-and-loss questions appear in almost every paper. Geometry questions usually need only area, perimeter, circumference and the Pythagoras theorem, so master those rather than advanced theorems.",
+      "Write units beside every answer and sanity-check the size of the result. A common trap is mixing radius with diameter, or hours with minutes, so convert units first."
+    ],
+    "items": [
+      "Percentage = (part / whole) x 100",
+      "Average = sum of values / number of values",
+      "Simple interest = (Principal x Rate x Time) / 100",
+      "Profit % = (profit / cost price) x 100",
+      "Speed = distance / time",
+      "Area of rectangle = length x width",
+      "Area of triangle = (1/2) x base x height",
+      "Area of circle = pi x r^2; circumference = 2 x pi x r",
+      "Pythagoras: hypotenuse^2 = base^2 + perpendicular^2",
+      "(a+b)^2 = a^2 + 2ab + b^2; a^2 - b^2 = (a-b)(a+b)",
+      "Sum of angles in a triangle = 180 degrees",
+      "1 km = 1000 m; 1 hour = 60 minutes = 3600 seconds"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "pakistan-timeline-important-dates",
+    "subject_slug": "pakistan-affairs",
+    "title": "Pakistan Timeline — Important Dates",
+    "type": "Timeline",
+    "summary": "Key dates from 1857 to the 1973 Constitution that recur in Pakistan Affairs papers.",
+    "body": [
+      "Pakistan Affairs questions frequently test the sequence of the freedom movement and constitutional development. Learn the events in order and attach one fact to each date, such as the place or the person associated with it.",
+      "The movement phase runs from 1857 through the founding of the Muslim League, the Lucknow Pact, the Allahabad Address and the Lahore Resolution to independence in 1947. The constitutional phase then runs through the Objectives Resolution and the three constitutions of 1956, 1962 and 1973.",
+      "Revise by covering the years and recalling the events, then reversing the exercise. Dates asked most often are 1906, 1940, 1947, 1956 and 1973."
+    ],
+    "items": [
+      "1857 — War of Independence against British rule",
+      "1906 — All-India Muslim League founded at Dhaka",
+      "1916 — Lucknow Pact between Congress and Muslim League",
+      "1930 — Allama Iqbal's Allahabad Address",
+      "1940 — Lahore Resolution passed",
+      "14 August 1947 — Independence of Pakistan",
+      "1949 — Objectives Resolution passed by the Constituent Assembly",
+      "1956 — First Constitution of Pakistan enforced",
+      "1960 — Indus Waters Treaty signed with India",
+      "1962 — Second Constitution of Pakistan",
+      "1971 — East Pakistan separated as Bangladesh",
+      "1973 — Third (current) Constitution of Pakistan"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "english-grammar-golden-rules",
+    "subject_slug": "english-grammar",
+    "title": "English Grammar — Golden Rules",
+    "type": "Revision Note",
+    "summary": "High-yield grammar rules for error-spotting, sentence correction and fill-in-the-blank questions.",
+    "body": [
+      "Most grammar MCQs test a small set of rules: subject-verb agreement, tense consistency, articles, prepositions, pronouns and parallelism. Identify the subject and verb of a sentence first; many wrong options break their agreement.",
+      "Keep tenses consistent unless the time clearly changes, and check that pronouns agree with the nouns they replace in number and gender. Lists must follow parallel structure, so 'reading, writing and to speak' is wrong while 'reading, writing and speaking' is right.",
+      "For prepositions, learn fixed pairs such as 'interested in', 'depend on', 'good at' and 'married to'. Read the corrected sentence aloud in your head; the right option usually sounds natural and is grammatically complete."
+    ],
+    "items": [
+      "Singular subject takes singular verb: 'He goes', not 'He go'",
+      "Subjects joined by 'and' usually take a plural verb",
+      "Use 'a' before consonant sounds, 'an' before vowel sounds",
+      "Use 'the' for specific or already-mentioned nouns",
+      "Each, every, anyone and everybody take singular verbs",
+      "Comparative for two ('better'), superlative for three or more ('best')",
+      "'Since' with a point of time, 'for' with a duration",
+      "Fixed pairs: interested in, depend on, good at, afraid of",
+      "Parallel lists: reading, writing and speaking",
+      "A pronoun must agree with its antecedent in number"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "pakistan-geography-important-facts",
+    "subject_slug": "geography",
+    "title": "Pakistan Geography — Important Facts",
+    "type": "Important Facts",
+    "summary": "Stable physical-geography facts about Pakistan: peaks, rivers, deserts and regions.",
+    "body": [
+      "Physical geography questions on Pakistan focus on the northern mountains, the Indus river system, deserts and the coastline. K2 in the Karakoram is the highest peak in Pakistan and the second-highest in the world, while Nanga Parbat lies in the Himalayas.",
+      "The Indus is Pakistan's longest river, flowing from the Tibetan Plateau through Gilgit-Baltistan and the plains to the Arabian Sea near Thatta. Its major tributaries include the Jhelum, Chenab, Ravi, Beas and Sutlej.",
+      "Balochistan is the largest province by area. The Thar desert lies in Sindh, Cholistan in Punjab, and the Makran coast runs along Balochistan on the Arabian Sea."
+    ],
+    "items": [
+      "K2 (about 8,611 m) — highest peak in Pakistan, in the Karakoram",
+      "Nanga Parbat — in the Himalayas",
+      "Indus — longest river of Pakistan, ends in the Arabian Sea",
+      "Major Indus tributaries: Jhelum, Chenab, Ravi, Beas, Sutlej",
+      "Balochistan — largest province by area",
+      "Thar desert — in Sindh",
+      "Cholistan desert — in Punjab",
+      "Makran coast — Balochistan's Arabian Sea coastline",
+      "Khyber Pass — links Pakistan with Afghanistan",
+      "Potohar Plateau — in northern Punjab",
+      "Hindu Kush — mountain range in the north-west",
+      "Indus delta — near Thatta, Sindh"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "computer-abbreviations-list",
+    "subject_slug": "computer-science",
+    "title": "Computer Abbreviations List",
+    "type": "Definitions",
+    "summary": "Common computer and IT abbreviations asked in general-knowledge and computer sections.",
+    "body": [
+      "Abbreviation questions are free marks if revised once. Group them by theme: hardware (CPU, RAM, ROM, SSD), internet (URL, HTTP, HTML) and networks (LAN, WAN).",
+      "Remember that RAM is volatile working memory that clears when power is off, while ROM holds permanent startup instructions. An SSD stores data on flash memory with no moving parts, unlike a traditional hard disk.",
+      "For internet terms, a URL is the address of a resource, HTTP is the protocol used to transfer web pages, and HTML is the language used to structure them."
+    ],
+    "items": [
+      "CPU — Central Processing Unit",
+      "RAM — Random Access Memory",
+      "ROM — Read Only Memory",
+      "SSD — Solid State Drive",
+      "USB — Universal Serial Bus",
+      "URL — Uniform Resource Locator",
+      "HTTP — HyperText Transfer Protocol",
+      "HTML — HyperText Markup Language",
+      "LAN — Local Area Network",
+      "WAN — Wide Area Network",
+      "GUI — Graphical User Interface",
+      "PDF — Portable Document Format"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "islamic-studies-important-facts",
+    "subject_slug": "islamic-studies",
+    "title": "Islamic Studies — Important Facts",
+    "type": "Important Facts",
+    "summary": "Core facts on the five pillars, the Quran and key events of early Islamic history.",
+    "body": [
+      "Islamic Studies papers test the five pillars of Islam — Shahada, Salah, Zakat, Sawm (fasting in Ramadan) and Hajj — together with basic Quranic knowledge and the Seerat of the Prophet Muhammad (peace be upon him).",
+      "The first revelation was received in Cave Hira near Makkah. The Hijra, the migration from Makkah to Madinah in 622 CE, marks the start of the Islamic (Hijri) calendar.",
+      "The Quran contains 114 surahs. Al-Baqarah is the longest surah and Al-Kawthar the shortest. Hajj is performed in the month of Dhul-Hijjah."
+    ],
+    "items": [
+      "Five pillars: Shahada, Salah, Zakat, Sawm, Hajj",
+      "First revelation received in Cave Hira",
+      "Hijra to Madinah in 622 CE — start of the Hijri calendar",
+      "The Quran has 114 surahs",
+      "Al-Baqarah — longest surah of the Quran",
+      "Al-Kawthar — shortest surah of the Quran",
+      "Fasting is observed in the month of Ramadan",
+      "Hajj is performed in Dhul-Hijjah",
+      "Zakat is obligatory charity on qualifying wealth",
+      "Makkah is the birthplace of the Prophet Muhammad (PBUH)"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "everyday-science-important-facts",
+    "subject_slug": "everyday-science",
+    "title": "Everyday Science — Important Facts",
+    "type": "Important Facts",
+    "summary": "Basic science facts from physics, chemistry and biology commonly asked in screening tests.",
+    "body": [
+      "Everyday Science mixes simple physics, chemistry and biology. Water is H2O and boils at 100 degrees Celsius at sea level; the pH of a neutral solution is 7 at 25 degrees Celsius.",
+      "Plants make food by photosynthesis using sunlight, water and carbon dioxide, releasing oxygen. The human body temperature is normally about 37 degrees Celsius, and sunlight helps the body produce vitamin D.",
+      "In physics, remember that the speed of light in vacuum is about 300,000 km per second, power is measured in watts, and the Earth takes about 365.25 days to orbit the Sun, which is why leap years occur."
+    ],
+    "items": [
+      "Water's chemical formula is H2O",
+      "Water boils at 100 degrees Celsius at sea level",
+      "Neutral pH is 7 (at 25 degrees Celsius)",
+      "Photosynthesis: plants use sunlight, water and CO2, releasing oxygen",
+      "Normal human body temperature is about 37 degrees Celsius",
+      "Sunlight helps the body produce vitamin D",
+      "Speed of light in vacuum is about 300,000 km/s",
+      "Unit of power is the watt",
+      "Earth orbits the Sun in about 365.25 days",
+      "Iron deficiency can cause anaemia"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "constitution-1973-key-points",
+    "subject_slug": "constitution-and-governance",
+    "title": "Constitution of 1973 — Key Points",
+    "type": "Revision Note",
+    "summary": "Structure, institutions and landmark articles of Pakistan's 1973 Constitution.",
+    "body": [
+      "The 1973 Constitution established Pakistan as a federal parliamentary republic. The President is head of state, while the Prime Minister is head of government and is accountable to the National Assembly.",
+      "Parliament consists of the National Assembly and the Senate. Fundamental Rights are guaranteed in Articles 8 to 28, and Article 2 declares Islam the state religion. The Council of Common Interests coordinates between the federation and provinces, and the National Finance Commission award under Article 160 distributes revenues.",
+      "The 18th Amendment of 2010 significantly increased provincial autonomy and removed the concurrent legislative list. Revise article numbers together with their subject, as papers often ask both."
+    ],
+    "items": [
+      "Federal parliamentary system; PM is head of government",
+      "President is head of state",
+      "Parliament = National Assembly + Senate",
+      "Article 2 — Islam is the state religion",
+      "Articles 8-28 — Fundamental Rights",
+      "Article 160 — National Finance Commission",
+      "Council of Common Interests — federation-province coordination",
+      "18th Amendment (2010) — greater provincial autonomy",
+      "Judiciary headed by the Supreme Court of Pakistan",
+      "Senate represents the provinces with equal seats per province"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "international-organizations-headquarters",
+    "subject_slug": "international-relations",
+    "title": "International Organizations — Headquarters",
+    "type": "Important Facts",
+    "summary": "Headquarters cities of major international organisations, a staple of GK papers.",
+    "body": [
+      "Headquarters questions are among the most repeated in general knowledge. Group them by city: New York hosts the UN and UNICEF, Geneva hosts WHO, ILO and WTO, and Washington DC hosts the IMF and World Bank.",
+      "Paris is home to UNESCO, Rome to the FAO, Vienna to the IAEA and Manila to the Asian Development Bank. The headquarters of the Organisation of Islamic Cooperation (OIC) is in Jeddah, Saudi Arabia.",
+      "Learn each organisation's full name with its city, because options often mix similar-sounding bodies such as IMF and World Bank, which share a city but have different functions."
+    ],
+    "items": [
+      "United Nations (UN) — New York, USA",
+      "UNICEF — New York, USA",
+      "World Health Organization (WHO) — Geneva, Switzerland",
+      "International Labour Organization (ILO) — Geneva, Switzerland",
+      "World Trade Organization (WTO) — Geneva, Switzerland",
+      "International Monetary Fund (IMF) — Washington DC, USA",
+      "World Bank — Washington DC, USA",
+      "UNESCO — Paris, France",
+      "Food and Agriculture Organization (FAO) — Rome, Italy",
+      "International Atomic Energy Agency (IAEA) — Vienna, Austria",
+      "Asian Development Bank (ADB) — Manila, Philippines",
+      "Organisation of Islamic Cooperation (OIC) — Jeddah, Saudi Arabia"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "economics-key-definitions",
+    "subject_slug": "economics",
+    "title": "Economics — Key Definitions",
+    "type": "Definitions",
+    "summary": "One-line definitions of core economics terms for MCQs and short questions.",
+    "body": [
+      "Economics MCQs reward precise definitions. Demand and supply describe quantities buyers and sellers are willing to trade at each price, and equilibrium is where the two quantities match.",
+      "Macro terms describe the whole economy: GDP measures production within a country, inflation is a general rise in prices, and fiscal and monetary policy are the government's and central bank's tools respectively.",
+      "Micro terms describe markets and choices: monopoly means one seller, opportunity cost is the next best alternative forgone, and elasticity measures responsiveness to price change."
+    ],
+    "items": [
+      "Demand — quantity buyers are willing and able to buy at each price",
+      "Supply — quantity sellers are willing and able to sell at each price",
+      "Equilibrium — price where quantity supplied equals quantity demanded",
+      "GDP — value of final goods and services produced within a country in a period",
+      "Inflation — sustained general rise in the price level",
+      "Fiscal policy — government taxation and spending",
+      "Monetary policy — central bank control of money supply and interest rates",
+      "Monopoly — market with a single seller",
+      "Opportunity cost — value of the next best alternative forgone",
+      "Elasticity — responsiveness of quantity to a price change",
+      "Comparative advantage — producing at lower opportunity cost than others"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "precis-writing-guide",
+    "subject_slug": "precis-and-composition",
+    "title": "Precis Writing Guide",
+    "type": "Preparation Guide",
+    "summary": "How to write a precis that keeps the author's meaning in about one-third of the words.",
+    "body": [
+      "A precis is a faithful summary in your own words, usually about one-third of the original length. Read the passage twice: first for the overall argument, then to mark the main points and drop examples, repetitions and decorative language.",
+      "Draft the precis in the third person and past tense where suitable, keeping the author's order of ideas. Do not add your own opinions, examples or conclusions, and do not copy whole sentences from the passage.",
+      "Give the precis a short title that captures the central theme, count your words, and revise for clarity. A good precis reads as a complete, connected piece of writing, not a list of fragments."
+    ],
+    "items": [
+      "Target length: about one-third of the original passage",
+      "Read twice; underline main points, ignore examples",
+      "Write in your own words — do not copy sentences",
+      "Use third person; avoid 'I' and direct speech",
+      "Add nothing of your own: no opinions or new examples",
+      "Keep the author's order of ideas",
+      "Give a short, meaningful title",
+      "Count words and state the count if required",
+      "Revise for grammar, clarity and flow"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  },
+  {
+    "slug": "exam-preparation-guide-general",
+    "subject_slug": "general-knowledge",
+    "title": "Exam Preparation Guide — General",
+    "type": "Preparation Guide",
+    "summary": "A practical routine for competitive-exam preparation: syllabus, practice and revision.",
+    "body": [
+      "Start from the official syllabus and past papers of the exam you are targeting, because commissions repeat themes even when questions change. Divide subjects into daily blocks and keep one slot purely for MCQs practice under time limits.",
+      "Revise with short notes and one-line facts, and maintain an error notebook: every wrong MCQ goes in with the correct fact, reviewed weekly. This converts mistakes into marks faster than re-reading whole chapters.",
+      "In the final weeks, attempt full mock papers in exam conditions, then analyse weak areas rather than starting new material. Sleep, a fixed routine and arriving with required documents matter as much as last-day cramming."
+    ],
+    "items": [
+      "Begin with the official syllabus and past papers",
+      "Practise MCQs daily under time limits",
+      "Keep an error notebook and review it weekly",
+      "Revise from short notes and one-line facts",
+      "Attempt full mock papers in exam conditions",
+      "Focus final weeks on weak areas, not new topics",
+      "Learn elimination: remove clearly wrong options first",
+      "Read each question fully before looking at options",
+      "Maintain sleep and a fixed study routine",
+      "Carry required documents and reach the centre early"
+    ],
+    "source_note": "Original study note — verify against standard textbooks"
+  }
+]

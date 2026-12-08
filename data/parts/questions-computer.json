@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "cs-001",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Which sequence correctly shows the basic working cycle of a computer?",
+    "options": [
+      "Input, processing, output",
+      "Output, input, processing",
+      "Processing, output, input",
+      "Storage, output, input"
+    ],
+    "answer_index": 0,
+    "explanation": "A computer takes input, processes it, and then produces output; storage may occur at any stage.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-002",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Raw facts and figures that have not yet been processed are called:",
+    "options": [
+      "Programs",
+      "Files",
+      "Data",
+      "Information"
+    ],
+    "answer_index": 2,
+    "explanation": "Data are raw facts; once processed into a meaningful form they become information.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-003",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Which of the following is hardware?",
+    "options": [
+      "Web browser",
+      "Keyboard",
+      "Operating system",
+      "Word processor"
+    ],
+    "answer_index": 1,
+    "explanation": "A keyboard is a physical device, so it is hardware; the others are software.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-004",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Which component is commonly called the brain of the computer?",
+    "options": [
+      "Monitor",
+      "Hard drive",
+      "Printer",
+      "CPU"
+    ],
+    "answer_index": 3,
+    "explanation": "The central processing unit (CPU) performs calculations and controls the computer's operations.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-005",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Software is best described as:",
+    "options": [
+      "Electricity supplied to a computer",
+      "A type of storage device",
+      "The physical parts of a computer",
+      "A set of instructions that tells hardware what to do"
+    ],
+    "answer_index": 3,
+    "explanation": "Software consists of programs and instructions; hardware is the physical equipment.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-006",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "The main purpose of storage in a computer is to:",
+    "options": [
+      "Increase screen brightness",
+      "Keep data and programs for later use",
+      "Display images on screen",
+      "Connect to the internet"
+    ],
+    "answer_index": 1,
+    "explanation": "Storage retains files and programs even when the computer is switched off.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-007",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "Which device can act as both an input and an output device?",
+    "options": [
+      "Keyboard",
+      "Speaker",
+      "Touchscreen",
+      "Scanner"
+    ],
+    "answer_index": 2,
+    "explanation": "A touchscreen displays output and also accepts touch input.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-008",
+    "subject_slug": "computer-science",
+    "topic_slug": "computer-fundamentals",
+    "topic": "Computer Fundamentals",
+    "question": "A student's average marks calculated from individual subject marks are an example of:",
+    "options": [
+      "Information",
+      "Hardware",
+      "Firmware",
+      "Data"
+    ],
+    "answer_index": 0,
+    "explanation": "Processed data presented in a meaningful form is information.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-009",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Which memory loses its contents when the computer is switched off?",
+    "options": [
+      "SSD",
+      "RAM",
+      "ROM",
+      "Hard drive"
+    ],
+    "answer_index": 1,
+    "explanation": "RAM is volatile working memory, so its contents disappear without power.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-010",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Firmware needed when a computer starts up is typically stored in:",
+    "options": [
+      "RAM",
+      "Cache memory",
+      "A printer",
+      "ROM"
+    ],
+    "answer_index": 3,
+    "explanation": "ROM holds start-up firmware that must remain available when power is off.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-011",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Which statement about an SSD is correct?",
+    "options": [
+      "It stores data in flash memory with no moving parts",
+      "It has a moving read/write head",
+      "It can only store printed documents",
+      "It uses spinning magnetic platters"
+    ],
+    "answer_index": 0,
+    "explanation": "Solid-state drives use flash memory and have no moving parts, unlike hard disk drives.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-012",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "The arithmetic logic unit (ALU) of a processor performs:",
+    "options": [
+      "File storage",
+      "Printing and scanning",
+      "Arithmetic and logical operations",
+      "Internet browsing"
+    ],
+    "answer_index": 2,
+    "explanation": "The ALU carries out calculations and logical comparisons such as greater-than tests.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-013",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Processor clock speed is commonly measured in:",
+    "options": [
+      "Gigabytes",
+      "Pixels",
+      "Gigahertz",
+      "Volts"
+    ],
+    "answer_index": 2,
+    "explanation": "Clock speed is measured in hertz; modern processors are rated in gigahertz (GHz).",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-014",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Which of the following is an input device?",
+    "options": [
+      "Scanner",
+      "Printer",
+      "Speaker",
+      "Monitor"
+    ],
+    "answer_index": 0,
+    "explanation": "A scanner sends images or documents into the computer, so it is an input device.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-015",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "Which of the following is an output device?",
+    "options": [
+      "Keyboard",
+      "Mouse",
+      "Microphone",
+      "Printer"
+    ],
+    "answer_index": 3,
+    "explanation": "A printer produces a hard copy, which is output from the computer.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-016",
+    "subject_slug": "computer-science",
+    "topic_slug": "hardware",
+    "topic": "Computer Hardware",
+    "question": "The main circuit board that connects the processor, memory and other components is the:",
+    "options": [
+      "Monitor",
+      "Motherboard",
+      "Modem",
+      "Mouse pad"
+    ],
+    "answer_index": 1,
+    "explanation": "The motherboard is the main board to which the CPU, RAM and other components connect.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-017",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "The main job of an operating system is to:",
+    "options": [
+      "Manage hardware, files and running programs",
+      "Print documents",
+      "Connect cables",
+      "Write letters automatically"
+    ],
+    "answer_index": 0,
+    "explanation": "The operating system manages resources and provides a platform for applications.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-018",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "A graphical user interface (GUI) mainly uses:",
+    "options": [
+      "Voice only",
+      "Only typed commands",
+      "Windows, icons and menus",
+      "Paper forms"
+    ],
+    "answer_index": 2,
+    "explanation": "A GUI lets users interact through windows, icons, menus and a pointer.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-019",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "The process of loading the operating system into memory when a computer starts is called:",
+    "options": [
+      "Formatting",
+      "Booting",
+      "Browsing",
+      "Compressing"
+    ],
+    "answer_index": 1,
+    "explanation": "Booting is the start-up process that loads the operating system.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-020",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "Which of the following is application software?",
+    "options": [
+      "Device driver",
+      "Firmware",
+      "Operating system",
+      "Word processor"
+    ],
+    "answer_index": 3,
+    "explanation": "A word processor helps users perform a specific task, so it is application software.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-021",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "Antivirus software is best classified as:",
+    "options": [
+      "A web browser",
+      "Hardware",
+      "An operating system kernel",
+      "Utility software"
+    ],
+    "answer_index": 3,
+    "explanation": "Antivirus tools are utilities that maintain and protect the system.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-022",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "In a command-line interface, the user mainly interacts by:",
+    "options": [
+      "Clicking icons",
+      "Typing commands",
+      "Touching the screen",
+      "Speaking only"
+    ],
+    "answer_index": 1,
+    "explanation": "A command-line interface accepts typed text commands.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-023",
+    "subject_slug": "computer-science",
+    "topic_slug": "software-operating-systems",
+    "topic": "Software and Operating Systems",
+    "question": "A file extension, such as .docx or .jpg, mainly indicates:",
+    "options": [
+      "The owner of the file",
+      "The date the file was printed",
+      "The type or format of the file",
+      "The file's size"
+    ],
+    "answer_index": 2,
+    "explanation": "The extension identifies the file format and helps the system choose an application to open it.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-024",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "A network covering a small area such as one office or home is a:",
+    "options": [
+      "LAN",
+      "Satellite network",
+      "WAN",
+      "MAN across a country"
+    ],
+    "answer_index": 0,
+    "explanation": "A local area network (LAN) covers a limited area such as a home or office.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-025",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "Which device connects different networks and directs traffic between them, including to the internet?",
+    "options": [
+      "Switch",
+      "Router",
+      "Monitor",
+      "Scanner"
+    ],
+    "answer_index": 1,
+    "explanation": "Routers forward traffic between networks; switches connect devices within a local network.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-026",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "Within a local network, a switch mainly:",
+    "options": [
+      "Stores all user passwords",
+      "Converts paper into images",
+      "Prints documents",
+      "Forwards data to the intended connected device"
+    ],
+    "answer_index": 3,
+    "explanation": "A switch forwards data frames to the specific device they are addressed to.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-027",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "An IP address is used to:",
+    "options": [
+      "Identify a device on an IP network",
+      "Charge a laptop battery",
+      "Measure screen size",
+      "Store a document"
+    ],
+    "answer_index": 0,
+    "explanation": "IP addresses identify devices so data can be routed to them.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-028",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "Data travelling across a network is commonly broken into smaller units called:",
+    "options": [
+      "Pixels",
+      "Cells",
+      "Packets",
+      "Slides"
+    ],
+    "answer_index": 2,
+    "explanation": "Networks split data into packets, which are reassembled at the destination.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-029",
+    "subject_slug": "computer-science",
+    "topic_slug": "networking",
+    "topic": "Computer Networking",
+    "question": "Which technology provides wireless local networking?",
+    "options": [
+      "HDMI",
+      "USB flash drive",
+      "Wi-Fi",
+      "Ethernet cable"
+    ],
+    "answer_index": 2,
+    "explanation": "Wi-Fi uses radio signals for wireless network connections; Ethernet is wired.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-030",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "In a database table, one row representing a single student is a:",
+    "options": [
+      "Record",
+      "Key",
+      "Field",
+      "Query"
+    ],
+    "answer_index": 0,
+    "explanation": "Each row in a table is a record about one item.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-031",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "In a database table, a column such as 'phone number' is a:",
+    "options": [
+      "Record",
+      "Table",
+      "Report",
+      "Field"
+    ],
+    "answer_index": 3,
+    "explanation": "Columns are fields; each field holds one type of data for every record.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-032",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "A primary key in a database table:",
+    "options": [
+      "Stores only photographs",
+      "Uniquely identifies each record",
+      "Deletes duplicate tables",
+      "Can repeat for every record"
+    ],
+    "answer_index": 1,
+    "explanation": "A primary key uniquely identifies each record, such as a student ID.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-033",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "Software used to create, query and maintain databases is called a:",
+    "options": [
+      "DBMS",
+      "Spreadsheet chart",
+      "Browser",
+      "Compiler"
+    ],
+    "answer_index": 0,
+    "explanation": "A database management system (DBMS) manages database creation, queries and maintenance.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-034",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "A database query is used to:",
+    "options": [
+      "Increase monitor brightness",
+      "Connect a printer",
+      "Retrieve records matching specified conditions",
+      "Format a hard drive"
+    ],
+    "answer_index": 2,
+    "explanation": "Queries retrieve data that matches given conditions, such as students in a particular class.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-035",
+    "subject_slug": "computer-science",
+    "topic_slug": "databases",
+    "topic": "Databases",
+    "question": "In a relational database, data are mainly organised into:",
+    "options": [
+      "Audio tracks",
+      "Tables of rows and columns",
+      "Web pages",
+      "Slides"
+    ],
+    "answer_index": 1,
+    "explanation": "Relational databases store data in tables made of records (rows) and fields (columns).",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-036",
+    "subject_slug": "computer-science",
+    "topic_slug": "programming-basics",
+    "topic": "Programming Basics",
+    "question": "An algorithm is:",
+    "options": [
+      "A storage device",
+      "A computer virus",
+      "A type of monitor",
+      "A step-by-step method for solving a problem"
+    ],
+    "answer_index": 3,
+    "explanation": "An algorithm is a clear sequence of steps that solves a problem.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-037",
+    "subject_slug": "computer-science",
+    "topic_slug": "programming-basics",
+    "topic": "Programming Basics",
+    "question": "In programming, a variable is used to:",
+    "options": [
+      "Print a document",
+      "Connect two computers",
+      "Display a web page",
+      "Store a value that can change during execution"
+    ],
+    "answer_index": 3,
+    "explanation": "Variables hold values that a program can read and update while running.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-038",
+    "subject_slug": "computer-science",
+    "topic_slug": "programming-basics",
+    "topic": "Programming Basics",
+    "question": "Which programming structure repeats a set of steps?",
+    "options": [
+      "Comment",
+      "Loop",
+      "Data type",
+      "Variable"
+    ],
+    "answer_index": 1,
+    "explanation": "Loops repeat instructions while a condition holds or for a set number of times.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-039",
+    "subject_slug": "computer-science",
+    "topic_slug": "programming-basics",
+    "topic": "Programming Basics",
+    "question": "An error in a program is commonly called a:",
+    "options": [
+      "Pixel",
+      "Byte",
+      "Bug",
+      "Packet"
+    ],
+    "answer_index": 2,
+    "explanation": "Program errors are called bugs; finding and fixing them is debugging.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-040",
+    "subject_slug": "computer-science",
+    "topic_slug": "programming-basics",
+    "topic": "Programming Basics",
+    "question": "A compiler mainly:",
+    "options": [
+      "Translates source code into machine-executable form",
+      "Repairs hardware faults",
+      "Connects a computer to Wi-Fi",
+      "Stores files in the cloud"
+    ],
+    "answer_index": 0,
+    "explanation": "A compiler translates program source code into a form the computer can execute.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-041",
+    "subject_slug": "computer-science",
+    "topic_slug": "data-representation",
+    "topic": "Data Representation",
+    "question": "How many bits are there in one byte?",
+    "options": [
+      "16",
+      "8",
+      "1024",
+      "4"
+    ],
+    "answer_index": 1,
+    "explanation": "One byte consists of 8 bits.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-042",
+    "subject_slug": "computer-science",
+    "topic_slug": "data-representation",
+    "topic": "Data Representation",
+    "question": "The binary number 1010 is equal to which decimal number?",
+    "options": [
+      "12",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer_index": 3,
+    "explanation": "1010 in binary is 8 + 0 + 2 + 0 = 10 in decimal.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-043",
+    "subject_slug": "computer-science",
+    "topic_slug": "data-representation",
+    "topic": "Data Representation",
+    "question": "The binary number 1101 is equal to which decimal number?",
+    "options": [
+      "13",
+      "11",
+      "12",
+      "15"
+    ],
+    "answer_index": 0,
+    "explanation": "1101 in binary is 8 + 4 + 0 + 1 = 13 in decimal.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-044",
+    "subject_slug": "computer-science",
+    "topic_slug": "data-representation",
+    "topic": "Data Representation",
+    "question": "Decimal number 5 written in binary is:",
+    "options": [
+      "110",
+      "111",
+      "101",
+      "100"
+    ],
+    "answer_index": 2,
+    "explanation": "5 = 4 + 1, which is 101 in binary.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-045",
+    "subject_slug": "computer-science",
+    "topic_slug": "data-representation",
+    "topic": "Data Representation",
+    "question": "Which of the following is the largest unit of storage?",
+    "options": [
+      "Gigabyte (GB)",
+      "Kilobyte (KB)",
+      "Terabyte (TB)",
+      "Megabyte (MB)"
+    ],
+    "answer_index": 2,
+    "explanation": "A terabyte is larger than a gigabyte, megabyte and kilobyte.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-046",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "Microsoft Word is mainly used for:",
+    "options": [
+      "Creating and formatting documents",
+      "Managing databases only",
+      "Editing videos",
+      "Designing computer chips"
+    ],
+    "answer_index": 0,
+    "explanation": "Word is a word processor for documents such as letters and reports.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-047",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "Microsoft Excel is mainly used for:",
+    "options": [
+      "Sending email",
+      "Browsing the web",
+      "Presentations",
+      "Spreadsheets, calculations and charts"
+    ],
+    "answer_index": 3,
+    "explanation": "Excel organises data in rows and columns and performs calculations with formulas.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-048",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "Microsoft PowerPoint is mainly used for:",
+    "options": [
+      "Antivirus protection",
+      "Presentation slides",
+      "Spreadsheets",
+      "Databases"
+    ],
+    "answer_index": 1,
+    "explanation": "PowerPoint builds presentation slides combining text and media.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-049",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In most office applications, the keyboard shortcut Ctrl+C is used to:",
+    "options": [
+      "Copy",
+      "Cut",
+      "Paste",
+      "Save"
+    ],
+    "answer_index": 0,
+    "explanation": "Ctrl+C copies the selected content to the clipboard.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-050",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In most office applications, the keyboard shortcut Ctrl+V is used to:",
+    "options": [
+      "Print",
+      "Find",
+      "Paste",
+      "Undo"
+    ],
+    "answer_index": 2,
+    "explanation": "Ctrl+V pastes content from the clipboard.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-051",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In most office applications, the keyboard shortcut Ctrl+X is used to:",
+    "options": [
+      "Redo",
+      "Cut",
+      "Copy",
+      "Save"
+    ],
+    "answer_index": 1,
+    "explanation": "Ctrl+X cuts the selected content, removing it and placing it on the clipboard.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-052",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In most office applications, the keyboard shortcut Ctrl+Z is used to:",
+    "options": [
+      "Zoom the page",
+      "Close the file",
+      "Select all text",
+      "Undo the last action"
+    ],
+    "answer_index": 3,
+    "explanation": "Ctrl+Z undoes the most recent action.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-053",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In most office applications, the keyboard shortcut Ctrl+S is used to:",
+    "options": [
+      "Select all",
+      "Spell-check",
+      "Search",
+      "Save"
+    ],
+    "answer_index": 3,
+    "explanation": "Ctrl+S saves the current document or file.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-054",
+    "subject_slug": "information-technology",
+    "topic_slug": "ms-office-basics",
+    "topic": "MS Office Basics",
+    "question": "In a spreadsheet, the cell reference B3 means:",
+    "options": [
+      "Cell number 23",
+      "Column B, row 3",
+      "Row B, column 3",
+      "The third worksheet"
+    ],
+    "answer_index": 1,
+    "explanation": "Cell references give the column letter first, then the row number: column B, row 3.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-055",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "DNS mainly performs which task?",
+    "options": [
+      "Prints web pages",
+      "Stores passwords",
+      "Translates domain names into IP addresses",
+      "Blocks all viruses"
+    ],
+    "answer_index": 2,
+    "explanation": "The Domain Name System converts human-readable domain names into IP addresses.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-056",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "A web browser is software used to:",
+    "options": [
+      "Request and display web pages",
+      "Write computer programs only",
+      "Increase RAM",
+      "Repair a hard drive"
+    ],
+    "answer_index": 0,
+    "explanation": "Browsers request pages from web servers and display them for the user.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-057",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "HTTPS differs from HTTP mainly because it:",
+    "options": [
+      "Displays only images",
+      "Encrypts communication between browser and server",
+      "Is only for email",
+      "Works without the internet"
+    ],
+    "answer_index": 1,
+    "explanation": "HTTPS adds encryption, protecting data sent between the browser and the server.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-058",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "In an email address, the part after the @ symbol is the:",
+    "options": [
+      "User name",
+      "Password",
+      "Subject",
+      "Domain name"
+    ],
+    "answer_index": 3,
+    "explanation": "An email address has a user name, then @, then the domain name.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-059",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "Which statement is correct?",
+    "options": [
+      "The internet is the network; the web is a service that runs on it",
+      "Email cannot use the internet",
+      "Browsers create the internet",
+      "The web and the internet are exactly the same thing"
+    ],
+    "answer_index": 0,
+    "explanation": "The internet is the underlying network; the web, email and messaging are services using it.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-060",
+    "subject_slug": "information-technology",
+    "topic_slug": "internet-web",
+    "topic": "Internet and the Web",
+    "question": "A URL is used to:",
+    "options": [
+      "Format a document",
+      "Measure internet speed",
+      "Identify the location of a web resource",
+      "Store a password"
+    ],
+    "answer_index": 2,
+    "explanation": "A Uniform Resource Locator gives the address of a resource on the web.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-061",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Phishing is best described as:",
+    "options": [
+      "Updating software regularly",
+      "Backing up files",
+      "Deceptive messages or sites that trick users into revealing sensitive information",
+      "Using a strong password"
+    ],
+    "answer_index": 2,
+    "explanation": "Phishing uses fake messages or websites to steal passwords and other sensitive data.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-062",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Ransomware is malware that typically:",
+    "options": [
+      "Locks or encrypts files and demands payment",
+      "Cleans temporary files",
+      "Improves Wi-Fi signal",
+      "Speeds up a computer"
+    ],
+    "answer_index": 0,
+    "explanation": "Ransomware encrypts or locks files and demands payment for their release.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-063",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Which password practice is safest?",
+    "options": [
+      "Use your date of birth only",
+      "Use the same short password everywhere",
+      "Share passwords with friends",
+      "Use a strong, unique password for each account"
+    ],
+    "answer_index": 3,
+    "explanation": "Strong unique passwords limit damage if one account is compromised.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-064",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Two-factor authentication improves security by:",
+    "options": [
+      "Removing the need for passwords entirely",
+      "Requiring a second verification step besides the password",
+      "Making the internet faster",
+      "Blocking all email"
+    ],
+    "answer_index": 1,
+    "explanation": "A second factor, such as a code on a phone, adds protection beyond the password.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-065",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Malware means:",
+    "options": [
+      "Malicious software designed to harm or exploit systems",
+      "A type of keyboard",
+      "A network cable",
+      "Useful office software"
+    ],
+    "answer_index": 0,
+    "explanation": "Malware includes viruses, worms, trojans and ransomware.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-066",
+    "subject_slug": "information-technology",
+    "topic_slug": "cyber-security",
+    "topic": "Cyber Security Basics",
+    "question": "Keeping software updated is important mainly because updates:",
+    "options": [
+      "Increase storage size",
+      "Change the screen colour",
+      "Fix known security weaknesses",
+      "Delete all files"
+    ],
+    "answer_index": 2,
+    "explanation": "Updates patch security holes that attackers could exploit.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-067",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "CPU stands for:",
+    "options": [
+      "Computer Personal Unit",
+      "Central Processing Unit",
+      "Central Program Utility",
+      "Control Processing User"
+    ],
+    "answer_index": 1,
+    "explanation": "CPU is the central processing unit.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-068",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "RAM stands for:",
+    "options": [
+      "Rapid Application Module",
+      "Remote Access Memory",
+      "Read Access Machine",
+      "Random Access Memory"
+    ],
+    "answer_index": 3,
+    "explanation": "RAM is random access memory, the computer's volatile working memory.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-069",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "URL stands for:",
+    "options": [
+      "United Resource Library",
+      "Universal Reference Link",
+      "Uniform Record Language",
+      "Uniform Resource Locator"
+    ],
+    "answer_index": 3,
+    "explanation": "URL is Uniform Resource Locator, the address of a web resource.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-070",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "HTTP stands for:",
+    "options": [
+      "High Transfer Text Program",
+      "HyperText Transfer Protocol",
+      "HyperText Transmission Page",
+      "Host Transfer Text Protocol"
+    ],
+    "answer_index": 1,
+    "explanation": "HTTP is the HyperText Transfer Protocol used for web communication.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-071",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "HTML stands for:",
+    "options": [
+      "HyperText Management Link",
+      "Host Text Markup Logic",
+      "HyperText Markup Language",
+      "High Text Machine Language"
+    ],
+    "answer_index": 2,
+    "explanation": "HTML is the HyperText Markup Language used to structure web pages.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-072",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "PDF stands for:",
+    "options": [
+      "Portable Document Format",
+      "Program Data Format",
+      "Personal Data File",
+      "Printed Document Form"
+    ],
+    "answer_index": 0,
+    "explanation": "PDF is Portable Document Format, designed to preserve layout across devices.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-073",
+    "subject_slug": "information-technology",
+    "topic_slug": "computer-abbreviations",
+    "topic": "Computer Abbreviations",
+    "question": "USB stands for:",
+    "options": [
+      "United System Board",
+      "Universal Serial Bus",
+      "Universal Storage Box",
+      "User Service Bus"
+    ],
+    "answer_index": 1,
+    "explanation": "USB is Universal Serial Bus, used to connect peripherals.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-074",
+    "subject_slug": "information-technology",
+    "topic_slug": "emerging-technology",
+    "topic": "Emerging Technology",
+    "question": "Artificial intelligence systems typically perform tasks such as speech recognition by:",
+    "options": [
+      "Avoiding computers",
+      "Printing documents",
+      "Using paper records",
+      "Learning patterns from data"
+    ],
+    "answer_index": 3,
+    "explanation": "AI systems commonly learn patterns from data to recognise speech, translate, or generate content.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-075",
+    "subject_slug": "information-technology",
+    "topic_slug": "emerging-technology",
+    "topic": "Emerging Technology",
+    "question": "Cloud computing mainly means:",
+    "options": [
+      "Using storage and software delivered over the internet",
+      "A faster keyboard",
+      "Storing files only on a USB drive",
+      "Computing during rainy weather"
+    ],
+    "answer_index": 0,
+    "explanation": "Cloud services provide storage and applications over the internet.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "pts",
+      "sts",
+      "police",
+      "armed-forces"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-076",
+    "subject_slug": "information-technology",
+    "topic_slug": "emerging-technology",
+    "topic": "Emerging Technology",
+    "question": "The Internet of Things (IoT) refers to:",
+    "options": [
+      "A single website",
+      "Offline calculators",
+      "Everyday devices connected to networks that send data and can be controlled remotely",
+      "Printed books with barcodes only"
+    ],
+    "answer_index": 2,
+    "explanation": "IoT connects devices such as meters and cameras so they can exchange data over networks.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "teaching",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-077",
+    "subject_slug": "information-technology",
+    "topic_slug": "digital-literacy",
+    "topic": "Digital Literacy",
+    "question": "Before trusting information found online, a careful user should check:",
+    "options": [
+      "How many times it was forwarded",
+      "Whether it has colourful images",
+      "The author or organisation, evidence, and consistency with other reliable sources",
+      "Only the headline"
+    ],
+    "answer_index": 2,
+    "explanation": "Reliable sources identify who produced them and provide evidence consistent with other trustworthy sources.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "federal-government",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-078",
+    "subject_slug": "information-technology",
+    "topic_slug": "digital-literacy",
+    "topic": "Digital Literacy",
+    "question": "Using someone else's text or images without permission or credit mainly violates:",
+    "options": [
+      "Copyright",
+      "Screen resolution",
+      "Wi-Fi rules",
+      "File naming"
+    ],
+    "answer_index": 0,
+    "explanation": "Copyright protects creators' work; reuse needs permission or proper credit where allowed.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts",
+      "other-public-sector"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-079",
+    "subject_slug": "information-technology",
+    "topic_slug": "digital-literacy",
+    "topic": "Digital Literacy",
+    "question": "Which information should never be shared with strangers online?",
+    "options": [
+      "Your favourite colour",
+      "The name of a public library",
+      "A published news headline",
+      "Passwords and verification codes"
+    ],
+    "answer_index": 3,
+    "explanation": "Passwords and verification codes must be kept private to protect accounts.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "kppsc",
+      "spsc",
+      "bpsc",
+      "ots"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  },
+  {
+    "id": "cs-080",
+    "subject_slug": "information-technology",
+    "topic_slug": "digital-literacy",
+    "topic": "Digital Literacy",
+    "question": "When you receive an unverified sensational message, the responsible action is to:",
+    "options": [
+      "Add more claims to it",
+      "Verify it from a reliable source before sharing",
+      "Send it to every contact",
+      "Forward it immediately"
+    ],
+    "answer_index": 1,
+    "explanation": "Checking a claim before sharing prevents spreading misinformation.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — verify against standard computer science references"
+  }
+]

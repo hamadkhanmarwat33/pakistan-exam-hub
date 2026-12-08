@@ -1,0 +1,50 @@
+{
+ "note": "Official sources preferred. Only URLs we are confident are official are listed; others are marked to-verify in examinations.json.",
+ "items": [
+  {
+   "name": "Federal Public Service Commission",
+   "url": "https://www.fpsc.gov.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "CSS Examination",
+   "url": "https://www.fpsc.gov.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Punjab Public Service Commission",
+   "url": "https://www.ppsc.gop.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Khyber Pakhtunkhwa Public Service Commission",
+   "url": "https://www.kppsc.gov.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Sindh Public Service Commission",
+   "url": "https://www.spsc.gov.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Balochistan Public Service Commission",
+   "url": "https://www.bpsc.gob.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "National Testing Service",
+   "url": "https://www.nts.org.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Open Testing Service",
+   "url": "https://www.ots.org.pk",
+   "status": "verified-known"
+  },
+  {
+   "name": "Pakistan Testing Service",
+   "url": "https://www.pts.org.pk",
+   "status": "verified-known"
+  }
+ ]
+}

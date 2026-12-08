@@ -1,0 +1,2114 @@
+[
+ {
+  "id": "pak-001",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "ideology-of-pakistan",
+  "topic": "Ideology of Pakistan",
+  "question": "The Two-Nation Theory holds that Muslims and Hindus of British India were:",
+  "options": [
+   "Two separate nations",
+   "Two provinces of one state",
+   "One culture with two languages",
+   "One nation with two religions"
+  ],
+  "answer_index": 0,
+  "explanation": "It held they differed in religion, culture and way of life and were separate nations.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-002",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "ideology-of-pakistan",
+  "topic": "Ideology of Pakistan",
+  "question": "The Lahore Resolution was passed on:",
+  "options": [
+   "14 August 1947",
+   "23 March 1940",
+   "3 June 1947",
+   "25 December 1940"
+  ],
+  "answer_index": 1,
+  "explanation": "The Muslim League passed it at Lahore on 23 March 1940.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-003",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "ideology-of-pakistan",
+  "topic": "Ideology of Pakistan",
+  "question": "The Objectives Resolution was passed by the Constituent Assembly in:",
+  "options": [
+   "1947",
+   "1956",
+   "1949",
+   "1973"
+  ],
+  "answer_index": 2,
+  "explanation": "It was passed in March 1949.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-004",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "ideology-of-pakistan",
+  "topic": "Ideology of Pakistan",
+  "question": "According to the Objectives Resolution, sovereignty over the entire universe belongs to:",
+  "options": [
+   "Parliament",
+   "The President",
+   "The people alone",
+   "Allah Almighty"
+  ],
+  "answer_index": 3,
+  "explanation": "It declares sovereignty belongs to Allah, exercised through elected representatives.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-005",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "muslims-in-subcontinent",
+  "topic": "Muslims in the Subcontinent",
+  "question": "Muhammad bin Qasim conquered Sindh in:",
+  "options": [
+   "712 CE",
+   "1001 CE",
+   "1192 CE",
+   "1526 CE"
+  ],
+  "answer_index": 0,
+  "explanation": "He defeated Raja Dahir in 712 CE.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-006",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "muslims-in-subcontinent",
+  "topic": "Muslims in the Subcontinent",
+  "question": "The Battle of Plassey (1757) was fought between the British East India Company and:",
+  "options": [
+   "Tipu Sultan",
+   "Siraj-ud-Daulah",
+   "Aurangzeb",
+   "Ranjit Singh"
+  ],
+  "answer_index": 1,
+  "explanation": "Siraj-ud-Daulah, Nawab of Bengal, was defeated at Plassey.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-007",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "muslims-in-subcontinent",
+  "topic": "Muslims in the Subcontinent",
+  "question": "After the War of Independence of 1857, Bahadur Shah Zafar was:",
+  "options": [
+   "Sent to London as ambassador",
+   "Made Governor-General",
+   "Exiled to Rangoon",
+   "Crowned again in Delhi"
+  ],
+  "answer_index": 2,
+  "explanation": "The last Mughal emperor was exiled to Rangoon (Yangon).",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-008",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "muslims-in-subcontinent",
+  "topic": "Muslims in the Subcontinent",
+  "question": "The Delhi Sultanate was founded by:",
+  "options": [
+   "Babur",
+   "Alauddin Khalji",
+   "Iltutmish",
+   "Qutb-ud-din Aibak"
+  ],
+  "answer_index": 3,
+  "explanation": "Qutb-ud-din Aibak founded the Mamluk dynasty of the Delhi Sultanate.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-009",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "sir-syed-ahmad-khan",
+  "topic": "Sir Syed Ahmad Khan",
+  "question": "Sir Syed Ahmad Khan founded the MAO College at:",
+  "options": [
+   "Aligarh",
+   "Karachi",
+   "Delhi",
+   "Lahore"
+  ],
+  "answer_index": 0,
+  "explanation": "The Muhammadan Anglo-Oriental College was founded at Aligarh in 1875.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-010",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "sir-syed-ahmad-khan",
+  "topic": "Sir Syed Ahmad Khan",
+  "question": "The Scientific Society founded by Sir Syed in 1864 mainly aimed to:",
+  "options": [
+   "Train soldiers",
+   "Translate modern works into Urdu",
+   "Publish a daily newspaper",
+   "Build railways"
+  ],
+  "answer_index": 1,
+  "explanation": "It translated English works on science and other subjects into Urdu.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-011",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "sir-syed-ahmad-khan",
+  "topic": "Sir Syed Ahmad Khan",
+  "question": "Sir Syed's reform journal was named:",
+  "options": [
+   "Zamindar",
+   "Comrade",
+   "Tahzib-ul-Akhlaq",
+   "Al-Hilal"
+  ],
+  "answer_index": 2,
+  "explanation": "Tahzib-ul-Akhlaq promoted social and educational reform.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-012",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "sir-syed-ahmad-khan",
+  "topic": "Sir Syed Ahmad Khan",
+  "question": "Sir Syed Ahmad Khan was born in:",
+  "options": [
+   "Lucknow",
+   "Agra",
+   "Aligarh",
+   "Delhi"
+  ],
+  "answer_index": 3,
+  "explanation": "He was born in Delhi in 1817.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-013",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "allama-iqbal",
+  "topic": "Allama Muhammad Iqbal",
+  "question": "Allama Iqbal delivered his famous Allahabad Address in:",
+  "options": [
+   "1930",
+   "1940",
+   "1946",
+   "1920"
+  ],
+  "answer_index": 0,
+  "explanation": "His presidential address at Allahabad was in 1930.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-014",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "allama-iqbal",
+  "topic": "Allama Muhammad Iqbal",
+  "question": "Allama Iqbal was born in:",
+  "options": [
+   "Karachi",
+   "Sialkot",
+   "Delhi",
+   "Lahore"
+  ],
+  "answer_index": 1,
+  "explanation": "He was born in Sialkot in 1877.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-015",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "allama-iqbal",
+  "topic": "Allama Muhammad Iqbal",
+  "question": "Asrar-e-Khudi is a famous work of:",
+  "options": [
+   "Faiz Ahmed Faiz",
+   "Sir Syed Ahmad Khan",
+   "Allama Iqbal",
+   "Mirza Ghalib"
+  ],
+  "answer_index": 2,
+  "explanation": "It is Iqbal's Persian poem on selfhood.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-016",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "allama-iqbal",
+  "topic": "Allama Muhammad Iqbal",
+  "question": "Iqbal's philosophy of 'Khudi' means:",
+  "options": [
+   "Renunciation of the world",
+   "Blind imitation",
+   "Political neutrality",
+   "Selfhood and self-realisation"
+  ],
+  "answer_index": 3,
+  "explanation": "Khudi is the strengthening and realisation of the self.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-017",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "quaid-e-azam",
+  "topic": "Quaid-e-Azam Muhammad Ali Jinnah",
+  "question": "Quaid-e-Azam Muhammad Ali Jinnah was born on:",
+  "options": [
+   "25 December 1876",
+   "11 September 1876",
+   "23 March 1876",
+   "14 August 1876"
+  ],
+  "answer_index": 0,
+  "explanation": "He was born in Karachi on 25 December 1876.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-018",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "quaid-e-azam",
+  "topic": "Quaid-e-Azam Muhammad Ali Jinnah",
+  "question": "Jinnah presented his Fourteen Points in:",
+  "options": [
+   "1916",
+   "1929",
+   "1940",
+   "1946"
+  ],
+  "answer_index": 1,
+  "explanation": "The Fourteen Points were presented in 1929.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-019",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "quaid-e-azam",
+  "topic": "Quaid-e-Azam Muhammad Ali Jinnah",
+  "question": "The first Governor-General of Pakistan was:",
+  "options": [
+   "Liaquat Ali Khan",
+   "Iskander Mirza",
+   "Muhammad Ali Jinnah",
+   "Khawaja Nazimuddin"
+  ],
+  "answer_index": 2,
+  "explanation": "Jinnah became the first Governor-General in 1947.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-020",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "quaid-e-azam",
+  "topic": "Quaid-e-Azam Muhammad Ali Jinnah",
+  "question": "Jinnah was called the 'Ambassador of Hindu-Muslim Unity' mainly for his role in:",
+  "options": [
+   "The Cabinet Mission",
+   "The 3 June Plan",
+   "The Lahore Resolution",
+   "The Lucknow Pact of 1916"
+  ],
+  "answer_index": 3,
+  "explanation": "He helped bring Congress and Muslim League together at Lucknow in 1916.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-021",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-movement",
+  "topic": "The Pakistan Movement",
+  "question": "The All-India Muslim League was founded in 1906 at:",
+  "options": [
+   "Dhaka",
+   "Karachi",
+   "Lahore",
+   "Delhi"
+  ],
+  "answer_index": 0,
+  "explanation": "It was founded at Dhaka in December 1906.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-022",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-movement",
+  "topic": "The Pakistan Movement",
+  "question": "The Nehru Report, rejected by the Muslim League, was presented in:",
+  "options": [
+   "1916",
+   "1928",
+   "1937",
+   "1946"
+  ],
+  "answer_index": 1,
+  "explanation": "The Nehru Report came in 1928.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-023",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-movement",
+  "topic": "The Pakistan Movement",
+  "question": "The Day of Deliverance (22 December 1939) marked:",
+  "options": [
+   "End of the Khilafat Movement",
+   "Passing of the Lahore Resolution",
+   "Resignation of Congress ministries",
+   "Founding of the Muslim League"
+  ],
+  "answer_index": 2,
+  "explanation": "Muslims celebrated the resignation of Congress provincial ministries.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-024",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-movement",
+  "topic": "The Pakistan Movement",
+  "question": "The Cabinet Mission visited India in:",
+  "options": [
+   "1947",
+   "1940",
+   "1942",
+   "1946"
+  ],
+  "answer_index": 3,
+  "explanation": "The Cabinet Mission came in 1946 to propose a constitutional plan.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-025",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "independence-1947",
+  "topic": "Independence 1947",
+  "question": "Pakistan came into being on:",
+  "options": [
+   "14 August 1947",
+   "23 March 1947",
+   "3 June 1947",
+   "15 August 1947"
+  ],
+  "answer_index": 0,
+  "explanation": "Independence Day is 14 August 1947.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-026",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "independence-1947",
+  "topic": "Independence 1947",
+  "question": "The plan for partition announced on 3 June 1947 is also called the:",
+  "options": [
+   "Cabinet Plan",
+   "Mountbatten Plan",
+   "Wavell Plan",
+   "Cripps Plan"
+  ],
+  "answer_index": 1,
+  "explanation": "It is known as the 3 June or Mountbatten Plan.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-027",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "independence-1947",
+  "topic": "Independence 1947",
+  "question": "The boundaries between India and Pakistan were drawn by the commission headed by:",
+  "options": [
+   "Lord Wavell",
+   "Lord Mountbatten",
+   "Sir Cyril Radcliffe",
+   "Sir Stafford Cripps"
+  ],
+  "answer_index": 2,
+  "explanation": "The Radcliffe Boundary Commission drew the borders.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-028",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "independence-1947",
+  "topic": "Independence 1947",
+  "question": "The first Prime Minister of Pakistan was:",
+  "options": [
+   "Chaudhry Muhammad Ali",
+   "Muhammad Ali Jinnah",
+   "Huseyn Shaheed Suhrawardy",
+   "Liaquat Ali Khan"
+  ],
+  "answer_index": 3,
+  "explanation": "Liaquat Ali Khan became the first Prime Minister.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-029",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "foreign-policy",
+  "topic": "Foreign Policy of Pakistan",
+  "question": "A basic principle of Pakistan's foreign policy is:",
+  "options": [
+   "Peaceful coexistence and non-interference",
+   "Isolation from all countries",
+   "Military alliances only",
+   "Interference in neighbours' affairs"
+  ],
+  "answer_index": 0,
+  "explanation": "Pakistan follows peaceful coexistence and non-interference.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-030",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "foreign-policy",
+  "topic": "Foreign Policy of Pakistan",
+  "question": "Pakistan is a founding member of the:",
+  "options": [
+   "European Union",
+   "Organisation of Islamic Cooperation",
+   "ASEAN",
+   "Arab League"
+  ],
+  "answer_index": 1,
+  "explanation": "Pakistan was among the OIC's founding members in 1969.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-031",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "foreign-policy",
+  "topic": "Foreign Policy of Pakistan",
+  "question": "Pakistan and China signed their boundary agreement in:",
+  "options": [
+   "1979",
+   "1950",
+   "1963",
+   "1971"
+  ],
+  "answer_index": 2,
+  "explanation": "The boundary agreement was signed in 1963.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-032",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "foreign-policy",
+  "topic": "Foreign Policy of Pakistan",
+  "question": "Pakistan's stated position on Kashmir is settlement according to:",
+  "options": [
+   "Bilateral trade only",
+   "A decision by the OIC alone",
+   "Military strength",
+   "UN resolutions and wishes of Kashmiris"
+  ],
+  "answer_index": 3,
+  "explanation": "Pakistan calls for settlement per UN resolutions and Kashmiri wishes.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-033",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-un",
+  "topic": "Pakistan and the United Nations",
+  "question": "Pakistan joined the United Nations on:",
+  "options": [
+   "30 September 1947",
+   "24 October 1945",
+   "23 March 1956",
+   "14 August 1947"
+  ],
+  "answer_index": 0,
+  "explanation": "Pakistan became a UN member on 30 September 1947.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-035",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "pakistan-un",
+  "topic": "Pakistan and the United Nations",
+  "question": "Pakistan is internationally known in the UN for its contribution to:",
+  "options": [
+   "Olympic hosting",
+   "Nuclear disarmament inspections",
+   "Peacekeeping missions",
+   "Space exploration"
+  ],
+  "answer_index": 2,
+  "explanation": "Pakistan has long contributed troops to UN peacekeeping.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-037",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "important-personalities-pakistan",
+  "topic": "Important Personalities of Pakistan",
+  "question": "Fatima Jinnah is known by the title:",
+  "options": [
+   "Madar-e-Millat",
+   "Quaid-e-Millat",
+   "Bint-e-Pakistan",
+   "Mother Teresa of Pakistan"
+  ],
+  "answer_index": 0,
+  "explanation": "She is honoured as Madar-e-Millat, Mother of the Nation.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-038",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "important-personalities-pakistan",
+  "topic": "Important Personalities of Pakistan",
+  "question": "Dr Abdus Salam won the Nobel Prize in:",
+  "options": [
+   "Medicine",
+   "Physics",
+   "Literature",
+   "Chemistry"
+  ],
+  "answer_index": 1,
+  "explanation": "He shared the 1979 Nobel Prize in Physics.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-039",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "important-personalities-pakistan",
+  "topic": "Important Personalities of Pakistan",
+  "question": "Abdul Sattar Edhi is famous for:",
+  "options": [
+   "Leading the army",
+   "Founding a political party",
+   "Humanitarian work and ambulance services",
+   "Writing the national anthem"
+  ],
+  "answer_index": 2,
+  "explanation": "He built the Edhi Foundation's welfare and ambulance network.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-040",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": "important-personalities-pakistan",
+  "topic": "Important Personalities of Pakistan",
+  "question": "Liaquat Ali Khan was assassinated in 1951 at:",
+  "options": [
+   "Dhaka",
+   "Karachi",
+   "Lahore",
+   "Rawalpindi"
+  ],
+  "answer_index": 3,
+  "explanation": "He was shot at a public meeting in Rawalpindi in 1951.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-041",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The largest province of Pakistan by area is:",
+  "options": [
+   "Balochistan",
+   "Khyber Pakhtunkhwa",
+   "Punjab",
+   "Sindh"
+  ],
+  "answer_index": 0,
+  "explanation": "Balochistan is the largest province by area.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-042",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Sindh is:",
+  "options": [
+   "Hyderabad",
+   "Karachi",
+   "Sukkur",
+   "Larkana"
+  ],
+  "answer_index": 1,
+  "explanation": "Karachi is Sindh's capital and Pakistan's largest city.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-043",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Khyber Pakhtunkhwa is:",
+  "options": [
+   "Abbottabad",
+   "Swat",
+   "Peshawar",
+   "Mardan"
+  ],
+  "answer_index": 2,
+  "explanation": "Peshawar is the provincial capital.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-044",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Balochistan is:",
+  "options": [
+   "Khuzdar",
+   "Turbat",
+   "Gwadar",
+   "Quetta"
+  ],
+  "answer_index": 3,
+  "explanation": "Quetta is Balochistan's capital.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-045",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Punjab is:",
+  "options": [
+   "Lahore",
+   "Rawalpindi",
+   "Multan",
+   "Faisalabad"
+  ],
+  "answer_index": 0,
+  "explanation": "Lahore is Punjab's capital.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-046",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "Islamabad is located in the:",
+  "options": [
+   "Punjab province",
+   "Islamabad Capital Territory",
+   "Khyber Pakhtunkhwa",
+   "Gilgit-Baltistan"
+  ],
+  "answer_index": 1,
+  "explanation": "Islamabad lies in the Islamabad Capital Territory.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-047",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Gilgit-Baltistan is:",
+  "options": [
+   "Chilas",
+   "Skardu",
+   "Gilgit",
+   "Hunza"
+  ],
+  "answer_index": 2,
+  "explanation": "Gilgit is the capital of Gilgit-Baltistan.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-048",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "The capital of Azad Jammu and Kashmir is:",
+  "options": [
+   "Rawalakot",
+   "Kotli",
+   "Mirpur",
+   "Muzaffarabad"
+  ],
+  "answer_index": 3,
+  "explanation": "Muzaffarabad is its capital.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-049",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "provinces-geography",
+  "topic": "Provinces and Geography",
+  "question": "K2 is located in which mountain range?",
+  "options": [
+   "Karakoram",
+   "Sulaiman Range",
+   "Hindu Kush",
+   "Salt Range"
+  ],
+  "answer_index": 0,
+  "explanation": "K2 lies in the Karakoram range.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-050",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "The River Indus originates in:",
+  "options": [
+   "Kashmir",
+   "Tibet",
+   "Afghanistan",
+   "Nepal"
+  ],
+  "answer_index": 1,
+  "explanation": "The Indus rises in Tibet and flows to the Arabian Sea.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-051",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "The River Indus finally flows into the:",
+  "options": [
+   "Red Sea",
+   "Bay of Bengal",
+   "Arabian Sea",
+   "Caspian Sea"
+  ],
+  "answer_index": 2,
+  "explanation": "It empties into the Arabian Sea near Thatta.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-052",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "Under the Indus Waters Treaty, the eastern rivers allocated mainly to India are:",
+  "options": [
+   "Jhelum, Ravi, Chenab",
+   "Sutlej, Indus, Beas",
+   "Indus, Jhelum, Chenab",
+   "Ravi, Beas, Sutlej"
+  ],
+  "answer_index": 3,
+  "explanation": "Ravi, Beas and Sutlej are the eastern rivers.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-053",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "Under the Indus Waters Treaty, the western rivers allocated mainly to Pakistan are:",
+  "options": [
+   "Indus, Jhelum, Chenab",
+   "Beas, Sutlej, Indus",
+   "Ravi, Beas, Sutlej",
+   "Chenab, Ravi, Jhelum"
+  ],
+  "answer_index": 0,
+  "explanation": "Indus, Jhelum and Chenab are the western rivers.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-054",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "Tarbela Dam is built on the River:",
+  "options": [
+   "Chenab",
+   "Indus",
+   "Ravi",
+   "Jhelum"
+  ],
+  "answer_index": 1,
+  "explanation": "Tarbela Dam is on the Indus.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-055",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "Mangla Dam is built on the River:",
+  "options": [
+   "Kabul",
+   "Indus",
+   "Jhelum",
+   "Sutlej"
+  ],
+  "answer_index": 2,
+  "explanation": "Mangla Dam is on the Jhelum.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-056",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "The longest river of Pakistan is the:",
+  "options": [
+   "Sutlej",
+   "Chenab",
+   "Jhelum",
+   "Indus"
+  ],
+  "answer_index": 3,
+  "explanation": "The Indus is Pakistan's longest river.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-057",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "The Panjnad is formed by the joining of the five rivers of Punjab, and it then flows into the:",
+  "options": [
+   "Indus",
+   "Chenab",
+   "Arabian Sea directly",
+   "Jhelum"
+  ],
+  "answer_index": 0,
+  "explanation": "The Panjnad joins the Indus near Mithankot.",
+  "difficulty": "Advanced",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-058",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "rivers-water",
+  "topic": "Rivers and Water",
+  "question": "The Indus Waters Treaty of 1960 was brokered by the:",
+  "options": [
+   "United Nations",
+   "World Bank",
+   "OIC",
+   "Commonwealth"
+  ],
+  "answer_index": 1,
+  "explanation": "The World Bank brokered the treaty.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-059",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Cotton and rice are mainly which season's crops in Pakistan?",
+  "options": [
+   "Spring only",
+   "Rabi",
+   "Kharif",
+   "Winter only"
+  ],
+  "answer_index": 2,
+  "explanation": "Cotton and rice are Kharif (summer) crops.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-060",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Wheat, Pakistan's staple food grain, is mainly a:",
+  "options": [
+   "Fruit crop",
+   "Cash crop only",
+   "Kharif crop",
+   "Rabi crop"
+  ],
+  "answer_index": 3,
+  "explanation": "Wheat is sown in winter as a Rabi crop.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-061",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Cotton is the main raw material for Pakistan's:",
+  "options": [
+   "Textile industry",
+   "Cement industry",
+   "Shipbuilding",
+   "Steel industry"
+  ],
+  "answer_index": 0,
+  "explanation": "Cotton feeds the textile industry.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-062",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Basmati is a famous variety of:",
+  "options": [
+   "Wheat",
+   "Rice",
+   "Maize",
+   "Cotton"
+  ],
+  "answer_index": 1,
+  "explanation": "Basmati is an aromatic rice variety.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-063",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Sugar in Pakistan is mainly produced from:",
+  "options": [
+   "Maize",
+   "Sugar beet only",
+   "Sugarcane",
+   "Dates"
+  ],
+  "answer_index": 2,
+  "explanation": "Sugarcane is the main source of sugar.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-064",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Livestock in Pakistan mainly provides:",
+  "options": [
+   "Timber",
+   "Minerals",
+   "Natural gas",
+   "Milk and meat"
+  ],
+  "answer_index": 3,
+  "explanation": "Livestock provides milk, meat and rural income.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-065",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Most canal irrigation in Pakistan depends on the:",
+  "options": [
+   "Indus river system",
+   "Groundwater only",
+   "Sea water",
+   "Monsoon lakes"
+  ],
+  "answer_index": 0,
+  "explanation": "The Indus system feeds the canal network.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-066",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "Which fruit is known as the 'king of fruits' and is widely grown in Sindh and Punjab?",
+  "options": [
+   "Apple",
+   "Mango",
+   "Banana",
+   "Grapes"
+  ],
+  "answer_index": 1,
+  "explanation": "Mango is widely grown and is the national fruit.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-067",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "agriculture-economy",
+  "topic": "Agriculture and Economy",
+  "question": "A major challenge facing Pakistan's agriculture is:",
+  "options": [
+   "Lack of any irrigation",
+   "Excess snowfall in plains",
+   "Water scarcity",
+   "Too much rainfall everywhere"
+  ],
+  "answer_index": 2,
+  "explanation": "Water scarcity and climate change threaten farming.",
+  "difficulty": "Difficult",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-068",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The white stripe in Pakistan's flag represents:",
+  "options": [
+   "The Indus River",
+   "Snowy mountains",
+   "Peace only",
+   "Religious minorities"
+  ],
+  "answer_index": 3,
+  "explanation": "The white stripe represents minorities.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-069",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "In the national flag, the crescent symbolises:",
+  "options": [
+   "Progress",
+   "Knowledge",
+   "Unity",
+   "Sacrifice"
+  ],
+  "answer_index": 0,
+  "explanation": "The crescent stands for progress; the star for light and knowledge.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-070",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The lyrics of the national anthem were written by:",
+  "options": [
+   "Ahmad G. Chagla",
+   "Hafiz Jalandhari",
+   "Allama Iqbal",
+   "Faiz Ahmed Faiz"
+  ],
+  "answer_index": 1,
+  "explanation": "Hafiz Jalandhari wrote the lyrics.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-071",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The music of the national anthem was composed by:",
+  "options": [
+   "Sohail Rana",
+   "Hafiz Jalandhari",
+   "Ahmad G. Chagla",
+   "Nusrat Fateh Ali Khan"
+  ],
+  "answer_index": 2,
+  "explanation": "Ahmad G. Chagla composed the music.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-072",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The national animal of Pakistan is the:",
+  "options": [
+   "Chinkara",
+   "Brown bear",
+   "Snow leopard",
+   "Markhor"
+  ],
+  "answer_index": 3,
+  "explanation": "The markhor is the national animal.",
+  "difficulty": "Easy",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-073",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The national bird of Pakistan is the:",
+  "options": [
+   "Chukar partridge",
+   "Houbara bustard",
+   "Peacock",
+   "Peregrine falcon"
+  ],
+  "answer_index": 0,
+  "explanation": "The chukar partridge is the national bird.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-074",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The national flower of Pakistan is:",
+  "options": [
+   "Rose",
+   "Jasmine",
+   "Tulip",
+   "Sunflower"
+  ],
+  "answer_index": 1,
+  "explanation": "Jasmine is the national flower.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-075",
+  "subject_slug": "pakistan-studies",
+  "topic_slug": "national-symbols",
+  "topic": "National Symbols",
+  "question": "The national tree of Pakistan is the:",
+  "options": [
+   "Palm",
+   "Neem",
+   "Deodar cedar",
+   "Peepal"
+  ],
+  "answer_index": 2,
+  "explanation": "The deodar cedar is the national tree.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-076",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1956",
+  "topic": "Constitution of 1956",
+  "question": "The first Constitution of Pakistan was enforced on:",
+  "options": [
+   "8 June 1962",
+   "14 August 1973",
+   "14 August 1947",
+   "23 March 1956"
+  ],
+  "answer_index": 3,
+  "explanation": "It was enforced on 23 March 1956.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-077",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1956",
+  "topic": "Constitution of 1956",
+  "question": "The 1956 Constitution provided a system that was:",
+  "options": [
+   "Parliamentary and federal",
+   "Monarchical",
+   "Confederal",
+   "Presidential and unitary"
+  ],
+  "answer_index": 0,
+  "explanation": "It was federal and parliamentary.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-078",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1956",
+  "topic": "Constitution of 1956",
+  "question": "Under the 1956 Constitution, Pakistan was declared:",
+  "options": [
+   "A secular republic",
+   "An Islamic Republic",
+   "A kingdom",
+   "A federation of states"
+  ],
+  "answer_index": 1,
+  "explanation": "Pakistan became the Islamic Republic of Pakistan.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-079",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1962",
+  "topic": "Constitution of 1962",
+  "question": "The Constitution of 1962 was promulgated by:",
+  "options": [
+   "Zulfikar Ali Bhutto",
+   "Iskander Mirza",
+   "Muhammad Ayub Khan",
+   "Yahya Khan"
+  ],
+  "answer_index": 2,
+  "explanation": "Ayub Khan promulgated the 1962 Constitution.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-080",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1962",
+  "topic": "Constitution of 1962",
+  "question": "The 1962 Constitution introduced a:",
+  "options": [
+   "Bicameral legislature",
+   "Direct election of President by all voters",
+   "Parliamentary system",
+   "Presidential system"
+  ],
+  "answer_index": 3,
+  "explanation": "It introduced a strong presidential system.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-081",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1962",
+  "topic": "Constitution of 1962",
+  "question": "The Basic Democracies system was introduced in:",
+  "options": [
+   "1959",
+   "1962",
+   "1973",
+   "1956"
+  ],
+  "answer_index": 0,
+  "explanation": "Basic Democracies were introduced in 1959.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-082",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1973",
+  "topic": "Constitution of 1973",
+  "question": "The present Constitution of Pakistan was enforced on:",
+  "options": [
+   "23 March 1973",
+   "14 August 1973",
+   "1 January 1974",
+   "14 August 1947"
+  ],
+  "answer_index": 1,
+  "explanation": "It came into force on 14 August 1973.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-083",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1973",
+  "topic": "Constitution of 1973",
+  "question": "Under the 1973 Constitution, Parliament is:",
+  "options": [
+   "Without an upper house",
+   "Unicameral",
+   "Bicameral",
+   "Tricameral"
+  ],
+  "answer_index": 2,
+  "explanation": "It has the National Assembly and the Senate.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-084",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "constitution-1973",
+  "topic": "Constitution of 1973",
+  "question": "Article 2 of the 1973 Constitution declares that:",
+  "options": [
+   "Pakistan is a federation",
+   "Judiciary is independent",
+   "Urdu is the national language",
+   "Islam is the state religion"
+  ],
+  "answer_index": 3,
+  "explanation": "Article 2 declares Islam the state religion.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-085",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "federal-system",
+  "topic": "Federal System of Pakistan",
+  "question": "The National Finance Commission is provided for in which article of the Constitution?",
+  "options": [
+   "Article 160",
+   "Article 175",
+   "Article 2",
+   "Article 25"
+  ],
+  "answer_index": 0,
+  "explanation": "Article 160 provides for the NFC.",
+  "difficulty": "Advanced",
+  "label": "Practice",
+  "exam_categories": [
+   "nts",
+   "ots",
+   "pts",
+   "sts"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-086",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "federal-system",
+  "topic": "Federal System of Pakistan",
+  "question": "The Council of Common Interests mainly deals with:",
+  "options": [
+   "Foreign policy",
+   "Federal-provincial coordination on shared subjects",
+   "Election disputes",
+   "Military operations"
+  ],
+  "answer_index": 1,
+  "explanation": "It coordinates federation and provinces on common subjects.",
+  "difficulty": "Moderate",
+  "label": "Practice",
+  "exam_categories": [
+   "spsc",
+   "bpsc",
+   "police",
+   "federal-government"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-087",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "federal-system",
+  "topic": "Federal System of Pakistan",
+  "question": "The 18th Amendment (2010) is best known for:",
+  "options": [
+   "Making Urdu the court language",
+   "Creating a presidential system",
+   "Devolving powers to the provinces",
+   "Abolishing the Senate"
+  ],
+  "answer_index": 2,
+  "explanation": "It increased provincial autonomy and abolished the Concurrent List.",
+  "difficulty": "Difficult",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "armed-forces",
+   "banking",
+   "teaching",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-088",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "parliament-judiciary",
+  "topic": "Parliament and Judiciary",
+  "question": "The upper house of Pakistan's Parliament is the:",
+  "options": [
+   "Provincial Assembly",
+   "Cabinet",
+   "National Assembly",
+   "Senate"
+  ],
+  "answer_index": 3,
+  "explanation": "The Senate is the upper house.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "fpsc",
+   "ppsc",
+   "nts",
+   "teaching"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-089",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "parliament-judiciary",
+  "topic": "Parliament and Judiciary",
+  "question": "The apex court of Pakistan is the:",
+  "options": [
+   "Supreme Court",
+   "District Court",
+   "High Court",
+   "Federal Shariat Court"
+  ],
+  "answer_index": 0,
+  "explanation": "The Supreme Court is the highest court.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": [
+   "css",
+   "fpsc",
+   "federal-government",
+   "other-public-sector"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ },
+ {
+  "id": "pak-090",
+  "subject_slug": "constitution-and-governance",
+  "topic_slug": "parliament-judiciary",
+  "topic": "Parliament and Judiciary",
+  "question": "The term of the National Assembly is:",
+  "options": [
+   "Four years",
+   "Five years",
+   "Six years",
+   "Three years"
+  ],
+  "answer_index": 1,
+  "explanation": "The National Assembly is elected for five years.",
+  "difficulty": "Moderate",
+  "label": "Editorially Prepared",
+  "exam_categories": [
+   "fpsc",
+   "css",
+   "ppsc",
+   "kppsc"
+  ],
+  "source_note": "Original practice question — verify against standard Pakistan Studies textbooks"
+ }
+]

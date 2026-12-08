@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "math-001",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "What is the HCF of 48 and 60?",
+    "options": [
+      "12",
+      "18",
+      "6",
+      "24"
+    ],
+    "answer_index": 0,
+    "explanation": "Common prime factors give HCF = 12. Check: 48/12 = 4 and 60/12 = 5 are coprime.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-002",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "What is the LCM of 18 and 24?",
+    "options": [
+      "84",
+      "48",
+      "72",
+      "108"
+    ],
+    "answer_index": 2,
+    "explanation": "18 = 2 x 3^2 and 24 = 2^3 x 3, so LCM = 2^3 x 3^2 = 72.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-003",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "Which of the following numbers is divisible by 9?",
+    "options": [
+      "7361",
+      "7363",
+      "7362",
+      "7364"
+    ],
+    "answer_index": 2,
+    "explanation": "Digit sum of 7362 is 7+3+6+2 = 18, divisible by 9, and 7362/9 = 818 exactly. The other digit sums (17, 19, 20) are not multiples of 9.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-004",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "What is the units digit of 3^27?",
+    "options": [
+      "3",
+      "9",
+      "1",
+      "7"
+    ],
+    "answer_index": 3,
+    "explanation": "Units digits of powers of 3 cycle 3, 9, 7, 1 (period 4). 27 = 4x6+3, so take the 3rd value: 7.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-005",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "What is the smallest 4-digit number divisible by 12?",
+    "options": [
+      "1020",
+      "996",
+      "1032",
+      "1008"
+    ],
+    "answer_index": 3,
+    "explanation": "1000 / 12 = 83 remainder 4, so add 12-4 = 8 to get 1008 = 12 x 84.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-006",
+    "subject_slug": "mathematics",
+    "topic_slug": "number-system",
+    "topic": "Number System",
+    "question": "How many prime numbers are there between 20 and 40?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer_index": 0,
+    "explanation": "The primes are 23, 29, 31, 37 — 4 in total.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-007",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "What is 3/8 + 5/12?",
+    "options": [
+      "8/20",
+      "19/12",
+      "19/24",
+      "7/12"
+    ],
+    "answer_index": 2,
+    "explanation": "LCM of 8 and 12 is 24: 3/8 = 9/24 and 5/12 = 10/24, sum = 19/24.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-008",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "What is 7/9 - 2/3?",
+    "options": [
+      "5/6",
+      "1/9",
+      "1/3",
+      "5/9"
+    ],
+    "answer_index": 1,
+    "explanation": "2/3 = 6/9, so 7/9 - 6/9 = 1/9.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-009",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "What is 4/5 x 15/16?",
+    "options": [
+      "19/21",
+      "3/5",
+      "3/4",
+      "5/4"
+    ],
+    "answer_index": 2,
+    "explanation": "Cancel 4 with 16 and 5 with 15: (1x3)/(1x4) = 3/4.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-010",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "What is 9/10 divided by 3/5?",
+    "options": [
+      "3/2",
+      "27/50",
+      "2/3",
+      "5/6"
+    ],
+    "answer_index": 0,
+    "explanation": "Invert and multiply: 9/10 x 5/3 = 45/30 = 3/2.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-011",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "Which fraction is the largest?",
+    "options": [
+      "5/7",
+      "3/4",
+      "7/10",
+      "11/15"
+    ],
+    "answer_index": 1,
+    "explanation": "As decimals: 5/7 = 0.714..., 7/10 = 0.70, 11/15 = 0.733..., 3/4 = 0.75. So 3/4 is largest.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-012",
+    "subject_slug": "mathematics",
+    "topic_slug": "fractions-decimals",
+    "topic": "Fractions and Decimals",
+    "question": "0.875 expressed as a fraction in lowest terms is:",
+    "options": [
+      "7/9",
+      "8/9",
+      "5/6",
+      "7/8"
+    ],
+    "answer_index": 3,
+    "explanation": "0.875 = 875/1000; divide numerator and denominator by 125 to get 7/8.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-013",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "If 6x + 5 = 41, what is x?",
+    "options": [
+      "7",
+      "6",
+      "5",
+      "8"
+    ],
+    "answer_index": 1,
+    "explanation": "6x = 41-5 = 36, so x = 36/6 = 6.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-014",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "If x + y = 17 and x - y = 5, what is x?",
+    "options": [
+      "12",
+      "9",
+      "14",
+      "11"
+    ],
+    "answer_index": 3,
+    "explanation": "Adding the equations: 2x = 22, so x = 11 (and y = 6).",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-015",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "If a + b = 9 and ab = 14, what is a^2 + b^2?",
+    "options": [
+      "67",
+      "39",
+      "53",
+      "81"
+    ],
+    "answer_index": 2,
+    "explanation": "a^2+b^2 = (a+b)^2 - 2ab = 81 - 28 = 53.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-016",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "What is the product of the roots of x^2 - 11x + 30 = 0?",
+    "options": [
+      "11",
+      "35",
+      "55",
+      "30"
+    ],
+    "answer_index": 3,
+    "explanation": "For ax^2+bx+c=0 product of roots = c/a = 30/1 = 30 (roots are 5 and 6).",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-017",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "If 2^x = 128, what is x?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "64"
+    ],
+    "answer_index": 1,
+    "explanation": "128 = 2^7, so x = 7.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-018",
+    "subject_slug": "mathematics",
+    "topic_slug": "algebra-basics",
+    "topic": "Algebra Basics",
+    "question": "If x + 1/x = 7, what is x^2 + 1/x^2?",
+    "options": [
+      "47",
+      "49",
+      "45",
+      "51"
+    ],
+    "answer_index": 0,
+    "explanation": "Square both sides: x^2 + 2 + 1/x^2 = 49, so x^2 + 1/x^2 = 49-2 = 47.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-019",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "Two angles of a triangle are 65 degrees and 48 degrees. The third angle is:",
+    "options": [
+      "67 degrees",
+      "57 degrees",
+      "80 degrees",
+      "113 degrees"
+    ],
+    "answer_index": 0,
+    "explanation": "Angles sum to 180: 180-65-48 = 67 degrees.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-020",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "A right-angled triangle has legs 6 cm and 8 cm. Its hypotenuse is:",
+    "options": [
+      "14 cm",
+      "12 cm",
+      "10 cm",
+      "9 cm"
+    ],
+    "answer_index": 2,
+    "explanation": "Hypotenuse = sqrt(6^2+8^2) = sqrt(36+64) = sqrt(100) = 10 cm.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-021",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "The sum of the interior angles of an octagon is:",
+    "options": [
+      "1080 degrees",
+      "900 degrees",
+      "1260 degrees",
+      "1440 degrees"
+    ],
+    "answer_index": 0,
+    "explanation": "(n-2) x 180 with n=8 gives 6 x 180 = 1080 degrees.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-022",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "Each exterior angle of a regular pentagon is:",
+    "options": [
+      "108 degrees",
+      "60 degrees",
+      "90 degrees",
+      "72 degrees"
+    ],
+    "answer_index": 3,
+    "explanation": "Exterior angles sum to 360, so each is 360/5 = 72 degrees.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-023",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "The supplement of an angle of 115 degrees is:",
+    "options": [
+      "75 degrees",
+      "25 degrees",
+      "65 degrees",
+      "155 degrees"
+    ],
+    "answer_index": 2,
+    "explanation": "Supplementary angles sum to 180: 180-115 = 65 degrees.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-024",
+    "subject_slug": "mathematics",
+    "topic_slug": "geometry-basics",
+    "topic": "Geometry Basics",
+    "question": "The circumference of a circle of radius 14 cm (take pi = 22/7) is:",
+    "options": [
+      "44 cm",
+      "154 cm",
+      "88 cm",
+      "616 cm"
+    ],
+    "answer_index": 2,
+    "explanation": "Circumference = 2 pi r = 2 x (22/7) x 14 = 88 cm.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-025",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "The area of a rectangle 18 cm long and 11 cm wide is:",
+    "options": [
+      "58 cm^2",
+      "176 cm^2",
+      "209 cm^2",
+      "198 cm^2"
+    ],
+    "answer_index": 3,
+    "explanation": "Area = length x width = 18 x 11 = 198 cm^2. (58 cm is the perimeter.)",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-026",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "The area of a triangle with base 16 cm and height 9 cm is:",
+    "options": [
+      "144 cm^2",
+      "72 cm^2",
+      "36 cm^2",
+      "50 cm^2"
+    ],
+    "answer_index": 1,
+    "explanation": "Area = (1/2) x base x height = 0.5 x 16 x 9 = 72 cm^2.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-027",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "The area of a circle of radius 7 cm (pi = 22/7) is:",
+    "options": [
+      "154 cm^2",
+      "44 cm^2",
+      "308 cm^2",
+      "77 cm^2"
+    ],
+    "answer_index": 0,
+    "explanation": "Area = pi r^2 = (22/7) x 49 = 154 cm^2.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-028",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "The volume of a cube of side 5 cm is:",
+    "options": [
+      "25 cm^3",
+      "150 cm^3",
+      "125 cm^3",
+      "75 cm^3"
+    ],
+    "answer_index": 2,
+    "explanation": "Volume = side^3 = 5^3 = 125 cm^3. (150 cm^2 is the surface area.)",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-029",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "The volume of a cylinder of radius 7 cm and height 12 cm (pi = 22/7) is:",
+    "options": [
+      "528 cm^3",
+      "1848 cm^3",
+      "924 cm^3",
+      "3696 cm^3"
+    ],
+    "answer_index": 1,
+    "explanation": "Volume = pi r^2 h = (22/7) x 49 x 12 = 154 x 12 = 1848 cm^3.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-030",
+    "subject_slug": "mathematics",
+    "topic_slug": "mensuration",
+    "topic": "Mensuration",
+    "question": "A trapezium has parallel sides 10 cm and 16 cm, 8 cm apart. Its area is:",
+    "options": [
+      "208 cm^2",
+      "80 cm^2",
+      "128 cm^2",
+      "104 cm^2"
+    ],
+    "answer_index": 3,
+    "explanation": "Area = (1/2)(10+16) x 8 = 13 x 8 = 104 cm^2.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-031",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "What is 35% of 640?",
+    "options": [
+      "160",
+      "288",
+      "256",
+      "224"
+    ],
+    "answer_index": 3,
+    "explanation": "35% of 640 = 0.35 x 640 = 224.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-032",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "45 is what percent of 180?",
+    "options": [
+      "25%",
+      "20%",
+      "30%",
+      "40%"
+    ],
+    "answer_index": 0,
+    "explanation": "45/180 x 100 = 0.25 x 100 = 25%.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-033",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "A price rises from Rs. 2,500 to Rs. 3,000. The percentage increase is:",
+    "options": [
+      "16.7%",
+      "25%",
+      "20%",
+      "50%"
+    ],
+    "answer_index": 2,
+    "explanation": "Increase = 500 on original 2500: 500/2500 x 100 = 20%.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-034",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "A quantity increases by 10% and then by 20%. The net increase is:",
+    "options": [
+      "30%",
+      "32%",
+      "31%",
+      "33%"
+    ],
+    "answer_index": 1,
+    "explanation": "Multiplier = 1.1 x 1.2 = 1.32, so net increase is 32%.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-035",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "A is 20% more than B. B is what percent less than A?",
+    "options": [
+      "20%",
+      "16.67%",
+      "18%",
+      "15%"
+    ],
+    "answer_index": 1,
+    "explanation": "Let B=100, A=120. Difference 20 on base 120: 20/120 x 100 = 16.67% (approx.).",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-036",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "percentages",
+    "topic": "Percentages",
+    "question": "After a 15% decrease, a value becomes 680. The original value was:",
+    "options": [
+      "782",
+      "900",
+      "700",
+      "800"
+    ],
+    "answer_index": 3,
+    "explanation": "Original x 0.85 = 680, so original = 680/0.85 = 800.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-037",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "Rs. 1,500 is shared in the ratio 2 : 3. The larger share is:",
+    "options": [
+      "Rs. 600",
+      "Rs. 750",
+      "Rs. 1,000",
+      "Rs. 900"
+    ],
+    "answer_index": 3,
+    "explanation": "Total parts 5, one part Rs. 300, larger share 3 x 300 = Rs. 900.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-038",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "Two ages are in the ratio 3 : 5 and sum to 64 years. The older age is:",
+    "options": [
+      "40 years",
+      "24 years",
+      "32 years",
+      "45 years"
+    ],
+    "answer_index": 0,
+    "explanation": "8 parts = 64, one part = 8 years, older = 5 x 8 = 40 years.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-039",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "If a : b = 4 : 5 and b : c = 10 : 11, then a : c is:",
+    "options": [
+      "8 : 11",
+      "4 : 11",
+      "8 : 10",
+      "5 : 11"
+    ],
+    "answer_index": 0,
+    "explanation": "Scale a:b by 2 to make b=10: a:b:c = 8:10:11, so a:c = 8:11.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-040",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "The mean proportional between 9 and 25 is:",
+    "options": [
+      "17",
+      "16",
+      "12",
+      "15"
+    ],
+    "answer_index": 3,
+    "explanation": "Mean proportional = sqrt(9 x 25) = sqrt(225) = 15.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-041",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "The ratio 45 : 75 in simplest form is:",
+    "options": [
+      "9 : 15",
+      "5 : 3",
+      "3 : 4",
+      "3 : 5"
+    ],
+    "answer_index": 3,
+    "explanation": "Divide both terms by HCF 15: 45/15 : 75/15 = 3 : 5.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-042",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "ratio-proportion",
+    "topic": "Ratio and Proportion",
+    "question": "4 machines produce an order in 9 days. How long will 6 machines take (same rate)?",
+    "options": [
+      "6 days",
+      "13.5 days",
+      "8 days",
+      "5 days"
+    ],
+    "answer_index": 0,
+    "explanation": "Inverse proportion: total 4x9=36 machine-days; 36/6 = 6 days.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-043",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "The average of 12, 18, 25, 30 and 35 is:",
+    "options": [
+      "24",
+      "22",
+      "25",
+      "26"
+    ],
+    "answer_index": 0,
+    "explanation": "Sum = 120; average = 120/5 = 24.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-044",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "The average of 6 numbers is 15. What seventh number raises the average to 17?",
+    "options": [
+      "27",
+      "29",
+      "31",
+      "17"
+    ],
+    "answer_index": 1,
+    "explanation": "Current sum 6x15=90; required sum 7x17=119; seventh number = 119-90 = 29.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-045",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "The average of the first 30 natural numbers is:",
+    "options": [
+      "15.5",
+      "15",
+      "16",
+      "15.25"
+    ],
+    "answer_index": 0,
+    "explanation": "Average = (n+1)/2 = 31/2 = 15.5.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-046",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "20 students average 50 marks and 30 students average 70 marks. The combined average is:",
+    "options": [
+      "60",
+      "62",
+      "65",
+      "58"
+    ],
+    "answer_index": 1,
+    "explanation": "Totals 1000 and 2100; combined = 3100/50 = 62.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-047",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "The average of 10 numbers was calculated as 40, but 65 was recorded instead of 45. The correct average is:",
+    "options": [
+      "39",
+      "38",
+      "41",
+      "36"
+    ],
+    "answer_index": 1,
+    "explanation": "Recorded sum 400; correct sum 400-65+45=380; correct average 380/10=38.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-048",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "averages",
+    "topic": "Averages",
+    "question": "The average of 5 consecutive even numbers is 26. The largest number is:",
+    "options": [
+      "30",
+      "28",
+      "32",
+      "34"
+    ],
+    "answer_index": 0,
+    "explanation": "For consecutive numbers the average is the middle number (26); numbers are 22,24,26,28,30, largest 30.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-049",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "An article bought for Rs. 1,200 is sold for Rs. 1,380. The profit percent is:",
+    "options": [
+      "13%",
+      "18%",
+      "12%",
+      "15%"
+    ],
+    "answer_index": 3,
+    "explanation": "Profit Rs. 180 on CP Rs. 1,200: 180/1200 x 100 = 15%.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-050",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "An article sold for Rs. 960 at 20% profit cost:",
+    "options": [
+      "Rs. 768",
+      "Rs. 850",
+      "Rs. 800",
+      "Rs. 720"
+    ],
+    "answer_index": 2,
+    "explanation": "CP = 960 x 100/120 = Rs. 800.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-051",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "Marked price Rs. 2,500 with 20% discount gives a selling price of:",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 2,200",
+      "Rs. 1,800",
+      "Rs. 2,050"
+    ],
+    "answer_index": 0,
+    "explanation": "SP = 2500 x 0.80 = Rs. 2,000.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-052",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "Successive discounts of 30% and 10% are equivalent to a single discount of:",
+    "options": [
+      "40%",
+      "33%",
+      "35%",
+      "37%"
+    ],
+    "answer_index": 3,
+    "explanation": "Equivalent = 30+10-(30x10)/100 = 40-3 = 37%.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-053",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "An article costing Rs. 900 is sold at a 15% loss. The selling price is:",
+    "options": [
+      "Rs. 785",
+      "Rs. 750",
+      "Rs. 765",
+      "Rs. 810"
+    ],
+    "answer_index": 2,
+    "explanation": "SP = 900 x 0.85 = Rs. 765.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-054",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "profit-loss",
+    "topic": "Profit and Loss",
+    "question": "Two articles are sold at the same price, one at 10% profit and one at 10% loss. Overall there is:",
+    "options": [
+      "No profit, no loss",
+      "1% loss",
+      "1% profit",
+      "2% loss"
+    ],
+    "answer_index": 1,
+    "explanation": "Net loss = x^2/100 = 100/100 = 1% loss.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-055",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "Simple interest on Rs. 8,000 at 6% per year for 4 years is:",
+    "options": [
+      "Rs. 1,920",
+      "Rs. 1,600",
+      "Rs. 2,400",
+      "Rs. 480"
+    ],
+    "answer_index": 0,
+    "explanation": "SI = 8000 x 6 x 4 / 100 = Rs. 1,920.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-056",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "The amount on Rs. 20,000 at 5% compound interest for 2 years is:",
+    "options": [
+      "Rs. 22,050",
+      "Rs. 22,000",
+      "Rs. 21,000",
+      "Rs. 22,500"
+    ],
+    "answer_index": 0,
+    "explanation": "A = 20000 x (1.05)^2 = 20000 x 1.1025 = Rs. 22,050.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-057",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "Simple interest of Rs. 1,500 is earned on Rs. 5,000 in 3 years. The annual rate is:",
+    "options": [
+      "9%",
+      "10%",
+      "12%",
+      "7.5%"
+    ],
+    "answer_index": 1,
+    "explanation": "R = SI x 100/(P x T) = 1500x100/(5000x3) = 10%.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-058",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "The difference between compound and simple interest on Rs. 15,000 at 10% for 2 years is:",
+    "options": [
+      "Rs. 300",
+      "Rs. 150",
+      "Rs. 100",
+      "Rs. 1,500"
+    ],
+    "answer_index": 1,
+    "explanation": "Difference = P(R/100)^2 = 15000 x 0.01 = Rs. 150.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-059",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "At what simple-interest rate does a sum double in 10 years?",
+    "options": [
+      "20% per year",
+      "10% per year",
+      "5% per year",
+      "12.5% per year"
+    ],
+    "answer_index": 1,
+    "explanation": "Interest must equal principal: R = 100/T = 100/10 = 10% per year.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-060",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "simple-compound-interest",
+    "topic": "Simple and Compound Interest",
+    "question": "Rs. 10,000 at 10% per year compounded half-yearly for 1 year amounts to:",
+    "options": [
+      "Rs. 11,000",
+      "Rs. 11,100",
+      "Rs. 11,025",
+      "Rs. 10,500"
+    ],
+    "answer_index": 2,
+    "explanation": "Half-yearly rate 5%, 2 periods: 10000 x (1.05)^2 = Rs. 11,025.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-061",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "time-work",
+    "topic": "Time and Work",
+    "question": "A finishes a job in 10 days and B in 15 days. Working together they finish in:",
+    "options": [
+      "12.5 days",
+      "25 days",
+      "6 days",
+      "5 days"
+    ],
+    "answer_index": 2,
+    "explanation": "Combined rate = 1/10+1/15 = 5/30 = 1/6 per day, so 6 days.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-062",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "time-work",
+    "topic": "Time and Work",
+    "question": "12 men complete a job in 8 days. How many days will 16 men take?",
+    "options": [
+      "10.7 days",
+      "6 days",
+      "8 days",
+      "4 days"
+    ],
+    "answer_index": 1,
+    "explanation": "Total 12x8=96 man-days; 96/16 = 6 days.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-063",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "time-work",
+    "topic": "Time and Work",
+    "question": "A alone takes 20 days; A and B together take 12 days. B alone takes:",
+    "options": [
+      "8 days",
+      "32 days",
+      "15 days",
+      "30 days"
+    ],
+    "answer_index": 3,
+    "explanation": "B's rate = 1/12-1/20 = 2/60 = 1/30 per day, so B alone takes 30 days.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-064",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "time-work",
+    "topic": "Time and Work",
+    "question": "A (10 days alone) and B (15 days alone) share Rs. 5,000 for joint work by efficiency. A receives:",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 2,500",
+      "Rs. 3,000",
+      "Rs. 3,500"
+    ],
+    "answer_index": 2,
+    "explanation": "Efficiencies 1/10 : 1/15 = 3:2, so A gets 3/5 x 5000 = Rs. 3,000.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-065",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "time-work",
+    "topic": "Time and Work",
+    "question": "A pipe fills a tank in 8 hours; a leak empties it in 24 hours. Together, the tank fills in:",
+    "options": [
+      "16 hours",
+      "6 hours",
+      "32 hours",
+      "12 hours"
+    ],
+    "answer_index": 3,
+    "explanation": "Net rate = 1/8-1/24 = 2/24 = 1/12 per hour, so 12 hours.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-066",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "speed-distance",
+    "topic": "Speed, Time and Distance",
+    "question": "54 km/h expressed in m/s is:",
+    "options": [
+      "15 m/s",
+      "20 m/s",
+      "12 m/s",
+      "18 m/s"
+    ],
+    "answer_index": 0,
+    "explanation": "Multiply by 5/18: 54 x 5/18 = 15 m/s.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-067",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "speed-distance",
+    "topic": "Speed, Time and Distance",
+    "question": "A car covers 240 km in 4 hours. Its average speed is:",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "70 km/h",
+      "80 km/h"
+    ],
+    "answer_index": 1,
+    "explanation": "Speed = 240/4 = 60 km/h.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-068",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "speed-distance",
+    "topic": "Speed, Time and Distance",
+    "question": "A journey goes out at 30 km/h and returns over the same distance at 60 km/h. Average speed is:",
+    "options": [
+      "45 km/h",
+      "50 km/h",
+      "40 km/h",
+      "36 km/h"
+    ],
+    "answer_index": 2,
+    "explanation": "Equal distances: average = 2ab/(a+b) = 2x30x60/90 = 40 km/h.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-069",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "speed-distance",
+    "topic": "Speed, Time and Distance",
+    "question": "A 180 m train at 15 m/s crosses a 270 m platform in:",
+    "options": [
+      "12 seconds",
+      "18 seconds",
+      "45 seconds",
+      "30 seconds"
+    ],
+    "answer_index": 3,
+    "explanation": "Distance = 180+270 = 450 m; time = 450/15 = 30 seconds.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-070",
+    "subject_slug": "quantitative-aptitude",
+    "topic_slug": "speed-distance",
+    "topic": "Speed, Time and Distance",
+    "question": "A boat goes downstream at 18 km/h and upstream at 12 km/h. The stream speed is:",
+    "options": [
+      "6 km/h",
+      "15 km/h",
+      "3 km/h",
+      "2 km/h"
+    ],
+    "answer_index": 2,
+    "explanation": "Stream = (downstream-upstream)/2 = (18-12)/2 = 3 km/h. (Boat speed is 15 km/h.)",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-071",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 5, 11, 23, 47, 95, ?",
+    "options": [
+      "191",
+      "193",
+      "189",
+      "196"
+    ],
+    "answer_index": 0,
+    "explanation": "Each term = previous x 2 + 1: 5x2+1=11, 11x2+1=23, ..., 95x2+1=191.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-072",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 2, 5, 10, 17, 26, ?",
+    "options": [
+      "39",
+      "37",
+      "35",
+      "42"
+    ],
+    "answer_index": 1,
+    "explanation": "Terms are n^2+1: 1+1, 4+1, 9+1, 16+1, 25+1, so next is 36+1=37.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-073",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 3, 9, 27, 81, ?",
+    "options": [
+      "245",
+      "241",
+      "243",
+      "248"
+    ],
+    "answer_index": 2,
+    "explanation": "Each term is multiplied by 3, so next is 81 x 3 = 243.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-074",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 100, 96, 88, 76, 60, ?",
+    "options": [
+      "42",
+      "38",
+      "40",
+      "45"
+    ],
+    "answer_index": 2,
+    "explanation": "Decreases grow by 4 each time: -4, -8, -12, -16, so next decrease is 20: 60-20=40.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-075",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 1, 8, 27, 64, 125, ?",
+    "options": [
+      "218",
+      "214",
+      "221",
+      "216"
+    ],
+    "answer_index": 3,
+    "explanation": "These are cubes 1^3, 2^3, 3^3, 4^3, 5^3, so next is 6^3=216.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-076",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 2, 3, 5, 7, 11, 13, ?",
+    "options": [
+      "17",
+      "19",
+      "15",
+      "22"
+    ],
+    "answer_index": 0,
+    "explanation": "These are prime numbers in order; the prime after 13 is 17.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-077",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 4, 7, 12, 19, 28, ?",
+    "options": [
+      "41",
+      "37",
+      "44",
+      "39"
+    ],
+    "answer_index": 3,
+    "explanation": "Differences are odd numbers 3, 5, 7, 9, so next difference is 11: 28+11=39.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-078",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 3, 10, 6, 20, 9, 30, ?",
+    "options": [
+      "14",
+      "10",
+      "12",
+      "17"
+    ],
+    "answer_index": 2,
+    "explanation": "Two interleaved series: odd positions 3, 6, 9 (+3) and even positions 10, 20, 30 (+10). Next term is in the odd series: 9+3=12.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-079",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 1, 2, 6, 24, 120, ?",
+    "options": [
+      "722",
+      "718",
+      "725",
+      "720"
+    ],
+    "answer_index": 3,
+    "explanation": "Multipliers increase: x2, x3, x4, x5, so next multiplier is 6: 120 x 6 = 720.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-080",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "number-series",
+    "topic": "Number Series",
+    "question": "What is the next term in the series 13, 21, 34, 55, 89, ?",
+    "options": [
+      "144",
+      "146",
+      "142",
+      "149"
+    ],
+    "answer_index": 0,
+    "explanation": "Each term is the sum of the previous two (13+21=34, 21+34=55, 34+55=89), so next is 55+89=144.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-081",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If PEN is coded as RGP, how is BOOK coded?",
+    "options": [
+      "CPPL",
+      "DQQM",
+      "ERRN",
+      "BOOK"
+    ],
+    "answer_index": 1,
+    "explanation": "Each letter shifts +2 (P->R, E->G, N->P), so BOOK -> DQQM.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-082",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If SCHOOL is coded as RBGNNK, how is CLASS coded?",
+    "options": [
+      "DMBTT",
+      "BKZRR",
+      "AJYQQ",
+      "CLASS"
+    ],
+    "answer_index": 1,
+    "explanation": "Each letter shifts -1 (S->R, C->B, H->G...), so CLASS -> BKZRR (A wraps back to Z).",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-083",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "Using opposite letters (A<->Z, B<->Y, ...), EXAM is coded as:",
+    "options": [
+      "FYBN",
+      "NZCV",
+      "VDMN",
+      "VCZN"
+    ],
+    "answer_index": 3,
+    "explanation": "Opposite pairs sum to 27: E(5)->V(22), X(24)->C(3), A(1)->Z(26), M(13)->N(14), so EXAM -> VCZN.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-084",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If CAT is coded as 24 (sum of letter positions), DOG is coded as:",
+    "options": [
+      "24",
+      "28",
+      "26",
+      "22"
+    ],
+    "answer_index": 2,
+    "explanation": "D=4, O=15, G=7; sum = 4+15+7 = 26.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-085",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If STAR is coded as RATS, how is MOON coded?",
+    "options": [
+      "MOON",
+      "NOON",
+      "OMNO",
+      "NOOM"
+    ],
+    "answer_index": 3,
+    "explanation": "The word is reversed: MOON reversed is NOOM.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-086",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If ABC is coded as BDF, how is CAT coded?",
+    "options": [
+      "DBU",
+      "ECV",
+      "DBW",
+      "DCW"
+    ],
+    "answer_index": 3,
+    "explanation": "Shifts increase +1, +2, +3: C+1=D, A+2=C, T+3=W, giving DCW.",
+    "difficulty": "Difficult",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-087",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "HELLO is coded as KHOOR. What does ZRUOG decode to?",
+    "options": [
+      "WORLE",
+      "XPSME",
+      "WORLD",
+      "VNSKC"
+    ],
+    "answer_index": 2,
+    "explanation": "Coding shifts +3, so decode by shifting -3: Z->W, R->O, U->R, O->L, G->D = WORLD.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-088",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If CAT is coded as CBT (only the vowel changes), how is DOG coded?",
+    "options": [
+      "DPG",
+      "DOG",
+      "EPH",
+      "DPH"
+    ],
+    "answer_index": 0,
+    "explanation": "Only vowels shift +1: A->B in CAT. In DOG, O->P and consonants stay, giving DPG.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-089",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If ACE is coded as 1-3-5, GIK is coded as:",
+    "options": [
+      "7-8-9",
+      "7-9-11",
+      "6-8-10",
+      "7-9-10"
+    ],
+    "answer_index": 1,
+    "explanation": "Numbers are alphabet positions: G=7, I=9, K=11.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-090",
+    "subject_slug": "analytical-reasoning",
+    "topic_slug": "coding-decoding",
+    "topic": "Coding and Decoding",
+    "question": "If WXYZ is coded as ABCD, how is TUV coded?",
+    "options": [
+      "UVW",
+      "XYZ",
+      "WXY",
+      "YZA"
+    ],
+    "answer_index": 1,
+    "explanation": "Each letter shifts +4 wrapping after Z: T->X, U->Y, V->Z, giving XYZ.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-091",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "blood-relations-direction",
+    "topic": "Blood Relations and Direction Sense",
+    "question": "Pointing to a photograph, Ahmed said, 'She is the daughter of my grandfather's only son.' How is the woman related to Ahmed?",
+    "options": [
+      "Cousin",
+      "Aunt",
+      "Sister",
+      "Mother"
+    ],
+    "answer_index": 2,
+    "explanation": "Ahmed's grandfather's only son is Ahmed's father; the father's daughter is Ahmed's sister.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "fpsc",
+      "ppsc",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-092",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "blood-relations-direction",
+    "topic": "Blood Relations and Direction Sense",
+    "question": "A is B's brother. B is C's mother. How is A related to C?",
+    "options": [
+      "Paternal uncle",
+      "Father",
+      "Brother",
+      "Maternal uncle"
+    ],
+    "answer_index": 3,
+    "explanation": "B is C's mother and A is B's brother, so A is C's maternal uncle (mother's brother).",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "ppsc",
+      "kppsc",
+      "spsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-093",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "blood-relations-direction",
+    "topic": "Blood Relations and Direction Sense",
+    "question": "A man walks 5 km north, then 12 km east. How far is he from his starting point (straight line)?",
+    "options": [
+      "13 km",
+      "17 km",
+      "7 km",
+      "15 km"
+    ],
+    "answer_index": 0,
+    "explanation": "By Pythagoras: sqrt(5^2+12^2) = sqrt(25+144) = sqrt(169) = 13 km.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "css",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-094",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "blood-relations-direction",
+    "topic": "Blood Relations and Direction Sense",
+    "question": "Facing south, a person turns right, then turns left. Which direction do they now face?",
+    "options": [
+      "West",
+      "East",
+      "South",
+      "North"
+    ],
+    "answer_index": 2,
+    "explanation": "Facing south, right is west; facing west, left is south. Final direction: south.",
+    "difficulty": "Moderate",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "nts",
+      "ots",
+      "pts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-095",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "blood-relations-direction",
+    "topic": "Blood Relations and Direction Sense",
+    "question": "If 'A + B' means A is the father of B, and 'B + C' means B is the father of C, how is A related to C?",
+    "options": [
+      "Father",
+      "Grandfather",
+      "Uncle",
+      "Brother"
+    ],
+    "answer_index": 1,
+    "explanation": "A is father of B and B is father of C, so A is C's grandfather.",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "police",
+      "federal-government"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-096",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "logical-puzzles",
+    "topic": "Logical Puzzles",
+    "question": "In a class, Fatima ranks 9th from the top and 14th from the bottom. How many students are in the class?",
+    "options": [
+      "22",
+      "23",
+      "21",
+      "24"
+    ],
+    "answer_index": 0,
+    "explanation": "Total = 9+14-1 = 22 (Fatima counted twice).",
+    "difficulty": "Easy",
+    "label": "Practice",
+    "exam_categories": [
+      "banking",
+      "nts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-097",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "logical-puzzles",
+    "topic": "Logical Puzzles",
+    "question": "What is the angle between the hands of a clock at 6:00?",
+    "options": [
+      "180 degrees",
+      "90 degrees",
+      "120 degrees",
+      "150 degrees"
+    ],
+    "answer_index": 0,
+    "explanation": "Minute hand points at 12, hour hand at 6 — exactly opposite, so 180 degrees.",
+    "difficulty": "Easy",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "teaching",
+      "ppsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-098",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "logical-puzzles",
+    "topic": "Logical Puzzles",
+    "question": "Five friends sit in a row. C is in the middle, A is immediately left of C, E is immediately right of C, and B is at the left end. Who sits at the right end?",
+    "options": [
+      "B",
+      "E",
+      "D",
+      "A"
+    ],
+    "answer_index": 2,
+    "explanation": "Positions: B (left end), A, C (middle), E, and the remaining friend D at the right end.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "armed-forces",
+      "fpsc"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-099",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "logical-puzzles",
+    "topic": "Logical Puzzles",
+    "question": "If 1 January 2028 is a Saturday, what day is 1 January 2029? (2028 is a leap year.)",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "answer_index": 1,
+    "explanation": "A leap year has 2 odd days, so the weekday advances by 2: Saturday -> Monday.",
+    "difficulty": "Moderate",
+    "label": "Practice",
+    "exam_categories": [
+      "bpsc",
+      "spsc",
+      "sts"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  },
+  {
+    "id": "math-100",
+    "subject_slug": "logical-reasoning",
+    "topic_slug": "logical-puzzles",
+    "topic": "Logical Puzzles",
+    "question": "All roses are flowers. Some flowers fade quickly. Which conclusion definitely follows?",
+    "options": [
+      "All roses fade quickly",
+      "Some roses may fade quickly, but this is not certain",
+      "Some roses definitely fade quickly",
+      "No rose fades quickly"
+    ],
+    "answer_index": 1,
+    "explanation": "'Some flowers' need not include roses, so nothing definite follows about roses fading; it is only possible.",
+    "difficulty": "Difficult",
+    "label": "Editorially Prepared",
+    "exam_categories": [
+      "other-public-sector",
+      "ots"
+    ],
+    "source_note": "Original practice question — answer computed and verified"
+  }
+]

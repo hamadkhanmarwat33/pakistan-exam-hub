@@ -1,0 +1,13 @@
+{
+ "schema": {
+  "id": "string",
+  "title": "string",
+  "organization": "string",
+  "exam_slug": "string",
+  "announcement_date": "YYYY-MM-DD",
+  "last_date": "YYYY-MM-DD|null",
+  "official_url": "string",
+  "verification_status": "verified|to-verify"
+ },
+ "items": []
+}

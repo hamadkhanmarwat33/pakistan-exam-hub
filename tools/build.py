@@ -14,7 +14,7 @@ SEED_DATE = "2026-12-08"
 # Pagination thresholds (readability only, never pageview farming):
 MCQ_PER_PAGE = 15        # MCQ-reading / solved-paper questions per reader page
 LINES_PER_PAGE = 25      # one-liners / fact entries per reader page
-READER_WORD_LIMIT = 700  # topic/note pages longer than this split by section (~450 words/page)
+READER_WORD_LIMIT = 250  # topic/note pages longer than this split by section (~300 words/page)
 
 def load(name):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
@@ -251,26 +251,38 @@ def pagination_nav(p, base, current, total, contents_url, contents_label="Conten
             f'<span class="pg-of">Page {current} of {total}</span>{nxt}'
             f'<a class="pg wide" href="{p}{contents_url}">Back to {esc(contents_label)}</a></nav>')
 
-def reader_toolbar():
-    return '''<div class="reader-toolbar" role="toolbar" aria-label="Reading tools">
+def reader_toolbar(resource_id=None, title=None, page=1, total=1):
+    rid = esc(resource_id) if resource_id else ""
+    rtitle = esc(title) if title else ""
+    bm = (f'<button type="button" data-reader="bookmark" aria-pressed="false" aria-label="Bookmark this resource">☆ Bookmark</button>'
+          if resource_id else "")
+    return f'''<div class="reader-progress" aria-hidden="true"><div id="reader-progress-bar"></div></div>
+<div class="reader-toolbar" role="toolbar" aria-label="Reading tools" data-resource-id="{rid}" data-resource-title="{rtitle}" data-page="{page}" data-total="{total}">
 <span class="rt-label">Reading tools</span>
 <button type="button" data-reader="font-dec" aria-label="Decrease font size">A−</button>
 <button type="button" data-reader="font-inc" aria-label="Increase font size">A+</button>
-<button type="button" data-reader="theme" aria-label="Toggle comfortable reading theme">Comfort theme</button>
+<button type="button" data-reader="font-reset" aria-label="Reset font size to default">Reset</button>
+<button type="button" data-reader="theme" aria-label="Cycle reading theme: light, comfort, dark">Theme: Light theme</button>
+{bm}
 <span class="rt-search"><label class="skip" for="reader-q">Search within this resource</label>
 <input id="reader-q" type="search" placeholder="Search in this resource…">
 <button type="button" data-reader="search">Find</button>
 <button type="button" data-reader="search-next" aria-label="Next match">↓</button>
-<span id="reader-q-count" aria-live="polite"></span></span></div>'''
+<span id="reader-q-count" aria-live="polite"></span></span>
+<span class="reader-progress-text" id="reader-progress-text" aria-live="polite">0% read</span></div>'''
 
 def reader_shell(p, *, meta_html, toc, content_html, source_html="",
-                 prev_res=None, next_res=None, pagination_html=""):
-    """prev_res/next_res: (url_path, label) or None. toc: [(anchor_id, label)]."""
+                 prev_res=None, next_res=None, pagination_html="",
+                 resource_id=None, resource_title=None, page_no=1, total_pages=1):
+    """prev_res/next_res: (url_path, label) or None.
+    toc: [(href, label)] — hrefs are complete relative links from this page
+    (may point at another page of the same resource, e.g. a section on page 2)."""
     toc_html = ""
     if len(toc) > 1:
-        toc_html = ('<nav class="reader-toc" aria-label="Table of contents"><h2>Contents</h2><ol>'
-                    + "".join(f'<li><a href="#{esc(a)}">{esc(t)}</a></li>' for a, t in toc)
-                    + "</ol></nav>")
+        toc_html = ('<details class="reader-toc-wrap" open><summary>Contents</summary>'
+                    '<nav class="reader-toc" aria-label="Table of contents"><ol>'
+                    + "".join(f'<li><a href="{esc(h)}">{esc(t)}</a></li>' for h, t in toc)
+                    + "</ol></nav></details>")
     pn = ""
     if prev_res or next_res:
         pn = '<nav class="reader-prevnext" aria-label="Previous and next resource">'
@@ -280,7 +292,7 @@ def reader_shell(p, *, meta_html, toc, content_html, source_html="",
                if next_res else "<span></span>")
         pn += "</nav>"
     return f'''<section class="block"><div class="wrap">
-{reader_toolbar()}
+{reader_toolbar(resource_id, resource_title, page_no, total_pages)}
 <p class="reader-meta">{meta_html}</p>
 {toc_html}
 <article class="reader-body" id="reader-body">
@@ -359,23 +371,29 @@ def emit_reader_pages(p, base, title, desc, h1, lead, meta_html, sections, item,
     if total_words > READER_WORD_LIMIT:
         groups, cur, cur_w = [], [], 0
         for sec in sections:
-            if cur and cur_w + sec[3] > 450:
+            if cur and cur_w + sec[3] > 300:
                 groups.append(cur); cur, cur_w = [], 0
             cur.append(sec); cur_w += sec[3]
         if cur:
             groups.append(cur)
     total = len(groups)
+    # Full table of contents: every section, linked to the exact page that holds it.
+    toc_all = []
+    for gi, group in enumerate(groups, 1):
+        for a, label, _, _ in group:
+            toc_all.append((f"{p}{page_path(base, gi)}#{a}", label))
     for i, group in enumerate(groups, 1):
         content = "".join(f'<h2 id="{esc(a)}">{esc(label)}</h2>{html_}'
                           for a, label, html_, _ in group)
         body = head_block(h1 + (f" — Page {i} of {total}" if total > 1 else ""), lead)
         body += reader_shell(
             p, meta_html=meta_html + (f' · Page {i} of {total}' if total > 1 else ""),
-            toc=[(a, label) for a, label, _, _ in group],
+            toc=toc_all,
             content_html=content,
             source_html=source_block(item, default_source_note),
             prev_res=prev_res, next_res=next_res,
-            pagination_html=pagination_nav(p, base, i, total, contents_url, contents_label))
+            pagination_html=pagination_nav(p, base, i, total, contents_url, contents_label),
+            resource_id=base, resource_title=h1, page_no=i, total_pages=total)
         page(page_path(base, i),
              title + (f" — Page {i} of {total}" if total > 1 else ""),
              desc + (f" Page {i} of {total}." if total > 1 else ""),
@@ -651,7 +669,7 @@ def build_subjects():
              (sample_html or '<div class="empty"><h3>No practice questions for this topic yet</h3></div>')
              + f'<p><a class="btn" href="{p}mcqs/{s["slug"]}.html">All {esc(s["name"])} MCQs with answers</a> '
                f'<a class="btn secondary" href="{p}one-liners/{s["slug"]}.html">{esc(s["name"])} one-liners</a></p>',
-             60 * min(len(qs), 5)),
+             0),  # 0 split-weight: the MCQ list rides on the last prose page, never forces a page of its own
         ]
         ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": t["title"],
               "description": t["summary"], "educationalLevel": "Competitive examination preparation",
@@ -786,6 +804,9 @@ def build_mcqs():
         total = len(pages_)
         prev_res = (f'mcqs/{subj_with_q[pos-1]["slug"]}.html', subj_with_q[pos-1]["name"] + " MCQs") if pos > 0 else None
         next_res = (f'mcqs/{subj_with_q[pos+1]["slug"]}.html', subj_with_q[pos+1]["name"] + " MCQs") if pos < len(subj_with_q) - 1 else None
+        # Pre-render every page's content + per-page TOC, then build one full
+        # cross-page TOC (every topic links to the page that holds it).
+        rendered = []
         for i, chunk in enumerate(pages_, 1):
             content, toc, last_topic = "", [], None
             for topic_title, q, n in chunk:
@@ -795,16 +816,27 @@ def build_mcqs():
                     content += f'<h2 id="{anchor}">{esc(label)}</h2>'
                     toc.append((anchor, label)); last_topic = topic_title
                 content += mcq_reading_html(q, p, n)
+            rendered.append((content, toc))
+        toc_all = []
+        mcq_base = f'mcqs/{s_["slug"]}'
+        for i, (_, toc) in enumerate(rendered, 1):
+            for anchor, label in toc:
+                suffix = f" — Page {i}" if total > 1 else ""
+                toc_all.append((f"{p}{page_path(mcq_base, i)}#{anchor}", label + suffix))
+        for i, chunk in enumerate(pages_, 1):
+            content, _toc = rendered[i - 1]
             body = head_block(f'{s_["name"]} MCQs with Answers & Explanations' + (f' — Page {i} of {total}' if total > 1 else ''),
                 f'{len(qs)} {esc(s_["name"])} MCQs to read and revise — every question with its options, correct answer and explanation, {MCQ_PER_PAGE} questions per reader page.')
             body += reader_shell(
                 p, meta_html=(f'<span class="badge">{esc(cname)}</span> '
                               f'<a class="badge grey" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])}</a> '
                               f'<span class="badge grey">MCQs with answers</span> {date_line({})} · Questions {chunk[0][2]}–{chunk[-1][2]} of {len(qs)}'),
-                toc=toc, content_html=content,
+                toc=toc_all, content_html=content,
                 source_html=source_block({}, "Original Practice / Editorially Prepared questions written for Pakistan Exam Hub — not official past-paper questions. Verify against standard textbooks."),
                 prev_res=prev_res, next_res=next_res,
-                pagination_html=pagination_nav(p, f'mcqs/{s_["slug"]}', i, total, "mcqs/index.html", "MCQ contents"))
+                pagination_html=pagination_nav(p, f'mcqs/{s_["slug"]}', i, total, "mcqs/index.html", "MCQ contents"),
+                resource_id=f'mcqs/{s_["slug"]}', resource_title=f'{s_["name"]} MCQs with Answers',
+                page_no=i, total_pages=total)
             page(page_path(f'mcqs/{s_["slug"]}', i),
                  f'{s_["name"]} MCQs with Answers & Explanations ({len(qs)} Questions)' + (f' — Page {i} of {total}' if total > 1 else '') + ' | Pakistan Exam Hub',
                  f'Read {len(qs)} {s_["name"]} MCQs with correct answers and explanations for Pakistan competitive exams.' + (f' Page {i} of {total}, questions {chunk[0][2]}–{chunk[-1][2]}.' if total > 1 else ''),
@@ -852,6 +884,12 @@ def build_oneliners():
             lis.append(f'<li><strong>{esc(q["question"])}</strong> — <span class="answer">{esc(q["options"][q["answer_index"]])}</span> '
                       f'<span class="meta">{esc(q["label"])} · {esc(q.get("topic") or "")}</span></li>')
         pages_ = chunks(lis, LINES_PER_PAGE); total_p = len(pages_)
+        ol_base = f'one-liners/{s_["slug"]}'
+        toc_all = []
+        for j in range(1, total_p + 1):
+            a = (j - 1) * LINES_PER_PAGE + 1
+            b = min(j * LINES_PER_PAGE, len(lis))
+            toc_all.append((f"{p}{page_path(ol_base, j)}#one-liners", f"One-liners {a}–{b}"))
         prev_res = (f'one-liners/{subj_with[pos-1]["slug"]}.html', subj_with[pos-1]["name"] + " one-liners") if pos > 0 else None
         next_res = (f'one-liners/{subj_with[pos+1]["slug"]}.html', subj_with[pos+1]["name"] + " one-liners") if pos < len(subj_with) - 1 else None
         for i, chunk in enumerate(pages_, 1):
@@ -866,11 +904,13 @@ def build_oneliners():
                 p, meta_html=(f'<span class="badge">{esc(cname)}</span> '
                               f'<a class="badge grey" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])}</a> '
                               f'<span class="badge grey">One-liner Q&amp;A</span> {date_line({})}'),
-                toc=[("one-liners", f'One-liners {start_n}–{start_n + len(chunk) - 1}')],
+                toc=toc_all,
                 content_html=content,
                 source_html=source_block({}, "Derived from original Practice / Editorially Prepared MCQs (question → correct answer). Authored one-liners carry their own source and verification status."),
                 prev_res=prev_res, next_res=next_res,
-                pagination_html=pagination_nav(p, f'one-liners/{s_["slug"]}', i, total_p, "one-liners/index.html", "One-liner contents"))
+                pagination_html=pagination_nav(p, f'one-liners/{s_["slug"]}', i, total_p, "one-liners/index.html", "One-liner contents"),
+                resource_id=ol_base, resource_title=f'{s_["name"]} One-Liner Q&A',
+                page_no=i, total_pages=total_p)
             page(page_path(f'one-liners/{s_["slug"]}', i),
                  f'{s_["name"]} One-Liner Q&A ({len(lis)}) — Revision' + (f' — Page {i} of {total_p}' if total_p > 1 else '') + ' | Pakistan Exam Hub',
                  f'{len(lis)} {s_["name"]} one-liner questions and answers for Pakistan competitive exam revision.' + (f' Page {i} of {total_p}.' if total_p > 1 else ''),
@@ -926,7 +966,8 @@ def build_facts():
                                  toc=[], content_html=content,
                                  source_html=source_block({}, "No entries yet; nothing is invented to fill this section."),
                                  prev_res=prev_res, next_res=next_res,
-                                 pagination_html=pagination_nav(p, f"facts/{slug}", 1, 1, "facts/index.html", "Facts contents"))
+                                 pagination_html=pagination_nav(p, f"facts/{slug}", 1, 1, "facts/index.html", "Facts contents"),
+                                 resource_id=f"facts/{slug}", resource_title=name, page_no=1, total_pages=1)
             page(f"facts/{slug}.html", f"{name} for Pakistan Competitive Exams | Pakistan Exam Hub",
                  f"{desc} Sourced entries for competitive-exam revision in Pakistan.",
                  body, breadcrumbs=[("Home", "index.html"), ("Facts & Figures", "facts/index.html"), (name, None)])
@@ -936,6 +977,12 @@ def build_facts():
                + (f' · {esc(vs)}' if vs else '') + '</span></li>'
                for fact, src, url, vs in entries]
         pages_ = chunks(lis, LINES_PER_PAGE); total_p = len(pages_)
+        fact_base = f"facts/{slug}"
+        toc_all = []
+        for j in range(1, total_p + 1):
+            a = (j - 1) * LINES_PER_PAGE + 1
+            b = min(j * LINES_PER_PAGE, len(entries))
+            toc_all.append((f"{p}{page_path(fact_base, j)}#entries", f"Entries {a}–{b}"))
         for i, chunk in enumerate(pages_, 1):
             start_n = (i - 1) * LINES_PER_PAGE + 1
             content = (f'<h2 id="entries">{esc(name)} {start_n}–{start_n + len(chunk) - 1}</h2>'
@@ -943,11 +990,13 @@ def build_facts():
             body = head_block(name + (f' — Page {i} of {total_p}' if total_p > 1 else ''),
                               f"{desc} {len(entries)} entries, each with its source shown, {LINES_PER_PAGE} per reader page.")
             body += reader_shell(p, meta_html=f'<span class="badge">Facts &amp; Figures</span> {date_line({})}',
-                                 toc=[("entries", f'Entries {start_n}–{start_n + len(chunk) - 1}')],
+                                 toc=toc_all,
                                  content_html=content,
                                  source_html=source_block({}, "Seeded only from existing study notes / authored facts; every entry shows its source."),
                                  prev_res=prev_res, next_res=next_res,
-                                 pagination_html=pagination_nav(p, f"facts/{slug}", i, total_p, "facts/index.html", "Facts contents"))
+                                 pagination_html=pagination_nav(p, f"facts/{slug}", i, total_p, "facts/index.html", "Facts contents"),
+                                 resource_id=fact_base, resource_title=name,
+                                 page_no=i, total_pages=total_p)
             page(page_path(f"facts/{slug}", i),
                  f"{name} for Pakistan Competitive Exams" + (f' — Page {i} of {total_p}' if total_p > 1 else '') + " | Pakistan Exam Hub",
                  f"{desc} {len(entries)} sourced entries for competitive-exam revision in Pakistan." + (f' Page {i} of {total_p}.' if total_p > 1 else ''),
@@ -1031,6 +1080,11 @@ var el=document.getElementById(id);el.addEventListener("input",apply);el.addEven
         next_res = (f'past-papers/{ordered[pos+1]["id"]}.html', ordered[pos+1].get("title") or str(ordered[pos+1]["id"])) if pos < len(ordered) - 1 else None
         pages_ = chunks(q_htmls, MCQ_PER_PAGE) if q_htmls else [[]]
         total_p = len(pages_)
+        pp_base = f'past-papers/{it["id"]}'
+        toc_all = []
+        for j in range(1, total_p + 1):
+            toc_all.append((f"{p}{page_path(pp_base, j)}#solved",
+                            f"Solved questions — Page {j} of {total_p}" if total_p > 1 else "Solved questions"))
         for i, chunk in enumerate(pages_, 1):
             intro = ""
             if i == 1:
@@ -1047,11 +1101,13 @@ var el=document.getElementById(id);el.addEventListener("input",apply);el.addEven
                 + ' · Read online in the study reader — no download needed.')
             body += reader_shell(
                 p, meta_html=(f'<span class="badge">Solved past paper</span> {date_line(it)}'),
-                toc=[("solved", "Solved questions")], content_html=content,
+                toc=toc_all, content_html=content,
                 source_html=source_block(it, it.get("authenticity_note") or ""),
                 prev_res=prev_res, next_res=next_res,
                 pagination_html=pagination_nav(p, f'past-papers/{it["id"]}', i, total_p,
-                                               "past-papers/index.html", "Past papers contents"))
+                                               "past-papers/index.html", "Past papers contents"),
+                resource_id=pp_base, resource_title=it.get("title") or str(it["id"]),
+                page_no=i, total_pages=total_p)
             page(page_path(f'past-papers/{it["id"]}', i),
                  f'{it.get("title") or it["id"]} — Solved Past Paper' + (f' — Page {i} of {total_p}' if total_p > 1 else '') + ' | Pakistan Exam Hub',
                  f'Solved past paper read online: {it.get("title") or it["id"]}. Verification status {it.get("verification_status") or "shown on page"}, answer key {it.get("answer_key_status") or "none"}.',

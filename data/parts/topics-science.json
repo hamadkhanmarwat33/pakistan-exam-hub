@@ -1,374 +1,410 @@
 [
-  {
-    "slug": "human-body",
-    "subject_slug": "everyday-science",
-    "title": "Human Body",
-    "summary": "Major organs and body systems and how they work together.",
-    "explanation": [
-      "The human body is organised into systems, each made of organs that perform related jobs. The digestive system breaks food into nutrients, the respiratory system exchanges oxygen and carbon dioxide in the lungs, and the circulatory system, powered by the heart, carries blood, oxygen, nutrients and wastes around the body. The nervous system, centred on the brain and spinal cord, coordinates responses, while muscles and bones allow movement and give support and protection.",
-      "Other systems keep conditions stable. The kidneys filter blood and produce urine, the liver processes nutrients and breaks down harmful substances, and the skin acts as a barrier and helps regulate temperature. Hormones from glands such as the thyroid and pancreas act as chemical messengers; for example, insulin from the pancreas helps control blood glucose. No system works alone: exercise, for instance, increases breathing rate, heart rate and blood flow to muscles at the same time."
-    ],
-    "key_points": [
-      "Heart has four chambers; left side pumps oxygenated blood to the body",
-      "Lungs exchange gases in tiny air sacs called alveoli",
-      "Kidneys filter blood and form urine",
-      "Brain and spinal cord form the central nervous system",
-      "Insulin is produced by the pancreas"
-    ],
-    "examples": [
-      {
-        "title": "Why pulse rises during exercise",
-        "body": "Working muscles need more oxygen, so the heart beats faster and breathing deepens to deliver oxygen and remove carbon dioxide."
-      },
-      {
-        "title": "Bones as protection",
-        "body": "The skull protects the brain and the rib cage protects the heart and lungs, while also supporting the body."
-      }
-    ],
-    "common_mistakes": [
-      "Confusing arteries and veins: arteries generally carry blood away from the heart, veins towards it.",
-      "Saying the lungs 'make' oxygen; they take in oxygen from air and release carbon dioxide."
-    ]
-  },
-  {
-    "slug": "nutrition-health",
-    "subject_slug": "everyday-science",
-    "title": "Nutrition and Health",
-    "summary": "Nutrients, balanced diet, vitamins and minerals in everyday life.",
-    "explanation": [
-      "Food provides energy and the materials the body needs for growth and repair. Carbohydrates and fats are the main energy sources, proteins supply amino acids for building and repairing tissues, and water is needed for transport, temperature control and chemical reactions. Fibre, found in vegetables, fruits and whole grains, aids digestion even though it is not digested by human enzymes.",
-      "Vitamins and minerals are needed in small amounts but have specific roles. Vitamin C is needed for healthy gums and wound healing, vitamin D helps the body use calcium for bones, iron is part of haemoglobin in red blood cells, and calcium is important for bones and teeth. A balanced diet includes a variety of foods in suitable proportions rather than relying on a single food group."
-    ],
-    "key_points": [
-      "Carbohydrates and fats mainly provide energy",
-      "Proteins are needed for growth and repair",
-      "Vitamin D helps calcium absorption for bones",
-      "Iron is a component of haemoglobin",
-      "Fibre aids digestion and bowel movement"
-    ],
-    "examples": [
-      {
-        "title": "Balanced plate",
-        "body": "A meal with roti or rice, lentils or meat, vegetables, and a dairy item or fruit covers several nutrient groups."
-      },
-      {
-        "title": "Reading a label",
-        "body": "Energy on food labels is usually given in kilocalories (kcal); comparing per 100 g makes products easier to compare."
-      }
-    ],
-    "common_mistakes": [
-      "Thinking fat is always harmful; the body needs some fat, but excess energy intake can lead to weight gain.",
-      "Assuming vitamin supplements replace a varied diet."
-    ]
-  },
-  {
-    "slug": "diseases-prevention",
-    "subject_slug": "everyday-science",
-    "title": "Diseases and Prevention",
-    "summary": "General concepts of infection, immunity, hygiene and prevention.",
-    "explanation": [
-      "Diseases can be infectious, caused by pathogens such as bacteria, viruses, fungi and parasites, or non-infectious, linked to factors such as genetics, lifestyle and environment. Infectious diseases may spread through air droplets, contaminated water or food, direct contact, or vectors such as mosquitoes. Understanding the route of spread helps explain why measures such as handwashing, safe water, proper food storage and mosquito control reduce risk.",
-      "Prevention works at several levels. Hygiene and sanitation reduce exposure to pathogens, vaccination trains the immune system to recognise a pathogen before natural infection, and early detection and treatment through qualified health services limit complications and spread. This topic covers general concepts only; personal symptoms or treatment decisions should always be discussed with a qualified health professional."
-    ],
-    "key_points": [
-      "Bacteria and viruses are different types of pathogen",
-      "Vaccination prepares the immune system in advance",
-      "Handwashing with soap reduces spread of many infections",
-      "Mosquitoes can act as vectors for some diseases",
-      "Safe water and sanitation prevent many water-borne diseases"
-    ],
-    "examples": [
-      {
-        "title": "Breaking the chain",
-        "body": "Covering coughs, washing hands and staying home when ill reduce droplet and contact spread."
-      },
-      {
-        "title": "Vector control",
-        "body": "Removing standing water reduces mosquito breeding sites around homes."
-      }
-    ],
-    "common_mistakes": [
-      "Believing antibiotics treat viral infections; antibiotics act against bacteria, not viruses.",
-      "Assuming vaccination gives instant protection; immunity takes time to develop."
-    ]
-  },
-  {
-    "slug": "physics-everyday",
-    "subject_slug": "everyday-science",
-    "title": "Physics in Everyday Life",
-    "summary": "Motion, force, pressure, heat and simple machines around us.",
-    "explanation": [
-      "Physics describes motion and forces. Speed is distance divided by time, while velocity includes direction. A force can change an object's speed or direction; friction opposes motion between surfaces, and gravity pulls objects towards Earth. Pressure is force divided by area, which is why a sharp knife, with a very small edge area, cuts more easily than a blunt one for the same force.",
-      "Heat transfer occurs by conduction through solids, convection in fluids, and radiation, which needs no medium. Simple machines such as levers, pulleys and inclined planes make work easier by changing the size or direction of a force, although they do not create energy. In daily life these ideas explain seat belts, bicycle gears, pressure cookers and why metal feels colder than wood at the same temperature."
-    ],
-    "key_points": [
-      "Speed = distance / time",
-      "Pressure = force / area",
-      "Friction opposes relative motion",
-      "Heat moves by conduction, convection and radiation",
-      "Simple machines change force size or direction"
-    ],
-    "examples": [
-      {
-        "title": "Seat belt",
-        "body": "In a sudden stop the body tends to keep moving forward due to inertia; a seat belt applies a restraining force."
-      },
-      {
-        "title": "Pressure cooker",
-        "body": "Trapped steam raises pressure, raising water's boiling point so food cooks faster."
-      }
-    ],
-    "common_mistakes": [
-      "Confusing mass (kg) with weight, which is a force measured in newtons.",
-      "Thinking heat and temperature are the same; temperature measures hotness, heat is energy transferred."
-    ]
-  },
-  {
-    "slug": "chemistry-everyday",
-    "subject_slug": "everyday-science",
-    "title": "Chemistry in Everyday Life",
-    "summary": "Elements, compounds, acids, bases and common chemical changes.",
-    "explanation": [
-      "Matter is made of atoms. An element contains only one type of atom, such as oxygen or iron, while a compound contains two or more elements chemically combined in a fixed ratio, such as water (H2O) or carbon dioxide (CO2). A mixture, such as air or salt dissolved in water, can usually be separated by physical methods, whereas a compound requires a chemical change to break it into its elements.",
-      "Acids and bases are measured on the pH scale from 0 to 14: below 7 is acidic, 7 is neutral and above 7 is alkaline. Lemon juice is acidic and soap solution is alkaline; neutralisation occurs when an acid reacts with a base to form a salt and water. Rusting, burning and cooking involve chemical changes that form new substances, while melting ice or dissolving sugar are physical changes."
-    ],
-    "key_points": [
-      "Water formula is H2O; carbon dioxide is CO2",
-      "pH below 7 acidic, 7 neutral, above 7 alkaline",
-      "Chemical changes form new substances",
-      "Mixtures can be separated by physical methods",
-      "Chemical symbol for sodium is Na, iron is Fe"
-    ],
-    "examples": [
-      {
-        "title": "Neutralisation in farming",
-        "body": "Farmers may add lime, a base, to acidic soil to raise its pH towards neutral."
-      },
-      {
-        "title": "Rusting",
-        "body": "Iron reacts with oxygen and water to form rust; paint or oil coatings slow this by excluding air and moisture."
-      }
-    ],
-    "common_mistakes": [
-      "Writing CO for carbon dioxide; CO is carbon monoxide, CO2 is carbon dioxide.",
-      "Calling dissolving a chemical change; dissolved salt can be recovered by evaporation."
-    ]
-  },
-  {
-    "slug": "biology-basics",
-    "subject_slug": "general-science",
-    "title": "Biology Basics",
-    "summary": "Cells, classification, photosynthesis, respiration and heredity.",
-    "explanation": [
-      "The cell is the basic unit of life. Plant and animal cells both have a cell membrane, cytoplasm and usually a nucleus containing DNA, but plant cells also have a cell wall and chloroplasts. Chloroplasts carry out photosynthesis, using light energy to make glucose from carbon dioxide and water, releasing oxygen. Respiration, in mitochondria, releases energy from glucose in both plant and animal cells.",
-      "Living organisms are classified into groups based on shared features, from kingdom down to species. Heredity is the passing of characteristics from parents to offspring through genes on chromosomes. Variation within a species, combined with selection, explains how populations change over generations. Ecosystems link organisms with their environment through food chains, where producers make food, consumers eat other organisms, and decomposers recycle nutrients."
-    ],
-    "key_points": [
-      "Photosynthesis: carbon dioxide + water -> glucose + oxygen (in light)",
-      "Mitochondria release energy in respiration",
-      "DNA is found mainly in the nucleus",
-      "Producers start most food chains",
-      "Genes are sections of DNA coding for characteristics"
-    ],
-    "examples": [
-      {
-        "title": "Leaf as food factory",
-        "body": "A green leaf uses sunlight, water from roots and carbon dioxide from air to make glucose."
-      },
-      {
-        "title": "Food chain",
-        "body": "Grass -> grasshopper -> frog -> snake shows energy passing from producer to consumers."
-      }
-    ],
-    "common_mistakes": [
-      "Saying plants do not respire; they respire all the time and photosynthesise only in light.",
-      "Confusing chromosomes, genes and DNA: genes are sections of DNA, and DNA is packaged into chromosomes."
-    ]
-  },
-  {
-    "slug": "earth-space",
-    "subject_slug": "general-science",
-    "title": "Earth and Space",
-    "summary": "Earth structure, solar system, Moon phases, seasons and eclipses.",
-    "explanation": [
-      "Earth is one of eight planets orbiting the Sun. In order from the Sun they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth rotates on its axis once in about 24 hours, causing day and night, and revolves around the Sun once in about 365.25 days. Its axis is tilted by about 23.5 degrees, and this tilt, combined with revolution, causes the seasons.",
-      "The Moon orbits Earth in about 27.3 days, and the changing view of its sunlit half produces the phases from new moon to full moon. A solar eclipse occurs when the Moon passes between the Sun and Earth, and a lunar eclipse when Earth passes between the Sun and Moon. Inside Earth, the crust is the thin outer layer, below it lies the mantle, and at the centre is the core, largely iron and nickel."
-    ],
-    "key_points": [
-      "Eight planets; Jupiter is the largest",
-      "Earth's axial tilt is about 23.5 degrees",
-      "Rotation causes day and night; revolution plus tilt causes seasons",
-      "Solar eclipse: Moon between Sun and Earth",
-      "Lunar eclipse: Earth between Sun and Moon"
-    ],
-    "examples": [
-      {
-        "title": "Why seasons reverse",
-        "body": "When the Northern Hemisphere tilts towards the Sun it has summer, while the Southern Hemisphere has winter."
-      },
-      {
-        "title": "Full moon",
-        "body": "At full moon the whole sunlit face of the Moon is visible from Earth."
-      }
-    ],
-    "common_mistakes": [
-      "Saying seasons are caused by Earth being closer to the Sun in summer; tilt is the main cause.",
-      "Confusing rotation (spinning on axis) with revolution (orbiting the Sun)."
-    ]
-  },
-  {
-    "slug": "weather-climate",
-    "subject_slug": "general-science",
-    "title": "Weather and Climate",
-    "summary": "Atmosphere, water cycle, weather instruments and climate factors.",
-    "explanation": [
-      "Weather is the state of the atmosphere over hours or days, while climate is the long-term pattern of weather in a region, usually described over decades. The atmosphere is mostly nitrogen (about 78%) and oxygen (about 21%), with small amounts of other gases including carbon dioxide. Air pressure, temperature, humidity and wind together determine daily weather.",
-      "The water cycle moves water through evaporation from surfaces, condensation into clouds, precipitation as rain or snow, and collection in rivers, lakes and groundwater. Instruments measure weather: a thermometer measures temperature, a barometer air pressure, a rain gauge rainfall, and an anemometer wind speed. Factors affecting climate include latitude, altitude, distance from the sea, ocean currents and prevailing winds."
-    ],
-    "key_points": [
-      "Weather is short-term; climate is long-term pattern",
-      "Atmosphere about 78% nitrogen, 21% oxygen",
-      "Barometer measures air pressure",
-      "Water cycle: evaporation, condensation, precipitation, collection",
-      "Altitude generally lowers temperature"
-    ],
-    "examples": [
-      {
-        "title": "Sea breeze",
-        "body": "Land heats faster than sea by day, so cooler air moves from sea to land."
-      },
-      {
-        "title": "Rain gauge reading",
-        "body": "Rainfall is reported as depth in millimetres collected over a stated period."
-      }
-    ],
-    "common_mistakes": [
-      "Using weather and climate as synonyms.",
-      "Thinking clouds are made of water vapour; visible clouds are tiny liquid droplets or ice crystals."
-    ]
-  },
-  {
-    "slug": "energy",
-    "subject_slug": "everyday-science",
-    "title": "Energy",
-    "summary": "Forms of energy, transfers, renewable and non-renewable sources.",
-    "explanation": [
-      "Energy is the ability to do work and is measured in joules. It exists in forms such as kinetic (movement), potential (stored, for example by height), thermal, light, sound, electrical and chemical energy. Energy is not created or destroyed in ordinary processes; it is transferred or transformed, for example chemical energy in food becomes kinetic and thermal energy in muscles.",
-      "Energy sources are renewable if they are replenished naturally on a human timescale, such as solar, wind, hydroelectric and geothermal energy. Fossil fuels - coal, oil and natural gas - are non-renewable and release carbon dioxide when burned. Efficiency compares useful energy output with total energy input; improving insulation, using efficient appliances and reducing waste all save energy without reducing the service provided."
-    ],
-    "key_points": [
-      "Energy unit is the joule (J)",
-      "Energy is transformed, not created or destroyed",
-      "Solar, wind and hydro are renewable",
-      "Coal, oil and gas are fossil fuels",
-      "Efficiency = useful output / total input x 100%"
-    ],
-    "examples": [
-      {
-        "title": "Hydroelectric dam",
-        "body": "Potential energy of stored water becomes kinetic energy of flowing water, then electrical energy in a generator."
-      },
-      {
-        "title": "LED lamp",
-        "body": "An LED converts a larger share of electrical energy into light and less into unwanted heat than an old filament bulb."
-      }
-    ],
-    "common_mistakes": [
-      "Calling energy 'used up'; it is transferred to less useful forms, often heat.",
-      "Listing nuclear fuel as renewable; uranium is a finite resource."
-    ]
-  },
-  {
-    "slug": "light-sound",
-    "subject_slug": "everyday-science",
-    "title": "Light and Sound",
-    "summary": "Reflection, refraction, lenses, sound waves and hearing.",
-    "explanation": [
-      "Light travels in straight lines in a uniform medium at about 300,000 km/s in a vacuum (3 x 10^8 m/s), far faster than sound at about 343 m/s in air at room temperature. Light reflects from surfaces, obeying the rule that the angle of incidence equals the angle of reflection, and refracts, or bends, when it passes between media of different density, which makes a straw in water look bent.",
-      "Lenses bend light to form images: a convex lens converges rays and is used in magnifying glasses and to correct long sight, while a concave lens diverges rays and corrects short sight. Sound is produced by vibrations and needs a medium, so it cannot travel through a vacuum. Pitch depends on frequency, measured in hertz, and loudness mainly on amplitude; echoes are reflections of sound."
-    ],
-    "key_points": [
-      "Speed of light in vacuum about 3 x 10^8 m/s",
-      "Sound needs a medium; light does not",
-      "Convex lens converges light; concave diverges",
-      "Pitch depends on frequency (hertz)",
-      "Angle of incidence equals angle of reflection"
-    ],
-    "examples": [
-      {
-        "title": "Thunder after lightning",
-        "body": "Light reaches the eye almost instantly, while sound takes about 3 seconds per kilometre."
-      },
-      {
-        "title": "Straw in water",
-        "body": "Refraction at the water surface bends light, so the submerged part appears shifted."
-      }
-    ],
-    "common_mistakes": [
-      "Thinking we see objects because light leaves our eyes; light reflects from objects into our eyes.",
-      "Confusing pitch (frequency) with loudness (amplitude)."
-    ]
-  },
-  {
-    "slug": "electricity-basics",
-    "subject_slug": "everyday-science",
-    "title": "Electricity Basics",
-    "summary": "Circuits, current, voltage, resistance and electrical safety.",
-    "explanation": [
-      "An electric circuit needs a complete loop for current to flow. Current, measured in amperes (A), is the rate of flow of electric charge. Voltage, measured in volts (V), is the energy transferred per unit charge, and resistance, measured in ohms, opposes current. These are linked by Ohm's law: V = I x R, so for a fixed voltage a higher resistance gives a smaller current.",
-      "In a series circuit components share one path, so one break stops the whole circuit, while in a parallel circuit each branch has its own path, which is how household wiring is arranged. Electrical power is P = V x I, measured in watts. Safety devices include fuses and circuit breakers, which cut off excessive current, insulation on wires, and earthing of metal-cased appliances."
-    ],
-    "key_points": [
-      "Ohm's law: V = I x R",
-      "Power P = V x I, in watts",
-      "Current in amperes, voltage in volts, resistance in ohms",
-      "Parallel branches keep working if one branch breaks",
-      "Fuses and breakers protect against excess current"
-    ],
-    "examples": [
-      {
-        "title": "Household parallel wiring",
-        "body": "Switching off one lamp does not affect others because each has its own branch."
-      },
-      {
-        "title": "Fuse action",
-        "body": "If current becomes too large, the fuse wire melts and breaks the circuit."
-      }
-    ],
-    "common_mistakes": [
-      "Confusing current with voltage: current flows, voltage is the push or energy per charge.",
-      "Thinking a fuse protects people directly; its main job is to protect wiring from overheating."
-    ]
-  },
-  {
-    "slug": "scientific-method",
-    "subject_slug": "general-science",
-    "title": "Scientific Method",
-    "summary": "Observation, hypothesis, variables, fair tests and conclusions.",
-    "explanation": [
-      "The scientific method is a systematic way of answering questions: observe, ask a question, form a hypothesis (a testable explanation), test it with an experiment or further observation, analyse results, and draw a conclusion. A good hypothesis makes a prediction that can be checked, for example that seedlings grow taller with more light when other conditions are kept the same.",
-      "In a fair test only one variable is changed (the independent variable), the effect is measured (the dependent variable), and other factors are controlled. Repeating measurements and taking averages reduces the effect of random errors, and results are often shown in tables and graphs. If results do not support a hypothesis it is revised or rejected; a theory in science is a well-tested explanation supported by much evidence, not a guess."
-    ],
-    "key_points": [
-      "Hypothesis must be testable",
-      "Fair test changes one variable at a time",
-      "Independent variable is changed; dependent is measured",
-      "Repeats and averages improve reliability",
-      "A scientific theory is well supported by evidence"
-    ],
-    "examples": [
-      {
-        "title": "Fair test with plants",
-        "body": "Give two sets of seedlings different light but the same water, soil and temperature, then compare heights."
-      },
-      {
-        "title": "Graph choice",
-        "body": "A line graph suits continuous data such as temperature over time; a bar chart suits categories."
-      }
-    ],
-    "common_mistakes": [
-      "Calling any guess a theory; in science a theory is strongly supported.",
-      "Changing two variables at once and still claiming a fair conclusion."
-    ]
-  }
+ {
+  "slug": "human-body",
+  "subject_slug": "everyday-science",
+  "title": "Human Body",
+  "summary": "Major organs and body systems and how they work together.",
+  "explanation": [
+   "The human body is organised into systems, each made of organs that perform related jobs. The digestive system breaks food into nutrients, the respiratory system exchanges oxygen and carbon dioxide in the lungs, and the circulatory system, powered by the heart, carries blood, oxygen, nutrients and wastes around the body. The nervous system, centred on the brain and spinal cord, coordinates responses, while muscles and bones allow movement and give support and protection.",
+   "Other systems keep conditions stable. The kidneys filter blood and produce urine, the liver processes nutrients and breaks down harmful substances, and the skin acts as a barrier and helps regulate temperature. Hormones from glands such as the thyroid and pancreas act as chemical messengers; for example, insulin from the pancreas helps control blood glucose. No system works alone: exercise, for instance, increases breathing rate, heart rate and blood flow to muscles at the same time."
+  ],
+  "key_points": [
+   "Heart has four chambers; left side pumps oxygenated blood to the body",
+   "Lungs exchange gases in tiny air sacs called alveoli",
+   "Kidneys filter blood and form urine",
+   "Brain and spinal cord form the central nervous system",
+   "Insulin is produced by the pancreas"
+  ],
+  "examples": [
+   {
+    "title": "Why pulse rises during exercise",
+    "body": "Working muscles need more oxygen, so the heart beats faster and breathing deepens to deliver oxygen and remove carbon dioxide."
+   },
+   {
+    "title": "Bones as protection",
+    "body": "The skull protects the brain and the rib cage protects the heart and lungs, while also supporting the body."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing arteries and veins: arteries generally carry blood away from the heart, veins towards it.",
+   "Saying the lungs 'make' oxygen; they take in oxygen from air and release carbon dioxide."
+  ],
+  "id": "topic-human-body",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "nutrition-health",
+  "subject_slug": "everyday-science",
+  "title": "Nutrition and Health",
+  "summary": "Nutrients, balanced diet, vitamins and minerals in everyday life.",
+  "explanation": [
+   "Food provides energy and the materials the body needs for growth and repair. Carbohydrates and fats are the main energy sources, proteins supply amino acids for building and repairing tissues, and water is needed for transport, temperature control and chemical reactions. Fibre, found in vegetables, fruits and whole grains, aids digestion even though it is not digested by human enzymes.",
+   "Vitamins and minerals are needed in small amounts but have specific roles. Vitamin C is needed for healthy gums and wound healing, vitamin D helps the body use calcium for bones, iron is part of haemoglobin in red blood cells, and calcium is important for bones and teeth. A balanced diet includes a variety of foods in suitable proportions rather than relying on a single food group."
+  ],
+  "key_points": [
+   "Carbohydrates and fats mainly provide energy",
+   "Proteins are needed for growth and repair",
+   "Vitamin D helps calcium absorption for bones",
+   "Iron is a component of haemoglobin",
+   "Fibre aids digestion and bowel movement"
+  ],
+  "examples": [
+   {
+    "title": "Balanced plate",
+    "body": "A meal with roti or rice, lentils or meat, vegetables, and a dairy item or fruit covers several nutrient groups."
+   },
+   {
+    "title": "Reading a label",
+    "body": "Energy on food labels is usually given in kilocalories (kcal); comparing per 100 g makes products easier to compare."
+   }
+  ],
+  "common_mistakes": [
+   "Thinking fat is always harmful; the body needs some fat, but excess energy intake can lead to weight gain.",
+   "Assuming vitamin supplements replace a varied diet."
+  ],
+  "id": "topic-nutrition-health",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "diseases-prevention",
+  "subject_slug": "everyday-science",
+  "title": "Diseases and Prevention",
+  "summary": "General concepts of infection, immunity, hygiene and prevention.",
+  "explanation": [
+   "Diseases can be infectious, caused by pathogens such as bacteria, viruses, fungi and parasites, or non-infectious, linked to factors such as genetics, lifestyle and environment. Infectious diseases may spread through air droplets, contaminated water or food, direct contact, or vectors such as mosquitoes. Understanding the route of spread helps explain why measures such as handwashing, safe water, proper food storage and mosquito control reduce risk.",
+   "Prevention works at several levels. Hygiene and sanitation reduce exposure to pathogens, vaccination trains the immune system to recognise a pathogen before natural infection, and early detection and treatment through qualified health services limit complications and spread. This topic covers general concepts only; personal symptoms or treatment decisions should always be discussed with a qualified health professional."
+  ],
+  "key_points": [
+   "Bacteria and viruses are different types of pathogen",
+   "Vaccination prepares the immune system in advance",
+   "Handwashing with soap reduces spread of many infections",
+   "Mosquitoes can act as vectors for some diseases",
+   "Safe water and sanitation prevent many water-borne diseases"
+  ],
+  "examples": [
+   {
+    "title": "Breaking the chain",
+    "body": "Covering coughs, washing hands and staying home when ill reduce droplet and contact spread."
+   },
+   {
+    "title": "Vector control",
+    "body": "Removing standing water reduces mosquito breeding sites around homes."
+   }
+  ],
+  "common_mistakes": [
+   "Believing antibiotics treat viral infections; antibiotics act against bacteria, not viruses.",
+   "Assuming vaccination gives instant protection; immunity takes time to develop."
+  ],
+  "id": "topic-diseases-prevention",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "physics-everyday",
+  "subject_slug": "everyday-science",
+  "title": "Physics in Everyday Life",
+  "summary": "Motion, force, pressure, heat and simple machines around us.",
+  "explanation": [
+   "Physics describes motion and forces. Speed is distance divided by time, while velocity includes direction. A force can change an object's speed or direction; friction opposes motion between surfaces, and gravity pulls objects towards Earth. Pressure is force divided by area, which is why a sharp knife, with a very small edge area, cuts more easily than a blunt one for the same force.",
+   "Heat transfer occurs by conduction through solids, convection in fluids, and radiation, which needs no medium. Simple machines such as levers, pulleys and inclined planes make work easier by changing the size or direction of a force, although they do not create energy. In daily life these ideas explain seat belts, bicycle gears, pressure cookers and why metal feels colder than wood at the same temperature."
+  ],
+  "key_points": [
+   "Speed = distance / time",
+   "Pressure = force / area",
+   "Friction opposes relative motion",
+   "Heat moves by conduction, convection and radiation",
+   "Simple machines change force size or direction"
+  ],
+  "examples": [
+   {
+    "title": "Seat belt",
+    "body": "In a sudden stop the body tends to keep moving forward due to inertia; a seat belt applies a restraining force."
+   },
+   {
+    "title": "Pressure cooker",
+    "body": "Trapped steam raises pressure, raising water's boiling point so food cooks faster."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing mass (kg) with weight, which is a force measured in newtons.",
+   "Thinking heat and temperature are the same; temperature measures hotness, heat is energy transferred."
+  ],
+  "id": "topic-physics-everyday",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "chemistry-everyday",
+  "subject_slug": "everyday-science",
+  "title": "Chemistry in Everyday Life",
+  "summary": "Elements, compounds, acids, bases and common chemical changes.",
+  "explanation": [
+   "Matter is made of atoms. An element contains only one type of atom, such as oxygen or iron, while a compound contains two or more elements chemically combined in a fixed ratio, such as water (H2O) or carbon dioxide (CO2). A mixture, such as air or salt dissolved in water, can usually be separated by physical methods, whereas a compound requires a chemical change to break it into its elements.",
+   "Acids and bases are measured on the pH scale from 0 to 14: below 7 is acidic, 7 is neutral and above 7 is alkaline. Lemon juice is acidic and soap solution is alkaline; neutralisation occurs when an acid reacts with a base to form a salt and water. Rusting, burning and cooking involve chemical changes that form new substances, while melting ice or dissolving sugar are physical changes."
+  ],
+  "key_points": [
+   "Water formula is H2O; carbon dioxide is CO2",
+   "pH below 7 acidic, 7 neutral, above 7 alkaline",
+   "Chemical changes form new substances",
+   "Mixtures can be separated by physical methods",
+   "Chemical symbol for sodium is Na, iron is Fe"
+  ],
+  "examples": [
+   {
+    "title": "Neutralisation in farming",
+    "body": "Farmers may add lime, a base, to acidic soil to raise its pH towards neutral."
+   },
+   {
+    "title": "Rusting",
+    "body": "Iron reacts with oxygen and water to form rust; paint or oil coatings slow this by excluding air and moisture."
+   }
+  ],
+  "common_mistakes": [
+   "Writing CO for carbon dioxide; CO is carbon monoxide, CO2 is carbon dioxide.",
+   "Calling dissolving a chemical change; dissolved salt can be recovered by evaporation."
+  ],
+  "id": "topic-chemistry-everyday",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "biology-basics",
+  "subject_slug": "general-science",
+  "title": "Biology Basics",
+  "summary": "Cells, classification, photosynthesis, respiration and heredity.",
+  "explanation": [
+   "The cell is the basic unit of life. Plant and animal cells both have a cell membrane, cytoplasm and usually a nucleus containing DNA, but plant cells also have a cell wall and chloroplasts. Chloroplasts carry out photosynthesis, using light energy to make glucose from carbon dioxide and water, releasing oxygen. Respiration, in mitochondria, releases energy from glucose in both plant and animal cells.",
+   "Living organisms are classified into groups based on shared features, from kingdom down to species. Heredity is the passing of characteristics from parents to offspring through genes on chromosomes. Variation within a species, combined with selection, explains how populations change over generations. Ecosystems link organisms with their environment through food chains, where producers make food, consumers eat other organisms, and decomposers recycle nutrients."
+  ],
+  "key_points": [
+   "Photosynthesis: carbon dioxide + water -> glucose + oxygen (in light)",
+   "Mitochondria release energy in respiration",
+   "DNA is found mainly in the nucleus",
+   "Producers start most food chains",
+   "Genes are sections of DNA coding for characteristics"
+  ],
+  "examples": [
+   {
+    "title": "Leaf as food factory",
+    "body": "A green leaf uses sunlight, water from roots and carbon dioxide from air to make glucose."
+   },
+   {
+    "title": "Food chain",
+    "body": "Grass -> grasshopper -> frog -> snake shows energy passing from producer to consumers."
+   }
+  ],
+  "common_mistakes": [
+   "Saying plants do not respire; they respire all the time and photosynthesise only in light.",
+   "Confusing chromosomes, genes and DNA: genes are sections of DNA, and DNA is packaged into chromosomes."
+  ],
+  "id": "topic-biology-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "earth-space",
+  "subject_slug": "general-science",
+  "title": "Earth and Space",
+  "summary": "Earth structure, solar system, Moon phases, seasons and eclipses.",
+  "explanation": [
+   "Earth is one of eight planets orbiting the Sun. In order from the Sun they are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Earth rotates on its axis once in about 24 hours, causing day and night, and revolves around the Sun once in about 365.25 days. Its axis is tilted by about 23.5 degrees, and this tilt, combined with revolution, causes the seasons.",
+   "The Moon orbits Earth in about 27.3 days, and the changing view of its sunlit half produces the phases from new moon to full moon. A solar eclipse occurs when the Moon passes between the Sun and Earth, and a lunar eclipse when Earth passes between the Sun and Moon. Inside Earth, the crust is the thin outer layer, below it lies the mantle, and at the centre is the core, largely iron and nickel."
+  ],
+  "key_points": [
+   "Eight planets; Jupiter is the largest",
+   "Earth's axial tilt is about 23.5 degrees",
+   "Rotation causes day and night; revolution plus tilt causes seasons",
+   "Solar eclipse: Moon between Sun and Earth",
+   "Lunar eclipse: Earth between Sun and Moon"
+  ],
+  "examples": [
+   {
+    "title": "Why seasons reverse",
+    "body": "When the Northern Hemisphere tilts towards the Sun it has summer, while the Southern Hemisphere has winter."
+   },
+   {
+    "title": "Full moon",
+    "body": "At full moon the whole sunlit face of the Moon is visible from Earth."
+   }
+  ],
+  "common_mistakes": [
+   "Saying seasons are caused by Earth being closer to the Sun in summer; tilt is the main cause.",
+   "Confusing rotation (spinning on axis) with revolution (orbiting the Sun)."
+  ],
+  "id": "topic-earth-space",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "weather-climate",
+  "subject_slug": "general-science",
+  "title": "Weather and Climate",
+  "summary": "Atmosphere, water cycle, weather instruments and climate factors.",
+  "explanation": [
+   "Weather is the state of the atmosphere over hours or days, while climate is the long-term pattern of weather in a region, usually described over decades. The atmosphere is mostly nitrogen (about 78%) and oxygen (about 21%), with small amounts of other gases including carbon dioxide. Air pressure, temperature, humidity and wind together determine daily weather.",
+   "The water cycle moves water through evaporation from surfaces, condensation into clouds, precipitation as rain or snow, and collection in rivers, lakes and groundwater. Instruments measure weather: a thermometer measures temperature, a barometer air pressure, a rain gauge rainfall, and an anemometer wind speed. Factors affecting climate include latitude, altitude, distance from the sea, ocean currents and prevailing winds."
+  ],
+  "key_points": [
+   "Weather is short-term; climate is long-term pattern",
+   "Atmosphere about 78% nitrogen, 21% oxygen",
+   "Barometer measures air pressure",
+   "Water cycle: evaporation, condensation, precipitation, collection",
+   "Altitude generally lowers temperature"
+  ],
+  "examples": [
+   {
+    "title": "Sea breeze",
+    "body": "Land heats faster than sea by day, so cooler air moves from sea to land."
+   },
+   {
+    "title": "Rain gauge reading",
+    "body": "Rainfall is reported as depth in millimetres collected over a stated period."
+   }
+  ],
+  "common_mistakes": [
+   "Using weather and climate as synonyms.",
+   "Thinking clouds are made of water vapour; visible clouds are tiny liquid droplets or ice crystals."
+  ],
+  "id": "topic-weather-climate",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "energy",
+  "subject_slug": "everyday-science",
+  "title": "Energy",
+  "summary": "Forms of energy, transfers, renewable and non-renewable sources.",
+  "explanation": [
+   "Energy is the ability to do work and is measured in joules. It exists in forms such as kinetic (movement), potential (stored, for example by height), thermal, light, sound, electrical and chemical energy. Energy is not created or destroyed in ordinary processes; it is transferred or transformed, for example chemical energy in food becomes kinetic and thermal energy in muscles.",
+   "Energy sources are renewable if they are replenished naturally on a human timescale, such as solar, wind, hydroelectric and geothermal energy. Fossil fuels - coal, oil and natural gas - are non-renewable and release carbon dioxide when burned. Efficiency compares useful energy output with total energy input; improving insulation, using efficient appliances and reducing waste all save energy without reducing the service provided."
+  ],
+  "key_points": [
+   "Energy unit is the joule (J)",
+   "Energy is transformed, not created or destroyed",
+   "Solar, wind and hydro are renewable",
+   "Coal, oil and gas are fossil fuels",
+   "Efficiency = useful output / total input x 100%"
+  ],
+  "examples": [
+   {
+    "title": "Hydroelectric dam",
+    "body": "Potential energy of stored water becomes kinetic energy of flowing water, then electrical energy in a generator."
+   },
+   {
+    "title": "LED lamp",
+    "body": "An LED converts a larger share of electrical energy into light and less into unwanted heat than an old filament bulb."
+   }
+  ],
+  "common_mistakes": [
+   "Calling energy 'used up'; it is transferred to less useful forms, often heat.",
+   "Listing nuclear fuel as renewable; uranium is a finite resource."
+  ],
+  "id": "topic-energy",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "light-sound",
+  "subject_slug": "everyday-science",
+  "title": "Light and Sound",
+  "summary": "Reflection, refraction, lenses, sound waves and hearing.",
+  "explanation": [
+   "Light travels in straight lines in a uniform medium at about 300,000 km/s in a vacuum (3 x 10^8 m/s), far faster than sound at about 343 m/s in air at room temperature. Light reflects from surfaces, obeying the rule that the angle of incidence equals the angle of reflection, and refracts, or bends, when it passes between media of different density, which makes a straw in water look bent.",
+   "Lenses bend light to form images: a convex lens converges rays and is used in magnifying glasses and to correct long sight, while a concave lens diverges rays and corrects short sight. Sound is produced by vibrations and needs a medium, so it cannot travel through a vacuum. Pitch depends on frequency, measured in hertz, and loudness mainly on amplitude; echoes are reflections of sound."
+  ],
+  "key_points": [
+   "Speed of light in vacuum about 3 x 10^8 m/s",
+   "Sound needs a medium; light does not",
+   "Convex lens converges light; concave diverges",
+   "Pitch depends on frequency (hertz)",
+   "Angle of incidence equals angle of reflection"
+  ],
+  "examples": [
+   {
+    "title": "Thunder after lightning",
+    "body": "Light reaches the eye almost instantly, while sound takes about 3 seconds per kilometre."
+   },
+   {
+    "title": "Straw in water",
+    "body": "Refraction at the water surface bends light, so the submerged part appears shifted."
+   }
+  ],
+  "common_mistakes": [
+   "Thinking we see objects because light leaves our eyes; light reflects from objects into our eyes.",
+   "Confusing pitch (frequency) with loudness (amplitude)."
+  ],
+  "id": "topic-light-sound",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "electricity-basics",
+  "subject_slug": "everyday-science",
+  "title": "Electricity Basics",
+  "summary": "Circuits, current, voltage, resistance and electrical safety.",
+  "explanation": [
+   "An electric circuit needs a complete loop for current to flow. Current, measured in amperes (A), is the rate of flow of electric charge. Voltage, measured in volts (V), is the energy transferred per unit charge, and resistance, measured in ohms, opposes current. These are linked by Ohm's law: V = I x R, so for a fixed voltage a higher resistance gives a smaller current.",
+   "In a series circuit components share one path, so one break stops the whole circuit, while in a parallel circuit each branch has its own path, which is how household wiring is arranged. Electrical power is P = V x I, measured in watts. Safety devices include fuses and circuit breakers, which cut off excessive current, insulation on wires, and earthing of metal-cased appliances."
+  ],
+  "key_points": [
+   "Ohm's law: V = I x R",
+   "Power P = V x I, in watts",
+   "Current in amperes, voltage in volts, resistance in ohms",
+   "Parallel branches keep working if one branch breaks",
+   "Fuses and breakers protect against excess current"
+  ],
+  "examples": [
+   {
+    "title": "Household parallel wiring",
+    "body": "Switching off one lamp does not affect others because each has its own branch."
+   },
+   {
+    "title": "Fuse action",
+    "body": "If current becomes too large, the fuse wire melts and breaks the circuit."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing current with voltage: current flows, voltage is the push or energy per charge.",
+   "Thinking a fuse protects people directly; its main job is to protect wiring from overheating."
+  ],
+  "id": "topic-electricity-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "scientific-method",
+  "subject_slug": "general-science",
+  "title": "Scientific Method",
+  "summary": "Observation, hypothesis, variables, fair tests and conclusions.",
+  "explanation": [
+   "The scientific method is a systematic way of answering questions: observe, ask a question, form a hypothesis (a testable explanation), test it with an experiment or further observation, analyse results, and draw a conclusion. A good hypothesis makes a prediction that can be checked, for example that seedlings grow taller with more light when other conditions are kept the same.",
+   "In a fair test only one variable is changed (the independent variable), the effect is measured (the dependent variable), and other factors are controlled. Repeating measurements and taking averages reduces the effect of random errors, and results are often shown in tables and graphs. If results do not support a hypothesis it is revised or rejected; a theory in science is a well-tested explanation supported by much evidence, not a guess."
+  ],
+  "key_points": [
+   "Hypothesis must be testable",
+   "Fair test changes one variable at a time",
+   "Independent variable is changed; dependent is measured",
+   "Repeats and averages improve reliability",
+   "A scientific theory is well supported by evidence"
+  ],
+  "examples": [
+   {
+    "title": "Fair test with plants",
+    "body": "Give two sets of seedlings different light but the same water, soil and temperature, then compare heights."
+   },
+   {
+    "title": "Graph choice",
+    "body": "A line graph suits continuous data such as temperature over time; a bar chart suits categories."
+   }
+  ],
+  "common_mistakes": [
+   "Calling any guess a theory; in science a theory is strongly supported.",
+   "Changing two variables at once and still claiming a fair conclusion."
+  ],
+  "id": "topic-scientific-method",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ }
 ]

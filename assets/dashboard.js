@@ -73,7 +73,14 @@
     }
     // Learning tools (always shown)
     var bookmarks = S.bookmarks(), incorrect = S.incorrect(), recentNotes = S.recentNotes();
+    var savedReading = [];
+    try { savedReading = JSON.parse(localStorage.getItem("peh_reader_bookmarks") || "[]"); } catch (e) { savedReading = []; }
     html += '<h2 style="margin-top:34px">My learning tools</h2><div class="grid">' +
+      '<div class="card"><h3>📖 Saved reading (' + savedReading.length + ")</h3>" +
+      (savedReading.length ? "<ul class='tight'>" + savedReading.map(function (b) {
+          return '<li><a href="../' + esc(b.url.replace(/^\//, "")) + '">' + esc(b.title) + "</a> — Page " + (b.page || 1) + " of " + (b.total || 1) + "</li>";
+        }).join("") + "</ul><p>Bookmark any resource from its reading toolbar to save it here.</p>"
+        : "<p>Bookmark any study resource from its reading toolbar and it will be saved here for quick return.</p>") + "</div>" +
       '<div class="card"><h3>🔖 Bookmarked questions (' + bookmarks.length + ")</h3>" +
       (bookmarks.length ? '<p>Questions you saved during practice.</p><p><a class="btn small" href="../practice-tests/index.html?mode=bookmarks">Practise bookmarks</a></p>'
         : "<p>Bookmark any question during a test or practice session and it will be saved here.</p>") + "</div>" +

@@ -48,8 +48,20 @@ for t in topics:
     if t["subject_slug"] not in SUB: errors.append(f'topic {t["slug"]}: unknown subject')
     for f in ("summary", "explanation", "key_points", "examples", "common_mistakes"):
         if not t.get(f): errors.append(f'topic {t["slug"]}: missing {f}')
+    if not t.get("id"): errors.append(f'topic {t["slug"]}: missing id')
+    if t.get("verification_status") not in ("original", "verified", "to-verify", "unverified"):
+        errors.append(f'topic {t["slug"]}: bad/missing verification_status')
+    if not t.get("source_note"): errors.append(f'topic {t["slug"]}: missing source_note')
+if len({t.get("id") for t in topics}) != len(topics):
+    errors.append("topics: duplicate ids")
 for n in notes:
     if n["subject_slug"] not in SUB: errors.append(f'note {n["slug"]}: unknown subject')
+    if not n.get("id"): errors.append(f'note {n["slug"]}: missing id')
+    if n.get("verification_status") not in ("original", "verified", "to-verify", "unverified"):
+        errors.append(f'note {n["slug"]}: bad/missing verification_status')
+    if not n.get("source_note"): errors.append(f'note {n["slug"]}: missing source_note')
+if len({n.get("id") for n in notes}) != len(notes):
+    errors.append("notes: duplicate ids")
 for e in exams:
     for s in e["typical_preparation_subjects"]:
         if s not in SUB: errors.append(f'exam {e["slug"]}: unknown subject {s}')
@@ -59,7 +71,7 @@ for e in exams:
 import datetime as _dt
 def _check_meta(kind, it):
     vs = it.get("verification_status")
-    if vs is not None and vs not in ("verified", "to-verify", "unverified"):
+    if vs is not None and vs not in ("verified", "to-verify", "unverified", "original"):
         errors.append(f'{kind} {it.get("id")}: bad verification_status {vs}')
     for f in ("published_date", "publication_date", "updated_date", "review_date", "event_date", "announcement_date", "last_date"):
         v = it.get(f)
@@ -107,8 +119,8 @@ for t in topics:
 for n in notes:
     _check_meta("note", n)
 
-# HTML checks
-html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts]
+# HTML checks (skip the Google Search Console verification file — not a page)
+html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts and not p.name.startswith("google")]
 titles = {}
 broken = []
 for f in html_files:
@@ -121,6 +133,23 @@ for f in html_files:
     if 'name="description"' not in text: errors.append(f"{rel}: missing meta description")
     if re.search(r'href="[^"]+\.pdf"', text, re.I) or ">PDF<" in text or "Original PDF" in text:
         errors.append(f"{rel}: PDF download/viewer link present — online reading only")
+    if ' download=' in text or ' download"' in text:
+        errors.append(f"{rel}: download attribute present — online reading only, no forced download")
+    # Reader pages (identified by the reader-body article) must carry the full
+    # toolbar: font controls incl. reset, theme, bookmark, search, progress.
+    if 'id="reader-body"' in text:
+        if 'class="reader-toolbar"' not in text:
+            errors.append(f"{rel}: reader page missing reader toolbar")
+        if 'data-resource-id=""' in text:
+            errors.append(f"{rel}: reader page missing resource id (bookmark/resume need it)")
+        if 'data-reader="font-reset"' not in text or 'data-reader="bookmark"' not in text:
+            errors.append(f"{rel}: reader toolbar missing font-reset or bookmark button")
+        if 'id="reader-progress-bar"' not in text:
+            errors.append(f"{rel}: reader page missing reading-progress bar")
+    # Paginated pages must show different-page navigation, not a bare number
+    if re.search(r"— Page \d+ of \d+", text):
+        if 'class="pagination"' not in text:
+            errors.append(f"{rel}: paginated page missing pagination nav")
     h1 = len(re.findall(r"<h1[ >]", text))
     if h1 != 1: errors.append(f"{rel}: h1 count {h1}")
     for href in re.findall(r'(?:href|src)="([^"]+)"', text):

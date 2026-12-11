@@ -1,782 +1,860 @@
 [
-  {
-    "slug": "parts-of-speech",
-    "subject_slug": "english-grammar",
-    "title": "Parts of Speech",
-    "summary": "Words are classified by the job they do in a sentence: noun, pronoun, verb, adjective, adverb, preposition, conjunction and interjection.",
-    "explanation": [
-      "The same word can belong to different classes in different sentences, so classification depends on function, not spelling alone. In 'a fast train', fast is an adjective; in 'he ran fast', it is an adverb. Exam questions therefore ask what a word is doing in the given sentence.",
-      "Determiners such as a, the, this and some are often treated separately in modern grammar, while traditional examinations usually place articles under adjectives or treat them as their own small group. Knowing function helps you spot agreement, modifier and word-order errors."
-    ],
-    "key_points": [
-      "Noun names; pronoun replaces a noun; verb shows action or state.",
-      "Adjective modifies a noun; adverb modifies a verb, adjective or adverb.",
-      "Preposition shows relation; conjunction joins words or clauses.",
-      "Judge a word by its function in that sentence."
-    ],
-    "examples": [
-      {
-        "title": "Adjective or adverb?",
-        "body": "'She gave a quick answer' (quick = adjective) but 'She answered quickly' (quickly = adverb)."
-      },
-      {
-        "title": "Noun or verb?",
-        "body": "'Please book a seat' (book = verb); 'This book is new' (book = noun)."
-      }
-    ],
-    "common_mistakes": [
-      "Calling every -ly word an adverb; friendly and lonely are adjectives.",
-      "Labelling a word from memory without reading the whole sentence."
-    ]
-  },
-  {
-    "slug": "nouns",
-    "subject_slug": "english-grammar",
-    "title": "Nouns",
-    "summary": "Nouns name people, places, things, qualities and ideas, and they can be common, proper, abstract, collective, countable or uncountable.",
-    "explanation": [
-      "Countable nouns take a/an and plural forms (a chair, two chairs), while uncountable nouns such as information, furniture and advice do not normally take a plural or a/an directly. Use a piece of information or an item of furniture instead.",
-      "Collective nouns such as committee, team and government may take a singular verb when acting as one unit, especially in formal British usage, but a plural verb when members act separately. Proper nouns begin with capital letters and usually take no article: Lahore, Pakistan, Monday."
-    ],
-    "key_points": [
-      "Countable: one book, many books. Uncountable: much water, some advice.",
-      "Abstract nouns name qualities: honesty, freedom, courage.",
-      "Collective nouns name groups: a flock of sheep, a panel of judges.",
-      "Possessive: the student's book (one), the students' books (more than one)."
-    ],
-    "examples": [
-      {
-        "title": "Uncountable noun",
-        "body": "'The information was useful' — not 'informations were'."
-      },
-      {
-        "title": "Collective noun",
-        "body": "'The committee has submitted its report' treats the committee as one body."
-      }
-    ],
-    "common_mistakes": [
-      "Adding -s to uncountable nouns such as furnitures or advices.",
-      "Using a/an before an uncountable noun without a unit word."
-    ]
-  },
-  {
-    "slug": "pronouns",
-    "subject_slug": "english-grammar",
-    "title": "Pronouns",
-    "summary": "Pronouns stand in place of nouns and must agree with their antecedents in number, person and gender.",
-    "explanation": [
-      "Subject pronouns (I, he, she, we, they) act as subjects; object pronouns (me, him, her, us, them) receive actions or follow prepositions. Possessive forms show ownership: my book, mine; your book, yours. Reflexive pronouns (myself, herself, themselves) refer back to the subject.",
-      "Relative pronouns who, whom, whose, which and that introduce clauses. Use who for people as subject, whom for people as object in formal style, whose for possession, and which mainly for things. A pronoun should have one clear antecedent."
-    ],
-    "key_points": [
-      "Each, everyone, somebody and neither are singular.",
-      "Between you and me is correct because between is a preposition.",
-      "Its is possessive; it's means it is or it has.",
-      "Whose asks about possession; who's means who is."
-    ],
-    "examples": [
-      {
-        "title": "Object case",
-        "body": "'The teacher spoke to Ali and me' — not 'Ali and I' after to."
-      },
-      {
-        "title": "Reflexive",
-        "body": "'She taught herself to type' refers back to she."
-      }
-    ],
-    "common_mistakes": [
-      "Using myself where I or me is required.",
-      "A vague it or they with no clear noun before it."
-    ]
-  },
-  {
-    "slug": "verbs",
-    "subject_slug": "english-grammar",
-    "title": "Verbs",
-    "summary": "Verbs express actions, events or states and change form to show tense, number and voice.",
-    "explanation": [
-      "Main verbs carry the core meaning (write, decide, exist), while auxiliary verbs (be, have, do, will, can, must) help form tenses, questions, negatives and passive voice. Transitive verbs take an object (She opened the door); intransitive verbs do not (The door opened).",
-      "Regular verbs form the past with -ed (walked), but many common verbs are irregular (go–went–gone, write–wrote–written). Modal verbs such as can, may, must and should are followed by the base form without to: She can swim."
-    ],
-    "key_points": [
-      "Base, past and past participle: take–took–taken.",
-      "Present participle ends in -ing; past participle is used with have and be.",
-      "Linking verbs (be, seem, become) connect subject to a complement.",
-      "After modals use the base verb: must go, should check."
-    ],
-    "examples": [
-      {
-        "title": "Transitive",
-        "body": "'They built a bridge' — built has the object a bridge."
-      },
-      {
-        "title": "Modal",
-        "body": "'You must submit the form today.'"
-      }
-    ],
-    "common_mistakes": [
-      "Using the past form after did: 'Did you went?' instead of 'Did you go?'",
-      "Confusing lie (recline) with lay (place something)."
-    ]
-  },
-  {
-    "slug": "tenses",
-    "subject_slug": "english-grammar",
-    "title": "Tenses",
-    "summary": "Tenses place actions in time; aspect shows whether an action is simple, continuous, completed or completed over a period.",
-    "explanation": [
-      "The present simple states habits and general truths (Water boils at 100°C), while the present continuous describes actions happening now or temporary arrangements. The present perfect links a past action to the present (I have lost my keys), so it is not used with a finished time such as yesterday.",
-      "Past simple is used for completed past events with a known time. Past perfect (had left) shows the earlier of two past actions. For the future, will often expresses a decision or prediction, while going to expresses a plan or evidence-based prediction."
-    ],
-    "key_points": [
-      "Since + starting point; for + duration: since 2020, for three years.",
-      "Present perfect + just, already, yet, ever, never.",
-      "Past perfect marks the earlier past action.",
-      "Time clauses after when, before and until usually take present forms for future meaning."
-    ],
-    "examples": [
-      {
-        "title": "Present perfect",
-        "body": "'I have lived here since 2019' — the period continues to now."
-      },
-      {
-        "title": "Past perfect",
-        "body": "'The train had left before we reached the station.'"
-      }
-    ],
-    "common_mistakes": [
-      "'I have seen him yesterday' mixes present perfect with a finished time.",
-      "Using continuous forms with stative verbs such as know and belong."
-    ]
-  },
-  {
-    "slug": "subject-verb-agreement",
-    "subject_slug": "english-grammar",
-    "title": "Subject–Verb Agreement",
-    "summary": "A verb must agree in number with its subject, not with a nearer noun that is not the subject.",
-    "explanation": [
-      "Singular subjects take singular verbs and plural subjects take plural verbs. Phrases between subject and verb do not change agreement: 'The quality of these mangoes is excellent.' With either…or and neither…nor, the verb usually agrees with the nearer subject.",
-      "Indefinite pronouns such as each, everyone and nobody are singular. Subjects joined by and are normally plural, but a single unit takes a singular verb: 'Bread and butter is his breakfast.' Amounts of money, distance and time are often singular when treated as one total."
-    ],
-    "key_points": [
-      "Find the true subject before choosing the verb.",
-      "Each, either, neither, everyone: singular verb.",
-      "There is / there are agrees with the noun that follows.",
-      "News, mathematics and physics take singular verbs."
-    ],
-    "examples": [
-      {
-        "title": "Intervening phrase",
-        "body": "'The list of names is on the desk.'"
-      },
-      {
-        "title": "Nearness rule",
-        "body": "'Neither the teacher nor the students were present.'"
-      }
-    ],
-    "common_mistakes": [
-      "Matching the verb to the closest noun instead of the subject.",
-      "Treating none as always plural; it may be singular or plural by meaning."
-    ]
-  },
-  {
-    "slug": "adjectives-adverbs",
-    "subject_slug": "english-grammar",
-    "title": "Adjectives and Adverbs",
-    "summary": "Adjectives describe nouns; adverbs describe verbs, adjectives, other adverbs or whole clauses.",
-    "explanation": [
-      "Most adverbs of manner are formed with -ly (careful–carefully), but some words are both adjective and adverb (fast, hard, late) and some -ly words are adjectives (friendly, costly). After linking verbs such as be, seem, feel and look, use an adjective: 'She feels tired.'",
-      "Comparatives compare two things (taller, more useful) and superlatives compare three or more (tallest, most useful). Do not combine both forms: more taller and most fastest are incorrect. Adverb position matters: 'only' should stand close to the word it limits."
-    ],
-    "key_points": [
-      "Good is an adjective; well is usually an adverb.",
-      "Hard means with effort; hardly means almost not.",
-      "Late means after time; lately means recently.",
-      "Order of adjectives: opinion, size, age, colour, origin, material."
-    ],
-    "examples": [
-      {
-        "title": "Linking verb",
-        "body": "'The soup tastes good' — good describes soup."
-      },
-      {
-        "title": "Comparison",
-        "body": "'This route is shorter than that one.'"
-      }
-    ],
-    "common_mistakes": [
-      "'He did good in the test' where well is needed in formal English.",
-      "Double comparatives such as more better."
-    ]
-  },
-  {
-    "slug": "prepositions",
-    "subject_slug": "english-grammar",
-    "title": "Prepositions",
-    "summary": "Prepositions show relations of time, place, direction, cause and manner, and many verbs and adjectives take fixed prepositions.",
-    "explanation": [
-      "Use at for a point or clock time (at noon, at the gate), on for days and surfaces (on Monday, on the table), and in for longer periods and enclosed spaces (in June, in the room). For movement, to shows destination, into shows entry, and onto shows movement to a surface.",
-      "Fixed combinations must be learned as units: depend on, consist of, proud of, afraid of, good at, different from, married to and interested in. A preposition is followed by a noun or an -ing form, not the base verb: 'Thank you for helping.'"
-    ],
-    "key_points": [
-      "At 7 pm, on Friday, in 2026, in the morning.",
-      "Between two; among three or more.",
-      "Since a point in time; for a period.",
-      "By for agent or deadline; until for continuation up to a time."
-    ],
-    "examples": [
-      {
-        "title": "Fixed phrase",
-        "body": "'She is good at mathematics and proud of her result.'"
-      },
-      {
-        "title": "Movement",
-        "body": "'He walked into the hall and sat on a chair.'"
-      }
-    ],
-    "common_mistakes": [
-      "'Discuss about the issue' — discuss takes a direct object.",
-      "Using in instead of at for a precise point: at the station."
-    ]
-  },
-  {
-    "slug": "conjunctions",
-    "subject_slug": "english-grammar",
-    "title": "Conjunctions",
-    "summary": "Conjunctions join words, phrases and clauses and show relations such as addition, contrast, cause, condition and time.",
-    "explanation": [
-      "Coordinating conjunctions (for, and, nor, but, or, yet, so) join equal elements. Subordinating conjunctions (because, although, if, when, unless, since) introduce dependent clauses. Correlative pairs — both…and, either…or, neither…nor, not only…but also — must join parallel parts.",
-      "Although already expresses contrast, so do not add but in the same sentence in formal English: 'Although it rained, we went out.' Because gives a reason; so gives a result. Use unless to mean if…not, and provided that for a condition that must be met."
-    ],
-    "key_points": [
-      "Parallel structure after correlatives: 'She likes reading and writing.'",
-      "Although … (no but); because … so is also avoided in formal writing.",
-      "Unless = if not; until = up to the time when.",
-      "So that expresses purpose; so expresses result."
-    ],
-    "examples": [
-      {
-        "title": "Contrast",
-        "body": "'Although the paper was long, she finished it.'"
-      },
-      {
-        "title": "Parallelism",
-        "body": "'He is not only honest but also hardworking.'"
-      }
-    ],
-    "common_mistakes": [
-      "Joining unequal forms: 'She enjoys singing and to dance.'",
-      "Using until where unless is meant."
-    ]
-  },
-  {
-    "slug": "articles",
-    "subject_slug": "english-grammar",
-    "title": "Articles",
-    "summary": "A/an introduces a singular countable noun mentioned generally or for the first time; the points to a specific, known or unique noun.",
-    "explanation": [
-      "Use a before a consonant sound (a university, a one-rupee note) and an before a vowel sound (an hour, an honest man). Use the when both speaker and listener know which one is meant, for unique things (the sun), superlatives (the best) and ordinal numbers (the first).",
-      "No article is used before most proper names, languages, sports and abstract nouns in a general sense: 'Honesty is a virtue', 'She speaks Urdu.' But the is used with rivers, seas, mountain ranges, deserts and plural or republic-style country names: the Indus, the Himalayas, the United States."
-    ],
-    "key_points": [
-      "A/an depends on sound, not spelling.",
-      "First mention: a book; later mention: the book.",
-      "The + superlative and ordinal: the highest, the second.",
-      "No article: by bus, at home, in bed (in their usual senses)."
-    ],
-    "examples": [
-      {
-        "title": "Sound rule",
-        "body": "'An hour' but 'a university' because university begins with a /juː/ sound."
-      },
-      {
-        "title": "Specific reference",
-        "body": "'I bought a pen. The pen is blue.'"
-      }
-    ],
-    "common_mistakes": [
-      "'He is a honest man' instead of an honest man.",
-      "Putting the before every abstract noun in a general statement."
-    ]
-  },
-  {
-    "slug": "sentence-structure",
-    "subject_slug": "english-grammar",
-    "title": "Sentence Structure",
-    "summary": "A complete sentence needs a subject and a finite verb and expresses a complete thought; clauses combine to form simple, compound and complex sentences.",
-    "explanation": [
-      "A simple sentence has one independent clause. A compound sentence joins two or more independent clauses with a coordinating conjunction or semicolon. A complex sentence contains an independent clause plus at least one dependent clause introduced by words such as because, although, who or which.",
-      "Fragments lack a subject, a finite verb or a complete thought. Run-on sentences join independent clauses without proper punctuation or a conjunction. Keep modifiers next to the words they describe to avoid dangling modifiers."
-    ],
-    "key_points": [
-      "Independent clause can stand alone; dependent clause cannot.",
-      "Comma + coordinating conjunction joins independent clauses.",
-      "A semicolon can join closely related independent clauses.",
-      "Relative clauses add information about a noun."
-    ],
-    "examples": [
-      {
-        "title": "Complex sentence",
-        "body": "'Because the road was closed, we took another route.'"
-      },
-      {
-        "title": "Fragment corrected",
-        "body": "'Running late' → 'We were running late.'"
-      }
-    ],
-    "common_mistakes": [
-      "Comma splices: joining two sentences with only a comma.",
-      "Dangling modifiers that attach to the wrong subject."
-    ]
-  },
-  {
-    "slug": "active-passive-voice",
-    "subject_slug": "english-grammar",
-    "title": "Active and Passive Voice",
-    "summary": "In active voice the subject performs the action; in passive voice the subject receives it and the verb uses be + past participle.",
-    "explanation": [
-      "To form the passive, make the object of the active sentence the subject, use the correct form of be for the tense, add the past participle, and include by + agent only when the doer matters. 'The committee approved the plan' becomes 'The plan was approved by the committee.'",
-      "Passive voice suits formal reports, processes and cases where the doer is unknown or unimportant. Questions and imperatives also have passive forms: 'Was the form submitted?' Modal passives use modal + be + past participle: 'It must be checked.'"
-    ],
-    "key_points": [
-      "Present simple passive: is/are + past participle.",
-      "Present perfect passive: has/have been + past participle.",
-      "Continuous passive: is being + past participle.",
-      "Keep the tense unchanged when changing voice."
-    ],
-    "examples": [
-      {
-        "title": "Past simple",
-        "body": "'They built the bridge in 1990' → 'The bridge was built in 1990.'"
-      },
-      {
-        "title": "Modal passive",
-        "body": "'You should lock the gate' → 'The gate should be locked.'"
-      }
-    ],
-    "common_mistakes": [
-      "Forgetting be: 'The work done yesterday' as a full sentence.",
-      "Changing the tense while changing the voice."
-    ]
-  },
-  {
-    "slug": "direct-indirect-speech",
-    "subject_slug": "english-grammar",
-    "title": "Direct and Indirect Speech",
-    "summary": "Direct speech quotes exact words; indirect (reported) speech reports the meaning with changes to pronouns, tense and time expressions.",
-    "explanation": [
-      "When the reporting verb is in the past, tenses usually move one step back: present simple to past simple, present continuous to past continuous, present perfect to past perfect, and will to would. Pronouns change according to speaker and listener, and today, tomorrow and here become that day, the next day and there.",
-      "Questions in reported speech take statement word order and no question mark: 'He asked where I lived.' Yes/no questions use if or whether. Commands are reported with told/asked + object + to-infinitive, and universal truths may keep the present tense."
-    ],
-    "key_points": [
-      "Say something; tell somebody something.",
-      "Reported questions: asked if/whether, asked where…",
-      "Must may become had to; can becomes could.",
-      "Exclamations are reported with exclaimed with joy/sorrow that…"
-    ],
-    "examples": [
-      {
-        "title": "Statement",
-        "body": "'I am busy,' she said → She said that she was busy."
-      },
-      {
-        "title": "Question",
-        "body": "'Where do you live?' he asked → He asked where I lived."
-      }
-    ],
-    "common_mistakes": [
-      "Keeping question word order: 'He asked where did I live.'",
-      "Saying 'He told that…' without an object."
-    ]
-  },
-  {
-    "slug": "conditional-sentences",
-    "subject_slug": "english-grammar",
-    "title": "Conditional Sentences",
-    "summary": "Conditional sentences link a condition in the if-clause to a result in the main clause, from real possibilities to unreal past regrets.",
-    "explanation": [
-      "Zero conditional states general truths (If you heat ice, it melts). First conditional looks at a real future possibility (If it rains, we will stay home). Second conditional imagines an unreal present or future (If I had time, I would help), and third conditional imagines a different past (If you had studied, you would have passed).",
-      "Unless means if not. In formal style, were is used for all persons in unreal conditions: 'If I were you…' Inverted forms omit if: 'Had I known, I would have come.' Do not normally use will in the if-clause for a simple future condition."
-    ],
-    "key_points": [
-      "Zero: If + present, present.",
-      "First: If + present, will + base.",
-      "Second: If + past simple, would + base.",
-      "Third: If + past perfect, would have + past participle."
-    ],
-    "examples": [
-      {
-        "title": "First conditional",
-        "body": "'If you submit today, you will receive a receipt.'"
-      },
-      {
-        "title": "Third conditional",
-        "body": "'If she had left earlier, she would have caught the bus.'"
-      }
-    ],
-    "common_mistakes": [
-      "'If I will see him, I will tell him' for a simple condition.",
-      "Mixing second and third forms without a mixed-time meaning."
-    ]
-  },
-  {
-    "slug": "punctuation",
-    "subject_slug": "english-grammar",
-    "title": "Punctuation",
-    "summary": "Punctuation marks sentence boundaries and relationships between ideas so the reader can follow meaning without guessing.",
-    "explanation": [
-      "A full stop ends a statement, a question mark ends a direct question, and an exclamation mark shows strong feeling. Commas separate list items, set off introductory phrases and mark non-defining relative clauses. A semicolon joins closely related independent clauses; a colon introduces a list, explanation or quotation.",
-      "Apostrophes show possession (Ali's book) or missing letters (don't), but possessive its has no apostrophe. Hyphens join compound modifiers before a noun (a well-known writer). Quotation marks enclose direct speech, with the reporting clause punctuated carefully."
-    ],
-    "key_points": [
-      "Its = belonging to it; it's = it is.",
-      "Non-defining clauses take commas: 'Lahore, which is in Punjab, …'",
-      "Colon after a complete clause introducing a list.",
-      "Capitalise the first word of a sentence and proper nouns."
-    ],
-    "examples": [
-      {
-        "title": "Semicolon",
-        "body": "'The paper was difficult; however, most candidates finished it.'"
-      },
-      {
-        "title": "Possession",
-        "body": "'The students' results' means the results of several students."
-      }
-    ],
-    "common_mistakes": [
-      "Using an apostrophe for ordinary plurals: book's for books.",
-      "Comma splices and missing commas around extra information."
-    ]
-  },
-  {
-    "slug": "common-grammar-errors",
-    "subject_slug": "english-grammar",
-    "title": "Common Grammar Errors",
-    "summary": "Most examination errors come from a small set of patterns: agreement, tense, prepositions, articles, pronouns and parallel structure.",
-    "explanation": [
-      "Work through a sentence systematically: find the subject and verb, check tense consistency, test each preposition as part of a fixed phrase, and confirm that pronouns have clear antecedents. Words such as scarcely…when, no sooner…than and hardly…when form fixed pairs.",
-      "Some verbs take an object plus infinitive or gerund with different meanings: remember to post (do not forget) versus remember posting (recall doing it). Avoid double negatives in standard English, and prefer different from, senior to and junior to in formal usage."
-    ],
-    "key_points": [
-      "No sooner … than; scarcely/hardly … when.",
-      "Prefer X to Y; senior/junior/superior to.",
-      "One of the + plural noun + singular verb for the one.",
-      "The number of is singular; a number of is plural."
-    ],
-    "examples": [
-      {
-        "title": "Fixed pair",
-        "body": "'No sooner had he arrived than the meeting began.'"
-      },
-      {
-        "title": "Number",
-        "body": "'A number of students were absent, but the number was small.'"
-      }
-    ],
-    "common_mistakes": [
-      "'One of the student' instead of one of the students.",
-      "'He is more senior than me' in formal style; use senior to."
-    ]
-  },
-  {
-    "slug": "synonyms",
-    "subject_slug": "english-vocabulary",
-    "title": "Synonyms",
-    "summary": "Synonyms are words with similar meanings, but few are identical in tone, strength and the company they keep.",
-    "explanation": [
-      "Examination synonyms test precise meaning in context. Large, huge and enormous differ in degree; begin, commence and initiate differ in formality and collocation. Read the whole sentence and choose the word that fits both meaning and register.",
-      "Build synonym groups around common examination words — rapid/swift, scarce/rare, candid/frank, diligent/hardworking — and note a sample sentence for each. A thesaurus helps only if you check examples, because near-synonyms are not always interchangeable."
-    ],
-    "key_points": [
-      "Check degree: annoyed, angry, furious are not equal.",
-      "Check formality: ask, request, inquire.",
-      "Check collocation: strong tea, heavy rain, high price.",
-      "Use context clues before guessing."
-    ],
-    "examples": [
-      {
-        "title": "Degree",
-        "body": "'A slight delay' is small; 'a severe delay' is serious."
-      },
-      {
-        "title": "Register",
-        "body": "'Commence' suits formal writing; 'start' suits everyday speech."
-      }
-    ],
-    "common_mistakes": [
-      "Choosing a word with a related topic but different meaning.",
-      "Ignoring whether the word is positive or negative in tone."
-    ]
-  },
-  {
-    "slug": "antonyms",
-    "subject_slug": "english-vocabulary",
-    "title": "Antonyms",
-    "summary": "Antonyms express opposite meanings, whether as gradable pairs, complementary pairs or reversals.",
-    "explanation": [
-      "Gradable antonyms allow degrees: hot–cold with warm and cool between. Complementary pairs allow no middle: alive–dead. Some opposites are formed with prefixes — un-, in-, im-, dis-, non- — but the correct prefix must be learned word by word: impossible, dishonest, irregular.",
-      "In examinations, first decide the exact sense of the word in the sentence, because words with several meanings have different opposites. Light can oppose heavy or dark; plain can oppose fancy or unclear. The context decides."
-    ],
-    "key_points": [
-      "Prefixes: unhappy, invisible, illegal, irregular.",
-      "Learn pairs with sentences, not as bare lists.",
-      "Watch multiple meanings: fair (just) vs unfair; fair (light) vs dark.",
-      "Opposites must match part of speech."
-    ],
-    "examples": [
-      {
-        "title": "Prefix",
-        "body": "'Visible' → 'invisible'; 'legal' → 'illegal'."
-      },
-      {
-        "title": "Context",
-        "body": "'A light bag' opposes heavy; 'light colour' opposes dark."
-      }
-    ],
-    "common_mistakes": [
-      "Giving a synonym or a merely related word as the opposite.",
-      "Inventing a prefix form that does not exist."
-    ]
-  },
-  {
-    "slug": "idioms-phrases",
-    "subject_slug": "english-vocabulary",
-    "title": "Idioms and Phrases",
-    "summary": "Idioms are fixed expressions whose meaning cannot be worked out word by word, so they must be learned as whole units.",
-    "explanation": [
-      "Common examination idioms include break the ice (ease initial awkwardness), once in a blue moon (very rarely), a blessing in disguise (a hidden benefit) and to burn the midnight oil (work late). Phrasal verbs such as put off (postpone), look into (investigate) and give up (stop trying) behave the same way.",
-      "Use idioms sparingly in formal essays and precis, where plain precise language is safer. In MCQs, replace the idiom with each option and check which keeps the sentence sensible and grammatically complete."
-    ],
-    "key_points": [
-      "Learn idiom + meaning + one example sentence.",
-      "Phrasal verb meaning often differs from the main verb.",
-      "Keep idiom wording fixed: by leaps and bounds.",
-      "Avoid idioms in formal precis writing."
-    ],
-    "examples": [
-      {
-        "title": "Idiom",
-        "body": "'The new road is a blessing in disguise for farmers.'"
-      },
-      {
-        "title": "Phrasal verb",
-        "body": "'The meeting was put off until Friday.'"
-      }
-    ],
-    "common_mistakes": [
-      "Translating an idiom literally word by word.",
-      "Changing a word inside a fixed idiom."
-    ]
-  },
-  {
-    "slug": "one-word-substitution",
-    "subject_slug": "english-vocabulary",
-    "title": "One-Word Substitution",
-    "summary": "One-word substitution replaces a phrase or definition with a single precise word, testing both vocabulary and accuracy.",
-    "explanation": [
-      "Typical items ask for a person who cannot read or write (illiterate), a speech given without preparation (extempore), or a place where birds are kept (aviary). The correct word must match the definition exactly, including whether it names a person, place, quality or action.",
-      "Prepare thematic lists — people, places, fears, governments, sciences and habits — and revise them with definitions. Reject options close in topic but wrong in scope: a biography is written by another person, while an autobiography is written by the subject."
-    ],
-    "key_points": [
-      "Match part of speech to the definition.",
-      "Distinguish biography/autobiography, spectator/audience.",
-      "Learn suffixes: -phobia fear, -cide killing, -logy study.",
-      "Check singular/plural and person/thing."
-    ],
-    "examples": [
-      {
-        "title": "Person",
-        "body": "'One who collects stamps' is a philatelist."
-      },
-      {
-        "title": "Quality",
-        "body": "'That which cannot be heard' is inaudible."
-      }
-    ],
-    "common_mistakes": [
-      "Choosing a broader word than the definition allows.",
-      "Confusing similar-looking words such as eligible and illegible."
-    ]
-  },
-  {
-    "slug": "spelling",
-    "subject_slug": "english-vocabulary",
-    "title": "Spelling",
-    "summary": "Correct spelling in British English follows patterns for suffixes, doubled consonants and endings such as -ise, -our and -re.",
-    "explanation": [
-      "When a short stressed syllable ends in one consonant, double it before -ed or -ing: stop–stopped, begin–beginning. Drop a silent e before -ing (make–making) but keep it before a consonant suffix (hopeful). Change consonant + y to i before suffixes: happy–happiness, but keep y before -ing: studying.",
-      "British spellings include colour, centre, licence as a noun and practise as a verb. Frequently tested words include accommodation, committee, occurrence, questionnaire, separate, necessary and definitely. Learn them by writing, not only by reading."
-    ],
-    "key_points": [
-      "I before e except after c is a guide, not an absolute rule.",
-      "Double consonant after a short stressed vowel: travelling (British).",
-      "-able/-ible and -ant/-ent must be learned by word.",
-      "Check homophones: their/there, principal/principle."
-    ],
-    "examples": [
-      {
-        "title": "Doubling",
-        "body": "'Occur' → 'occurred' and 'occurrence'."
-      },
-      {
-        "title": "British forms",
-        "body": "'Colour', 'centre' and 'favourite' are standard British spellings."
-      }
-    ],
-    "common_mistakes": [
-      "Writing seperate, definately or accomodation.",
-      "Mixing American and British spellings in one answer."
-    ]
-  },
-  {
-    "slug": "vocabulary-building",
-    "subject_slug": "english-vocabulary",
-    "title": "Vocabulary Building",
-    "summary": "Vocabulary grows fastest when new words are met in context, recorded with examples and revised at spaced intervals.",
-    "explanation": [
-      "For each new word note its meaning, part of speech, one collocation and one sentence of your own. Roots, prefixes and suffixes unlock families: port (carry) gives transport, import and portable; dict (say) gives predict and dictate.",
-      "Read editorials and quality non-fiction daily, guessing meaning from context before checking a dictionary. Revise small sets repeatedly rather than long lists once, and use new words in precis and essay practice so recognition becomes active command."
-    ],
-    "key_points": [
-      "Record word + collocation + example, not meaning alone.",
-      "Learn word families: decide, decision, decisive.",
-      "Guess from context, then verify in a dictionary.",
-      "Revise after one day, one week and one month."
-    ],
-    "examples": [
-      {
-        "title": "Root",
-        "body": "'Spect' means look: inspect, spectator, perspective."
-      },
-      {
-        "title": "Collocation",
-        "body": "Learn 'make a decision' and 'take a risk' as units."
-      }
-    ],
-    "common_mistakes": [
-      "Memorising long lists without examples or revision.",
-      "Using a new word in an essay without checking its collocation."
-    ]
-  },
-  {
-    "slug": "reading-comprehension",
-    "subject_slug": "precis-and-composition",
-    "title": "Reading Comprehension",
-    "summary": "Comprehension questions test whether you can locate information, infer meaning and judge the writer's purpose from evidence in the passage.",
-    "explanation": [
-      "Read the questions first for a factual passage, then scan for names, numbers and key terms; for inference questions, read the relevant paragraph closely. The correct option is supported by the text, even when it paraphrases rather than copies the wording.",
-      "Distinguish fact from opinion, main idea from supporting detail, and what the writer says from what you already believe. Extreme options containing always, never or only are often wrong unless the passage is equally absolute. Vocabulary-in-context questions ask what a word means here."
-    ],
-    "key_points": [
-      "Answer from the passage, not outside knowledge.",
-      "Main idea covers the whole passage, not one paragraph.",
-      "Inference must be supported, not merely possible.",
-      "Watch negatives: NOT, EXCEPT, incorrect."
-    ],
-    "examples": [
-      {
-        "title": "Inference",
-        "body": "If a writer praises a policy's results but notes its cost, the tone is balanced, not wholly favourable."
-      },
-      {
-        "title": "Detail",
-        "body": "A date or figure question is answered by locating the exact line."
-      }
-    ],
-    "common_mistakes": [
-      "Choosing an option true in real life but absent from the passage.",
-      "Picking a detail as the main idea."
-    ]
-  },
-  {
-    "slug": "precis-writing",
-    "subject_slug": "precis-and-composition",
-    "title": "Precis Writing",
-    "summary": "A precis is a clear, connected summary, usually about one-third of the original length, written in your own words.",
-    "explanation": [
-      "Read the passage twice: first for the overall argument, then to mark main points and drop examples, repetitions, quotations and figurative language. Arrange the points in logical order, write in the third person, and keep the writer's balance of emphasis.",
-      "Give the precis a suitable title, keep it as one paragraph unless instructed otherwise, and count words to stay near the required length. Do not add your opinion, new facts or criticism. Replace direct speech and lists with concise reported statements."
-    ],
-    "key_points": [
-      "About one-third of the original length.",
-      "Own words; no copied sentences.",
-      "Third person; no personal opinion.",
-      "Title should capture the central idea."
-    ],
-    "examples": [
-      {
-        "title": "Condensing",
-        "body": "'He was late because the bus broke down and traffic was heavy' → 'Transport problems delayed him.'"
-      },
-      {
-        "title": "Selection",
-        "body": "Keep the claim and its main reason; drop the illustrative anecdote."
-      }
-    ],
-    "common_mistakes": [
-      "Copying phrases from the passage unchanged.",
-      "Including examples while omitting a main point."
-    ]
-  },
-  {
-    "slug": "essay-writing",
-    "subject_slug": "precis-and-composition",
-    "title": "Essay Writing",
-    "summary": "A strong examination essay answers the exact question with a clear thesis, organised paragraphs, relevant evidence and a firm conclusion.",
-    "explanation": [
-      "Analyse the wording first: note whether it asks you to discuss, evaluate, compare or propose solutions, and define key terms. Plan three to five body paragraphs, each opening with a topic sentence, developing one main idea with explanation and a concrete example, and linking back to the thesis.",
-      "Write an introduction that sets context and states your position, and a conclusion that restates the judgement without introducing new material. Prefer precise vocabulary and varied sentence lengths over memorised quotations. Leave time to revise grammar, punctuation and paragraphing."
-    ],
-    "key_points": [
-      "Thesis in the introduction; one idea per paragraph.",
-      "Topic sentence → explanation → example → link.",
-      "Address both sides where the question requires balance.",
-      "Conclusion adds judgement, not new points."
-    ],
-    "examples": [
-      {
-        "title": "Thesis",
-        "body": "'Online education widens access, but its value depends on connectivity and teacher support.'"
-      },
-      {
-        "title": "Paragraph link",
-        "body": "'Access alone, however, does not guarantee learning.'"
-      }
-    ],
-    "common_mistakes": [
-      "Writing everything known about a topic instead of answering the question.",
-      "Long introductions with no clear position."
-    ]
-  },
-  {
-    "slug": "paragraph-writing",
-    "subject_slug": "precis-and-composition",
-    "title": "Paragraph Writing",
-    "summary": "A paragraph develops one central idea through a topic sentence, supporting details and a closing or linking sentence.",
-    "explanation": [
-      "Unity means every sentence serves the topic sentence; coherence means ideas flow in a logical order with linking words such as firstly, however, therefore and in addition. Order may be chronological for events, spatial for description, or order of importance for argument.",
-      "Vary sentence length, keep pronouns clear and avoid repeating the same word where a precise synonym fits. A paragraph that is too long usually contains two ideas and should be split; a one-sentence paragraph rarely develops an idea enough for examination writing."
-    ],
-    "key_points": [
-      "One paragraph, one main idea.",
-      "Topic sentence states the controlling idea.",
-      "Linking words show the relation between ideas.",
-      "End by reinforcing or bridging to the next point."
-    ],
-    "examples": [
-      {
-        "title": "Topic sentence",
-        "body": "'Regular reading improves vocabulary in several ways.'"
-      },
-      {
-        "title": "Coherence",
-        "body": "'Firstly… Moreover… As a result…' guides the reader."
-      }
-    ],
-    "common_mistakes": [
-      "Several unrelated ideas crowded into one paragraph.",
-      "Linking words used mechanically without logical connection."
-    ]
-  }
+ {
+  "slug": "parts-of-speech",
+  "subject_slug": "english-grammar",
+  "title": "Parts of Speech",
+  "summary": "Words are classified by the job they do in a sentence: noun, pronoun, verb, adjective, adverb, preposition, conjunction and interjection.",
+  "explanation": [
+   "The same word can belong to different classes in different sentences, so classification depends on function, not spelling alone. In 'a fast train', fast is an adjective; in 'he ran fast', it is an adverb. Exam questions therefore ask what a word is doing in the given sentence.",
+   "Determiners such as a, the, this and some are often treated separately in modern grammar, while traditional examinations usually place articles under adjectives or treat them as their own small group. Knowing function helps you spot agreement, modifier and word-order errors."
+  ],
+  "key_points": [
+   "Noun names; pronoun replaces a noun; verb shows action or state.",
+   "Adjective modifies a noun; adverb modifies a verb, adjective or adverb.",
+   "Preposition shows relation; conjunction joins words or clauses.",
+   "Judge a word by its function in that sentence."
+  ],
+  "examples": [
+   {
+    "title": "Adjective or adverb?",
+    "body": "'She gave a quick answer' (quick = adjective) but 'She answered quickly' (quickly = adverb)."
+   },
+   {
+    "title": "Noun or verb?",
+    "body": "'Please book a seat' (book = verb); 'This book is new' (book = noun)."
+   }
+  ],
+  "common_mistakes": [
+   "Calling every -ly word an adverb; friendly and lonely are adjectives.",
+   "Labelling a word from memory without reading the whole sentence."
+  ],
+  "id": "topic-parts-of-speech",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "nouns",
+  "subject_slug": "english-grammar",
+  "title": "Nouns",
+  "summary": "Nouns name people, places, things, qualities and ideas, and they can be common, proper, abstract, collective, countable or uncountable.",
+  "explanation": [
+   "Countable nouns take a/an and plural forms (a chair, two chairs), while uncountable nouns such as information, furniture and advice do not normally take a plural or a/an directly. Use a piece of information or an item of furniture instead.",
+   "Collective nouns such as committee, team and government may take a singular verb when acting as one unit, especially in formal British usage, but a plural verb when members act separately. Proper nouns begin with capital letters and usually take no article: Lahore, Pakistan, Monday."
+  ],
+  "key_points": [
+   "Countable: one book, many books. Uncountable: much water, some advice.",
+   "Abstract nouns name qualities: honesty, freedom, courage.",
+   "Collective nouns name groups: a flock of sheep, a panel of judges.",
+   "Possessive: the student's book (one), the students' books (more than one)."
+  ],
+  "examples": [
+   {
+    "title": "Uncountable noun",
+    "body": "'The information was useful' — not 'informations were'."
+   },
+   {
+    "title": "Collective noun",
+    "body": "'The committee has submitted its report' treats the committee as one body."
+   }
+  ],
+  "common_mistakes": [
+   "Adding -s to uncountable nouns such as furnitures or advices.",
+   "Using a/an before an uncountable noun without a unit word."
+  ],
+  "id": "topic-nouns",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "pronouns",
+  "subject_slug": "english-grammar",
+  "title": "Pronouns",
+  "summary": "Pronouns stand in place of nouns and must agree with their antecedents in number, person and gender.",
+  "explanation": [
+   "Subject pronouns (I, he, she, we, they) act as subjects; object pronouns (me, him, her, us, them) receive actions or follow prepositions. Possessive forms show ownership: my book, mine; your book, yours. Reflexive pronouns (myself, herself, themselves) refer back to the subject.",
+   "Relative pronouns who, whom, whose, which and that introduce clauses. Use who for people as subject, whom for people as object in formal style, whose for possession, and which mainly for things. A pronoun should have one clear antecedent."
+  ],
+  "key_points": [
+   "Each, everyone, somebody and neither are singular.",
+   "Between you and me is correct because between is a preposition.",
+   "Its is possessive; it's means it is or it has.",
+   "Whose asks about possession; who's means who is."
+  ],
+  "examples": [
+   {
+    "title": "Object case",
+    "body": "'The teacher spoke to Ali and me' — not 'Ali and I' after to."
+   },
+   {
+    "title": "Reflexive",
+    "body": "'She taught herself to type' refers back to she."
+   }
+  ],
+  "common_mistakes": [
+   "Using myself where I or me is required.",
+   "A vague it or they with no clear noun before it."
+  ],
+  "id": "topic-pronouns",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "verbs",
+  "subject_slug": "english-grammar",
+  "title": "Verbs",
+  "summary": "Verbs express actions, events or states and change form to show tense, number and voice.",
+  "explanation": [
+   "Main verbs carry the core meaning (write, decide, exist), while auxiliary verbs (be, have, do, will, can, must) help form tenses, questions, negatives and passive voice. Transitive verbs take an object (She opened the door); intransitive verbs do not (The door opened).",
+   "Regular verbs form the past with -ed (walked), but many common verbs are irregular (go–went–gone, write–wrote–written). Modal verbs such as can, may, must and should are followed by the base form without to: She can swim."
+  ],
+  "key_points": [
+   "Base, past and past participle: take–took–taken.",
+   "Present participle ends in -ing; past participle is used with have and be.",
+   "Linking verbs (be, seem, become) connect subject to a complement.",
+   "After modals use the base verb: must go, should check."
+  ],
+  "examples": [
+   {
+    "title": "Transitive",
+    "body": "'They built a bridge' — built has the object a bridge."
+   },
+   {
+    "title": "Modal",
+    "body": "'You must submit the form today.'"
+   }
+  ],
+  "common_mistakes": [
+   "Using the past form after did: 'Did you went?' instead of 'Did you go?'",
+   "Confusing lie (recline) with lay (place something)."
+  ],
+  "id": "topic-verbs",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "tenses",
+  "subject_slug": "english-grammar",
+  "title": "Tenses",
+  "summary": "Tenses place actions in time; aspect shows whether an action is simple, continuous, completed or completed over a period.",
+  "explanation": [
+   "The present simple states habits and general truths (Water boils at 100°C), while the present continuous describes actions happening now or temporary arrangements. The present perfect links a past action to the present (I have lost my keys), so it is not used with a finished time such as yesterday.",
+   "Past simple is used for completed past events with a known time. Past perfect (had left) shows the earlier of two past actions. For the future, will often expresses a decision or prediction, while going to expresses a plan or evidence-based prediction."
+  ],
+  "key_points": [
+   "Since + starting point; for + duration: since 2020, for three years.",
+   "Present perfect + just, already, yet, ever, never.",
+   "Past perfect marks the earlier past action.",
+   "Time clauses after when, before and until usually take present forms for future meaning."
+  ],
+  "examples": [
+   {
+    "title": "Present perfect",
+    "body": "'I have lived here since 2019' — the period continues to now."
+   },
+   {
+    "title": "Past perfect",
+    "body": "'The train had left before we reached the station.'"
+   }
+  ],
+  "common_mistakes": [
+   "'I have seen him yesterday' mixes present perfect with a finished time.",
+   "Using continuous forms with stative verbs such as know and belong."
+  ],
+  "id": "topic-tenses",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "subject-verb-agreement",
+  "subject_slug": "english-grammar",
+  "title": "Subject–Verb Agreement",
+  "summary": "A verb must agree in number with its subject, not with a nearer noun that is not the subject.",
+  "explanation": [
+   "Singular subjects take singular verbs and plural subjects take plural verbs. Phrases between subject and verb do not change agreement: 'The quality of these mangoes is excellent.' With either…or and neither…nor, the verb usually agrees with the nearer subject.",
+   "Indefinite pronouns such as each, everyone and nobody are singular. Subjects joined by and are normally plural, but a single unit takes a singular verb: 'Bread and butter is his breakfast.' Amounts of money, distance and time are often singular when treated as one total."
+  ],
+  "key_points": [
+   "Find the true subject before choosing the verb.",
+   "Each, either, neither, everyone: singular verb.",
+   "There is / there are agrees with the noun that follows.",
+   "News, mathematics and physics take singular verbs."
+  ],
+  "examples": [
+   {
+    "title": "Intervening phrase",
+    "body": "'The list of names is on the desk.'"
+   },
+   {
+    "title": "Nearness rule",
+    "body": "'Neither the teacher nor the students were present.'"
+   }
+  ],
+  "common_mistakes": [
+   "Matching the verb to the closest noun instead of the subject.",
+   "Treating none as always plural; it may be singular or plural by meaning."
+  ],
+  "id": "topic-subject-verb-agreement",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "adjectives-adverbs",
+  "subject_slug": "english-grammar",
+  "title": "Adjectives and Adverbs",
+  "summary": "Adjectives describe nouns; adverbs describe verbs, adjectives, other adverbs or whole clauses.",
+  "explanation": [
+   "Most adverbs of manner are formed with -ly (careful–carefully), but some words are both adjective and adverb (fast, hard, late) and some -ly words are adjectives (friendly, costly). After linking verbs such as be, seem, feel and look, use an adjective: 'She feels tired.'",
+   "Comparatives compare two things (taller, more useful) and superlatives compare three or more (tallest, most useful). Do not combine both forms: more taller and most fastest are incorrect. Adverb position matters: 'only' should stand close to the word it limits."
+  ],
+  "key_points": [
+   "Good is an adjective; well is usually an adverb.",
+   "Hard means with effort; hardly means almost not.",
+   "Late means after time; lately means recently.",
+   "Order of adjectives: opinion, size, age, colour, origin, material."
+  ],
+  "examples": [
+   {
+    "title": "Linking verb",
+    "body": "'The soup tastes good' — good describes soup."
+   },
+   {
+    "title": "Comparison",
+    "body": "'This route is shorter than that one.'"
+   }
+  ],
+  "common_mistakes": [
+   "'He did good in the test' where well is needed in formal English.",
+   "Double comparatives such as more better."
+  ],
+  "id": "topic-adjectives-adverbs",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "prepositions",
+  "subject_slug": "english-grammar",
+  "title": "Prepositions",
+  "summary": "Prepositions show relations of time, place, direction, cause and manner, and many verbs and adjectives take fixed prepositions.",
+  "explanation": [
+   "Use at for a point or clock time (at noon, at the gate), on for days and surfaces (on Monday, on the table), and in for longer periods and enclosed spaces (in June, in the room). For movement, to shows destination, into shows entry, and onto shows movement to a surface.",
+   "Fixed combinations must be learned as units: depend on, consist of, proud of, afraid of, good at, different from, married to and interested in. A preposition is followed by a noun or an -ing form, not the base verb: 'Thank you for helping.'"
+  ],
+  "key_points": [
+   "At 7 pm, on Friday, in 2026, in the morning.",
+   "Between two; among three or more.",
+   "Since a point in time; for a period.",
+   "By for agent or deadline; until for continuation up to a time."
+  ],
+  "examples": [
+   {
+    "title": "Fixed phrase",
+    "body": "'She is good at mathematics and proud of her result.'"
+   },
+   {
+    "title": "Movement",
+    "body": "'He walked into the hall and sat on a chair.'"
+   }
+  ],
+  "common_mistakes": [
+   "'Discuss about the issue' — discuss takes a direct object.",
+   "Using in instead of at for a precise point: at the station."
+  ],
+  "id": "topic-prepositions",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "conjunctions",
+  "subject_slug": "english-grammar",
+  "title": "Conjunctions",
+  "summary": "Conjunctions join words, phrases and clauses and show relations such as addition, contrast, cause, condition and time.",
+  "explanation": [
+   "Coordinating conjunctions (for, and, nor, but, or, yet, so) join equal elements. Subordinating conjunctions (because, although, if, when, unless, since) introduce dependent clauses. Correlative pairs — both…and, either…or, neither…nor, not only…but also — must join parallel parts.",
+   "Although already expresses contrast, so do not add but in the same sentence in formal English: 'Although it rained, we went out.' Because gives a reason; so gives a result. Use unless to mean if…not, and provided that for a condition that must be met."
+  ],
+  "key_points": [
+   "Parallel structure after correlatives: 'She likes reading and writing.'",
+   "Although … (no but); because … so is also avoided in formal writing.",
+   "Unless = if not; until = up to the time when.",
+   "So that expresses purpose; so expresses result."
+  ],
+  "examples": [
+   {
+    "title": "Contrast",
+    "body": "'Although the paper was long, she finished it.'"
+   },
+   {
+    "title": "Parallelism",
+    "body": "'He is not only honest but also hardworking.'"
+   }
+  ],
+  "common_mistakes": [
+   "Joining unequal forms: 'She enjoys singing and to dance.'",
+   "Using until where unless is meant."
+  ],
+  "id": "topic-conjunctions",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "articles",
+  "subject_slug": "english-grammar",
+  "title": "Articles",
+  "summary": "A/an introduces a singular countable noun mentioned generally or for the first time; the points to a specific, known or unique noun.",
+  "explanation": [
+   "Use a before a consonant sound (a university, a one-rupee note) and an before a vowel sound (an hour, an honest man). Use the when both speaker and listener know which one is meant, for unique things (the sun), superlatives (the best) and ordinal numbers (the first).",
+   "No article is used before most proper names, languages, sports and abstract nouns in a general sense: 'Honesty is a virtue', 'She speaks Urdu.' But the is used with rivers, seas, mountain ranges, deserts and plural or republic-style country names: the Indus, the Himalayas, the United States."
+  ],
+  "key_points": [
+   "A/an depends on sound, not spelling.",
+   "First mention: a book; later mention: the book.",
+   "The + superlative and ordinal: the highest, the second.",
+   "No article: by bus, at home, in bed (in their usual senses)."
+  ],
+  "examples": [
+   {
+    "title": "Sound rule",
+    "body": "'An hour' but 'a university' because university begins with a /juː/ sound."
+   },
+   {
+    "title": "Specific reference",
+    "body": "'I bought a pen. The pen is blue.'"
+   }
+  ],
+  "common_mistakes": [
+   "'He is a honest man' instead of an honest man.",
+   "Putting the before every abstract noun in a general statement."
+  ],
+  "id": "topic-articles",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "sentence-structure",
+  "subject_slug": "english-grammar",
+  "title": "Sentence Structure",
+  "summary": "A complete sentence needs a subject and a finite verb and expresses a complete thought; clauses combine to form simple, compound and complex sentences.",
+  "explanation": [
+   "A simple sentence has one independent clause. A compound sentence joins two or more independent clauses with a coordinating conjunction or semicolon. A complex sentence contains an independent clause plus at least one dependent clause introduced by words such as because, although, who or which.",
+   "Fragments lack a subject, a finite verb or a complete thought. Run-on sentences join independent clauses without proper punctuation or a conjunction. Keep modifiers next to the words they describe to avoid dangling modifiers."
+  ],
+  "key_points": [
+   "Independent clause can stand alone; dependent clause cannot.",
+   "Comma + coordinating conjunction joins independent clauses.",
+   "A semicolon can join closely related independent clauses.",
+   "Relative clauses add information about a noun."
+  ],
+  "examples": [
+   {
+    "title": "Complex sentence",
+    "body": "'Because the road was closed, we took another route.'"
+   },
+   {
+    "title": "Fragment corrected",
+    "body": "'Running late' → 'We were running late.'"
+   }
+  ],
+  "common_mistakes": [
+   "Comma splices: joining two sentences with only a comma.",
+   "Dangling modifiers that attach to the wrong subject."
+  ],
+  "id": "topic-sentence-structure",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "active-passive-voice",
+  "subject_slug": "english-grammar",
+  "title": "Active and Passive Voice",
+  "summary": "In active voice the subject performs the action; in passive voice the subject receives it and the verb uses be + past participle.",
+  "explanation": [
+   "To form the passive, make the object of the active sentence the subject, use the correct form of be for the tense, add the past participle, and include by + agent only when the doer matters. 'The committee approved the plan' becomes 'The plan was approved by the committee.'",
+   "Passive voice suits formal reports, processes and cases where the doer is unknown or unimportant. Questions and imperatives also have passive forms: 'Was the form submitted?' Modal passives use modal + be + past participle: 'It must be checked.'"
+  ],
+  "key_points": [
+   "Present simple passive: is/are + past participle.",
+   "Present perfect passive: has/have been + past participle.",
+   "Continuous passive: is being + past participle.",
+   "Keep the tense unchanged when changing voice."
+  ],
+  "examples": [
+   {
+    "title": "Past simple",
+    "body": "'They built the bridge in 1990' → 'The bridge was built in 1990.'"
+   },
+   {
+    "title": "Modal passive",
+    "body": "'You should lock the gate' → 'The gate should be locked.'"
+   }
+  ],
+  "common_mistakes": [
+   "Forgetting be: 'The work done yesterday' as a full sentence.",
+   "Changing the tense while changing the voice."
+  ],
+  "id": "topic-active-passive-voice",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "direct-indirect-speech",
+  "subject_slug": "english-grammar",
+  "title": "Direct and Indirect Speech",
+  "summary": "Direct speech quotes exact words; indirect (reported) speech reports the meaning with changes to pronouns, tense and time expressions.",
+  "explanation": [
+   "When the reporting verb is in the past, tenses usually move one step back: present simple to past simple, present continuous to past continuous, present perfect to past perfect, and will to would. Pronouns change according to speaker and listener, and today, tomorrow and here become that day, the next day and there.",
+   "Questions in reported speech take statement word order and no question mark: 'He asked where I lived.' Yes/no questions use if or whether. Commands are reported with told/asked + object + to-infinitive, and universal truths may keep the present tense."
+  ],
+  "key_points": [
+   "Say something; tell somebody something.",
+   "Reported questions: asked if/whether, asked where…",
+   "Must may become had to; can becomes could.",
+   "Exclamations are reported with exclaimed with joy/sorrow that…"
+  ],
+  "examples": [
+   {
+    "title": "Statement",
+    "body": "'I am busy,' she said → She said that she was busy."
+   },
+   {
+    "title": "Question",
+    "body": "'Where do you live?' he asked → He asked where I lived."
+   }
+  ],
+  "common_mistakes": [
+   "Keeping question word order: 'He asked where did I live.'",
+   "Saying 'He told that…' without an object."
+  ],
+  "id": "topic-direct-indirect-speech",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "conditional-sentences",
+  "subject_slug": "english-grammar",
+  "title": "Conditional Sentences",
+  "summary": "Conditional sentences link a condition in the if-clause to a result in the main clause, from real possibilities to unreal past regrets.",
+  "explanation": [
+   "Zero conditional states general truths (If you heat ice, it melts). First conditional looks at a real future possibility (If it rains, we will stay home). Second conditional imagines an unreal present or future (If I had time, I would help), and third conditional imagines a different past (If you had studied, you would have passed).",
+   "Unless means if not. In formal style, were is used for all persons in unreal conditions: 'If I were you…' Inverted forms omit if: 'Had I known, I would have come.' Do not normally use will in the if-clause for a simple future condition."
+  ],
+  "key_points": [
+   "Zero: If + present, present.",
+   "First: If + present, will + base.",
+   "Second: If + past simple, would + base.",
+   "Third: If + past perfect, would have + past participle."
+  ],
+  "examples": [
+   {
+    "title": "First conditional",
+    "body": "'If you submit today, you will receive a receipt.'"
+   },
+   {
+    "title": "Third conditional",
+    "body": "'If she had left earlier, she would have caught the bus.'"
+   }
+  ],
+  "common_mistakes": [
+   "'If I will see him, I will tell him' for a simple condition.",
+   "Mixing second and third forms without a mixed-time meaning."
+  ],
+  "id": "topic-conditional-sentences",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "punctuation",
+  "subject_slug": "english-grammar",
+  "title": "Punctuation",
+  "summary": "Punctuation marks sentence boundaries and relationships between ideas so the reader can follow meaning without guessing.",
+  "explanation": [
+   "A full stop ends a statement, a question mark ends a direct question, and an exclamation mark shows strong feeling. Commas separate list items, set off introductory phrases and mark non-defining relative clauses. A semicolon joins closely related independent clauses; a colon introduces a list, explanation or quotation.",
+   "Apostrophes show possession (Ali's book) or missing letters (don't), but possessive its has no apostrophe. Hyphens join compound modifiers before a noun (a well-known writer). Quotation marks enclose direct speech, with the reporting clause punctuated carefully."
+  ],
+  "key_points": [
+   "Its = belonging to it; it's = it is.",
+   "Non-defining clauses take commas: 'Lahore, which is in Punjab, …'",
+   "Colon after a complete clause introducing a list.",
+   "Capitalise the first word of a sentence and proper nouns."
+  ],
+  "examples": [
+   {
+    "title": "Semicolon",
+    "body": "'The paper was difficult; however, most candidates finished it.'"
+   },
+   {
+    "title": "Possession",
+    "body": "'The students' results' means the results of several students."
+   }
+  ],
+  "common_mistakes": [
+   "Using an apostrophe for ordinary plurals: book's for books.",
+   "Comma splices and missing commas around extra information."
+  ],
+  "id": "topic-punctuation",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "common-grammar-errors",
+  "subject_slug": "english-grammar",
+  "title": "Common Grammar Errors",
+  "summary": "Most examination errors come from a small set of patterns: agreement, tense, prepositions, articles, pronouns and parallel structure.",
+  "explanation": [
+   "Work through a sentence systematically: find the subject and verb, check tense consistency, test each preposition as part of a fixed phrase, and confirm that pronouns have clear antecedents. Words such as scarcely…when, no sooner…than and hardly…when form fixed pairs.",
+   "Some verbs take an object plus infinitive or gerund with different meanings: remember to post (do not forget) versus remember posting (recall doing it). Avoid double negatives in standard English, and prefer different from, senior to and junior to in formal usage."
+  ],
+  "key_points": [
+   "No sooner … than; scarcely/hardly … when.",
+   "Prefer X to Y; senior/junior/superior to.",
+   "One of the + plural noun + singular verb for the one.",
+   "The number of is singular; a number of is plural."
+  ],
+  "examples": [
+   {
+    "title": "Fixed pair",
+    "body": "'No sooner had he arrived than the meeting began.'"
+   },
+   {
+    "title": "Number",
+    "body": "'A number of students were absent, but the number was small.'"
+   }
+  ],
+  "common_mistakes": [
+   "'One of the student' instead of one of the students.",
+   "'He is more senior than me' in formal style; use senior to."
+  ],
+  "id": "topic-common-grammar-errors",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "synonyms",
+  "subject_slug": "english-vocabulary",
+  "title": "Synonyms",
+  "summary": "Synonyms are words with similar meanings, but few are identical in tone, strength and the company they keep.",
+  "explanation": [
+   "Examination synonyms test precise meaning in context. Large, huge and enormous differ in degree; begin, commence and initiate differ in formality and collocation. Read the whole sentence and choose the word that fits both meaning and register.",
+   "Build synonym groups around common examination words — rapid/swift, scarce/rare, candid/frank, diligent/hardworking — and note a sample sentence for each. A thesaurus helps only if you check examples, because near-synonyms are not always interchangeable."
+  ],
+  "key_points": [
+   "Check degree: annoyed, angry, furious are not equal.",
+   "Check formality: ask, request, inquire.",
+   "Check collocation: strong tea, heavy rain, high price.",
+   "Use context clues before guessing."
+  ],
+  "examples": [
+   {
+    "title": "Degree",
+    "body": "'A slight delay' is small; 'a severe delay' is serious."
+   },
+   {
+    "title": "Register",
+    "body": "'Commence' suits formal writing; 'start' suits everyday speech."
+   }
+  ],
+  "common_mistakes": [
+   "Choosing a word with a related topic but different meaning.",
+   "Ignoring whether the word is positive or negative in tone."
+  ],
+  "id": "topic-synonyms",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "antonyms",
+  "subject_slug": "english-vocabulary",
+  "title": "Antonyms",
+  "summary": "Antonyms express opposite meanings, whether as gradable pairs, complementary pairs or reversals.",
+  "explanation": [
+   "Gradable antonyms allow degrees: hot–cold with warm and cool between. Complementary pairs allow no middle: alive–dead. Some opposites are formed with prefixes — un-, in-, im-, dis-, non- — but the correct prefix must be learned word by word: impossible, dishonest, irregular.",
+   "In examinations, first decide the exact sense of the word in the sentence, because words with several meanings have different opposites. Light can oppose heavy or dark; plain can oppose fancy or unclear. The context decides."
+  ],
+  "key_points": [
+   "Prefixes: unhappy, invisible, illegal, irregular.",
+   "Learn pairs with sentences, not as bare lists.",
+   "Watch multiple meanings: fair (just) vs unfair; fair (light) vs dark.",
+   "Opposites must match part of speech."
+  ],
+  "examples": [
+   {
+    "title": "Prefix",
+    "body": "'Visible' → 'invisible'; 'legal' → 'illegal'."
+   },
+   {
+    "title": "Context",
+    "body": "'A light bag' opposes heavy; 'light colour' opposes dark."
+   }
+  ],
+  "common_mistakes": [
+   "Giving a synonym or a merely related word as the opposite.",
+   "Inventing a prefix form that does not exist."
+  ],
+  "id": "topic-antonyms",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "idioms-phrases",
+  "subject_slug": "english-vocabulary",
+  "title": "Idioms and Phrases",
+  "summary": "Idioms are fixed expressions whose meaning cannot be worked out word by word, so they must be learned as whole units.",
+  "explanation": [
+   "Common examination idioms include break the ice (ease initial awkwardness), once in a blue moon (very rarely), a blessing in disguise (a hidden benefit) and to burn the midnight oil (work late). Phrasal verbs such as put off (postpone), look into (investigate) and give up (stop trying) behave the same way.",
+   "Use idioms sparingly in formal essays and precis, where plain precise language is safer. In MCQs, replace the idiom with each option and check which keeps the sentence sensible and grammatically complete."
+  ],
+  "key_points": [
+   "Learn idiom + meaning + one example sentence.",
+   "Phrasal verb meaning often differs from the main verb.",
+   "Keep idiom wording fixed: by leaps and bounds.",
+   "Avoid idioms in formal precis writing."
+  ],
+  "examples": [
+   {
+    "title": "Idiom",
+    "body": "'The new road is a blessing in disguise for farmers.'"
+   },
+   {
+    "title": "Phrasal verb",
+    "body": "'The meeting was put off until Friday.'"
+   }
+  ],
+  "common_mistakes": [
+   "Translating an idiom literally word by word.",
+   "Changing a word inside a fixed idiom."
+  ],
+  "id": "topic-idioms-phrases",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "one-word-substitution",
+  "subject_slug": "english-vocabulary",
+  "title": "One-Word Substitution",
+  "summary": "One-word substitution replaces a phrase or definition with a single precise word, testing both vocabulary and accuracy.",
+  "explanation": [
+   "Typical items ask for a person who cannot read or write (illiterate), a speech given without preparation (extempore), or a place where birds are kept (aviary). The correct word must match the definition exactly, including whether it names a person, place, quality or action.",
+   "Prepare thematic lists — people, places, fears, governments, sciences and habits — and revise them with definitions. Reject options close in topic but wrong in scope: a biography is written by another person, while an autobiography is written by the subject."
+  ],
+  "key_points": [
+   "Match part of speech to the definition.",
+   "Distinguish biography/autobiography, spectator/audience.",
+   "Learn suffixes: -phobia fear, -cide killing, -logy study.",
+   "Check singular/plural and person/thing."
+  ],
+  "examples": [
+   {
+    "title": "Person",
+    "body": "'One who collects stamps' is a philatelist."
+   },
+   {
+    "title": "Quality",
+    "body": "'That which cannot be heard' is inaudible."
+   }
+  ],
+  "common_mistakes": [
+   "Choosing a broader word than the definition allows.",
+   "Confusing similar-looking words such as eligible and illegible."
+  ],
+  "id": "topic-one-word-substitution",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "spelling",
+  "subject_slug": "english-vocabulary",
+  "title": "Spelling",
+  "summary": "Correct spelling in British English follows patterns for suffixes, doubled consonants and endings such as -ise, -our and -re.",
+  "explanation": [
+   "When a short stressed syllable ends in one consonant, double it before -ed or -ing: stop–stopped, begin–beginning. Drop a silent e before -ing (make–making) but keep it before a consonant suffix (hopeful). Change consonant + y to i before suffixes: happy–happiness, but keep y before -ing: studying.",
+   "British spellings include colour, centre, licence as a noun and practise as a verb. Frequently tested words include accommodation, committee, occurrence, questionnaire, separate, necessary and definitely. Learn them by writing, not only by reading."
+  ],
+  "key_points": [
+   "I before e except after c is a guide, not an absolute rule.",
+   "Double consonant after a short stressed vowel: travelling (British).",
+   "-able/-ible and -ant/-ent must be learned by word.",
+   "Check homophones: their/there, principal/principle."
+  ],
+  "examples": [
+   {
+    "title": "Doubling",
+    "body": "'Occur' → 'occurred' and 'occurrence'."
+   },
+   {
+    "title": "British forms",
+    "body": "'Colour', 'centre' and 'favourite' are standard British spellings."
+   }
+  ],
+  "common_mistakes": [
+   "Writing seperate, definately or accomodation.",
+   "Mixing American and British spellings in one answer."
+  ],
+  "id": "topic-spelling",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "vocabulary-building",
+  "subject_slug": "english-vocabulary",
+  "title": "Vocabulary Building",
+  "summary": "Vocabulary grows fastest when new words are met in context, recorded with examples and revised at spaced intervals.",
+  "explanation": [
+   "For each new word note its meaning, part of speech, one collocation and one sentence of your own. Roots, prefixes and suffixes unlock families: port (carry) gives transport, import and portable; dict (say) gives predict and dictate.",
+   "Read editorials and quality non-fiction daily, guessing meaning from context before checking a dictionary. Revise small sets repeatedly rather than long lists once, and use new words in precis and essay practice so recognition becomes active command."
+  ],
+  "key_points": [
+   "Record word + collocation + example, not meaning alone.",
+   "Learn word families: decide, decision, decisive.",
+   "Guess from context, then verify in a dictionary.",
+   "Revise after one day, one week and one month."
+  ],
+  "examples": [
+   {
+    "title": "Root",
+    "body": "'Spect' means look: inspect, spectator, perspective."
+   },
+   {
+    "title": "Collocation",
+    "body": "Learn 'make a decision' and 'take a risk' as units."
+   }
+  ],
+  "common_mistakes": [
+   "Memorising long lists without examples or revision.",
+   "Using a new word in an essay without checking its collocation."
+  ],
+  "id": "topic-vocabulary-building",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "reading-comprehension",
+  "subject_slug": "precis-and-composition",
+  "title": "Reading Comprehension",
+  "summary": "Comprehension questions test whether you can locate information, infer meaning and judge the writer's purpose from evidence in the passage.",
+  "explanation": [
+   "Read the questions first for a factual passage, then scan for names, numbers and key terms; for inference questions, read the relevant paragraph closely. The correct option is supported by the text, even when it paraphrases rather than copies the wording.",
+   "Distinguish fact from opinion, main idea from supporting detail, and what the writer says from what you already believe. Extreme options containing always, never or only are often wrong unless the passage is equally absolute. Vocabulary-in-context questions ask what a word means here."
+  ],
+  "key_points": [
+   "Answer from the passage, not outside knowledge.",
+   "Main idea covers the whole passage, not one paragraph.",
+   "Inference must be supported, not merely possible.",
+   "Watch negatives: NOT, EXCEPT, incorrect."
+  ],
+  "examples": [
+   {
+    "title": "Inference",
+    "body": "If a writer praises a policy's results but notes its cost, the tone is balanced, not wholly favourable."
+   },
+   {
+    "title": "Detail",
+    "body": "A date or figure question is answered by locating the exact line."
+   }
+  ],
+  "common_mistakes": [
+   "Choosing an option true in real life but absent from the passage.",
+   "Picking a detail as the main idea."
+  ],
+  "id": "topic-reading-comprehension",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "precis-writing",
+  "subject_slug": "precis-and-composition",
+  "title": "Precis Writing",
+  "summary": "A precis is a clear, connected summary, usually about one-third of the original length, written in your own words.",
+  "explanation": [
+   "Read the passage twice: first for the overall argument, then to mark main points and drop examples, repetitions, quotations and figurative language. Arrange the points in logical order, write in the third person, and keep the writer's balance of emphasis.",
+   "Give the precis a suitable title, keep it as one paragraph unless instructed otherwise, and count words to stay near the required length. Do not add your opinion, new facts or criticism. Replace direct speech and lists with concise reported statements."
+  ],
+  "key_points": [
+   "About one-third of the original length.",
+   "Own words; no copied sentences.",
+   "Third person; no personal opinion.",
+   "Title should capture the central idea."
+  ],
+  "examples": [
+   {
+    "title": "Condensing",
+    "body": "'He was late because the bus broke down and traffic was heavy' → 'Transport problems delayed him.'"
+   },
+   {
+    "title": "Selection",
+    "body": "Keep the claim and its main reason; drop the illustrative anecdote."
+   }
+  ],
+  "common_mistakes": [
+   "Copying phrases from the passage unchanged.",
+   "Including examples while omitting a main point."
+  ],
+  "id": "topic-precis-writing",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "essay-writing",
+  "subject_slug": "precis-and-composition",
+  "title": "Essay Writing",
+  "summary": "A strong examination essay answers the exact question with a clear thesis, organised paragraphs, relevant evidence and a firm conclusion.",
+  "explanation": [
+   "Analyse the wording first: note whether it asks you to discuss, evaluate, compare or propose solutions, and define key terms. Plan three to five body paragraphs, each opening with a topic sentence, developing one main idea with explanation and a concrete example, and linking back to the thesis.",
+   "Write an introduction that sets context and states your position, and a conclusion that restates the judgement without introducing new material. Prefer precise vocabulary and varied sentence lengths over memorised quotations. Leave time to revise grammar, punctuation and paragraphing."
+  ],
+  "key_points": [
+   "Thesis in the introduction; one idea per paragraph.",
+   "Topic sentence → explanation → example → link.",
+   "Address both sides where the question requires balance.",
+   "Conclusion adds judgement, not new points."
+  ],
+  "examples": [
+   {
+    "title": "Thesis",
+    "body": "'Online education widens access, but its value depends on connectivity and teacher support.'"
+   },
+   {
+    "title": "Paragraph link",
+    "body": "'Access alone, however, does not guarantee learning.'"
+   }
+  ],
+  "common_mistakes": [
+   "Writing everything known about a topic instead of answering the question.",
+   "Long introductions with no clear position."
+  ],
+  "id": "topic-essay-writing",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "paragraph-writing",
+  "subject_slug": "precis-and-composition",
+  "title": "Paragraph Writing",
+  "summary": "A paragraph develops one central idea through a topic sentence, supporting details and a closing or linking sentence.",
+  "explanation": [
+   "Unity means every sentence serves the topic sentence; coherence means ideas flow in a logical order with linking words such as firstly, however, therefore and in addition. Order may be chronological for events, spatial for description, or order of importance for argument.",
+   "Vary sentence length, keep pronouns clear and avoid repeating the same word where a precise synonym fits. A paragraph that is too long usually contains two ideas and should be split; a one-sentence paragraph rarely develops an idea enough for examination writing."
+  ],
+  "key_points": [
+   "One paragraph, one main idea.",
+   "Topic sentence states the controlling idea.",
+   "Linking words show the relation between ideas.",
+   "End by reinforcing or bridging to the next point."
+  ],
+  "examples": [
+   {
+    "title": "Topic sentence",
+    "body": "'Regular reading improves vocabulary in several ways.'"
+   },
+   {
+    "title": "Coherence",
+    "body": "'Firstly… Moreover… As a result…' guides the reader."
+   }
+  ],
+  "common_mistakes": [
+   "Several unrelated ideas crowded into one paragraph.",
+   "Linking words used mechanically without logical connection."
+  ],
+  "id": "topic-paragraph-writing",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ }
 ]

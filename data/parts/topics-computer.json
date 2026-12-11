@@ -1,404 +1,443 @@
 [
-  {
-    "slug": "computer-fundamentals",
-    "subject_slug": "computer-science",
-    "title": "Computer Fundamentals",
-    "summary": "What a computer is, how it processes data, and its main functional units.",
-    "explanation": [
-      "A computer is an electronic machine that accepts data as input, processes it according to stored instructions, produces information as output, and can store data for later use. The input-process-output-storage cycle is the basic model behind almost every computing device, from a desktop PC to a smartphone. Data are raw facts such as numbers and text, while information is data that has been organised or processed into a meaningful form.",
-      "The central processing unit (CPU) coordinates the work and performs calculations and logical decisions. Memory holds data and instructions while work is in progress, storage keeps files when power is off, and input and output devices connect the machine to the user. Hardware is the physical equipment; software is the set of instructions that tells the hardware what to do. Neither is useful on its own for practical tasks."
-    ],
-    "key_points": [
-      "Input, processing, output and storage are the four basic functions",
-      "Data are raw facts; information is processed, meaningful data",
-      "The CPU performs calculations and controls other components",
-      "Hardware is physical; software is instructions",
-      "Memory is temporary working space, storage is long-term"
-    ],
-    "examples": [
-      {
-        "title": "From data to information",
-        "body": "Marks 40, 55 and 70 are data. Their average, 55, and a pass/fail decision are information produced by processing."
-      },
-      {
-        "title": "Everyday cycle",
-        "body": "Typing a letter is input, spell-checking is processing, the printed page is output, and saving the file is storage."
-      }
-    ],
-    "common_mistakes": [
-      "Calling the monitor 'the computer' — it is only an output device",
-      "Confusing memory (RAM) with storage (hard drive or SSD)"
-    ]
-  },
-  {
-    "slug": "hardware",
-    "subject_slug": "computer-science",
-    "title": "Computer Hardware",
-    "summary": "Processors, memory, storage and input/output devices and what each does.",
-    "explanation": [
-      "Hardware includes every physical part of a computer. The CPU, often called the processor, executes instructions; its arithmetic logic unit (ALU) performs arithmetic and logical operations, while the control unit directs the flow of data. Clock speed, measured in gigahertz (GHz), indicates how many cycles the processor can perform per second, although real performance also depends on design and the number of cores.",
-      "Random access memory (RAM) is volatile working memory: its contents are lost when power is removed. Read-only memory (ROM) holds firmware needed at start-up. Long-term storage uses hard disk drives (HDDs) with spinning platters or solid-state drives (SSDs) with flash memory, which have no moving parts and are generally faster. Input devices such as keyboards, mice and scanners send data in; output devices such as monitors, printers and speakers present results."
-    ],
-    "key_points": [
-      "ALU does arithmetic and logic; control unit directs operations",
-      "RAM is volatile, ROM holds start-up firmware",
-      "SSDs use flash memory and have no moving parts",
-      "Keyboard, mouse and scanner are input devices",
-      "Monitor, printer and speaker are output devices"
-    ],
-    "examples": [
-      {
-        "title": "Why RAM size matters",
-        "body": "With more RAM, more programs and data can stay in fast working memory instead of being swapped to slower storage."
-      },
-      {
-        "title": "HDD versus SSD",
-        "body": "An SSD usually starts the system and opens files faster than an HDD because it does not wait for a spinning disk and moving head."
-      }
-    ],
-    "common_mistakes": [
-      "Thinking a larger hard drive makes the processor faster",
-      "Assuming deleted files free up RAM — they free storage space"
-    ]
-  },
-  {
-    "slug": "software-operating-systems",
-    "subject_slug": "computer-science",
-    "title": "Software and Operating Systems",
-    "summary": "System software, application software, and the role of the operating system.",
-    "explanation": [
-      "Software is divided broadly into system software and application software. The operating system is the most important system software: it starts the computer, manages the processor, memory, files and devices, provides a user interface, and lets applications run safely alongside each other. Utility programs, such as antivirus and disk-cleanup tools, support maintenance and security tasks.",
-      "Application software helps users do specific jobs, such as writing documents, browsing the web or editing photos. A graphical user interface (GUI) uses windows, icons, menus and a pointer, while a command-line interface accepts typed commands. When the computer is switched on, firmware loads the operating system into memory in a process called booting. Programs are commonly supplied as executable files, and documents are data files opened by applications."
-    ],
-    "key_points": [
-      "The operating system manages hardware, files and running programs",
-      "Applications perform user tasks; system software runs the machine",
-      "A GUI uses windows and icons; a CLI uses typed commands",
-      "Booting loads the operating system into memory"
-    ],
-    "examples": [
-      {
-        "title": "Multitasking",
-        "body": "Listening to music while writing a document works because the operating system shares processor time between programs."
-      },
-      {
-        "title": "File association",
-        "body": "Double-clicking a document opens the application registered for that file type, such as a word processor for a text document."
-      }
-    ],
-    "common_mistakes": [
-      "Calling every program an operating system",
-      "Confusing a file extension change with converting the file format"
-    ]
-  },
-  {
-    "slug": "ms-office-basics",
-    "subject_slug": "information-technology",
-    "title": "MS Office Basics",
-    "summary": "General purpose and common features of Word, Excel and PowerPoint.",
-    "explanation": [
-      "Microsoft Office is a suite of productivity applications. Word is a word processor for creating and formatting documents such as letters, reports and CVs. Excel is a spreadsheet program for organising data in rows and columns, performing calculations with formulas, and creating charts. PowerPoint is presentation software for building slides that combine text, images and other media for an audience. These are general purposes shared by similar office suites.",
-      "Common features across office applications include opening and saving files, undo and redo, cut, copy and paste, find and replace, spelling checks, and printing or exporting documents. In a spreadsheet, a cell is identified by its column letter and row number, such as B3, and formulas typically begin with an equals sign. Good practice is to save work regularly, use clear file names, and check the final document before sharing or printing it."
-    ],
-    "key_points": [
-      "Word: documents; Excel: spreadsheets and formulas; PowerPoint: slides",
-      "Ctrl+C copies, Ctrl+V pastes, Ctrl+X cuts, Ctrl+Z undoes, Ctrl+S saves",
-      "A spreadsheet cell is named by column and row, e.g. B3",
-      "Formulas in a spreadsheet begin with an equals sign",
-      "Save regularly and check before printing or sharing"
-    ],
-    "examples": [
-      {
-        "title": "Adding marks in Excel",
-        "body": "=SUM(B2:B5) adds the values in cells B2 through B5; if a mark changes, the total updates automatically."
-      },
-      {
-        "title": "Formatting a letter in Word",
-        "body": "Headings, alignment, line spacing and lists make a document easier to read without changing its content."
-      }
-    ],
-    "common_mistakes": [
-      "Typing a calculated total as a fixed number instead of a formula",
-      "Using spaces repeatedly to align text instead of alignment or tab settings"
-    ]
-  },
-  {
-    "slug": "internet-web",
-    "subject_slug": "information-technology",
-    "title": "Internet and the Web",
-    "summary": "How the internet, web pages, browsers, URLs and email work.",
-    "explanation": [
-      "The internet is a global network of interconnected computer networks that exchange data using common protocols such as TCP/IP. The World Wide Web is a service that runs on the internet: it links documents and resources through hyperlinks. A web browser, such as Chrome, Firefox or Edge, requests pages from web servers and displays them. Email, file transfer and messaging are other services that use the internet but are not the same as the web.",
-      "Every web resource has a Uniform Resource Locator (URL), which typically includes a protocol such as https, a domain name, and a path to a page. The Domain Name System (DNS) translates human-readable domain names into IP addresses that computers use to route traffic. HTTPS encrypts communication between browser and server, which is important for passwords and payments. An email address has a user name, the @ symbol, and a domain."
-    ],
-    "key_points": [
-      "The internet is the network; the web is a service on it",
-      "A browser requests and displays web pages",
-      "DNS translates domain names into IP addresses",
-      "HTTPS provides encrypted web communication",
-      "A URL identifies the location of a web resource"
-    ],
-    "examples": [
-      {
-        "title": "Opening a website",
-        "body": "Typing a domain name triggers a DNS lookup, then the browser connects to the server and downloads the page."
-      },
-      {
-        "title": "Checking a secure site",
-        "body": "A padlock and https in the address bar indicate an encrypted connection, though the site itself must still be trustworthy."
-      }
-    ],
-    "common_mistakes": [
-      "Using 'internet' and 'web' as exact synonyms",
-      "Trusting a site only because it uses HTTPS"
-    ]
-  },
-  {
-    "slug": "networking",
-    "subject_slug": "computer-science",
-    "title": "Computer Networking",
-    "summary": "LANs, WANs, network devices, IP addresses and basic topologies.",
-    "explanation": [
-      "A computer network connects devices so they can share data, files, printers and internet access. A local area network (LAN) covers a small area such as an office or home, while a wide area network (WAN) spans larger distances; the internet is the largest example of interconnected networks. Wired networks commonly use Ethernet cables, and wireless networks use Wi-Fi radio signals. A network interface card (NIC) lets a device connect to a network.",
-      "Switches connect devices within a local network and forward data to the intended device, while routers connect different networks and direct traffic between them, including to the internet. Each device on an IP network has an IP address. Data travels in packets, and protocols such as TCP/IP define addressing and delivery rules. Common topologies include star, where devices connect to a central switch, and bus and ring arrangements used historically."
-    ],
-    "key_points": [
-      "LAN is local, WAN covers a wide area",
-      "A switch connects devices locally; a router connects networks",
-      "IP addresses identify devices on a network",
-      "Data travels across networks in packets",
-      "Wi-Fi is wireless; Ethernet is wired"
-    ],
-    "examples": [
-      {
-        "title": "Office network",
-        "body": "Computers connect to a switch, the switch connects to a router, and the router provides shared internet access."
-      },
-      {
-        "title": "Sharing a printer",
-        "body": "A network printer can receive print jobs from many computers without moving files between them."
-      }
-    ],
-    "common_mistakes": [
-      "Confusing a switch with a router",
-      "Thinking Wi-Fi and the internet are the same thing"
-    ]
-  },
-  {
-    "slug": "databases",
-    "subject_slug": "computer-science",
-    "title": "Databases",
-    "summary": "Tables, records, fields, keys and why databases organise data.",
-    "explanation": [
-      "A database is an organised collection of related data stored so it can be searched, updated and managed efficiently. In a relational database, data are stored in tables made of rows and columns. Each row is a record about one item, such as one student, and each column is a field, such as name or roll number. A database management system (DBMS) is software used to create, query and maintain databases.",
-      "A primary key is a field, or combination of fields, that uniquely identifies each record, such as a student ID. Queries retrieve data matching conditions, for example all students in a particular class. Spreadsheets suit small, simple lists, while databases handle large volumes, many users, and relationships between tables more reliably. Backups, access control and validation help keep database data accurate and safe."
-    ],
-    "key_points": [
-      "A table holds records (rows) and fields (columns)",
-      "A primary key uniquely identifies each record",
-      "A DBMS manages creating, querying and maintaining databases",
-      "Queries retrieve records matching conditions",
-      "Databases suit large, shared, related data"
-    ],
-    "examples": [
-      {
-        "title": "Student records",
-        "body": "A students table might have fields for ID, name, class and phone, with one record per student."
-      },
-      {
-        "title": "Finding information",
-        "body": "A query can list only the students whose class is 10, instead of scanning the whole table manually."
-      }
-    ],
-    "common_mistakes": [
-      "Storing the same fact in many places, causing inconsistency",
-      "Using a person's name as a primary key when names can repeat"
-    ]
-  },
-  {
-    "slug": "programming-basics",
-    "subject_slug": "computer-science",
-    "title": "Programming Basics",
-    "summary": "Algorithms, variables, loops, conditions and how programs are built.",
-    "explanation": [
-      "A program is a set of instructions that a computer follows to perform a task. Before coding, programmers design an algorithm: a clear, step-by-step method for solving a problem. Flowcharts and pseudocode are common ways to plan an algorithm. Source code is written in a programming language, then translated by a compiler or interpreter into a form the computer can execute.",
-      "Programs use variables to store values that can change, constants for fixed values, and data types such as integers, text (strings) and true/false values (booleans). Selection statements such as if-else choose different paths, and loops repeat steps while a condition holds. Testing with normal, boundary and invalid inputs helps find errors, called bugs; fixing them is debugging. Clear names and comments make code easier to maintain."
-    ],
-    "key_points": [
-      "An algorithm is a step-by-step solution method",
-      "Variables store values that can change during execution",
-      "If-else selects a path; loops repeat steps",
-      "Compilers and interpreters translate source code",
-      "Debugging means finding and fixing errors"
-    ],
-    "examples": [
-      {
-        "title": "Checking a result",
-        "body": "An if statement can print 'Pass' when marks are 40 or more and 'Fail' otherwise."
-      },
-      {
-        "title": "Repeating a task",
-        "body": "A loop can print the multiplication table of 7 without writing ten separate print statements."
-      }
-    ],
-    "common_mistakes": [
-      "Assuming a program that runs once is correct for all inputs",
-      "Confusing the equals sign for assignment with equality testing in languages where they differ"
-    ]
-  },
-  {
-    "slug": "cyber-security",
-    "subject_slug": "information-technology",
-    "title": "Cyber Security Basics",
-    "summary": "Passwords, malware, phishing and safe everyday computing habits.",
-    "explanation": [
-      "Cyber security protects systems, networks and data from unauthorised access, damage or theft. Malware is malicious software, including viruses, worms, trojans and ransomware, which can steal data, spy on users, or lock files until payment is demanded. Phishing uses deceptive messages or fake websites to trick people into revealing passwords or financial details. Keeping software updated closes known security holes that attackers exploit.",
-      "Strong, unique passwords for each account, combined with two-factor authentication, greatly reduce account takeover risk. Users should verify unexpected links and attachments, download software only from trusted sources, back up important files, and avoid entering sensitive information on public Wi-Fi without protection. Antivirus software helps detect known threats, but careful behaviour remains essential because many attacks target the user rather than the machine."
-    ],
-    "key_points": [
-      "Malware includes viruses, worms, trojans and ransomware",
-      "Phishing tricks users into revealing sensitive information",
-      "Use strong unique passwords plus two-factor authentication",
-      "Keep software updated and back up important files",
-      "Verify links and attachments before opening them"
-    ],
-    "examples": [
-      {
-        "title": "Spotting phishing",
-        "body": "An urgent message demanding a password through an unfamiliar link is a classic phishing warning sign."
-      },
-      {
-        "title": "Ransomware defence",
-        "body": "Regular backups kept separately allow files to be restored without paying an attacker."
-      }
-    ],
-    "common_mistakes": [
-      "Reusing one password on every account",
-      "Assuming antivirus alone makes unsafe clicks harmless"
-    ]
-  },
-  {
-    "slug": "data-representation",
-    "subject_slug": "computer-science",
-    "title": "Data Representation",
-    "summary": "Bits, bytes, binary numbers and how text and images are stored.",
-    "explanation": [
-      "Computers store and process data using binary digits, or bits, each of which is 0 or 1. Eight bits make one byte. Larger units include the kilobyte (KB), megabyte (MB), gigabyte (GB) and terabyte (TB), each roughly a thousand times the previous in everyday storage terms. In binary, place values are powers of two, so the binary number 1010 equals 8 + 2 = 10 in decimal.",
-      "Text is stored using character codes such as ASCII and Unicode, which assign numbers to letters and symbols; Unicode covers the characters of many world languages. Images are made of pixels, and colour is commonly represented by amounts of red, green and blue. Sound is sampled and stored as numbers. Compression reduces file size: lossless compression restores the original exactly, while lossy compression discards some detail for much smaller files."
-    ],
-    "key_points": [
-      "A bit is 0 or 1; 8 bits make a byte",
-      "Binary place values are powers of two",
-      "ASCII and Unicode assign codes to characters",
-      "Images consist of pixels; colour uses red, green and blue values",
-      "Lossless compression is exact; lossy discards some detail"
-    ],
-    "examples": [
-      {
-        "title": "Converting binary",
-        "body": "1101 in binary is 8 + 4 + 0 + 1 = 13 in decimal."
-      },
-      {
-        "title": "File size sense",
-        "body": "A short text file may be a few KB, a photo a few MB, and a long video several GB."
-      }
-    ],
-    "common_mistakes": [
-      "Confusing bits (b) with bytes (B) in speeds and sizes",
-      "Reading binary 10 as ten — it equals decimal 2"
-    ]
-  },
-  {
-    "slug": "computer-abbreviations",
-    "subject_slug": "information-technology",
-    "title": "Computer Abbreviations",
-    "summary": "Common abbreviations used in computing examinations and daily work.",
-    "explanation": [
-      "Examinations frequently test standard computing abbreviations. CPU is the central processing unit, RAM is random access memory, and ROM is read-only memory. URL stands for Uniform Resource Locator, HTTP for HyperText Transfer Protocol, and HTML for HyperText Markup Language, the language used to structure web pages. PDF means Portable Document Format, designed to preserve document layout across devices.",
-      "Other common terms include USB (Universal Serial Bus) for connecting peripherals, LAN (local area network), WAN (wide area network), ISP (internet service provider), and GUI (graphical user interface). AI is artificial intelligence, IT is information technology, and ICT adds communication: information and communication technology. Learning abbreviations in context, rather than as isolated letters, makes them easier to recall and apply."
-    ],
-    "key_points": [
-      "CPU: central processing unit; RAM: random access memory",
-      "URL: Uniform Resource Locator; HTTP: HyperText Transfer Protocol",
-      "HTML structures web pages; PDF preserves document layout",
-      "USB connects peripherals; ISP provides internet access",
-      "LAN is local area network; WAN is wide area network"
-    ],
-    "examples": [
-      {
-        "title": "Reading an address bar",
-        "body": "In https://example.com/page, https is the protocol part of the URL."
-      },
-      {
-        "title": "Buying storage",
-        "body": "A 500 GB SSD offers far more storage than a 500 MB file needs; the unit matters as much as the number."
-      }
-    ],
-    "common_mistakes": [
-      "Expanding RAM as 'random access machine'",
-      "Confusing HTTP (transfer protocol) with HTML (markup language)"
-    ]
-  },
-  {
-    "slug": "emerging-technology",
-    "subject_slug": "information-technology",
-    "title": "Emerging Technology",
-    "summary": "Artificial intelligence, cloud computing, IoT and other current directions.",
-    "explanation": [
-      "Emerging technologies are newer tools that are changing how people work and communicate. Artificial intelligence (AI) enables systems to perform tasks such as recognising speech, translating languages and generating text or images, usually by learning patterns from data. Cloud computing delivers storage and software over the internet instead of only on a local device, so files can be accessed from different places and backed up by the provider.",
-      "The Internet of Things (IoT) connects everyday devices such as meters, cameras and appliances to networks so they can send data and be controlled remotely. Other areas include big data analytics, blockchain records, virtual and augmented reality, and 5G mobile networks with faster data speeds. These technologies bring benefits but also raise questions about privacy, security, cost and reliability that users and organisations must consider."
-    ],
-    "key_points": [
-      "AI learns patterns from data to perform tasks",
-      "Cloud computing provides storage and software over the internet",
-      "IoT connects everyday devices to networks",
-      "5G is a faster generation of mobile network",
-      "Privacy and security must be considered with new technology"
-    ],
-    "examples": [
-      {
-        "title": "Cloud documents",
-        "body": "A document saved in cloud storage can be opened on a phone and a computer with the same account."
-      },
-      {
-        "title": "Smart meter",
-        "body": "An IoT electricity meter can send usage readings automatically instead of waiting for a manual reading."
-      }
-    ],
-    "common_mistakes": [
-      "Assuming AI output is always correct without checking",
-      "Thinking cloud files are stored 'nowhere' — they sit on provider servers"
-    ]
-  },
-  {
-    "slug": "digital-literacy",
-    "subject_slug": "information-technology",
-    "title": "Digital Literacy",
-    "summary": "Finding, judging, creating and sharing information safely online.",
-    "explanation": [
-      "Digital literacy is the ability to use digital tools confidently and responsibly: operating devices, finding information, communicating, creating content and staying safe online. It includes basic file management, using email and web browsers, filling online forms, and understanding settings such as privacy controls. These skills are now expected in study, office work and access to public services.",
-      "Judging information is as important as finding it. Reliable sources identify their author or organisation, cite evidence, and are consistent with other trustworthy sources; sensational headlines and anonymous forwards deserve caution. Good digital citizens respect copyright, credit sources, avoid spreading unverified news, and protect personal information. Accessibility features such as text resizing, captions and screen readers help more people use digital services."
-    ],
-    "key_points": [
-      "Digital literacy covers using, finding, creating and staying safe",
-      "Check author, evidence and consistency before trusting a source",
-      "Respect copyright and credit sources",
-      "Protect personal information and use privacy settings",
-      "Do not forward unverified news"
-    ],
-    "examples": [
-      {
-        "title": "Checking a claim",
-        "body": "Before sharing a health tip, look for the same advice on a recognised health organisation's website."
-      },
-      {
-        "title": "Organising files",
-        "body": "Clear folder names and file names make documents easy to find months later."
-      }
-    ],
-    "common_mistakes": [
-      "Believing the first search result is always the most reliable",
-      "Sharing personal details such as passwords or codes with anyone online"
-    ]
-  }
+ {
+  "slug": "computer-fundamentals",
+  "subject_slug": "computer-science",
+  "title": "Computer Fundamentals",
+  "summary": "What a computer is, how it processes data, and its main functional units.",
+  "explanation": [
+   "A computer is an electronic machine that accepts data as input, processes it according to stored instructions, produces information as output, and can store data for later use. The input-process-output-storage cycle is the basic model behind almost every computing device, from a desktop PC to a smartphone. Data are raw facts such as numbers and text, while information is data that has been organised or processed into a meaningful form.",
+   "The central processing unit (CPU) coordinates the work and performs calculations and logical decisions. Memory holds data and instructions while work is in progress, storage keeps files when power is off, and input and output devices connect the machine to the user. Hardware is the physical equipment; software is the set of instructions that tells the hardware what to do. Neither is useful on its own for practical tasks."
+  ],
+  "key_points": [
+   "Input, processing, output and storage are the four basic functions",
+   "Data are raw facts; information is processed, meaningful data",
+   "The CPU performs calculations and controls other components",
+   "Hardware is physical; software is instructions",
+   "Memory is temporary working space, storage is long-term"
+  ],
+  "examples": [
+   {
+    "title": "From data to information",
+    "body": "Marks 40, 55 and 70 are data. Their average, 55, and a pass/fail decision are information produced by processing."
+   },
+   {
+    "title": "Everyday cycle",
+    "body": "Typing a letter is input, spell-checking is processing, the printed page is output, and saving the file is storage."
+   }
+  ],
+  "common_mistakes": [
+   "Calling the monitor 'the computer' — it is only an output device",
+   "Confusing memory (RAM) with storage (hard drive or SSD)"
+  ],
+  "id": "topic-computer-fundamentals",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "hardware",
+  "subject_slug": "computer-science",
+  "title": "Computer Hardware",
+  "summary": "Processors, memory, storage and input/output devices and what each does.",
+  "explanation": [
+   "Hardware includes every physical part of a computer. The CPU, often called the processor, executes instructions; its arithmetic logic unit (ALU) performs arithmetic and logical operations, while the control unit directs the flow of data. Clock speed, measured in gigahertz (GHz), indicates how many cycles the processor can perform per second, although real performance also depends on design and the number of cores.",
+   "Random access memory (RAM) is volatile working memory: its contents are lost when power is removed. Read-only memory (ROM) holds firmware needed at start-up. Long-term storage uses hard disk drives (HDDs) with spinning platters or solid-state drives (SSDs) with flash memory, which have no moving parts and are generally faster. Input devices such as keyboards, mice and scanners send data in; output devices such as monitors, printers and speakers present results."
+  ],
+  "key_points": [
+   "ALU does arithmetic and logic; control unit directs operations",
+   "RAM is volatile, ROM holds start-up firmware",
+   "SSDs use flash memory and have no moving parts",
+   "Keyboard, mouse and scanner are input devices",
+   "Monitor, printer and speaker are output devices"
+  ],
+  "examples": [
+   {
+    "title": "Why RAM size matters",
+    "body": "With more RAM, more programs and data can stay in fast working memory instead of being swapped to slower storage."
+   },
+   {
+    "title": "HDD versus SSD",
+    "body": "An SSD usually starts the system and opens files faster than an HDD because it does not wait for a spinning disk and moving head."
+   }
+  ],
+  "common_mistakes": [
+   "Thinking a larger hard drive makes the processor faster",
+   "Assuming deleted files free up RAM — they free storage space"
+  ],
+  "id": "topic-hardware",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "software-operating-systems",
+  "subject_slug": "computer-science",
+  "title": "Software and Operating Systems",
+  "summary": "System software, application software, and the role of the operating system.",
+  "explanation": [
+   "Software is divided broadly into system software and application software. The operating system is the most important system software: it starts the computer, manages the processor, memory, files and devices, provides a user interface, and lets applications run safely alongside each other. Utility programs, such as antivirus and disk-cleanup tools, support maintenance and security tasks.",
+   "Application software helps users do specific jobs, such as writing documents, browsing the web or editing photos. A graphical user interface (GUI) uses windows, icons, menus and a pointer, while a command-line interface accepts typed commands. When the computer is switched on, firmware loads the operating system into memory in a process called booting. Programs are commonly supplied as executable files, and documents are data files opened by applications."
+  ],
+  "key_points": [
+   "The operating system manages hardware, files and running programs",
+   "Applications perform user tasks; system software runs the machine",
+   "A GUI uses windows and icons; a CLI uses typed commands",
+   "Booting loads the operating system into memory"
+  ],
+  "examples": [
+   {
+    "title": "Multitasking",
+    "body": "Listening to music while writing a document works because the operating system shares processor time between programs."
+   },
+   {
+    "title": "File association",
+    "body": "Double-clicking a document opens the application registered for that file type, such as a word processor for a text document."
+   }
+  ],
+  "common_mistakes": [
+   "Calling every program an operating system",
+   "Confusing a file extension change with converting the file format"
+  ],
+  "id": "topic-software-operating-systems",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "ms-office-basics",
+  "subject_slug": "information-technology",
+  "title": "MS Office Basics",
+  "summary": "General purpose and common features of Word, Excel and PowerPoint.",
+  "explanation": [
+   "Microsoft Office is a suite of productivity applications. Word is a word processor for creating and formatting documents such as letters, reports and CVs. Excel is a spreadsheet program for organising data in rows and columns, performing calculations with formulas, and creating charts. PowerPoint is presentation software for building slides that combine text, images and other media for an audience. These are general purposes shared by similar office suites.",
+   "Common features across office applications include opening and saving files, undo and redo, cut, copy and paste, find and replace, spelling checks, and printing or exporting documents. In a spreadsheet, a cell is identified by its column letter and row number, such as B3, and formulas typically begin with an equals sign. Good practice is to save work regularly, use clear file names, and check the final document before sharing or printing it."
+  ],
+  "key_points": [
+   "Word: documents; Excel: spreadsheets and formulas; PowerPoint: slides",
+   "Ctrl+C copies, Ctrl+V pastes, Ctrl+X cuts, Ctrl+Z undoes, Ctrl+S saves",
+   "A spreadsheet cell is named by column and row, e.g. B3",
+   "Formulas in a spreadsheet begin with an equals sign",
+   "Save regularly and check before printing or sharing"
+  ],
+  "examples": [
+   {
+    "title": "Adding marks in Excel",
+    "body": "=SUM(B2:B5) adds the values in cells B2 through B5; if a mark changes, the total updates automatically."
+   },
+   {
+    "title": "Formatting a letter in Word",
+    "body": "Headings, alignment, line spacing and lists make a document easier to read without changing its content."
+   }
+  ],
+  "common_mistakes": [
+   "Typing a calculated total as a fixed number instead of a formula",
+   "Using spaces repeatedly to align text instead of alignment or tab settings"
+  ],
+  "id": "topic-ms-office-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "internet-web",
+  "subject_slug": "information-technology",
+  "title": "Internet and the Web",
+  "summary": "How the internet, web pages, browsers, URLs and email work.",
+  "explanation": [
+   "The internet is a global network of interconnected computer networks that exchange data using common protocols such as TCP/IP. The World Wide Web is a service that runs on the internet: it links documents and resources through hyperlinks. A web browser, such as Chrome, Firefox or Edge, requests pages from web servers and displays them. Email, file transfer and messaging are other services that use the internet but are not the same as the web.",
+   "Every web resource has a Uniform Resource Locator (URL), which typically includes a protocol such as https, a domain name, and a path to a page. The Domain Name System (DNS) translates human-readable domain names into IP addresses that computers use to route traffic. HTTPS encrypts communication between browser and server, which is important for passwords and payments. An email address has a user name, the @ symbol, and a domain."
+  ],
+  "key_points": [
+   "The internet is the network; the web is a service on it",
+   "A browser requests and displays web pages",
+   "DNS translates domain names into IP addresses",
+   "HTTPS provides encrypted web communication",
+   "A URL identifies the location of a web resource"
+  ],
+  "examples": [
+   {
+    "title": "Opening a website",
+    "body": "Typing a domain name triggers a DNS lookup, then the browser connects to the server and downloads the page."
+   },
+   {
+    "title": "Checking a secure site",
+    "body": "A padlock and https in the address bar indicate an encrypted connection, though the site itself must still be trustworthy."
+   }
+  ],
+  "common_mistakes": [
+   "Using 'internet' and 'web' as exact synonyms",
+   "Trusting a site only because it uses HTTPS"
+  ],
+  "id": "topic-internet-web",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "networking",
+  "subject_slug": "computer-science",
+  "title": "Computer Networking",
+  "summary": "LANs, WANs, network devices, IP addresses and basic topologies.",
+  "explanation": [
+   "A computer network connects devices so they can share data, files, printers and internet access. A local area network (LAN) covers a small area such as an office or home, while a wide area network (WAN) spans larger distances; the internet is the largest example of interconnected networks. Wired networks commonly use Ethernet cables, and wireless networks use Wi-Fi radio signals. A network interface card (NIC) lets a device connect to a network.",
+   "Switches connect devices within a local network and forward data to the intended device, while routers connect different networks and direct traffic between them, including to the internet. Each device on an IP network has an IP address. Data travels in packets, and protocols such as TCP/IP define addressing and delivery rules. Common topologies include star, where devices connect to a central switch, and bus and ring arrangements used historically."
+  ],
+  "key_points": [
+   "LAN is local, WAN covers a wide area",
+   "A switch connects devices locally; a router connects networks",
+   "IP addresses identify devices on a network",
+   "Data travels across networks in packets",
+   "Wi-Fi is wireless; Ethernet is wired"
+  ],
+  "examples": [
+   {
+    "title": "Office network",
+    "body": "Computers connect to a switch, the switch connects to a router, and the router provides shared internet access."
+   },
+   {
+    "title": "Sharing a printer",
+    "body": "A network printer can receive print jobs from many computers without moving files between them."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing a switch with a router",
+   "Thinking Wi-Fi and the internet are the same thing"
+  ],
+  "id": "topic-networking",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "databases",
+  "subject_slug": "computer-science",
+  "title": "Databases",
+  "summary": "Tables, records, fields, keys and why databases organise data.",
+  "explanation": [
+   "A database is an organised collection of related data stored so it can be searched, updated and managed efficiently. In a relational database, data are stored in tables made of rows and columns. Each row is a record about one item, such as one student, and each column is a field, such as name or roll number. A database management system (DBMS) is software used to create, query and maintain databases.",
+   "A primary key is a field, or combination of fields, that uniquely identifies each record, such as a student ID. Queries retrieve data matching conditions, for example all students in a particular class. Spreadsheets suit small, simple lists, while databases handle large volumes, many users, and relationships between tables more reliably. Backups, access control and validation help keep database data accurate and safe."
+  ],
+  "key_points": [
+   "A table holds records (rows) and fields (columns)",
+   "A primary key uniquely identifies each record",
+   "A DBMS manages creating, querying and maintaining databases",
+   "Queries retrieve records matching conditions",
+   "Databases suit large, shared, related data"
+  ],
+  "examples": [
+   {
+    "title": "Student records",
+    "body": "A students table might have fields for ID, name, class and phone, with one record per student."
+   },
+   {
+    "title": "Finding information",
+    "body": "A query can list only the students whose class is 10, instead of scanning the whole table manually."
+   }
+  ],
+  "common_mistakes": [
+   "Storing the same fact in many places, causing inconsistency",
+   "Using a person's name as a primary key when names can repeat"
+  ],
+  "id": "topic-databases",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "programming-basics",
+  "subject_slug": "computer-science",
+  "title": "Programming Basics",
+  "summary": "Algorithms, variables, loops, conditions and how programs are built.",
+  "explanation": [
+   "A program is a set of instructions that a computer follows to perform a task. Before coding, programmers design an algorithm: a clear, step-by-step method for solving a problem. Flowcharts and pseudocode are common ways to plan an algorithm. Source code is written in a programming language, then translated by a compiler or interpreter into a form the computer can execute.",
+   "Programs use variables to store values that can change, constants for fixed values, and data types such as integers, text (strings) and true/false values (booleans). Selection statements such as if-else choose different paths, and loops repeat steps while a condition holds. Testing with normal, boundary and invalid inputs helps find errors, called bugs; fixing them is debugging. Clear names and comments make code easier to maintain."
+  ],
+  "key_points": [
+   "An algorithm is a step-by-step solution method",
+   "Variables store values that can change during execution",
+   "If-else selects a path; loops repeat steps",
+   "Compilers and interpreters translate source code",
+   "Debugging means finding and fixing errors"
+  ],
+  "examples": [
+   {
+    "title": "Checking a result",
+    "body": "An if statement can print 'Pass' when marks are 40 or more and 'Fail' otherwise."
+   },
+   {
+    "title": "Repeating a task",
+    "body": "A loop can print the multiplication table of 7 without writing ten separate print statements."
+   }
+  ],
+  "common_mistakes": [
+   "Assuming a program that runs once is correct for all inputs",
+   "Confusing the equals sign for assignment with equality testing in languages where they differ"
+  ],
+  "id": "topic-programming-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "cyber-security",
+  "subject_slug": "information-technology",
+  "title": "Cyber Security Basics",
+  "summary": "Passwords, malware, phishing and safe everyday computing habits.",
+  "explanation": [
+   "Cyber security protects systems, networks and data from unauthorised access, damage or theft. Malware is malicious software, including viruses, worms, trojans and ransomware, which can steal data, spy on users, or lock files until payment is demanded. Phishing uses deceptive messages or fake websites to trick people into revealing passwords or financial details. Keeping software updated closes known security holes that attackers exploit.",
+   "Strong, unique passwords for each account, combined with two-factor authentication, greatly reduce account takeover risk. Users should verify unexpected links and attachments, download software only from trusted sources, back up important files, and avoid entering sensitive information on public Wi-Fi without protection. Antivirus software helps detect known threats, but careful behaviour remains essential because many attacks target the user rather than the machine."
+  ],
+  "key_points": [
+   "Malware includes viruses, worms, trojans and ransomware",
+   "Phishing tricks users into revealing sensitive information",
+   "Use strong unique passwords plus two-factor authentication",
+   "Keep software updated and back up important files",
+   "Verify links and attachments before opening them"
+  ],
+  "examples": [
+   {
+    "title": "Spotting phishing",
+    "body": "An urgent message demanding a password through an unfamiliar link is a classic phishing warning sign."
+   },
+   {
+    "title": "Ransomware defence",
+    "body": "Regular backups kept separately allow files to be restored without paying an attacker."
+   }
+  ],
+  "common_mistakes": [
+   "Reusing one password on every account",
+   "Assuming antivirus alone makes unsafe clicks harmless"
+  ],
+  "id": "topic-cyber-security",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "data-representation",
+  "subject_slug": "computer-science",
+  "title": "Data Representation",
+  "summary": "Bits, bytes, binary numbers and how text and images are stored.",
+  "explanation": [
+   "Computers store and process data using binary digits, or bits, each of which is 0 or 1. Eight bits make one byte. Larger units include the kilobyte (KB), megabyte (MB), gigabyte (GB) and terabyte (TB), each roughly a thousand times the previous in everyday storage terms. In binary, place values are powers of two, so the binary number 1010 equals 8 + 2 = 10 in decimal.",
+   "Text is stored using character codes such as ASCII and Unicode, which assign numbers to letters and symbols; Unicode covers the characters of many world languages. Images are made of pixels, and colour is commonly represented by amounts of red, green and blue. Sound is sampled and stored as numbers. Compression reduces file size: lossless compression restores the original exactly, while lossy compression discards some detail for much smaller files."
+  ],
+  "key_points": [
+   "A bit is 0 or 1; 8 bits make a byte",
+   "Binary place values are powers of two",
+   "ASCII and Unicode assign codes to characters",
+   "Images consist of pixels; colour uses red, green and blue values",
+   "Lossless compression is exact; lossy discards some detail"
+  ],
+  "examples": [
+   {
+    "title": "Converting binary",
+    "body": "1101 in binary is 8 + 4 + 0 + 1 = 13 in decimal."
+   },
+   {
+    "title": "File size sense",
+    "body": "A short text file may be a few KB, a photo a few MB, and a long video several GB."
+   }
+  ],
+  "common_mistakes": [
+   "Confusing bits (b) with bytes (B) in speeds and sizes",
+   "Reading binary 10 as ten — it equals decimal 2"
+  ],
+  "id": "topic-data-representation",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "computer-abbreviations",
+  "subject_slug": "information-technology",
+  "title": "Computer Abbreviations",
+  "summary": "Common abbreviations used in computing examinations and daily work.",
+  "explanation": [
+   "Examinations frequently test standard computing abbreviations. CPU is the central processing unit, RAM is random access memory, and ROM is read-only memory. URL stands for Uniform Resource Locator, HTTP for HyperText Transfer Protocol, and HTML for HyperText Markup Language, the language used to structure web pages. PDF means Portable Document Format, designed to preserve document layout across devices.",
+   "Other common terms include USB (Universal Serial Bus) for connecting peripherals, LAN (local area network), WAN (wide area network), ISP (internet service provider), and GUI (graphical user interface). AI is artificial intelligence, IT is information technology, and ICT adds communication: information and communication technology. Learning abbreviations in context, rather than as isolated letters, makes them easier to recall and apply."
+  ],
+  "key_points": [
+   "CPU: central processing unit; RAM: random access memory",
+   "URL: Uniform Resource Locator; HTTP: HyperText Transfer Protocol",
+   "HTML structures web pages; PDF preserves document layout",
+   "USB connects peripherals; ISP provides internet access",
+   "LAN is local area network; WAN is wide area network"
+  ],
+  "examples": [
+   {
+    "title": "Reading an address bar",
+    "body": "In https://example.com/page, https is the protocol part of the URL."
+   },
+   {
+    "title": "Buying storage",
+    "body": "A 500 GB SSD offers far more storage than a 500 MB file needs; the unit matters as much as the number."
+   }
+  ],
+  "common_mistakes": [
+   "Expanding RAM as 'random access machine'",
+   "Confusing HTTP (transfer protocol) with HTML (markup language)"
+  ],
+  "id": "topic-computer-abbreviations",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "emerging-technology",
+  "subject_slug": "information-technology",
+  "title": "Emerging Technology",
+  "summary": "Artificial intelligence, cloud computing, IoT and other current directions.",
+  "explanation": [
+   "Emerging technologies are newer tools that are changing how people work and communicate. Artificial intelligence (AI) enables systems to perform tasks such as recognising speech, translating languages and generating text or images, usually by learning patterns from data. Cloud computing delivers storage and software over the internet instead of only on a local device, so files can be accessed from different places and backed up by the provider.",
+   "The Internet of Things (IoT) connects everyday devices such as meters, cameras and appliances to networks so they can send data and be controlled remotely. Other areas include big data analytics, blockchain records, virtual and augmented reality, and 5G mobile networks with faster data speeds. These technologies bring benefits but also raise questions about privacy, security, cost and reliability that users and organisations must consider."
+  ],
+  "key_points": [
+   "AI learns patterns from data to perform tasks",
+   "Cloud computing provides storage and software over the internet",
+   "IoT connects everyday devices to networks",
+   "5G is a faster generation of mobile network",
+   "Privacy and security must be considered with new technology"
+  ],
+  "examples": [
+   {
+    "title": "Cloud documents",
+    "body": "A document saved in cloud storage can be opened on a phone and a computer with the same account."
+   },
+   {
+    "title": "Smart meter",
+    "body": "An IoT electricity meter can send usage readings automatically instead of waiting for a manual reading."
+   }
+  ],
+  "common_mistakes": [
+   "Assuming AI output is always correct without checking",
+   "Thinking cloud files are stored 'nowhere' — they sit on provider servers"
+  ],
+  "id": "topic-emerging-technology",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ },
+ {
+  "slug": "digital-literacy",
+  "subject_slug": "information-technology",
+  "title": "Digital Literacy",
+  "summary": "Finding, judging, creating and sharing information safely online.",
+  "explanation": [
+   "Digital literacy is the ability to use digital tools confidently and responsibly: operating devices, finding information, communicating, creating content and staying safe online. It includes basic file management, using email and web browsers, filling online forms, and understanding settings such as privacy controls. These skills are now expected in study, office work and access to public services.",
+   "Judging information is as important as finding it. Reliable sources identify their author or organisation, cite evidence, and are consistent with other trustworthy sources; sensational headlines and anonymous forwards deserve caution. Good digital citizens respect copyright, credit sources, avoid spreading unverified news, and protect personal information. Accessibility features such as text resizing, captions and screen readers help more people use digital services."
+  ],
+  "key_points": [
+   "Digital literacy covers using, finding, creating and staying safe",
+   "Check author, evidence and consistency before trusting a source",
+   "Respect copyright and credit sources",
+   "Protect personal information and use privacy settings",
+   "Do not forward unverified news"
+  ],
+  "examples": [
+   {
+    "title": "Checking a claim",
+    "body": "Before sharing a health tip, look for the same advice on a recognised health organisation's website."
+   },
+   {
+    "title": "Organising files",
+    "body": "Clear folder names and file names make documents easy to find months later."
+   }
+  ],
+  "common_mistakes": [
+   "Believing the first search result is always the most reliable",
+   "Sharing personal details such as passwords or codes with anyone online"
+  ],
+  "id": "topic-digital-literacy",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
+ }
 ]

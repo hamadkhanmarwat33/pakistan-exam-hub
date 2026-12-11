@@ -1,0 +1,13 @@
+{
+  "id": "ol-001",
+  "subject_slug": "pakistan-affairs",
+  "topic_slug": null,
+  "question": "...?",
+  "answer": "...",
+  "explanation": "Optional short note.",
+  "source_url": "https://reliable-source.example",
+  "published_date": "2026-01-01",
+  "review_date": "2026-07-01",
+  "verification_status": "verified",
+  "source_note": "How it was verified."
+}

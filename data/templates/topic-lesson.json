@@ -1,0 +1,13 @@
+{
+  "id": "topic-my-topic",
+  "slug": "my-topic",
+  "subject_slug": "english-grammar",
+  "title": "My Topic",
+  "summary": "One or two sentences.",
+  "explanation": ["Paragraph 1", "Paragraph 2"],
+  "key_points": ["Rule 1", "Rule 2"],
+  "examples": [{"title": "Example", "body": "..."}],
+  "common_mistakes": ["Mistake 1"],
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks.",
+  "verification_status": "original"
+}

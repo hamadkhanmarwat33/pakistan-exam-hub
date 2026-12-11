@@ -1,0 +1,14 @@
+{
+  "id": "new-001",
+  "subject_slug": "general-knowledge",
+  "topic_slug": "capitals-currencies",
+  "topic": "Capitals & Currencies",
+  "question": "...?",
+  "options": ["A", "B", "C", "D"],
+  "answer_index": 0,
+  "explanation": "Why the correct answer is correct.",
+  "difficulty": "Easy",
+  "label": "Practice",
+  "exam_categories": ["ppsc", "fpsc"],
+  "source_note": "Original practice question — verify against standard textbooks"
+}

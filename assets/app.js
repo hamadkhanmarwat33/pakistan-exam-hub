@@ -41,7 +41,8 @@
     daily: function () { return read("et_daily", {}); },
     setDaily: function (d) { write("et_daily", d); },
     clearAll: function () {
-      ["et_history","et_bookmarks","et_incorrect","et_recent_notes","et_daily"].forEach(function (k) {
+      ["et_history","et_bookmarks","et_incorrect","et_recent_notes","et_daily",
+       "peh_reader_font","peh_reader_theme","peh_reader_pos","peh_reader_bookmarks","peh_reader_lastpage"].forEach(function (k) {
         try { localStorage.removeItem(k); } catch (e) {}
       });
     }

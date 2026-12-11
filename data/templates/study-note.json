@@ -1,0 +1,12 @@
+{
+  "id": "note-my-note",
+  "slug": "my-note",
+  "subject_slug": "mathematics",
+  "title": "My Note",
+  "type": "Revision Note",
+  "summary": "...",
+  "body": ["Paragraph"],
+  "items": ["Fact 1", "Fact 2"],
+  "source_note": "Original study note written for Pakistan Exam Hub — verify against standard textbooks.",
+  "verification_status": "original"
+}

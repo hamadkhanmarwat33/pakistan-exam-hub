@@ -37,10 +37,53 @@ python3 -m http.server 8000
 - `tools/import_mcqs_csv.py` — bulk MCQ import from CSV (see below).
 - `tools/make_core_data.py` — regenerates subjects/examinations/empty schemas (edit lists there).
 - `assets/` — one CSS file, small vanilla JS (`app.js`, `logic.js`, `exam.js`, `mcq.js`,
-  `search.js`, `dashboard.js`), generated data JS, SVG favicon/logo. No images required.
+  `search.js`, `dashboard.js`, `reader.js`, `listing.js`), generated data JS, SVG favicon/logo. No images required.
 - `admin-local/` — local-only JSON snippet helper. **Not** a public admin panel: no login, no
   server, cannot change the live site. It is noindex + robots-disallowed and not linked
   anywhere public. Delete it before deploying if you prefer.
+
+## Study reader & pagination (how it works)
+
+Every resource (topic, note, MCQ collection, one-liner collection, fact collection,
+solved past paper, current-affairs entry) opens in its own reader page (`reader.js` +
+`reader_shell()` in `tools/build.py`):
+
+- **Toolbar (every reader page):** font A− / A+ / Reset (15–24 px, default 18),
+  reading theme cycle Light → Comfort → Dark, ☆ Bookmark (saved to the dashboard's
+  "Saved reading" list), in-resource search with highlight + jump, reading-progress
+  bar + "% read". Preferences and progress are browser-local (localStorage) with
+  graceful defaults when localStorage is unavailable.
+- **Resume last page:** the last page read of each multi-page resource is remembered;
+  opening another page of the same resource shows a "Resume Page N" banner.
+- **Table of contents:** every section of a resource, linked to the exact page that
+  holds it (`<details>` — collapsible, collapsed by default on ≤640 px screens).
+- **Pagination (static files, direct URLs, works without JS):** MCQ/solved-paper
+  questions 15/page, one-liners/facts 25/page, topics/notes split by whole section
+  only when longer than 250 words (~300 words/page). Short resources stay single
+  page — pagination is never artificial. Page 1 is `<slug>.html`, later pages
+  `<slug>-page-2.html`, with `rel="prev/next"`, unique titles/meta/H1, Previous
+  disabled on page 1, Next disabled on the last page. Refresh/back/forward work
+  because each page is a real URL.
+- **Latest first:** listings are generated latest-first from record dates
+  (`build_resources()` + `latest_cards()`); homepage, category and subject pages
+  show "Recently updated"; listings offer Latest / Oldest / A–Z sorting
+  (`listing.js`, `data-sortable` grids with `data-published`/`data-updated`).
+  A new resource appears automatically in its category, subcategory, latest
+  section and search index on rebuild — no manual page edits. **Updating a
+  resource never changes its `published_date`** (validator errors if
+  `updated_date < published_date`); resources without their own date show the
+  honest seed-library date (08 Dec 2026, labelled).
+- **Content-addition checklist (Part 11):** 1) copy the matching JSON template from
+  `data/templates/`; 2) fill required fields incl. `id`, `source_url`,
+  `published_date`, `verification_status`; 3) `python3 tools/validate.py`
+  (checks fields, dates, duplicates, PDF/download bans, reader-toolbar presence);
+  4) `python3 tools/build.py` (generates reader page + pagination + listings +
+  latest + search index + sitemap); 5) spot-check the new page, its page 2 and
+  its category/latest placement; 6) commit + push. Unverified material is never
+  published as verified — `verification_status` must be `to-verify`/`unverified`
+  until genuinely checked.
+- **No PDF:** no download buttons, no `download=` attributes, no `.pdf` links,
+  no external viewer — online HTML reading only (validator enforces this).
 
 ## How to add education material later
 1. **MCQs (bulk, easiest):** prepare a CSV with columns
@@ -90,8 +133,8 @@ python3 -m http.server 8000
   staleness before each exam season.
 
 ## SEO / AdSense notes
-- Canonical base is the placeholder `https://pakistanexamhub.pages.dev/` (in `tools/build.py`).
-  **Change `BASE` there and rebuild if the real domain differs.**
+- Canonical base is `https://hamadkhanmarwat33.github.io/pakistan-exam-hub/` (in `tools/build.py`).
+  **Change `BASE` there and rebuild if the real domain differs** (e.g. `pakistanexamhub.pages.dev` if Cloudflare Pages is connected).
 - Unique title/meta per page, breadcrumbs + BreadcrumbList JSON-LD, Organization/WebSite
   (+ working SearchAction) on home, LearningResource/Article where apt. No fake reviews/ratings.
 - `sitemap.xml` lists indexable pages only; search/dashboard/leaderboard/admin/404 are noindex.

@@ -1,0 +1,13 @@
+{
+  "id": "ca-001",
+  "headline": "...",
+  "explanation": "...",
+  "category": "pakistan-current-affairs",
+  "subcategory": "",
+  "event_date": "2026-01-01",
+  "publication_date": "2026-01-02",
+  "key_facts": ["Fact"],
+  "exam_relevance": "Why it matters for CSS/PMS.",
+  "source_links": [{"title": "Official source", "url": "https://example.gov.pk"}],
+  "verification_status": "verified"
+}

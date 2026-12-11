@@ -1,0 +1,15 @@
+{
+  "id": "pp-001",
+  "commission": "PPSC",
+  "organization": "Punjab Public Service Commission",
+  "exam_slug": "ppsc",
+  "post": "Assistant",
+  "subject_slug": "general-knowledge",
+  "year": 2024,
+  "title": "...",
+  "answer_key_status": "unverified",
+  "source_url": "https://official-source.example",
+  "verification_status": "unverified",
+  "authenticity_note": "How authenticity was checked.",
+  "questions": []
+}

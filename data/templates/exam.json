@@ -1,0 +1,13 @@
+{
+  "slug": "new-exam",
+  "short_name": "NEW",
+  "name": "New Examination",
+  "description": "...",
+  "conducting_authority": "...",
+  "eligibility": "See official advertisement",
+  "marks": "See official advertisement",
+  "duration": "See official advertisement",
+  "syllabus_note": "Indicative preparation outline — not the official syllabus.",
+  "official_url": "",
+  "typical_preparation_subjects": ["english-grammar", "general-knowledge"]
+}

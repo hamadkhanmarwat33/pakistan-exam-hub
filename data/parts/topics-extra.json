@@ -24,7 +24,10 @@
   "common_mistakes": [
    "Confusing latitude with longitude",
    "Calling the Atlantic the largest ocean — it is the Pacific"
-  ]
+  ],
+  "id": "topic-geography-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "world-history-overview",
@@ -50,7 +53,10 @@
   "common_mistakes": [
    "Mixing WWI and WWII dates",
    "Placing the UN before WWII"
-  ]
+  ],
+  "id": "topic-world-history-overview",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "international-relations-basics",
@@ -76,7 +82,10 @@
   "common_mistakes": [
    "Confusing OIC and SAARC headquarters",
    "Treating the UN as a world government — it is an organisation of member states"
-  ]
+  ],
+  "id": "topic-international-relations-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "economics-basics",
@@ -102,7 +111,10 @@
   "common_mistakes": [
    "Confusing GDP with national income",
    "Calling a commercial bank the central bank"
-  ]
+  ],
+  "id": "topic-economics-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "political-science-basics",
@@ -128,7 +140,10 @@
   "common_mistakes": [
    "Confusing head of state with head of government",
    "Calling Pakistan a unitary state"
-  ]
+  ],
+  "id": "topic-political-science-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "basic-law-concepts",
@@ -154,7 +169,10 @@
   "common_mistakes": [
    "Confusing civil and criminal cases",
    "Thinking ordinary law can override the Constitution"
-  ]
+  ],
+  "id": "topic-basic-law-concepts",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "general-intelligence-basics",
@@ -180,7 +198,10 @@
   "common_mistakes": [
    "Choosing the first familiar-looking option",
    "Ignoring negative marking when guessing"
-  ]
+  ],
+  "id": "topic-general-intelligence-basics",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  },
  {
   "slug": "current-affairs-concepts",
@@ -206,6 +227,9 @@
   "common_mistakes": [
    "Memorising undated 'latest' facts from old notes",
    "Confusing IMF (monetary stability/loans) with World Bank (development)"
-  ]
+  ],
+  "id": "topic-current-affairs-concepts",
+  "verification_status": "original",
+  "source_note": "Original topic notes written for Pakistan Exam Hub — verify against standard textbooks."
  }
 ]

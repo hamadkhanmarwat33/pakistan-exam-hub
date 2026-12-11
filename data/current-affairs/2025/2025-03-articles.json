@@ -1,0 +1,112 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2025,
+ "month": 3,
+ "items": [
+  {
+   "id": "ca-2025-03-001",
+   "headline": "Jaffar Express hijacking in Balochistan (March 2025)",
+   "explanation": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "event_date": "2025-03-11",
+   "publication_date": "2025-03-11",
+   "key_facts": [
+    "Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.",
+    "About 440 passengers on board; attackers used hostages as human shields, according to the military.",
+    "Balochistan Liberation Army claimed responsibility.",
+    "Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.",
+    "21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
+   ],
+   "exam_relevance": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant.",
+   "source_links": [
+    {
+     "title": "2025 Jaffar Express hijacking",
+     "url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking"
+    },
+    {
+     "title": "DG ISPR on Jaffar Express operation",
+     "url": "https://www.dawn.com/news/1897419/jaffar-express-hijacking-state-media-reports-190-rescued-2nd-day-of-operation-underway-in-balochistan"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "jaffar-express-hijacking-2025",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.\n• About 440 passengers on board; attackers used hostages as human shields, according to the military.\n• Balochistan Liberation Army claimed responsibility.\n• Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.\n• 21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant."
+    }
+   ],
+   "topic": "Security"
+  },
+  {
+   "id": "ca-2025-03-002",
+   "headline": "Pakistan and IMF reach staff-level agreement: $1 billion EFF tranche and $1.3 billion climate facility",
+   "explanation": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF programme",
+   "event_date": "2025-03-25",
+   "publication_date": "2025-03-25",
+   "key_facts": [
+    "Staff-level agreement announced 25 March 2025.",
+    "EFF: 37 months, $7 billion; first review unlocks about $1 billion.",
+    "RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.",
+    "Mission led by Nathan Porter, 24 February-14 March 2025.",
+    "Agreement subject to IMF Executive Board approval."
+   ],
+   "exam_relevance": "Core economy question: EFF and RSF amounts, dates and purposes.",
+   "source_links": [
+    {
+     "title": "IMF - Staff-Level Agreement, 25 March 2025",
+     "url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-staff-level-agreement-march-2025",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in Sept",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Staff-level agreement announced 25 March 2025.\n• EFF: 37 months, $7 billion; first review unlocks about $1 billion.\n• RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.\n• Mission led by Nathan Porter, 24 February-14 March 2025.\n• Agreement subject to IMF Executive Board approval."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Core economy question: EFF and RSF amounts, dates and purposes."
+    }
+   ],
+   "topic": "IMF programme"
+  }
+ ]
+}

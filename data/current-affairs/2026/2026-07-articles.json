@@ -1,0 +1,107 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 7,
+ "items": [
+  {
+   "id": "ca-2026-07-001",
+   "headline": "Pakistan closes FY2026 with record remittances and record tax collection",
+   "explanation": "Pakistan ended fiscal year 2025-26 with two record figures reported in the Finance Division's July 2026 economic update: workers' remittances reached 41.6 billion US dollars, up 8.6 percent on the previous year, and the Federal Board of Revenue collected 13,010.4 billion rupees, up 10.8 percent. The tax-to-GDP ratio rose to 10.3 percent. The same update put June 2026 consumer inflation at 11.1 percent, exports for the year at 30.8 billion dollars, down 4.6 percent, and imports at 64.5 billion dollars. Foreign exchange reserves stood at 22.7 billion dollars on 17 July 2026, including 17.3 billion dollars held by the State Bank. The figures matter because they show stabilisation built mainly on remittances and revenue effort, while exports and foreign direct investment, which fell 33.9 percent to 1.64 billion dollars, remained weak.",
+   "category": "pakistan-economy",
+   "subcategory": "Fiscal and External Sector",
+   "event_date": "2026-07-01",
+   "publication_date": "2026-07-01",
+   "key_facts": [
+    "FBR tax revenue FY2026: Rs13,010.4 billion, up 10.8 percent; tax-to-GDP ratio 10.3 percent",
+    "Workers' remittances FY2026: $41.6 billion, up 8.6 percent; June 2026 remittances $3.5 billion",
+    "CPI inflation June 2026: 11.1 percent; FY2027 GDP growth target 4 percent",
+    "Exports FY2026 $30.8 billion (down 4.6 percent); imports $64.5 billion; FDI $1.637 billion (down 33.9 percent)",
+    "Total foreign exchange reserves $22.7 billion on 17 July 2026, of which SBP held $17.3 billion"
+   ],
+   "exam_relevance": "Tests recall of headline FY2026 fiscal and external figures; a standard CSS/PMS question set on revenue, remittances and reserves.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.finance.gov.pk/economic/Monthly_Economic_Update_and_Outlook_July_2026.pdf"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.finance.gov.pk/economic/Monthly_Economic_Update_and_Outlook_July_2026.pdf",
+   "review_date": "2026-12-11",
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "fiscal-and-external-sector",
+   "month": 7,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "Pakistan ended fiscal year 2025-26 with two record figures reported in the Finance Division's July 2026 economic update: workers' remittances reached 41.6 billion US dollars, up 8.6 percent on the previous year, and the Federal Board of Revenue collected 13,010.4 billion rupees, up 10.8 percent. The",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan ended fiscal year 2025-26 with two record figures reported in the Finance Division's July 2026 economic update: workers' remittances reached 41.6 billion US dollars, up 8.6 percent on the previous year, and the Federal Board of Revenue collected 13,010.4 billion rupees, up 10.8 percent. The tax-to-GDP ratio rose to 10.3 percent. The same update put June 2026 consumer inflation at 11.1 percent, exports for the year at 30.8 billion dollars, down 4.6 percent, and imports at 64.5 billion dollars. Foreign exchange reserves stood at 22.7 billion dollars on 17 July 2026, including 17.3 billion dollars held by the State Bank. The figures matter because they show stabilisation built mainly on remittances and revenue effort, while exports and foreign direct investment, which fell 33.9 percent to 1.64 billion dollars, remained weak."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• FBR tax revenue FY2026: Rs13,010.4 billion, up 10.8 percent; tax-to-GDP ratio 10.3 percent\n• Workers' remittances FY2026: $41.6 billion, up 8.6 percent; June 2026 remittances $3.5 billion\n• CPI inflation June 2026: 11.1 percent; FY2027 GDP growth target 4 percent\n• Exports FY2026 $30.8 billion (down 4.6 percent); imports $64.5 billion; FDI $1.637 billion (down 33.9 percent)\n• Total foreign exchange reserves $22.7 billion on 17 July 2026, of which SBP held $17.3 billion"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests recall of headline FY2026 fiscal and external figures; a standard CSS/PMS question set on revenue, remittances and reserves."
+    }
+   ],
+   "topic": "Fiscal and External Sector"
+  },
+  {
+   "id": "ca-2026-07-002",
+   "headline": "Azad Kashmir holds phased assembly elections amid a violent July in the west",
+   "explanation": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Politics and Security",
+   "event_date": "2026-07-27",
+   "publication_date": "2026-07-27",
+   "key_facts": [
+    "First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August",
+    "JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan",
+    "PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023",
+    "24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
+   ],
+   "exam_relevance": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36",
+   "review_date": "2026-12-11",
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "politics-and-security",
+   "month": 7,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August\n• JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan\n• PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023\n• 24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security."
+    }
+   ],
+   "topic": "Politics and Security"
+  }
+ ]
+}

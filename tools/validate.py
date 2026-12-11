@@ -70,8 +70,12 @@ for e in exams:
 # --- content-system records: past papers / current affairs / notifications / one-liners / facts ---
 import datetime as _dt
 def _check_meta(kind, it):
+    # L3_NEEDS_REVIEW is publishable WITH a label (light path, Hamad's
+    # decision) — accepted here like L1/L2; it is never silently treated as
+    # verified. source_url (checked below) is still required on every record.
     vs = it.get("verification_status")
-    if vs is not None and vs not in ("verified", "to-verify", "unverified", "original"):
+    if vs is not None and vs not in ("verified", "to-verify", "unverified", "original",
+                                     "L1_OFFICIAL", "L2_MULTI_SOURCE", "L3_NEEDS_REVIEW"):
         errors.append(f'{kind} {it.get("id")}: bad verification_status {vs}')
     for f in ("published_date", "publication_date", "updated_date", "review_date", "event_date", "announcement_date", "last_date"):
         v = it.get(f)
@@ -119,6 +123,17 @@ for t in topics:
 for n in notes:
     _check_meta("note", n)
 
+# --- current-affairs schema / dedup / category validation (tools/validate_ca.py) ---
+try:
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import validate_ca
+    _ca_errors, _ca_warnings, _ca_stats = validate_ca.run_ca_validation()
+    errors += _ca_errors
+    warnings += _ca_warnings
+    print(f"ca: split_records={_ca_stats['split_records']} merged_articles={_ca_stats['merged_articles']} categories={_ca_stats['categories']}")
+except Exception as exc:
+    errors.append(f"validate_ca failed to run: {exc}")
+
 # HTML checks (skip the Google Search Console verification file — not a page)
 html_files = [p for p in ROOT.rglob("*.html") if "tools" not in p.parts and not p.name.startswith("google")]
 titles = {}
@@ -131,7 +146,15 @@ for f in html_files:
     elif m.group(1) in titles: errors.append(f"{rel}: duplicate title with {titles[m.group(1)]}")
     else: titles[m.group(1)] = rel
     if 'name="description"' not in text: errors.append(f"{rel}: missing meta description")
-    if re.search(r'href="[^"]+\.pdf"', text, re.I) or ">PDF<" in text or "Original PDF" in text:
+    pdf_hrefs = re.findall(r'href="([^"]+\.pdf)"', text, re.I)
+    # Site-hosted PDFs only: an external http(s) link ending in .pdf is an
+    # official-source citation (e.g. an SBP / Finance Division / Nobel Prize
+    # PDF that a current-affairs record cites as its source), not a
+    # PDF download/viewer offered by this site. The ban stays for any
+    # relative / same-site .pdf href, for "PDF" viewer wording and for
+    # download attributes (checked below).
+    site_pdf = [h for h in pdf_hrefs if not h.startswith(("http://", "https://"))]
+    if site_pdf or ">PDF<" in text or "Original PDF" in text:
         errors.append(f"{rel}: PDF download/viewer link present — online reading only")
     if ' download=' in text or ' download"' in text:
         errors.append(f"{rel}: download attribute present — online reading only, no forced download")

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pakistan Exam Hub static site generator. Data in ../data, output = site root.
 Usage: python3 tools/build.py   (from site/)"""
-import json, pathlib, html, re, datetime
+import json, pathlib, html, re, datetime, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 BASE = "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/"  # live canonical base (GitHub Pages); switch to pakistanexamhub.pages.dev if Cloudflare Pages is connected (see README)
@@ -27,7 +27,71 @@ def load_parts(pattern):
 subjects = load("subjects.json"); exams = load("examinations.json")
 topics = load_parts("topics-*.json"); questions = load_parts("questions-*.json")
 notes = load_parts("notes-*.json")
-past = load("past-papers.json")["items"]; affairs = load("current-affairs.json")["items"]
+past = load("past-papers.json")["items"]
+def load_affairs():
+    """Current-affairs articles for the build. Normal path: the merged file
+    data/current-affairs.json (written by tools/merge_ca.py from the split
+    files in data/current-affairs/<year>/ — publishable L1/L2 articles plus
+    L3 articles under the light path, published ONLY with a prominent
+    "Needs Review" label, so listing pages never load the whole CA database).
+    Fallback: if the merged file is missing/unreadable, merge the split files
+    in memory."""
+    try:
+        return load("current-affairs.json")["items"]
+    except Exception:
+        pass
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+        import merge_ca
+        return [merge_ca.normalise_article(rec) for rec, _ in merge_ca.collect_split_records()
+                if merge_ca.is_publishable_article(rec)]
+    except Exception:
+        return []
+affairs = load_affairs()
+
+# ---------------- CURRENT-AFFAIRS MONTHLY ARCHIVE (one-liners + MCQs) ----------------
+# Split files are the source of truth (tools/merge_ca.py merges ARTICLES only
+# into data/current-affairs.json; one-liners/MCQs live ONLY in the split files
+# and were never rendered by the build). This loader reads them via
+# merge_ca.collect_split_records (validates envelope year/month) and groups
+# them by month. Static HTML pages only — no record bodies go into page JS.
+MONTH_NAMES = ["", "January", "February", "March", "April", "May", "June",
+               "July", "August", "September", "October", "November", "December"]
+def month_label(year, month):
+    return f"{MONTH_NAMES[month]} {year}"
+def load_ca_monthly():
+    """{ 'YYYY-MM': {'year','month','one-liners':[...],'mcqs':[...]} } — every
+    month present in the split files, sorted by event/publication date."""
+    months = {}
+    try:
+        sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+        import merge_ca
+        records = merge_ca.collect_split_records()
+    except Exception:
+        return months
+    for rec, _src in records:
+        rtype = rec.get("record_type")
+        if rtype not in ("one-liner", "mcq"):
+            continue
+        rec = dict(rec)
+        rec["verification_status"] = merge_ca.normalise_status(rec)
+        key = f'{rec.get("year"):04d}-{rec.get("month"):02d}'
+        months.setdefault(key, {"year": rec.get("year"), "month": rec.get("month"),
+                                "one-liners": [], "mcqs": []})
+        months[key]["one-liners" if rtype == "one-liner" else "mcqs"].append(rec)
+    for m in months.values():
+        for k in ("one-liners", "mcqs"):
+            m[k].sort(key=lambda r: (r.get("event_date") or r.get("publication_date") or "",
+                                     r.get("id") or ""))
+    return dict(sorted(months.items()))
+CA_MONTHS = load_ca_monthly()
+CA_MONTH_ARTICLES = {}
+for _a in affairs:
+    _k = f'{_a.get("year"):04d}-{_a.get("month"):02d}'
+    if _k in CA_MONTHS:
+        CA_MONTH_ARTICLES.setdefault(_k, []).append(_a)
+for _k in CA_MONTH_ARTICLES:
+    CA_MONTH_ARTICLES[_k].sort(key=lambda a: (a.get("event_date") or "", a.get("id") or ""))
 notifications = load("notifications.json")["items"]
 authored_oneliners = load("one-liners.json")["items"] if (DATA/"one-liners.json").exists() else []
 authored_facts = load("facts.json")["items"] if (DATA/"facts.json").exists() else []
@@ -304,14 +368,19 @@ def reader_shell(p, *, meta_html, toc, content_html, source_html="",
 {ad_slot()}
 </div></section>'''
 
-def source_block(item, default_note=""):
+def source_block(item, default_note="", verification_label=None):
     bits = []
     note = item.get("source_note") or default_note
     if note:
         bits.append(esc(note))
     if item.get("source_url"):
         bits.append(f'Source: <a href="{esc(item["source_url"])}" target="_blank" rel="noopener">{esc(item["source_url"])}</a>')
-    if item.get("verification_status"):
+    if verification_label is not None:
+        # Caller-supplied human label (CA detail pages pass
+        # verification_badge(it)) — readers see "Verified …" /
+        # "Needs Review …", never a raw status code.
+        bits.append(verification_label)
+    elif item.get("verification_status"):
         bits.append(f'Verification status: {esc(item["verification_status"])}')
     bits.append(date_line(item))
     return ('<aside class="reader-source"><h2>Source &amp; verification</h2><p>'
@@ -327,6 +396,25 @@ def card_attrs(title, item):
     pub, upd, _ = res_dates(item)
     return f'data-title="{esc(title.lower())}" data-published="{pub}" data-updated="{upd}"'
 
+def verification_badge(it):
+    """Human-readable verification label for a current-affairs article.
+    L1/L2 render as "Verified"; L3 renders ONLY as the prominent amber
+    "Needs Review — verify from official source" label (light path) and is
+    never presented as verified/established fact. Uses the existing
+    .badge.green / .badge.amber styles (assets/style.css); no new CSS."""
+    vs = it.get("verification_status") or ""
+    if vs == "L1_OFFICIAL":
+        return '<span class="badge green">Verified — Official Source</span>'
+    if vs == "L2_MULTI_SOURCE":
+        return '<span class="badge green">Verified — Multiple Sources</span>'
+    if vs == "L3_NEEDS_REVIEW":
+        return '<span class="badge amber">Needs Review — verify from official source</span>'
+    return f'<span class="badge grey">{esc(vs)}</span>' if vs else ""
+
+L3_NOTICE = ('<div class="notice"><strong>Needs Review — verify from official source.</strong> '
+             'This fact is not yet fully verified. Please check it against the official source '
+             'linked in Sources below before relying on it for your exam.</div>')
+
 # Resource registry for Recently Updated / latest-first listings.
 # Each: id, type, title, category, subject_slug, url, published, updated, seed
 def build_resources():
@@ -336,7 +424,10 @@ def build_resources():
         cat = CAT_OF.get(subject_slug, ("", ""))[1] if subject_slug else ""
         out.append({"id": rid, "type": rtype, "title": title, "category": cat,
                     "subject_slug": subject_slug, "url": url,
-                    "published": pub, "updated": upd, "seed": seed})
+                    "published": pub, "updated": upd, "seed": seed,
+                    # CA items only: carried so latest-cards can show the
+                    # same Verified / Needs Review label as affairs cards.
+                    "verification_status": item.get("verification_status") if rtype == "Current affairs" else None})
     for t in topics:
         add("topic-" + t["slug"], "Topic notes", t["title"], t["subject_slug"],
             f'topics/{t["slug"]}.html', t)
@@ -363,9 +454,12 @@ RESOURCES = build_resources()
 
 def emit_reader_pages(p, base, title, desc, h1, lead, meta_html, sections, item,
                       prev_res, next_res, contents_url, contents_label,
-                      breadcrumbs, jsonld=None, default_source_note=""):
+                      breadcrumbs, jsonld=None, default_source_note="",
+                      source_html=None):
     """sections: [(anchor, label, html, word_count)]. Splits by whole sections only
-    when total words exceed READER_WORD_LIMIT; short resources stay one page."""
+    when total words exceed READER_WORD_LIMIT; short resources stay one page.
+    source_html: optional pre-built "Source & verification" aside; when None
+    (all existing callers) the default source_block(item) is used."""
     total_words = sum(w for _, _, _, w in sections)
     groups = [sections]
     if total_words > READER_WORD_LIMIT:
@@ -390,7 +484,8 @@ def emit_reader_pages(p, base, title, desc, h1, lead, meta_html, sections, item,
             p, meta_html=meta_html + (f' · Page {i} of {total}' if total > 1 else ""),
             toc=toc_all,
             content_html=content,
-            source_html=source_block(item, default_source_note),
+            source_html=(source_html if source_html is not None
+                         else source_block(item, default_source_note)),
             prev_res=prev_res, next_res=next_res,
             pagination_html=pagination_nav(p, base, i, total, contents_url, contents_label),
             resource_id=base, resource_title=h1, page_no=i, total_pages=total)
@@ -411,6 +506,7 @@ def latest_cards(p, n=8, subject_slugs=None):
                   f'data-published="{r["published"]}" data-updated="{r["updated"]}">'
                   f'<span class="badge">{esc(r["type"])}</span>'
                   + (f'<span class="badge grey">{esc(r["category"])}</span>' if r["category"] else "")
+                  + (verification_badge(r) if r["type"] == "Current affairs" and r.get("verification_status") else "")
                   + f'<h3>{esc(r["title"])}</h3>'
                   f'<span class="meta">{"Seed library · " if r["seed"] else ""}'
                   f'Published {fmt_date(r["published"])} · Updated {fmt_date(r["updated"])}</span></a>')
@@ -1118,16 +1214,31 @@ var el=document.getElementById(id);el.addEventListener("input",apply);el.addEven
 
 CA_CATS = [("pakistan-current-affairs", "Pakistan Current Affairs", "National politics, government, economy and important national developments."),
  ("international-current-affairs", "International Current Affairs", "Global developments affecting Pakistan and the region."),
- ("world-politics", "World Politics", "Elections, conflicts, diplomacy and power politics."),
+ ("international-relations", "International Relations", "Relations between states, alliances, diplomacy and Pakistan's place in the world."),
+ ("pakistan-economy", "Pakistan Economy", "Pakistan's budget, trade, energy, banking, agriculture and industry."),
+ ("international-economy", "International Economy", "Global trade, international financial institutions, markets and development economics."),
+ ("foreign-policy", "Foreign Policy", "Pakistan's foreign policy, regional policy and relations with major powers."),
  ("international-organizations", "International Organizations", "UN, OIC, SAARC, SCO, IMF, World Bank and other bodies."),
- ("economy", "Economy", "Pakistan economy, budgets, trade, energy and finance."),
+ ("important-appointments", "Important Appointments", "Key appointments in Pakistan and internationally — heads of state, judges, chiefs, governors and institutional leaders."),
+ ("awards-and-honours", "Awards and Honours", "Nobel Prizes, national awards, international honours and major prizes."),
+ ("summits-and-conferences", "Summits and Conferences", "International and regional summits, conferences and Pakistan-hosted events."),
  ("science-and-technology", "Science and Technology", "Discoveries, space, IT and innovation."),
+ ("sports-current-affairs", "Sports CA", "Major sporting events, results and appointments in Pakistan and the world."),
+ ("climate-and-environment", "Climate and Environment", "Climate change, natural disasters, conservation, water and pollution."),
+ ("important-events", "Important Events", "Significant dated events in Pakistan and worldwide, anniversaries and historic firsts."),
+ ("agreements-and-treaties", "Important Agreements and Treaties", "Bilateral and multilateral agreements, treaties and trade deals."),
+ # Kept legacy slugs (first 15 above are the Phase-10 set): already-published
+ # category URLs keep working; new records must use a Phase-10 category.
+ ("world-politics", "World Politics", "Elections, conflicts, diplomacy and power politics."),
+ ("economy", "Economy", "Pakistan economy, budgets, trade, energy and finance."),
  ("environment", "Environment", "Climate change, natural disasters and conservation."),
  ("important-national-events", "Important National Events", "Significant dated events inside Pakistan."),
  ("important-international-events", "Important International Events", "Significant dated events worldwide.")]
+# Single source of truth for slugs/names: data/current-affairs/categories.json
+# (tools/validate_ca.py cross-checks this list against that registry).
 def affairs_card(it):
     return (f'<div class="card" {card_attrs(it["headline"], it)}><span class="badge">{esc(it.get("event_date") or it.get("publication_date") or "")}</span>'
-            f'<span class="badge grey">{esc(it.get("verification_status") or "")}</span>'
+            f'{verification_badge(it)}'
             f'<h3>{esc(it["headline"])}</h3><p>{esc((it.get("explanation") or "")[:180])}</p>'
             f'<p class="meta">{date_line(it)}</p>'
             f'<p><a class="btn small" href="{esc(it["id"])}.html">Read notes</a></p></div>')
@@ -1138,21 +1249,24 @@ def build_affairs():
     for it in ordered: by_cat.setdefault(it.get("category", ""), []).append(it)
     latest = ""
     if affairs:
-        latest = ('<h2>Recently updated — latest verified entries</h2>' + sort_control("ca-latest")
+        latest = ('<h2>Recently updated — latest entries</h2>' + sort_control("ca-latest")
                   + '<div class="grid wide" id="ca-latest" data-sortable>'
                   + "".join(affairs_card(it) for it in ordered[:9]) + "</div>")
     else:
-        latest = f'''<div class="notice"><h3>No verified current-affairs entries published yet</h3>
+        latest = f'''<div class="notice"><h3>No current-affairs entries published yet</h3>
 <p>The category system below is ready and renders entries automatically once dated, sourced records are added. Until then, prepare the stable concepts behind the news in our <a href="{p}topics/current-affairs-concepts.html">Current Affairs Concepts module</a> and follow official sources.</p></div>'''
     body = head_block("Current Affairs Notes for Competitive Exams",
-        "Current affairs organised by category. Every entry carries a date and a reliable source link — we do not publish invented or undated news.")
+        "Current affairs organised by category. Every entry carries a date and a reliable source link — we do not publish invented or undated news. Entries labelled “Needs Review” are not yet fully verified: check them against the official source linked on the page.")
     body += f'''<section class="block"><div class="wrap">
 {latest}
+<h2 style="margin-top:28px" id="monthly-archive">Monthly archive — one-liners &amp; MCQs by month</h2>
+<p class="lead">Every month from January 2024 to December 2026 as a reading page: the month's event articles, one-liner Q&amp;A grouped by topic, and MCQs with answers and explanations — each record with its source link and verification badge.</p>
+{ca_archive_grid_html(p)}
 <h2 style="margin-top:28px">Categories</h2>
-<div class="grid">{''.join(f'<a class="card" href="{slug}.html"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="meta">{len(by_cat.get(slug, []))} verified entries</span></a>' for slug, name, desc in CA_CATS)}</div>
+<div class="grid">{''.join(f'<a class="card" href="{slug}.html"><h3>{esc(name)}</h3><p>{esc(desc)}</p><span class="meta">{len(by_cat.get(slug, []))} entries</span></a>' for slug, name, desc in CA_CATS)}</div>
 {ad_slot()}</div></section>'''
     page("current-affairs/index.html", "Current Affairs Pakistan — Dated, Sourced Notes for CSS, PMS & FPSC | Pakistan Exam Hub",
-         "Current affairs notes for Pakistan competitive exams by category: Pakistan, international, world politics, organisations, economy, science, environment and important events — dated and sourced only.",
+         "Current affairs notes for Pakistan competitive exams by category — dated and sourced only.",
          body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", None)])
     for slug, name, desc in CA_CATS:
         entries = by_cat.get(slug, [])
@@ -1160,12 +1274,15 @@ def build_affairs():
             listing = (sort_control("ca-cat-list") + '<div class="grid wide" id="ca-cat-list" data-sortable>'
                        + "".join(affairs_card(it) for it in entries) + "</div>")
         else:
-            listing = f'''<div class="empty"><h3>No verified entries in {esc(name)} yet</h3>
-<p>Entries will appear here with dates, key facts, exam relevance and source links once verified. We would rather show an honest empty section than invented news.</p>
+            listing = f'''<div class="empty"><h3>No entries in {esc(name)} yet</h3>
+<p>Entries will appear here with dates, key facts, exam relevance and source links once published. We would rather show an honest empty section than invented news.</p>
 <p><a class="btn secondary" href="index.html">All current-affairs categories</a>
 <a class="btn ghost" href="{p}topics/current-affairs-concepts.html">Current affairs concepts module</a></p></div>'''
-        body = head_block(name, f"{desc} {len(entries)} verified entries.")
-        body += f'<section class="block"><div class="wrap">{listing}{ad_slot()}</div></section>'
+        body = head_block(name, f"{desc} {len(entries)} entries.")
+        body += (f'<section class="block"><div class="wrap">{listing}'
+                 f'<p class="meta">Browse the same material month by month — one-liners and MCQs with answers — in the '
+                 f'<a href="index.html#monthly-archive">monthly current-affairs archive</a>.</p>'
+                 f'{ad_slot()}</div></section>')
         page(f"current-affairs/{slug}.html", f"{name} — Current Affairs Notes for Pakistan Exams | Pakistan Exam Hub",
              f"{desc} Dated, sourced current-affairs notes for CSS, PMS, FPSC and other Pakistan competitive exams.",
              body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"), (name, None)])
@@ -1178,6 +1295,12 @@ def build_affairs():
         def wc(*parts): return len(" ".join(parts).split())
         sections = [("notes", "Notes", f'<p>{esc(it.get("explanation") or "")}</p>',
                      wc(it.get("explanation") or ""))]
+        if it.get("verification_status") == "L3_NEEDS_REVIEW":
+            # Light path: the notice is the FIRST reader section (top of the
+            # page body and first TOC entry) — prominent, never buried — and
+            # the page carries the SAME full content as L1/L2 (notes, key
+            # facts, exam relevance, sources below). No thin L3 pages.
+            sections.insert(0, ("verification-notice", "Needs Review", L3_NOTICE, 20))
         if facts:
             sections.append(("key-facts", "Key facts",
                              f'<ul class="tight key-facts">{facts}</ul>', wc(*(it.get("key_facts") or []))))
@@ -1195,12 +1318,226 @@ def build_affairs():
             it["headline"], esc(it.get("exam_relevance") or ""),
             (f'<span class="badge">{esc(cat_name.get(it.get("category"), it.get("category") or ""))}</span> '
              f'<span class="badge grey">Event: {esc(it.get("event_date") or "—")}</span> '
-             f'<span class="badge amber">{esc(it.get("verification_status") or "")}</span> {date_line(it)}'),
+             f'{verification_badge(it)} {date_line(it)}'),
             sections, it, prev_res, next_res,
             "current-affairs/index.html", "Current affairs contents",
             [("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
              (cat_name.get(it.get("category"), "Entry"), f'current-affairs/{it.get("category")}.html'),
-             (it["headline"][:60], None)])
+             (it["headline"][:60], None)],
+            source_html=source_block(it, verification_label=verification_badge(it)))
+
+def ca_source_link(it):
+    """Short 'Source' link for a CA one-liner/MCQ (full URL in href)."""
+    url = it.get("source_url") or ""
+    if not url:
+        return ""
+    host = re.sub(r"^www\.", "", url.split("/")[2]) if "://" in url else url
+    return (f'<a href="{esc(url)}" target="_blank" rel="noopener" '
+            f'title="{esc(url)}">Source: {esc(host)}</a>')
+
+def ca_archive_grid_html(p):
+    """Year → month grid with counts, used on current-affairs/index.html."""
+    out = ""
+    years = sorted({m["year"] for m in CA_MONTHS.values()}, reverse=True)
+    for y in years:
+        cells = ""
+        for key, m in sorted(CA_MONTHS.items()):
+            if m["year"] != y:
+                continue
+            n_art = len(CA_MONTH_ARTICLES.get(key, []))
+            cells += (f'<a class="card" href="{p}current-affairs/{key}.html">'
+                      f'<h3>{MONTH_NAMES[m["month"]]} {y}</h3>'
+                      f'<span class="meta">{len(m["one-liners"])} one-liners · '
+                      f'{len(m["mcqs"])} MCQs · {n_art} event articles</span></a>')
+        out += (f'<h3 style="margin-top:20px"><a href="{p}current-affairs/{y}.html">'
+                f'Current affairs {y}</a></h3><div class="grid">{cells}</div>')
+    return out
+
+def ca_oneliner_html(it, p, num):
+    expl = (f'<p class="answer-expl">{esc(it["explanation"])}</p>'
+            if it.get("explanation") else "")
+    return (f'<article class="ca-oneliner"><p class="q">{num}. {esc(it["question"])}</p>'
+            f'<p><strong>Answer:</strong> <span class="answer">{esc(it["answer"])}</span></p>'
+            f'{expl}<p class="meta">{verification_badge(it)} '
+            f'<span class="badge grey">{esc(it.get("category") or "")}</span> '
+            f'{esc(it.get("event_date") or it.get("publication_date") or "")} · '
+            f'{ca_source_link(it)}</p></article>')
+
+def ca_mcq_html(it, p, num):
+    letters = "ABCD"
+    opts = "".join(
+        f'<li class="{"correct" if i == it["answer_index"] else ""}"><span class="opt-letter">{letters[i]}.</span> {esc(o)}'
+        + (' <strong>✓ Correct answer</strong>' if i == it["answer_index"] else '') + "</li>"
+        for i, o in enumerate(it["options"]))
+    return (f'<article class="mcq"><p class="q">{num}. {esc(it["question"])}</p>'
+            f'<ul class="options-read">{opts}</ul>'
+            f'<div class="explain show"><strong>Explanation:</strong> {esc(it["explanation"])}</div>'
+            f'<p class="meta">{verification_badge(it)} '
+            f'<span class="badge grey">{esc(it.get("category") or "")}</span> '
+            f'<span class="badge grey">{esc(it.get("topic") or "")}</span> '
+            f'{esc(it.get("event_date") or it.get("publication_date") or "")} · '
+            f'{ca_source_link(it)}</p></article>')
+
+def ca_month_page_url(key, n):
+    """Page 1 of a month's one-liners IS the month hub (current-affairs/YYYY-MM.html);
+    continuation pages are current-affairs/YYYY-MM-one-liners-page-N.html."""
+    return f"current-affairs/{key}.html" if n == 1 else f"current-affairs/{key}-one-liners-page-{n}.html"
+
+def ca_month_pagination(p, key, current, total):
+    if total <= 1:
+        return (f'<nav class="pagination" aria-label="Reader pages">'
+                f'<a href="{p}current-affairs/index.html#monthly-archive">← Back to monthly archive</a></nav>')
+    nums = ""
+    for n in range(1, total + 1):
+        if n == current:
+            nums += f'<span class="pg current" aria-current="page">{n}</span>'
+        else:
+            nums += f'<a class="pg" href="{p}{ca_month_page_url(key, n)}">{n}</a>'
+    prev = (f'<a class="pg wide" href="{p}{ca_month_page_url(key, current - 1)}" rel="prev">← Previous</a>'
+            if current > 1 else '<span class="pg wide disabled">← Previous</span>')
+    nxt = (f'<a class="pg wide" href="{p}{ca_month_page_url(key, current + 1)}" rel="next">Next →</a>'
+           if current < total else '<span class="pg wide disabled">Next →</span>')
+    return (f'<nav class="pagination" aria-label="Reader pages">{prev}'
+            f'<span class="pg-nums">{nums}</span>'
+            f'<span class="pg-of">Page {current} of {total}</span>{nxt}'
+            f'<a class="pg wide" href="{p}current-affairs/index.html#monthly-archive">Back to monthly archive</a></nav>')
+
+def _ca_ol_page_content(chunk, start_n, page_no):
+    """One-liners chunk rendered grouped by topic (heading repeats with
+    '(continued)' when a topic spans pages). Returns (html, toc)."""
+    content, toc, last_topic = "", [], None
+    for i, it in enumerate(chunk):
+        topic = it.get("topic") or it.get("category") or "One-liners"
+        if topic != last_topic:
+            anchor = "t-" + re.sub(r"[^a-z0-9]+", "-", topic.lower()).strip("-")
+            label = topic + (" (continued)" if page_no > 1 and i == 0 else "")
+            content += f'<h2 id="{anchor}">{esc(label)}</h2>'
+            toc.append((anchor, label)); last_topic = topic
+        content += ca_oneliner_html(it, "../", start_n + i)
+    return content, toc
+
+def build_ca_monthly():
+    """Year pages + 36 month hubs (+ one-liner continuation pages where a
+    month has >25 one-liners). Month hub = page 1: event articles, one-liners
+    1–25 grouped by topic, all MCQs (max 11/month, always a single page)."""
+    p = "../"
+    keys = sorted(CA_MONTHS)
+    # ---- year pages ----
+    for y in sorted({CA_MONTHS[k]["year"] for k in keys}):
+        year_months = [(k, CA_MONTHS[k]) for k in keys if CA_MONTHS[k]["year"] == y]
+        tot_ol = sum(len(m["one-liners"]) for _, m in year_months)
+        tot_mcq = sum(len(m["mcqs"]) for _, m in year_months)
+        tot_art = sum(len(CA_MONTH_ARTICLES.get(k, [])) for k, _ in year_months)
+        cards = "".join(
+            f'<a class="card" href="{k}.html">'
+            f'<h3>{MONTH_NAMES[m["month"]]} {y}</h3>'
+            f'<span class="meta">{len(m["one-liners"])} one-liners · {len(m["mcqs"])} MCQs · '
+            f'{len(CA_MONTH_ARTICLES.get(k, []))} event articles</span></a>'
+            for k, m in year_months)
+        body = head_block(f"Current Affairs {y} — Monthly Archive",
+                          f"Month-by-month current affairs for {y}: {tot_ol} one-liners, {tot_mcq} MCQs with answers and explanations, and {tot_art} event articles — each record with its source link and verification badge.")
+        body += (f'<section class="block"><div class="wrap"><div class="grid wide">{cards}</div>'
+                 f'<p style="margin-top:20px"><a class="btn secondary" href="index.html#monthly-archive">All years — monthly archive</a></p>'
+                 f'{ad_slot()}</div></section>')
+        page(f"current-affairs/{y}.html",
+             f"Current Affairs {y} — Monthly Archive, One-Liners & MCQs | Pakistan Exam Hub",
+             f"Current affairs {y} by month for Pakistan competitive exams: {tot_ol} one-liners and {tot_mcq} MCQs with answers, each sourced and verification-labelled.",
+             body, breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"), (str(y), None)])
+    # ---- month hubs (+ continuation pages) ----
+    for pos, key in enumerate(keys):
+        m = CA_MONTHS[key]
+        year, month = m["year"], m["month"]
+        label = month_label(year, month)
+        ols, mcqs = m["one-liners"], m["mcqs"]
+        arts = CA_MONTH_ARTICLES.get(key, [])
+        ol_pages = chunks(ols, LINES_PER_PAGE)
+        total_ol_pages = len(ol_pages)
+        n_l3 = sum(1 for r in ols + mcqs if r.get("verification_status") == "L3_NEEDS_REVIEW")
+        prev_res = (f"current-affairs/{keys[pos-1]}.html", month_label(CA_MONTHS[keys[pos-1]]["year"], CA_MONTHS[keys[pos-1]]["month"]) + " Current Affairs") if pos > 0 else None
+        next_res = (f"current-affairs/{keys[pos+1]}.html", month_label(CA_MONTHS[keys[pos+1]]["year"], CA_MONTHS[keys[pos+1]]["month"]) + " Current Affairs") if pos < len(keys) - 1 else None
+        crumbs = [("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
+                  (str(year), f"current-affairs/{year}.html"), (label, None)]
+        source_note = ("Each one-liner and MCQ below shows its own source link and verification badge. "
+                       "Records marked Needs Review are not yet fully verified — check them against the official source linked on the record before relying on them.")
+        # Hub (page 1): articles + one-liners 1–25 + all MCQs.
+        hub_ol, hub_toc = _ca_ol_page_content(ol_pages[0], 1, 1)
+        art_html = ""
+        if arts:
+            art_html = ('<h2 id="event-articles">Event articles</h2>'
+                        + "".join(affairs_card(a) for a in arts))
+        mcq_html = ""
+        if mcqs:
+            mcq_html = ('<h2 id="mcqs">MCQs with answers &amp; explanations</h2>'
+                        '<p class="meta">Reading format — answers and explanations are visible, no timed test.</p>'
+                        + "".join(ca_mcq_html(q, p, i + 1) for i, q in enumerate(mcqs)))
+        l3_html = ""
+        if n_l3:
+            l3_html = (f'<div class="notice"><strong>Needs Review — verify from official source.</strong> '
+                       f'This month includes {n_l3} record(s) marked Needs Review. They are shown with that label '
+                       f'and are not presented as verified fact — check each against its linked source.</div>')
+        toc = [("#event-articles", "Event articles")] if arts else []
+        toc += [(f"#{a}", t) for a, t in hub_toc]
+        if mcqs:
+            toc.append(("#mcqs", f"MCQs with answers ({len(mcqs)})"))
+        content = (l3_html + art_html
+                   + f'<h2 id="one-liners">One-liners — questions &amp; answers</h2>'
+                   f'<p class="meta">{len(ols)} one-liners for {label}, grouped by topic, '
+                   f'{LINES_PER_PAGE} per reader page.</p>' + hub_ol + mcq_html)
+        page_suffix = f" — Page 1 of {total_ol_pages}" if total_ol_pages > 1 else ""
+        body = head_block(f"{label} Current Affairs" + page_suffix,
+                          f"{label} current affairs for Pakistan competitive exams: {len(ols)} one-liners, "
+                          f"{len(mcqs)} MCQs with answers and explanations, and {len(arts)} event articles — every record sourced and verification-labelled.")
+        body += reader_shell(
+            p, meta_html=(f'<span class="badge">Current Affairs</span> '
+                          f'<a class="badge grey" href="{p}current-affairs/{year}.html">{year}</a> '
+                          f'<span class="badge grey">{len(ols)} one-liners · {len(mcqs)} MCQs · {len(arts)} articles</span>'),
+            toc=toc, content_html=content,
+            source_html=('<aside class="reader-source"><h2>Source &amp; verification</h2><p>'
+                         + esc(source_note) + "</p></aside>"),
+            prev_res=prev_res, next_res=next_res,
+            pagination_html=ca_month_pagination(p, key, 1, total_ol_pages),
+            resource_id=f"current-affairs/{key}", resource_title=f"{label} Current Affairs",
+            page_no=1, total_pages=total_ol_pages)
+        page(f"current-affairs/{key}.html",
+             f"{label} Current Affairs — One-Liners, MCQs & Event Notes{page_suffix} | Pakistan Exam Hub",
+             f"{label} current affairs for Pakistan competitive exams: {len(ols)} one-liners and {len(mcqs)} MCQs with answers and explanations, each with source link and verification badge." + (f" Page 1 of {total_ol_pages}." if total_ol_pages > 1 else ""),
+             body, breadcrumbs=crumbs,
+             jsonld={"@context": "https://schema.org", "@type": "CollectionPage",
+                     "name": f"{label} Current Affairs",
+                     "description": f"One-liners, MCQs and event articles for {label}."},
+             rel_next=ca_month_page_url(key, 2) if total_ol_pages > 1 else None)
+        # Continuation pages (one-liners only; MCQs never exceed 15/month).
+        for i in range(2, total_ol_pages + 1):
+            chunk = ol_pages[i - 1]
+            start_n = (i - 1) * LINES_PER_PAGE + 1
+            content_i, toc_i = _ca_ol_page_content(chunk, start_n, i)
+            content_i = (f'<h2 id="one-liners">One-liners {start_n}–{start_n + len(chunk) - 1}</h2>' + content_i)
+            toc_i = [("#one-liners", f"One-liners {start_n}–{start_n + len(chunk) - 1}")] + [(f"#{a}", t) for a, t in toc_i]
+            body_i = head_block(f"{label} Current Affairs — One-Liners, Page {i} of {total_ol_pages}",
+                                f"One-liners {start_n}–{start_n + len(chunk) - 1} of {len(ols)} for {label}, grouped by topic.")
+            body_i += reader_shell(
+                p, meta_html=(f'<span class="badge">Current Affairs</span> '
+                              f'<a class="badge grey" href="{p}current-affairs/{year}.html">{year}</a> '
+                              f'<span class="badge grey">One-liners {start_n}–{start_n + len(chunk) - 1} of {len(ols)}</span>'),
+                toc=toc_i, content_html=content_i,
+                source_html=('<aside class="reader-source"><h2>Source &amp; verification</h2><p>'
+                             + esc(source_note) + "</p></aside>"),
+                prev_res=(f"current-affairs/{key}.html", f"{label} Current Affairs"),
+                next_res=next_res,
+                pagination_html=ca_month_pagination(p, key, i, total_ol_pages),
+                resource_id=f"current-affairs/{key}-one-liners-page-{i}",
+                resource_title=f"{label} Current Affairs One-Liners",
+                page_no=i, total_pages=total_ol_pages)
+            page(ca_month_page_url(key, i),
+                 f"{label} Current Affairs One-Liners — Page {i} of {total_ol_pages} | Pakistan Exam Hub",
+                 f"{label} current affairs one-liners {start_n}–{start_n + len(chunk) - 1} of {len(ols)}, each with answer, source link and verification badge.",
+                 body_i,
+                 breadcrumbs=[("Home", "index.html"), ("Current Affairs", "current-affairs/index.html"),
+                              (str(year), f"current-affairs/{year}.html"),
+                              (label, f"current-affairs/{key}.html"),
+                              (f"One-Liners — Page {i} of {total_ol_pages}", None)],
+                 rel_prev=ca_month_page_url(key, i - 1),
+                 rel_next=ca_month_page_url(key, i + 1) if i < total_ol_pages else None)
 
 # ---------------- PRACTICE / DASHBOARD / DAILY / LEADERBOARD / SEARCH ----------------
 TEMPLATES = [
@@ -1454,6 +1791,22 @@ def build_data_js():
     for it in affairs:
         idx.append({"type": "page", "title": it["headline"],
                     "text": "current affairs " + (it.get("category") or ""), "url": f'../current-affairs/{it["id"]}.html'})
+    # Monthly CA archive: one entry per month hub / year page / continuation
+    # page (month-level only — record bodies stay out of page JS).
+    for key, m in CA_MONTHS.items():
+        label = month_label(m["year"], m["month"])
+        idx.append({"type": "page", "title": f"{label} Current Affairs — One-Liners & MCQs",
+                    "text": f"current affairs {label} one-liners mcqs",
+                    "url": f"../current-affairs/{key}.html"})
+        if len(chunks(m["one-liners"], LINES_PER_PAGE)) > 1:
+            for i in range(2, len(chunks(m["one-liners"], LINES_PER_PAGE)) + 1):
+                idx.append({"type": "page", "title": f"{label} Current Affairs One-Liners — Page {i}",
+                            "text": f"current affairs {label} one-liners",
+                            "url": f"../current-affairs/{ca_month_page_url(key, i)}"})
+    for y in sorted({m["year"] for m in CA_MONTHS.values()}):
+        idx.append({"type": "page", "title": f"Current Affairs {y} — Monthly Archive",
+                    "text": f"current affairs {y} monthly archive one-liners mcqs",
+                    "url": f"../current-affairs/{y}.html"})
     for title, url, text in [("One-Liner Q&A", "../one-liners/index.html", "one liners revision"),
                              ("Important Facts & Figures", "../facts/index.html", "important dates definitions facts"),
                              ("Past Papers Library", "../past-papers/index.html", "verified past papers filters"),
@@ -1494,7 +1847,7 @@ def build_seo_files():
 def main():
     build_home(); build_categories(); build_exams(); build_subjects(); build_notes(); build_mcqs()
     build_oneliners(); build_facts()
-    build_past(); build_affairs(); build_practice(); build_dashboard(); build_daily()
+    build_past(); build_affairs(); build_ca_monthly(); build_practice(); build_dashboard(); build_daily()
     build_leaderboard(); build_search(); build_trust(); build_404_admin()
     n_idx = build_data_js(); n_sm = build_seo_files()
     print(f"pages={len(PAGES)} indexable={n_sm} subjects={len(subjects)} exams={len(exams)} "

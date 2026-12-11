@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 2,
+ "items": [
+  {
+   "id": "ca-2026-02-002",
+   "record_type": "article",
+   "headline": "IMF staff mission arrives in Pakistan for the third review of the $7 billion Extended Fund Facility",
+   "explanation": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
+   "summary": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2026-02-25",
+   "publication_date": "2026-02-25",
+   "month": 2,
+   "year": 2026,
+   "key_facts": [
+    "IMF mission 25 February to 11 March 2026, led by Iva Petrova",
+    "Third review of the 37-month, $7 billion EFF; second review of the RSF",
+    "Talks began in Karachi with the State Bank, then moved to Islamabad",
+    "IMF: primary fiscal surplus of 1.3% of GDP; first current account surplus in 14 years in FY2025",
+    "Pakistan had missed the IMF revenue target by about Rs336 billion",
+    "Successful completion would unlock about $1 billion under the EFF and about $200 million under the RSF"
+   ],
+   "exam_relevance": "The EFF review cycle is a recurring exam theme; know the review number, the mission dates and the amounts at stake.",
+   "source_links": [
+    {
+     "title": "Arab News report on IMF mission",
+     "url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743"
+    }
+   ],
+   "source_url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-third-review-2026",
+   "topic": "imf-third-review-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The IMF team arrived to check Pakistan's performance up to end-December 2025 against the programme's targets. The agenda covered tax collection, energy-sector reform, privatisation, governance and anti-corruption measures, including transparency in appointments to key institutions. The talks also opened discussion of the 2026-27 budget."
+    },
+    {
+     "heading": "What the IMF said beforehand",
+     "body": "At her 19-20 February briefing, Julie Kozack said the programme had helped steady the economy, with inflation contained and a primary surplus of 1.3 percent of GDP in line with targets. She also confirmed the governance and corruption diagnostic report had been published, and that the mission would test whether Pakistan stayed on track."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "The EFF is a 37-month, $7 billion arrangement approved on 25 September 2024. This was its third review; the RSF review running alongside it was the second. The prize was roughly $1 billion plus about $200 million."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-02-001",
+   "record_type": "article",
+   "headline": "Arif Habib consortium moves to buy the remaining 25 percent of PIA for about Rs45 billion",
+   "explanation": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
+   "summary": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
+   "category": "pakistan-economy",
+   "subcategory": "Privatisation",
+   "event_date": "2026-02-15",
+   "publication_date": "2026-02-15",
+   "month": 2,
+   "year": 2026,
+   "key_facts": [
+    "Consortium announced intent in February 2026 to acquire the remaining 25% for about Rs45 billion",
+    "75% stake bought in December 2025 for Rs135 billion; nearest rival bid was Rs134 billion",
+    "Consortium: Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, City School, AKD Group",
+    "About Rs125 billion fresh equity planned; total private investment about Rs180 billion",
+    "Share purchase agreement signed 29 January 2026; management control transfer expected by 25 May 2026"
+   ],
+   "exam_relevance": "A landmark privatisation: figures, bidders and dates are all standard exam fare.",
+   "source_links": [
+    {
+     "title": "Dawn report, 15 February 2026",
+     "url": "https://www.dawn.com/news/1973316"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1973316",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pia-privatisation-2026",
+   "topic": "pia-privatisation-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "After winning 75 percent of PIA in December 2025, the Arif Habib-led consortium used the call option in its share purchase and subscription agreement to signal it would take the last quarter of the airline as well. The government gave it a 90-day window to complete the purchase, and a change of sponsors was scheduled for late April or early May 2026."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "PIA had lost money for decades and survived on state support, so a full private takeover was the most far-reaching privatisation in Pakistan's recent history. The buyers promised fleet growth and a commercial reset, with the airline aiming to raise its fleet from about 21 working aircraft towards 50 by September 2026."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Pair the numbers: 75 percent for Rs135 billion in December 2025, then 25 percent for about Rs45 billion, with Rs125 billion of fresh equity on top."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  }
+ ]
+}

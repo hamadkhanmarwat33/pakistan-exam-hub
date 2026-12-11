@@ -1,0 +1,96 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2025,
+ "month": 7,
+ "items": [
+  {
+   "id": "ca-2025-07-001",
+   "record_type": "article",
+   "headline": "Pakistan and the United States conclude a trade deal in July 2025",
+   "explanation": "Pakistan and the United States finalised a trade agreement in late July 2025, shortly before Washington's revised tariff schedule took effect. The understanding lowered the tariff burden on Pakistani exports compared with the higher rate threatened earlier in the year, and the two sides also discussed cooperation in developing Pakistan's energy and mineral resources. The deal was announced by the US president and confirmed by Pakistani officials, and it became a reference point for Pakistan's trade diplomacy for the rest of the year.",
+   "summary": "Pakistan and the United States finalised a trade agreement in late July 2025, shortly before Washington's revised tariff schedule took effect. The understanding lowered the tariff burden on Pakistani exports compared with the higher rate threatened earlier in the year, and the two sides also discussed cooperation in developing Pakistan's energy and mineral resources. The deal was announced by the US president and confirmed by Pakistani officials, and it became a reference point for Pakistan's trade diplomacy for the rest of the year.",
+   "category": "pakistan-economy",
+   "subcategory": "Trade",
+   "event_date": "2025-07-31",
+   "publication_date": "2025-07-31",
+   "month": 7,
+   "year": 2025,
+   "key_facts": [
+    "The trade deal was concluded on 31 July 2025.",
+    "The US tariff on Pakistani goods was set at 19 percent, down from the 29 percent rate proposed in April 2025.",
+    "The agreement was announced alongside discussion of joint work on Pakistan's oil reserves."
+   ],
+   "exam_relevance": "Frequently asked in trade and economy papers: tariff rates, trading partners and the timing of the deal.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/july-2025-bulletin"
+    }
+   ],
+   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/july-2025-bulletin",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-us-trade-deal-2025",
+   "topic": "Pakistan-US trade deal 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan and the United States finalised a trade agreement in late July 2025, shortly before Washington's revised tariff schedule took effect. The understanding lowered the tariff burden on Pakistani exports compared with the higher rate threatened earlier in the year, and the two sides also discussed cooperation in developing Pakistan's energy and mineral resources. The deal was announced by the US president and confirmed by Pakistani officials, and it became a reference point for Pakistan's trade diplomacy for the rest of the year."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Frequently asked in trade and economy papers: tariff rates, trading partners and the timing of the deal."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-2025-07-002",
+   "record_type": "article",
+   "headline": "Pakistan launches a remote sensing satellite with China in July 2025",
+   "explanation": "Pakistan launched a remote sensing satellite on 31 July 2025 from the Xichang Satellite Launch Centre in China. The satellite was developed by Pakistan's national space agency, SUPARCO, together with Chinese partners, and it was the country's fourth Earth observation satellite. It was designed to help with mapping, crop monitoring, disaster management, urban planning and tracking environmental change, giving Pakistan its own regular stream of imagery instead of relying only on foreign data.",
+   "summary": "Pakistan launched a remote sensing satellite on 31 July 2025 from the Xichang Satellite Launch Centre in China. The satellite was developed by Pakistan's national space agency, SUPARCO, together with Chinese partners, and it was the country's fourth Earth observation satellite. It was designed to help with mapping, crop monitoring, disaster management, urban planning and tracking environmental change, giving Pakistan its own regular stream of imagery instead of relying only on foreign data.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "event_date": "2025-07-31",
+   "publication_date": "2025-07-31",
+   "month": 7,
+   "year": 2025,
+   "key_facts": [
+    "Launch date: 31 July 2025, from Xichang, China.",
+    "Developer: SUPARCO with China Electronics Technology Group Corporation and MICROSAT China.",
+    "Purpose: Earth observation for agriculture, disaster management and urban planning."
+   ],
+   "exam_relevance": "Space and technology questions: satellite names, launch site, partner country and uses.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/july-2025-bulletin"
+    }
+   ],
+   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/july-2025-bulletin",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-remote-sensing-satellite-2025",
+   "topic": "Pakistan remote sensing satellite 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan launched a remote sensing satellite on 31 July 2025 from the Xichang Satellite Launch Centre in China. The satellite was developed by Pakistan's national space agency, SUPARCO, together with Chinese partners, and it was the country's fourth Earth observation satellite. It was designed to help with mapping, crop monitoring, disaster management, urban planning and tracking environmental change, giving Pakistan its own regular stream of imagery instead of relying only on foreign data."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Space and technology questions: satellite names, launch site, partner country and uses."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  }
+ ]
+}

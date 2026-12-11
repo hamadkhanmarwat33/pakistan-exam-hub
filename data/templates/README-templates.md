@@ -23,10 +23,24 @@ Type: Revision Note | Important Facts | Formulas | Timeline | Definitions | Prep
 {"id":"pp-001","commission":"PPSC","organization":"Punjab Public Service Commission","exam_slug":"ppsc","post":"Assistant","subject_slug":"general-knowledge","year":2024,"title":"...","pdf_url":null,"online_practice":false,"answer_key_status":"unverified","source_url":"https://official-source.example","verification_status":"unverified","authenticity_note":"How authenticity was checked."}
 ```
 
-## Current affairs entry (add to items[] in data/current-affairs.json — dated + sourced only)
+## Current affairs entry (add to a SPLIT file — never to data/current-affairs.json by hand)
+Split source of truth: `data/current-affairs/<year>/<YYYY-MM>-<type>.json`
+(`-one-liners`, `-mcqs`, `-articles`, `-collection`). Full JSON Schemas with
+placeholder examples: `ca-one-liner.json`, `ca-mcq.json`, `ca-article.json`,
+`ca-monthly-collection.json` in this folder. Article example:
 ```json
-{"id":"ca-001","headline":"...","explanation":"...","category":"pakistan-current-affairs","subcategory":"","event_date":"2026-01-01","publication_date":"2026-01-02","key_facts":["Fact"],"exam_relevance":"Why it matters for CSS/PMS.","source_links":[{"title":"Official source","url":"https://example.gov.pk"}],"verification_status":"verified"}
+{"id":"ca-2026-12-001","record_type":"article","headline":"...","summary":"One or two sentences.","explanation":"...","sections":[{"heading":"What happened","body":"..."}],"category":"pakistan-current-affairs","subcategory":"","topic":"...","event_date":"2026-12-01","publication_date":"2026-12-02","month":12,"year":2026,"key_facts":["Fact"],"exam_relevance":"Why it matters for CSS/PMS.","source_links":[{"title":"Official source","url":"https://example.gov.pk"}],"source_url":"https://example.gov.pk","verification_status":"L1_OFFICIAL","original_or_authorized":"original"}
 ```
+IDs: one-liner `ca-ol-YYYY-MM-NNN`, MCQ `ca-mcq-YYYY-MM-NNN`, article
+`ca-YYYY-MM-NNN`, collection `ca-collection-YYYY-MM`. Verification:
+`L1_OFFICIAL` (official source) | `L2_MULTI_SOURCE` (2+ independent reliable
+sources) | `L3_NEEDS_REVIEW` (held back, never published until re-verified).
+`original_or_authorized`: `original` (own words) or `authorized` (+
+`authorization_note`). Workflow after editing split files (from `site/`):
+`python3 tools/dedup_ca.py && python3 tools/merge_ca.py && python3 tools/validate.py && python3 tools/build.py`.
+`merge_ca.py` writes the publishable-articles-only `data/current-affairs.json`
+that `build.py` renders (L3 held back) plus the light
+`data/current-affairs-index.json`. Rules: `data/current-affairs/PROVENANCE.md`.
 
 ## Notification (add to items[] in data/notifications.json — official source only)
 ```json
@@ -65,8 +79,15 @@ Past-paper template above, plus optional:
 `"topic"`, `"published_date"`, `"review_date"`. Listing + detail pages render automatically.
 
 ## Current affairs / notification
-Templates above; entries render automatically on category + detail pages (current affairs)
+Articles render automatically on category + detail pages (current affairs)
 and homepage + exam page (notifications). Current affairs REQUIRE event_date + source_links.
+One-liners and MCQs live in the split files and are indexed in
+`data/current-affairs-index.json`; only articles are merged into
+`data/current-affairs.json` for the build, so listing pages never load the
+whole CA database. Categories: the 15 Phase-10 categories in
+`data/current-affairs/categories.json` (kept legacy slugs exist for old URLs;
+new records use a Phase-10 category); empty categories show an honest empty
+state, never invented entries.
 
 ## Official syllabus information
 Only mark an exam `syllabus_status` as official when verified from the commission's own

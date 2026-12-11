@@ -1,0 +1,109 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2024,
+ "month": 8,
+ "items": [
+  {
+   "id": "ca-2024-08-001",
+   "record_type": "article",
+   "headline": "Arshad Nadeem wins Pakistan's first individual Olympic gold at Paris 2024",
+   "explanation": "On 8 August 2024 Arshad Nadeem won the men's javelin final at the Paris Olympics with a throw of 92.97 metres, a new Olympic record. It was Pakistan's first Olympic gold in 40 years, its first medal in any sport for 32 years, and the first individual gold and first athletics medal in the country's history. Defending champion Neeraj Chopra of India took silver with 89.45 metres, and Anderson Peters of Grenada took bronze with 88.54 metres. Nadeem also threw 91.79 metres in the final round, the only athlete to pass 90 metres twice.",
+   "summary": "On 8 August 2024 Arshad Nadeem won the men's javelin final at the Paris Olympics with a throw of 92.97 metres, a new Olympic record. It was Pakistan's first Olympic gold in 40 years, its first medal in any sport for 32 years, and the first individual gold and first athletics medal in the country's history. Defending champion Neeraj Chopra of India took silver with 89.45 metres, and Anderson Peters of Grenada took bronze with 88.54 metres. Nadeem also threw 91.79 metres in the final round, the only athlete to pass 90 metres twice.",
+   "category": "sports-current-affairs",
+   "subcategory": "Olympics",
+   "event_date": "2024-08-08",
+   "publication_date": "2024-08-08",
+   "month": 8,
+   "year": 2024,
+   "key_facts": [
+    "Gold: Arshad Nadeem (Pakistan), 92.97 m, Olympic record",
+    "Silver: Neeraj Chopra (India), 89.45 m",
+    "Bronze: Anderson Peters (Grenada), 88.54 m",
+    "Nadeem's final throw: 91.79 m",
+    "First individual Olympic gold for Pakistan; first medal since Barcelona 1992",
+    "Previous Olympic record: 90.57 m by Andreas Thorkildsen, Beijing 2008"
+   ],
+   "exam_relevance": "Landmark Pakistan sports question; also covers Olympic records and South Asian rivalry.",
+   "source_links": [
+    {
+     "title": "World Athletics report",
+     "url": "https://worldathletics.org/news/report/paris-2024-olympics-report-men-javelin"
+    }
+   ],
+   "source_url": "https://worldathletics.org/news/report/paris-2024-olympics-report-men-javelin",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "arshad-nadeem-paris-2024",
+   "topic": "arshad-nadeem-paris-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 8 August 2024 Arshad Nadeem won the men's javelin final at the Paris Olympics with a throw of 92.97 metres, a new Olympic record. It was Pakistan's first Olympic gold in 40 years, its first medal in any sport for 32 years, and the first individual gold and first athletics medal in the country's history. Defending champion Neeraj Chopra of India took silver with 89.45 metres, and Anderson Peters of Grenada took bronze with 88.54 metres. Nadeem also threw 91.79 metres in the final round, the only athlete to pass 90 metres twice."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Gold: Arshad Nadeem (Pakistan), 92.97 m, Olympic record\n• Silver: Neeraj Chopra (India), 89.45 m\n• Bronze: Anderson Peters (Grenada), 88.54 m\n• Nadeem's final throw: 91.79 m\n• First individual Olympic gold for Pakistan; first medal since Barcelona 1992\n• Previous Olympic record: 90.57 m by Andreas Thorkildsen, Beijing 2008"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Landmark Pakistan sports question; also covers Olympic records and South Asian rivalry."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-08-002",
+   "record_type": "article",
+   "headline": "Sheikh Hasina resigns in Bangladesh; Muhammad Yunus heads interim government",
+   "explanation": "After weeks of student-led protests over government job quotas, Bangladesh Prime Minister Sheikh Hasina resigned on 5 August 2024 and left for India. Parliament was dissolved on 6 August, and on 8 August Nobel Peace laureate Muhammad Yunus was sworn in as chief adviser of an interim government, a post carrying the rank of prime minister. Yunus, who won the Nobel Peace Prize in 2006 with Grameen Bank for microcredit work, was proposed by the student movement that led the uprising.",
+   "summary": "After weeks of student-led protests over government job quotas, Bangladesh Prime Minister Sheikh Hasina resigned on 5 August 2024 and left for India. Parliament was dissolved on 6 August, and on 8 August Nobel Peace laureate Muhammad Yunus was sworn in as chief adviser of an interim government, a post carrying the rank of prime minister. Yunus, who won the Nobel Peace Prize in 2006 with Grameen Bank for microcredit work, was proposed by the student movement that led the uprising.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "event_date": "2024-08-08",
+   "publication_date": "2024-08-08",
+   "month": 8,
+   "year": 2024,
+   "key_facts": [
+    "Sheikh Hasina resigned 5 August 2024 after ruling since 2009",
+    "Parliament dissolved 6 August 2024",
+    "Muhammad Yunus sworn in as chief adviser 8 August 2024",
+    "Yunus: Nobel Peace Prize 2006 (with Grameen Bank)",
+    "Protests began over job quotas and grew into a call for Hasina to quit"
+   ],
+   "exam_relevance": "Key South Asia development for Pakistan affairs and international CA papers.",
+   "source_links": [
+    {
+     "title": "The Hindu report",
+     "url": "https://www.thehindu.com/news/international/sheikh-hasinas-ouster-nobel-winner-muhammad-yunus-ready-to-lead-after-hasina-flees/article68493415.ece"
+    }
+   ],
+   "source_url": "https://www.thehindu.com/news/international/sheikh-hasinas-ouster-nobel-winner-muhammad-yunus-ready-to-lead-after-hasina-flees/article68493415.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "bangladesh-2024",
+   "topic": "bangladesh-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "After weeks of student-led protests over government job quotas, Bangladesh Prime Minister Sheikh Hasina resigned on 5 August 2024 and left for India. Parliament was dissolved on 6 August, and on 8 August Nobel Peace laureate Muhammad Yunus was sworn in as chief adviser of an interim government, a post carrying the rank of prime minister. Yunus, who won the Nobel Peace Prize in 2006 with Grameen Bank for microcredit work, was proposed by the student movement that led the uprising."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Sheikh Hasina resigned 5 August 2024 after ruling since 2009\n• Parliament dissolved 6 August 2024\n• Muhammad Yunus sworn in as chief adviser 8 August 2024\n• Yunus: Nobel Peace Prize 2006 (with Grameen Bank)\n• Protests began over job quotas and grew into a call for Hasina to quit"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Key South Asia development for Pakistan affairs and international CA papers."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,315 @@
+{
+ "categories": [
+  {
+   "description": "National politics, government, economy and important national developments.",
+   "name": "Pakistan Current Affairs",
+   "phase10": true,
+   "slug": "pakistan-current-affairs",
+   "subcategories": [
+    "Politics",
+    "Government and Governance",
+    "Judiciary",
+    "Defence and Security",
+    "Provinces",
+    "Parliament and Legislation",
+    "Elections",
+    "Provincial Governments",
+    "Government Formation",
+    "Parliament",
+    "Judiciary and Elections",
+    "Constitution",
+    "Security",
+    "Politics and Security",
+    "Constitution and Provinces",
+    "Defence"
+   ]
+  },
+  {
+   "description": "Global developments affecting Pakistan and the region.",
+   "name": "International Current Affairs",
+   "phase10": true,
+   "slug": "international-current-affairs",
+   "subcategories": [
+    "Global Politics",
+    "Conflicts",
+    "Diplomacy",
+    "Regional Developments",
+    "Deaths of Leaders",
+    "South Asia",
+    "US Election",
+    "Middle East",
+    "East Asia"
+   ]
+  },
+  {
+   "description": "Relations between states, alliances, diplomacy and Pakistan's place in the world.",
+   "name": "International Relations",
+   "phase10": true,
+   "slug": "international-relations",
+   "subcategories": [
+    "Bilateral Relations",
+    "Multilateral Relations",
+    "Diplomacy",
+    "Pakistan and the World"
+   ]
+  },
+  {
+   "description": "Pakistan's budget, trade, energy, banking, agriculture and industry.",
+   "name": "Pakistan Economy",
+   "phase10": true,
+   "slug": "pakistan-economy",
+   "subcategories": [
+    "Budget and Fiscal Policy",
+    "Trade",
+    "Energy",
+    "Banking and Finance",
+    "Agriculture",
+    "Industry",
+    "IMF Programme",
+    "Federal Budget",
+    "IMF programme",
+    "Federal budget",
+    "IMF and monetary policy",
+    "Privatisation",
+    "External Support",
+    "Fiscal and External Sector",
+    "Digital Economy and Ratings"
+   ]
+  },
+  {
+   "description": "Global trade, international financial institutions, markets and development economics.",
+   "name": "International Economy",
+   "phase10": true,
+   "slug": "international-economy",
+   "subcategories": [
+    "Global Trade",
+    "IMF and World Bank",
+    "Global Markets",
+    "Development Economics",
+    "Trade"
+   ]
+  },
+  {
+   "description": "Pakistan's foreign policy, regional policy and relations with major powers.",
+   "name": "Foreign Policy",
+   "phase10": true,
+   "slug": "foreign-policy",
+   "subcategories": [
+    "Pakistan Foreign Policy",
+    "Regional Policy",
+    "Great Power Relations",
+    "Diaspora",
+    "Pakistan-Iran Relations",
+    "SCO",
+    "Pakistan-India",
+    "Pakistan-US relations",
+    "Summits",
+    "Defence agreements",
+    "Diplomacy - WEF",
+    "Pakistan-China Relations",
+    "Defence Agreements",
+    "United Nations"
+   ]
+  },
+  {
+   "description": "UN, OIC, SAARC, SCO, IMF, World Bank and other bodies.",
+   "name": "International Organizations",
+   "phase10": true,
+   "slug": "international-organizations",
+   "subcategories": [
+    "United Nations",
+    "OIC",
+    "SAARC",
+    "SCO",
+    "IMF and World Bank",
+    "Commonwealth",
+    "Other Bodies",
+    "UN Security Council",
+    "ECO",
+    "Human Development"
+   ]
+  },
+  {
+   "description": "Key appointments in Pakistan and internationally — heads of state, judges, chiefs, governors and institutional leaders.",
+   "name": "Important Appointments",
+   "phase10": true,
+   "slug": "important-appointments",
+   "subcategories": [
+    "Pakistan Appointments",
+    "International Appointments",
+    "Judiciary Appointments",
+    "Military Appointments",
+    "Defence"
+   ]
+  },
+  {
+   "description": "Nobel Prizes, national awards, international honours and major prizes.",
+   "name": "Awards and Honours",
+   "phase10": true,
+   "slug": "awards-and-honours",
+   "subcategories": [
+    "Nobel Prizes",
+    "National Awards",
+    "International Awards",
+    "Sports Awards"
+   ]
+  },
+  {
+   "description": "International and regional summits, conferences and Pakistan-hosted events.",
+   "name": "Summits and Conferences",
+   "phase10": true,
+   "slug": "summits-and-conferences",
+   "subcategories": [
+    "International Summits",
+    "Regional Summits",
+    "Pakistan-Hosted Events",
+    "COP and Climate Summits"
+   ]
+  },
+  {
+   "description": "Discoveries, space, IT and innovation.",
+   "name": "Science and Technology",
+   "phase10": true,
+   "slug": "science-and-technology",
+   "subcategories": [
+    "Space",
+    "Information Technology",
+    "Health and Medicine",
+    "Innovation",
+    "Defence Technology",
+    "Space programme",
+    "Telecom - 5G",
+    "Space - Satellites"
+   ]
+  },
+  {
+   "description": "Major sporting events, results and appointments in Pakistan and the world.",
+   "name": "Sports CA",
+   "phase10": true,
+   "slug": "sports-current-affairs",
+   "subcategories": [
+    "Cricket",
+    "Hockey",
+    "Football",
+    "Olympics",
+    "Pakistan Sports",
+    "Cricket - PSL",
+    "Football - World Cup"
+   ]
+  },
+  {
+   "description": "Climate change, natural disasters, conservation, water and pollution.",
+   "name": "Climate and Environment",
+   "phase10": true,
+   "slug": "climate-and-environment",
+   "subcategories": [
+    "Climate Change",
+    "Natural Disasters",
+    "Conservation",
+    "Water",
+    "Pollution",
+    "Climate Summits",
+    "Floods and climate",
+    "Climate summits"
+   ]
+  },
+  {
+   "description": "Significant dated events in Pakistan and worldwide, anniversaries and historic firsts.",
+   "name": "Important Events",
+   "phase10": true,
+   "slug": "important-events",
+   "subcategories": [
+    "National Events",
+    "International Events",
+    "Anniversaries",
+    "Historic Firsts"
+   ]
+  },
+  {
+   "description": "Bilateral and multilateral agreements, treaties and trade deals.",
+   "name": "Important Agreements and Treaties",
+   "phase10": true,
+   "slug": "agreements-and-treaties",
+   "subcategories": [
+    "Bilateral Agreements",
+    "Multilateral Treaties",
+    "Trade Agreements",
+    "Climate Agreements"
+   ]
+  },
+  {
+   "description": "Elections, conflicts, diplomacy and power politics.",
+   "legacy": true,
+   "name": "World Politics",
+   "phase10": false,
+   "slug": "world-politics",
+   "subcategories": [
+    "Elections",
+    "Conflicts",
+    "Diplomacy"
+   ]
+  },
+  {
+   "description": "Pakistan economy, budgets, trade, energy and finance.",
+   "legacy": true,
+   "name": "Economy",
+   "phase10": false,
+   "slug": "economy",
+   "subcategories": [
+    "Pakistan Economy",
+    "Budgets",
+    "Trade"
+   ]
+  },
+  {
+   "description": "Climate change, natural disasters and conservation.",
+   "legacy": true,
+   "name": "Environment",
+   "phase10": false,
+   "slug": "environment",
+   "subcategories": [
+    "Climate Change",
+    "Conservation"
+   ]
+  },
+  {
+   "description": "Significant dated events inside Pakistan.",
+   "legacy": true,
+   "name": "Important National Events",
+   "phase10": false,
+   "slug": "important-national-events",
+   "subcategories": [
+    "Politics",
+    "National Days"
+   ]
+  },
+  {
+   "description": "Significant dated events worldwide.",
+   "legacy": true,
+   "name": "Important International Events",
+   "phase10": false,
+   "slug": "important-international-events",
+   "subcategories": [
+    "Global Events"
+   ]
+  }
+ ],
+ "note": "Canonical current-affairs category registry. build.py CA_CATS must list exactly these slugs (same names, same order for the Phase-10 set first, then the kept legacy slugs); tools/validate_ca.py cross-checks the two. The 15 Phase-10 categories are the first 15 entries. Legacy slugs (world-politics, economy, environment, important-national-events, important-international-events) are kept only so already-published category URLs keep working — new records must use a Phase-10 category. No category page is published without content: build.py renders an honest empty state ('No verified entries ... yet') for empty categories. Subcategories are advisory groupings; a record's subcategory, when set, must be listed under its category here.",
+ "phase10_categories": [
+  "pakistan-current-affairs",
+  "international-current-affairs",
+  "international-relations",
+  "pakistan-economy",
+  "international-economy",
+  "foreign-policy",
+  "international-organizations",
+  "important-appointments",
+  "awards-and-honours",
+  "summits-and-conferences",
+  "science-and-technology",
+  "sports-current-affairs",
+  "climate-and-environment",
+  "important-events",
+  "agreements-and-treaties"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 5,
+ "items": [
+  {
+   "id": "ca-2026-05-001",
+   "record_type": "article",
+   "headline": "IMF Board completes Pakistan's third EFF review and releases about $1.3 billion",
+   "explanation": "On 8 May 2026 the IMF Executive Board completed the third review of Pakistan's Extended Fund Facility and the second review of its Resilience and Sustainability Facility, clearing an immediate disbursement of about $1.1 billion (SDR 760 million) under the EFF and about $220 million (SDR 154 million) under the RSF. The State Bank confirmed on 13 May that it had received SDR 914 million, about $1.3 billion, which lifted its foreign exchange reserves above $17 billion. Total disbursements under the two arrangements reached about $4.8 billion. The decision followed the staff-level agreement reached on 27 March after the mission led by Iva Petrova.",
+   "summary": "On 8 May 2026 the IMF Executive Board completed the third review of Pakistan's Extended Fund Facility and the second review of its Resilience and Sustainability Facility, clearing an immediate disbursement of about $1.1 billion (SDR 760 million) under the EFF and about $220 million (SDR 154 million) under the RSF. The State Bank confirmed on 13 May that it had received SDR 914 million, about $1.3 billion, which lifted its foreign exchange reserves above $17 billion. Total disbursements under the two arrangements reached about $4.8 billion. The decision followed the staff-level agreement reached on 27 March after the mission led by Iva Petrova.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2026-05-08",
+   "publication_date": "2026-05-08",
+   "month": 5,
+   "year": 2026,
+   "key_facts": [
+    "IMF Executive Board completed the reviews on 8 May 2026",
+    "About $1.1 billion (SDR 760m) under the EFF; about $220 million (SDR 154m) under the RSF",
+    "State Bank received SDR 914 million (about $1.3 billion) on 13 May 2026",
+    "Reserves rose above $17 billion after the inflow",
+    "Total disbursements under the EFF and RSF reached about $4.8 billion",
+    "EFF is a 37-month, $7 billion arrangement approved 25 September 2024"
+   ],
+   "exam_relevance": "The payoff of the February-March review cycle; know the Board date and both amounts.",
+   "source_links": [
+    {
+     "title": "IMF Country Report No. 26/101 (May 2026)",
+     "url": "https://Finance.gov.pk/mefp/imf_country_report_may2026.pdf"
+    }
+   ],
+   "source_url": "https://Finance.gov.pk/mefp/imf_country_report_may2026.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-board-approval-2026",
+   "topic": "imf-board-approval-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Board's approval turned the March staff-level agreement into money. The IMF said the decision followed discussions that ended on 2 March and a staff report completed on 23 April 2026. The funds were reflected in the State Bank's reserves for the week ending 15 May 2026."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The disbursement arrived while inflation was climbing again - CPI reached 11.7 percent in May - and while the Middle East war was pushing up energy costs, so the reserves cushion mattered for the budget presented a month later. It also kept the EFF on track after the revenue shortfall flagged during the review."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Board date 8 May 2026; $1.1 billion plus $220 million; SBP receipt 13 May 2026; total about $4.8 billion."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-05-002",
+   "record_type": "article",
+   "headline": "Prime Minister Shehbaz Sharif visits China and Pakistan-China business ties deepen in Hangzhou",
+   "explanation": "Prime Minister Muhammad Shehbaz Sharif made a four-day official visit to China from 23 to 26 May 2026. The centrepiece was the Pakistan-China Business-to-Business Investment Conference held in Hangzhou on 24 May 2026, and on 25 May the two sides signed a major agreement aimed at strengthening bilateral ties and economic cooperation. The Foreign Office described the visit as producing a new broad consensus on the strategic partnership, and the Prime Minister's office said China renewed its support for Pakistan's peace efforts in the region.",
+   "summary": "Prime Minister Muhammad Shehbaz Sharif made a four-day official visit to China from 23 to 26 May 2026. The centrepiece was the Pakistan-China Business-to-Business Investment Conference held in Hangzhou on 24 May 2026, and on 25 May the two sides signed a major agreement aimed at strengthening bilateral ties and economic cooperation. The Foreign Office described the visit as producing a new broad consensus on the strategic partnership, and the Prime Minister's office said China renewed its support for Pakistan's peace efforts in the region.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-China Relations",
+   "event_date": "2026-05-23",
+   "publication_date": "2026-05-23",
+   "month": 5,
+   "year": 2026,
+   "key_facts": [
+    "Official visit to China 23-26 May 2026, arriving in Hangzhou",
+    "Pakistan-China Business-to-Business (B2B) Investment Conference, Hangzhou, 24 May 2026",
+    "Major Pakistan-China agreement signed 25 May 2026 on bilateral ties and economic cooperation",
+    "Visit described as reaching a new broad consensus on strengthening the strategic partnership",
+    "China renewed support for Pakistan's peace efforts, including its US-Iran mediation role"
+   ],
+   "exam_relevance": "A standard foreign-policy exam topic: visit dates, venue city and the B2B conference.",
+   "source_links": [
+    {
+     "title": "Pakistan Current Affairs May 2026 archive (Tribune reports summarised)",
+     "url": "https://mcqsplanet.com/category/pakistan-current-affair/pakistan-current-affairs-may-2026/"
+    }
+   ],
+   "source_url": "https://mcqsplanet.com/category/pakistan-current-affair/pakistan-current-affairs-may-2026/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pm-china-visit-2026",
+   "topic": "pm-china-visit-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Prime Minister travelled to Hangzhou for the four-day visit, with the B2B investment conference as its business centrepiece. The conference brought Pakistani and Chinese firms together to deepen investment links, and the agreement signed on 25 May set out a wider push on economic cooperation."
+    },
+    {
+     "heading": "The wider setting",
+     "body": "The visit came weeks after the IMF Board released about $1.3 billion to Pakistan and while Islamabad was mediating between the United States and Iran. China publicly backed Pakistan's peace efforts, and the two sides framed the trip as a renewal of their strategic partnership rather than a routine call."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Dates 23-26 May 2026; city Hangzhou; B2B conference 24 May; agreement 25 May."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  }
+ ]
+}

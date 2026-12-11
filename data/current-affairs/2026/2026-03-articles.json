@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 3,
+ "items": [
+  {
+   "id": "ca-2026-03-001",
+   "record_type": "article",
+   "headline": "Pakistan sells 5G spectrum for $507 million as Jazz, Ufone and Zong share 480 MHz",
+   "explanation": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
+   "summary": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
+   "category": "science-and-technology",
+   "subcategory": "Telecom - 5G",
+   "event_date": "2026-03-10",
+   "publication_date": "2026-03-10",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "Auction held 10 March 2026; assignment stage concluded 12 March 2026",
+    "480 MHz sold of 597.2 MHz offered, across the 700, 1800, 2100, 2300, 2600 and 3500 MHz bands",
+    "Total raised $509.6 million (about Rs142.6 billion); $507 million at the end of bidding",
+    "Jazz 190 MHz ($239.38m), Ufone 180 MHz ($156.75m), Zong 110 MHz ($113.47m)",
+    "Commercial 5G launched 19 March 2026 by Jazz and Zong",
+    "First spectrum auction in 12 years, since the 3G/4G auction"
+   ],
+   "exam_relevance": "A first for Pakistan's telecom sector: auction date, amounts, band shares and launch date.",
+   "source_links": [
+    {
+     "title": "PTA official announcement, 12 March 2026",
+     "url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14"
+    }
+   ],
+   "source_url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "5g-spectrum-auction-2026",
+   "topic": "5g-spectrum-auction-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Three operators - Jazz, Zong and Ufone - bid in a two-stage clock auction run by the PTA. The 2600 MHz band drew the fiercest contest and sold out completely, with Jazz taking 70 MHz and its rivals 60 MHz each. In the 3500 MHz band, the global standard for 5G, Ufone dominated with 120 MHz against 50 MHz each for Jazz and Zong. The 1800 and 2100 MHz bands found no buyers."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The sale had been held up for years while the Ufone-Telenor merger was settled, so its completion cleared the way for commercial 5G. The government set the rollout expectation at five major cities within five to six months, and the proceeds - payable after a one-year period under the terms reported - added a large one-off receipt to the exchequer."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember 10 March 2026, 480 MHz, $507-509.6 million, and the split 190-180-110 for Jazz, Ufone and Zong."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-03-002",
+   "record_type": "article",
+   "headline": "Pakistan and the IMF reach staff-level agreement on the third EFF review, unlocking about $1.2 billion",
+   "explanation": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
+   "summary": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2026-03-27",
+   "publication_date": "2026-03-27",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "Staff-level agreement reached 27 March 2026, announced 28 March 2026",
+    "Third review of the 37-month EFF; second review of the 28-month RSF",
+    "IMF mission led by Iva Petrova; talks 25 February to 2 March 2026",
+    "About $1.0 billion (SDR 760m) under the EFF and about $210 million (SDR 154m) under the RSF on Board approval",
+    "Total disbursements under both arrangements to reach about $4.5 billion",
+    "Budget outline agreed, including an FBR target of about Rs15.08 trillion for FY2026-27"
+   ],
+   "exam_relevance": "The bridge between the February mission and the May Board approval; know the date and the two amounts.",
+   "source_links": [
+    {
+     "title": "IMF press release No. 26/095, 28 March 2026",
+     "url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf"
+    }
+   ],
+   "source_url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-staff-level-agreement-2026",
+   "topic": "imf-staff-level-agreement-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The mission that had arrived on 25 February finished its work in early March and kept talking virtually until the agreement was struck on 27 March. IMF staff said Pakistan's economic programme was entrenching macroeconomic stability and rebuilding market confidence, while noting that the deal still needed Executive Board approval."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The agreement kept the $7 billion programme on track and, unusually, also locked in the shape of the next federal budget before it was presented in June. The final budget later set the FBR target slightly higher, at Rs15.264 trillion, so the March figure is the negotiation-stage number."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Date 27 March 2026; amounts $1.0 billion plus $210 million; total disbursements about $4.5 billion; mission chief Iva Petrova."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  }
+ ]
+}

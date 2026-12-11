@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2025,
+ "month": 1,
+ "items": [
+  {
+   "id": "ca-2025-01-002",
+   "headline": "Pakistan launches its first indigenous electro-optical satellite, PRSC-EO1",
+   "explanation": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites.",
+   "category": "science-and-technology",
+   "subcategory": "Space programme",
+   "event_date": "2025-01-17",
+   "publication_date": "2025-01-17",
+   "key_facts": [
+    "PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.",
+    "Launch vehicle was the Long March 2D (LM-2D) rocket.",
+    "Pakistan's first indigenous electro-optical satellite, built by SUPARCO.",
+    "Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.",
+    "Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
+   ],
+   "exam_relevance": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams.",
+   "source_links": [
+    {
+     "title": "SUPARCO - PRSC-EO1 Satellite",
+     "url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html"
+    },
+    {
+     "title": "China launches Pakistani satellite - Xinhua",
+     "url": "https://english.www.gov.cn/english.www.gov.cn/news/202501/17/content_WS678a06ddc6d0868f4e8eee88.html"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "prsc-eo1-satellite",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. ",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.\n• Launch vehicle was the Long March 2D (LM-2D) rocket.\n• Pakistan's first indigenous electro-optical satellite, built by SUPARCO.\n• Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.\n• Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams."
+    }
+   ],
+   "topic": "Space programme"
+  },
+  {
+   "id": "ca-2025-01-001",
+   "headline": "Pakistan begins its eighth term on the UN Security Council (2025-26)",
+   "explanation": "On 1 January 2025, Pakistan began a two-year term as a non-permanent member of the United Nations Security Council, its eighth term on the Council. Pakistan had been elected in June 2024 with 182 of the 193 votes cast in the UN General Assembly. The other new members joining at the same time were Denmark, Greece, Panama and Somalia. As a non-permanent member Pakistan has no veto, but it takes part in all Council decisions on peace and security and holds the rotating presidency in turn - its presidency fell in July 2025. Pakistan's earlier terms were in 1952-53, 1968-69, 1976-77, 1983-84, 1993-94, 2003-04 and 2012-13.",
+   "category": "international-organizations",
+   "subcategory": "UN Security Council",
+   "event_date": "2025-01-01",
+   "publication_date": "2025-01-01",
+   "key_facts": [
+    "Term began 1 January 2025, runs to December 2026.",
+    "Eighth term as a non-permanent member; elected with 182 of 193 votes in June 2024.",
+    "Other new members in January 2025: Denmark, Greece, Panama, Somalia.",
+    "Pakistan held the Council presidency in July 2025 under monthly rotation.",
+    "The Council has 15 members: 5 permanent and 10 non-permanent."
+   ],
+   "exam_relevance": "UNSC membership, voting and presidency are standard questions in CSS, PMS and one-paper exams.",
+   "source_links": [
+    {
+     "title": "ISSI - Pakistan Joins the UNSC 2025-2026",
+     "url": "https://issi.org.pk/wp-content/uploads/2025/01/IB_Mahrukh_Jan_25_2025.pdf"
+    },
+    {
+     "title": "Pakistan begins two-year UNSC term",
+     "url": "https://www.thenews.com.pk/latest/1268074-pakistan-begins-two-year-unsc-term-reaffirms-commitment-to-kashmir-afghanistan"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://issi.org.pk/wp-content/uploads/2025/01/IB_Mahrukh_Jan_25_2025.pdf",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-unsc-term-2025-26",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 1 January 2025, Pakistan began a two-year term as a non-permanent member of the United Nations Security Council, its eighth term on the Council. Pakistan had been elected in June 2024 with 182 of the 193 votes cast in the UN General Assembly. The other new members joining at the same time were De",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 1 January 2025, Pakistan began a two-year term as a non-permanent member of the United Nations Security Council, its eighth term on the Council. Pakistan had been elected in June 2024 with 182 of the 193 votes cast in the UN General Assembly. The other new members joining at the same time were Denmark, Greece, Panama and Somalia. As a non-permanent member Pakistan has no veto, but it takes part in all Council decisions on peace and security and holds the rotating presidency in turn - its presidency fell in July 2025. Pakistan's earlier terms were in 1952-53, 1968-69, 1976-77, 1983-84, 1993-94, 2003-04 and 2012-13."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Term began 1 January 2025, runs to December 2026.\n• Eighth term as a non-permanent member; elected with 182 of 193 votes in June 2024.\n• Other new members in January 2025: Denmark, Greece, Panama, Somalia.\n• Pakistan held the Council presidency in July 2025 under monthly rotation.\n• The Council has 15 members: 5 permanent and 10 non-permanent."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "UNSC membership, voting and presidency are standard questions in CSS, PMS and one-paper exams."
+    }
+   ],
+   "topic": "UN Security Council"
+  }
+ ]
+}

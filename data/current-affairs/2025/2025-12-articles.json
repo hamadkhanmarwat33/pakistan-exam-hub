@@ -1,0 +1,99 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2025,
+ "month": 12,
+ "items": [
+  {
+   "id": "ca-2025-12-002",
+   "record_type": "article",
+   "headline": "IMF approves $1.2 billion for Pakistan and the State Bank cuts its rate, December 2025",
+   "explanation": "The IMF Executive Board completed its reviews of Pakistan's Extended Fund Facility and Resilience and Sustainability Facility in December 2025, approving about 1.2 billion US dollars in disbursements, which reached the State Bank on 9 December. The money — about 1 billion dollars under the Extended Fund Facility and about 200 million under the climate-focused Resilience and Sustainability Facility — lifted the State Bank's foreign-exchange reserves above 15.8 billion dollars. Days later, on 15 December, the State Bank's Monetary Policy Committee cut the policy rate by 50 basis points to 10.5 percent, citing inflation inside its 5 to 7 percent target range during July-November and a need to support growth.",
+   "summary": "The IMF Executive Board completed its reviews of Pakistan's Extended Fund Facility and Resilience and Sustainability Facility in December 2025, approving about 1.2 billion US dollars in disbursements, which reached the State Bank on 9 December. The money — about 1 billion dollars under the Extended Fund Facility and about 200 million under the climate-focused Resilience and Sustainability Facility — lifted the State Bank's foreign-exchange reserves above 15.8 billion dollars. Days later, on 15 December, the State Bank's Monetary Policy Committee cut the policy rate by 50 basis points to 10.5 percent, citing inflation inside its 5 to 7 percent target range during July-November and a need to support growth.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF and monetary policy",
+   "event_date": "2025-12-15",
+   "publication_date": "2025-12-15",
+   "month": 12,
+   "year": 2025,
+   "key_facts": [
+    "IMF approval: about $1.2 billion, disbursed 9 December 2025.",
+    "About $1 billion under the EFF and about $200 million under the RSF.",
+    "SBP reserves rose above $15.8 billion after the IMF receipt.",
+    "SBP cut the policy rate by 50 basis points to 10.5 percent on 15 December 2025.",
+    "Inflation averaged within the 5-7 percent target range in July-November FY26."
+   ],
+   "exam_relevance": "IMF tranches, reserve levels and policy-rate moves are staple economy questions.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://archive.sbp.org.pk/press/2025/Pr-15-Dec-2025.pdf"
+    }
+   ],
+   "source_url": "https://archive.sbp.org.pk/press/2025/Pr-15-Dec-2025.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-pakistan-december-2025",
+   "topic": "IMF tranche December 2025 Pakistan",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The IMF Executive Board completed its reviews of Pakistan's Extended Fund Facility and Resilience and Sustainability Facility in December 2025, approving about 1.2 billion US dollars in disbursements, which reached the State Bank on 9 December. The money — about 1 billion dollars under the Extended Fund Facility and about 200 million under the climate-focused Resilience and Sustainability Facility — lifted the State Bank's foreign-exchange reserves above 15.8 billion dollars. Days later, on 15 December, the State Bank's Monetary Policy Committee cut the policy rate by 50 basis points to 10.5 percent, citing inflation inside its 5 to 7 percent target range during July-November and a need to support growth."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "IMF tranches, reserve levels and policy-rate moves are staple economy questions."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-2025-12-001",
+   "record_type": "article",
+   "headline": "Field Marshal Asim Munir becomes Pakistan's first Chief of Defence Forces",
+   "explanation": "Field Marshal Syed Asim Munir assumed office as Pakistan's first Chief of Defence Forces on 5 December 2025, a post created by the 27th Constitutional Amendment passed the previous month. The new role unified command of the armed forces under one office, with a five-year term. Munir continued as Chief of Army Staff alongside the new role. The appointment was one of the most consequential institutional changes of the year, alongside the creation of the Federal Constitutional Court, and it drew both praise from the government and criticism from the opposition, which linked it to the wider concentration of authority under the amendment.",
+   "summary": "Field Marshal Syed Asim Munir assumed office as Pakistan's first Chief of Defence Forces on 5 December 2025, a post created by the 27th Constitutional Amendment passed the previous month. The new role unified command of the armed forces under one office, with a five-year term. Munir continued as Chief of Army Staff alongside the new role. The appointment was one of the most consequential institutional changes of the year, alongside the creation of the Federal Constitutional Court, and it drew both praise from the government and criticism from the opposition, which linked it to the wider concentration of authority under the amendment.",
+   "category": "important-appointments",
+   "subcategory": "Defence",
+   "event_date": "2025-12-05",
+   "publication_date": "2025-12-05",
+   "month": 12,
+   "year": 2025,
+   "key_facts": [
+    "Asim Munir became the first Chief of Defence Forces on 5 December 2025.",
+    "The post was created by the 27th Constitutional Amendment.",
+    "Term of the post: five years.",
+    "Munir remained Chief of Army Staff as well."
+   ],
+   "exam_relevance": "First holders of new offices are classic one-liner and MCQ material.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://english.aaj.tv/pakistan/2025-12-02"
+    }
+   ],
+   "source_url": "https://english.aaj.tv/pakistan/2025-12-02",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "chief-of-defence-forces-pakistan",
+   "topic": "Chief of Defence Forces Pakistan 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Field Marshal Syed Asim Munir assumed office as Pakistan's first Chief of Defence Forces on 5 December 2025, a post created by the 27th Constitutional Amendment passed the previous month. The new role unified command of the armed forces under one office, with a five-year term. Munir continued as Chief of Army Staff alongside the new role. The appointment was one of the most consequential institutional changes of the year, alongside the creation of the Federal Constitutional Court, and it drew both praise from the government and criticism from the opposition, which linked it to the wider concentration of authority under the amendment."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "First holders of new offices are classic one-liner and MCQ material."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 12,
+ "items": [
+  {
+   "id": "ca-2026-12-002",
+   "headline": "Pakistan takes the ECO chair as the 18th ECO Summit meets in Tehran",
+   "explanation": "The 18th Summit of the Economic Cooperation Organization was held in Tehran on 4 December 2026 under the theme Prosperous ECO Region through Stronger Solidarity and Integration. Prime Minister Shehbaz Sharif attended, met Iranian President Masoud Pezeshkian on the sidelines, and presented Pakistan's position on regional and global challenges, reaffirming commitment to the ECO Strategic Goals of Economic Cooperation 2035 adopted at the 30th Council of Ministers meeting in Islamabad on 15-16 November. Pakistan assumed the ECO chairmanship for 2026-27, under the theme Reviving Regionalism for a Resilient ECO, and will host the next ECO summit. The ten-member bloc comprises Pakistan, Iran, Turkiye, Azerbaijan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan and Afghanistan.",
+   "category": "international-organizations",
+   "subcategory": "ECO",
+   "event_date": "2026-12-04",
+   "publication_date": "2026-12-04",
+   "key_facts": [
+    "18th ECO Summit: Tehran, 4 December 2026; theme Prosperous ECO Region through Stronger Solidarity and Integration",
+    "Pakistan assumed the ECO chairmanship for 2026-27 and will host the next summit",
+    "Chairmanship theme: Reviving Regionalism for a Resilient ECO",
+    "30th ECO Council of Ministers met in Islamabad 15-16 November 2026; adopted Strategic Goals of Economic Cooperation 2035",
+    "ECO has ten members: Pakistan, Iran, Turkiye, Azerbaijan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan and Afghanistan"
+   ],
+   "exam_relevance": "Covers summit, venue, theme, chair and membership in one place; the standard format for organisation questions.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.nation.com.pk/03-Dec-2026/pm-shehbaz-represent-pakistan-18th-eco-summit-tehran-today"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.nation.com.pk/03-Dec-2026/pm-shehbaz-represent-pakistan-18th-eco-summit-tehran-today",
+   "review_date": "2026-12-11",
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "eco",
+   "month": 12,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "The 18th Summit of the Economic Cooperation Organization was held in Tehran on 4 December 2026 under the theme Prosperous ECO Region through Stronger Solidarity and Integration. Prime Minister Shehbaz Sharif attended, met Iranian President Masoud Pezeshkian on the sidelines, and presented Pakistan's",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 18th Summit of the Economic Cooperation Organization was held in Tehran on 4 December 2026 under the theme Prosperous ECO Region through Stronger Solidarity and Integration. Prime Minister Shehbaz Sharif attended, met Iranian President Masoud Pezeshkian on the sidelines, and presented Pakistan's position on regional and global challenges, reaffirming commitment to the ECO Strategic Goals of Economic Cooperation 2035 adopted at the 30th Council of Ministers meeting in Islamabad on 15-16 November. Pakistan assumed the ECO chairmanship for 2026-27, under the theme Reviving Regionalism for a Resilient ECO, and will host the next ECO summit. The ten-member bloc comprises Pakistan, Iran, Turkiye, Azerbaijan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan and Afghanistan."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• 18th ECO Summit: Tehran, 4 December 2026; theme Prosperous ECO Region through Stronger Solidarity and Integration\n• Pakistan assumed the ECO chairmanship for 2026-27 and will host the next summit\n• Chairmanship theme: Reviving Regionalism for a Resilient ECO\n• 30th ECO Council of Ministers met in Islamabad 15-16 November 2026; adopted Strategic Goals of Economic Cooperation 2035\n• ECO has ten members: Pakistan, Iran, Turkiye, Azerbaijan, Kazakhstan, Kyrgyzstan, Tajikistan, Turkmenistan, Uzbekistan and Afghanistan"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Covers summit, venue, theme, chair and membership in one place; the standard format for organisation questions."
+    }
+   ],
+   "topic": "ECO"
+  },
+  {
+   "id": "ca-2026-12-001",
+   "headline": "UNDP moves Pakistan back to medium human development in its 2026 report",
+   "explanation": "The United Nations Development Programme's 2026 Human Development Report, titled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, was released on 1-2 December 2026. It placed Pakistan 166th among 193 countries with a Human Development Index value of 0.560, up from 0.544 and 168th in the 2025 report, moving Pakistan from the low to the medium human development category. The medium band runs from 0.550 to 0.700, so Pakistan sits just above its lower edge. The report also showed how far inequality pulls the result down: adjusted for inequality, Pakistan's HDI falls by 33.9 percent to 0.370. Its Gender Inequality Index placed Pakistan 152nd among 181 countries, and 38.3 percent of the population lives in multidimensional poverty.",
+   "category": "international-organizations",
+   "subcategory": "Human Development",
+   "event_date": "2026-12-02",
+   "publication_date": "2026-12-02",
+   "key_facts": [
+    "UNDP Human Development Report 2026 released 1-2 December 2026; title Thriving Together",
+    "Pakistan: rank 166 of 193; HDI value 0.560, up from 0.544; previous rank 168",
+    "Category: medium human development (band 0.550 to 0.700), after several years in the low category",
+    "Inequality-adjusted HDI: 0.370, a fall of 33.9 percent",
+    "Gender Inequality Index: 152nd of 181; multidimensional poverty: 38.3 percent of the population"
+   ],
+   "exam_relevance": "A reports-and-indices staple: rank, value, category change and the inequality adjustment are the four facts examiners ask for.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.undp.org/pakistan/press-releases/global-human-development-progress-derailed-warns-undps-2026-human-development-report"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.undp.org/pakistan/press-releases/global-human-development-progress-derailed-warns-undps-2026-human-development-report",
+   "review_date": "2026-12-11",
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "human-development",
+   "month": 12,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "The United Nations Development Programme's 2026 Human Development Report, titled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, was released on 1-2 December 2026. It placed Pakistan 166th among 193 countries with a Human Development Index value of 0.560, up fr",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The United Nations Development Programme's 2026 Human Development Report, titled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, was released on 1-2 December 2026. It placed Pakistan 166th among 193 countries with a Human Development Index value of 0.560, up from 0.544 and 168th in the 2025 report, moving Pakistan from the low to the medium human development category. The medium band runs from 0.550 to 0.700, so Pakistan sits just above its lower edge. The report also showed how far inequality pulls the result down: adjusted for inequality, Pakistan's HDI falls by 33.9 percent to 0.370. Its Gender Inequality Index placed Pakistan 152nd among 181 countries, and 38.3 percent of the population lives in multidimensional poverty."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• UNDP Human Development Report 2026 released 1-2 December 2026; title Thriving Together\n• Pakistan: rank 166 of 193; HDI value 0.560, up from 0.544; previous rank 168\n• Category: medium human development (band 0.550 to 0.700), after several years in the low category\n• Inequality-adjusted HDI: 0.370, a fall of 33.9 percent\n• Gender Inequality Index: 152nd of 181; multidimensional poverty: 38.3 percent of the population"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A reports-and-indices staple: rank, value, category change and the inequality adjustment are the four facts examiners ask for."
+    }
+   ],
+   "topic": "Human Development"
+  }
+ ]
+}

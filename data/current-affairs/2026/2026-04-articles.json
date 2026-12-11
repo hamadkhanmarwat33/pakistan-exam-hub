@@ -1,0 +1,114 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 4,
+ "items": [
+  {
+   "id": "ca-2026-04-002",
+   "record_type": "article",
+   "headline": "Pakistan launches its home-built EO-3 Earth observation satellite from China",
+   "explanation": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
+   "summary": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
+   "category": "science-and-technology",
+   "subcategory": "Space - Satellites",
+   "event_date": "2026-04-25",
+   "publication_date": "2026-04-25",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Launched 25 April 2026 from Taiyuan Satellite Launch Centre, China",
+    "Developed by SUPARCO; also named PRSC-EO3",
+    "Carried by a Long March-6 rocket; 640th flight of the Long March series",
+    "Electro-optical Earth observation satellite for high-resolution imaging",
+    "Completed the three-satellite PRSC-EOS constellation (EO1 Jan 2025, EO2 Feb 2026, EO3 Apr 2026)"
+   ],
+   "exam_relevance": "Space milestones are frequent exam questions; know the satellite, launcher, site and date.",
+   "source_links": [
+    {
+     "title": "MOFA press release, 25 April 2026",
+     "url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone"
+    }
+   ],
+   "source_url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "eo3-satellite-2026",
+   "topic": "eo3-satellite-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "EO-3 lifted off at 8:15 pm Beijing time on Saturday 25 April 2026 and was placed in its planned low Earth orbit. The Foreign Office called it another significant milestone in Pakistan's space capabilities, and the Prime Minister praised the professional excellence of SUPARCO's engineers and scientists."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "EO-3 is described as indigenous and is Pakistan's largest domestically developed satellite to date, carrying experimental systems including a multi-geometry imaging module and an onboard AI-powered data processing unit. Finishing the three-satellite electro-optical constellation gives Pakistan a fuller home-grown remote-sensing layer instead of relying on a single satellite."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Date 25 April 2026; launcher Long March-6; site Taiyuan; operator SUPARCO; name EO-3 / PRSC-EO3."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-04-001",
+   "record_type": "article",
+   "headline": "Saudi Arabia sends $2 billion to the State Bank as Pakistan seeks more IMF support",
+   "explanation": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
+   "summary": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
+   "category": "pakistan-economy",
+   "subcategory": "External Support",
+   "event_date": "2026-04-15",
+   "publication_date": "2026-04-15",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Saudi $2 billion deposit received by the State Bank on 15 April 2026",
+    "Saudi Arabia extended a new $3 billion loan; Saudi Arabia and Qatar pledged about $5 billion combined",
+    "Government asked the IMF to increase the size of the $7 billion bailout package",
+    "World Bank (April 2026): growth to stay at 3% in FY2026, cut from 3.4% projected in October 2025",
+    "World Bank: inflation seen rising to 7.4% in FY2026, from 4.5% in FY2025"
+   ],
+   "exam_relevance": "Shows how external support, the IMF programme and growth forecasts interacted in one month.",
+   "source_links": [
+    {
+     "title": "Morning News 15 April 2026 (Business Recorder / Tribune summaries)",
+     "url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur"
+    }
+   ],
+   "source_url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "saudi-support-2026",
+   "topic": "saudi-support-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Saudi deposit plugged a sudden hole in reserves during the IMF-World Bank Spring Meetings in Washington, where Finance Minister Muhammad Aurangzeb was meeting the IMF managing director and regional finance ministers. The government also sought a larger IMF package to offset the impact of the Middle East war on the economy."
+    },
+    {
+     "heading": "The World Bank view",
+     "body": "The Bank's Middle East, North Africa, Afghanistan and Pakistan update said growth would stay at 3 percent, about last year's level, after cutting 0.4 points from its earlier projection. It also warned the current account deficit could widen to 1.2 percent of GDP, about $4.9 billion, as the war lifted fuel costs."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember the April sequence: $2 billion deposit on 15 April, $3 billion new Saudi loan, $5 billion combined Saudi-Qatari pledge, and the World Bank's 3 percent growth call."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  }
+ ]
+}

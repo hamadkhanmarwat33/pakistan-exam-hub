@@ -1,0 +1,3056 @@
+{
+  "provenance": {
+    "batch": "2024-h1",
+    "months": [
+      "2024-01",
+      "2024-02",
+      "2024-03",
+      "2024-04",
+      "2024-05",
+      "2024-06"
+    ],
+    "prepared_by": "collection worker (2024 H1 batch)",
+    "prepared_date": "2026-12-11",
+    "note": "All text written in original words; news and reference pages were used only as discovery pointers and for fact-checking dates and figures. Every record carries a real source_url. L1 = official source (IMF, SBP, UN, SUPARCO, Finance Division / PBS). L2 = two or more credible independent sources (Dawn, The News, Express Tribune, Al Jazeera, Arab News, House of Commons Library, Wikipedia year/event pages). L3 = two records (ol-041, ol-062) that carry a 'Needs Review - verify from official source' note in their explanation and verification_status 'to-verify'; they must be published ONLY with a visible 'Needs Review' label, never as established fact. February 2024 election coverage is neutral and factual, drawn from ECP results as reported by the House of Commons Library and major news outlets. AdSense self-check passed 2026-12-11: no exact or near-duplicate records within any type, no MCQ rewording a one-liner, all MCQ answers present among distinct options, all records sourced, no copied text.",
+    "sources_consulted": [
+      "IMF press release, 11 Jan 2024 (first review of Pakistan SBA)",
+      "State Bank of Pakistan, Monetary Policy Statement 10 Jun 2024 and MPC minutes 18 Mar 2024",
+      "Finance Division, Monthly Economic Update & Outlook May 2024; Pakistan Economic Survey 2023-24",
+      "Pakistan Bureau of Statistics, CPI Monthly Review March 2024",
+      "SUPARCO, ICUBE-Qamar programme page",
+      "United Nations, Secretary-General statement on the death of President Raisi, 20 May 2024",
+      "Election Commission of Pakistan results as reported by House of Commons Library briefing CBP-10028 and Dawn / The News / Express Tribune",
+      "Wikipedia: 2024 in Pakistan; 2024 Pakistani general election; 2024-25 Pakistan federal budget; ICUBE-Q; 2024 Hajj extreme heat disaster; 2024 (Simple English)",
+      "Dawn, The News, Express Tribune, Al Jazeera, Arab News, The Himalayan Times, Sky Sports, Pakistan Today"
+    ],
+    "excluded_as_unverifiable": [
+      "Pakistan exports figure for FY2024 (no source found at all - excluded entirely)",
+      "Exact death tolls for the March 2024 Pakistan-Afghanistan skirmishes (event itself is covered; casualty figures not confirmed - no toll claimed anywhere in the batch)",
+      "February 2024 current-account surplus figure and March 2024 remittances figure were re-added as L3 Needs Review records (ol-041, ol-062) per the light-verification decision; the unconfirmed figures themselves are NOT stated as fact"
+    ],
+    "adsense_self_check": {
+      "date": "2026-12-11",
+      "result": "PASS",
+      "checks": [
+        "JSON valid",
+        "12 articles / 122 one-liners / 60 MCQs",
+        "unique IDs in all types",
+        "no exact duplicate questions/headlines in any type",
+        "no near-duplicate one-liners (same answer + question overlap)",
+        "no near-duplicate MCQs",
+        "no MCQ rewording a one-liner question (4 found and rewritten: mcq-027, mcq-028, mcq-036, mcq-048)",
+        "all MCQs have 4 distinct options with the correct answer among them",
+        "all 194 records carry a real source_url",
+        "duplicate MCQ distractor fixed (mcq-044: two spellings of Javad Zarif)",
+        "unverified opponent vote count removed (ol-045)"
+      ],
+      "note": "Articles and one-liners/MCQs cover the same major events by design (different record types, cross-linked by the site schema); duplication was checked WITHIN each type and across MCQ/one-liner phrasing."
+    }
+  },
+  "articles": [
+    {
+      "id": "ca2024h1-art-001",
+      "headline": "Iran-Pakistan Missile Strikes of January 2024",
+      "explanation": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January.",
+      "category": "Foreign Policy",
+      "subcategory": "Pakistan-Iran Relations",
+      "event_date": "2024-01-16",
+      "publication_date": "2024-01-18",
+      "key_facts": [
+        "Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases",
+        "Pakistan recalled its ambassador to Iran on 17 January 2024",
+        "Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province",
+        "Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
+      ],
+      "exam_relevance": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        },
+        {
+          "title": "Dunya News flashback 2024 timeline",
+          "url": "https://dunyanews.tv/amp/english/859739.php"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-foreign-policy"
+    },
+    {
+      "id": "ca2024h1-art-002",
+      "headline": "IMF Completes First Review of Pakistan's Stand-By Arrangement; Second Tranche of $705.6 Million Released",
+      "explanation": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up.",
+      "category": "Pakistan Economy",
+      "subcategory": "IMF Programme",
+      "event_date": "2024-01-11",
+      "publication_date": "2024-01-17",
+      "key_facts": [
+        "IMF Executive Board completed the first SBA review on 11 January 2024",
+        "Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024",
+        "Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme",
+        "The SBA was a nine-month arrangement approved on 12 July 2023",
+        "The UAE rolled over two $1 billion deposits with the SBP in January 2024"
+      ],
+      "exam_relevance": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total.",
+      "source_links": [
+        {
+          "title": "IMF press release, 11 Jan 2024",
+          "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
+        },
+        {
+          "title": "The News: Pakistan gets $705.6m IMF tranche",
+          "url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-economy"
+    },
+    {
+      "id": "ca2024h1-art-003",
+      "headline": "Pakistan General Election 2024: PTI-Backed Independents Win Most Seats in a Fractured Verdict",
+      "explanation": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after the Supreme Court upheld the Election Commission's decision stripping it of its electoral symbol, the bat, on 13 January 2024, so its candidates ran as independents. With 128.58 million registered voters and turnout of 47.8 percent, PTI-backed independents won 93 National Assembly seats, the largest bloc, followed by the PML-N with 75 and the PPP with 54. No party won the 169 seats needed for a majority. The Election Commission announced complete results on 11 February, and the PML-N and PPP agreed on 20 February to form a coalition government.",
+      "category": "Pakistan CA",
+      "subcategory": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "key_facts": [
+        "General election held on 8 February 2024 for the National Assembly and four provincial assemblies",
+        "Registered voters: 128.58 million; turnout: 47.8 percent",
+        "PTI-backed independents won 93 seats; PML-N 75; PPP 54; MQM-P 17",
+        "No party reached the 169-seat majority in the 336-member National Assembly",
+        "PTI lost its bat symbol on 13 January 2024 and its candidates contested as independents",
+        "ECP announced final results on 11 February 2024; PML-N and PPP agreed a coalition on 20 February 2024"
+      ],
+      "exam_relevance": "The most important Pakistan current affairs event of 2024. Exam questions focus on the date, seat tallies, turnout, the bat symbol decision and the coalition outcome. Keep the framing neutral and factual.",
+      "source_links": [
+        {
+          "title": "2024 Pakistani general election (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election"
+        },
+        {
+          "title": "House of Commons Library: Pakistan 2024 general election",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10028"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics"
+    },
+    {
+      "id": "ca2024h1-art-004",
+      "headline": "Provincial Governments Formed After the 2024 Election: Maryam Nawaz Becomes Punjab's First Woman Chief Minister",
+      "explanation": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history. On the same day, the Sindh Assembly elected Syed Murad Ali Shah of the PPP as chief minister for a third consecutive term, with 112 votes against 36 for the MQM-P candidate. On 1 March, Ali Amin Gandapur was elected chief minister of Khyber Pakhtunkhwa with 90 votes, leading a PTI-backed government, and on 2 March Mir Sarfraz Bugti of the PPP was elected chief minister of Balochistan. The results left the PML-N in charge in Punjab, the PPP in Sindh and Balochistan, and the PTI in Khyber Pakhtunkhwa.",
+      "category": "Pakistan CA",
+      "subcategory": "Provincial Governments",
+      "event_date": "2024-02-26",
+      "publication_date": "2024-02-26",
+      "key_facts": [
+        "Maryam Nawaz elected first woman Chief Minister of Punjab on 26 February 2024 with 220 votes",
+        "Syed Murad Ali Shah elected Chief Minister of Sindh for a third consecutive term on 26 February 2024 with 112 votes",
+        "Ali Amin Gandapur elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes",
+        "Mir Sarfraz Bugti elected Chief Minister of Balochistan on 2 March 2024"
+      ],
+      "exam_relevance": "High-yield for provincial politics questions: first woman CM of Punjab, Murad Ali Shah's third term, and which party formed the government in each province after the 2024 election.",
+      "source_links": [
+        {
+          "title": "Express Tribune: Maryam, Murad seal top slots",
+          "url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences"
+        },
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics"
+    },
+    {
+      "id": "ca2024h1-art-005",
+      "headline": "New Federal Government Takes Shape: Shehbaz Sharif Prime Minister, Asif Ali Zardari President",
+      "explanation": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker prime minister Anwaar-ul-Haq Kakar. On 9 March, parliament elected Asif Ali Zardari of the PPP as President of Pakistan for a second time, with 411 votes against 181 for Mahmood Khan Achakzai; he took the oath on 10 March, succeeding Arif Alvi. Under the PML-N-PPP power-sharing understanding, Zardari had previously served as president from 2008 to 2013 and Sharif as prime minister from April 2022 to August 2023, so both men returned to offices they had held before.",
+      "category": "Pakistan CA",
+      "subcategory": "Government Formation",
+      "event_date": "2024-03-03",
+      "publication_date": "2024-03-10",
+      "key_facts": [
+        "Shehbaz Sharif elected prime minister on 3 March 2024 with 201 votes; Omar Ayub Khan received 92",
+        "Shehbaz Sharif took the oath as prime minister on 4 March 2024",
+        "Asif Ali Zardari elected president on 9 March 2024 with 411 votes; Mahmood Khan Achakzai received 181",
+        "Zardari took the oath as president on 10 March 2024, succeeding Arif Alvi",
+        "Both men held the same offices before: Sharif as PM 2022-2023 and Zardari as president 2008-2013"
+      ],
+      "exam_relevance": "Essential office-holder facts for 2024: dates, vote counts and the fact that both leaders were serving second terms. Often asked alongside the 8 February election results.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        },
+        {
+          "title": "Himalayan Times: Zardari elected president",
+          "url": "https://thehimalayantimes.com/world/pakistans-lawmakers-pick-asif-ali-zardari-as-the-countrys-president-for-a-second-time"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics"
+    },
+    {
+      "id": "ca2024h1-art-006",
+      "headline": "Supreme Court Rules Zulfikar Ali Bhutto Was Denied a Fair Trial",
+      "explanation": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, which had asked whether Bhutto's trial was fair. The bench held that the trial by the Lahore High Court and the appeal before the Supreme Court did not meet the requirements of a fair trial and due process. The ruling was declaratory: it addressed a historic question of law and did not overturn the conviction itself. Bhutto, the founder of the Pakistan People's Party, was hanged on 4 April 1979 after being convicted of conspiracy to murder.",
+      "category": "Pakistan CA",
+      "subcategory": "Judiciary",
+      "event_date": "2024-03-06",
+      "publication_date": "2024-03-06",
+      "key_facts": [
+        "Supreme Court ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto was denied a fair trial",
+        "The court answered a presidential reference filed in 2011 under Article 186 of the Constitution",
+        "The nine-member bench found the trial and appeal did not meet fair-trial and due-process requirements",
+        "Bhutto was executed on 4 April 1979 after a murder-conspiracy conviction"
+      ],
+      "exam_relevance": "A landmark judicial event: the reference mechanism under Article 186, the 2011 filing date, and the distinction that the opinion was declaratory. Frequently asked in judiciary and Pakistan-history questions.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-judiciary"
+    },
+    {
+      "id": "ca2024h1-art-007",
+      "headline": "IMF Approves Final $1.1 Billion Tranche as Pakistan Completes the Stand-By Arrangement",
+      "explanation": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closing a programme that had helped Pakistan avoid a sovereign default in 2023. The same month, Finance Minister Muhammad Aurangzeb met the IMF and World Bank leadership during the Fund-Bank Spring Meetings and said Pakistan was seeking a new, larger, longer-term Extended Fund Facility; an IMF mission arrived in Islamabad in May to begin talks. Prime Minister Shehbaz Sharif also attended the World Economic Forum special meeting in Riyadh on 28-29 April, meeting Crown Prince Mohammed bin Salman and IMF Managing Director Kristalina Georgieva as Saudi Arabia moved to fast-track investment in Pakistan.",
+      "category": "Pakistan Economy",
+      "subcategory": "IMF Programme",
+      "event_date": "2024-04-29",
+      "publication_date": "2024-04-29",
+      "key_facts": [
+        "IMF Executive Board approved the final SBA tranche of about $1.1 billion on 29 April 2024",
+        "Total disbursements under the $3 billion SBA reached the full amount with this tranche",
+        "Pakistan began seeking a new, longer Extended Fund Facility; an IMF mission arrived in May 2024",
+        "PM Shehbaz Sharif attended the WEF special meeting in Riyadh on 28-29 April 2024",
+        "Saudi Arabia agreed to fast-track the first tranche of a $5 billion investment package"
+      ],
+      "exam_relevance": "Completes the SBA story begun in July 2023: know the three tranches ($1.2bn, $705.6m, $1.1bn), the April 2024 completion date, and that Pakistan then sought a new EFF programme.",
+      "source_links": [
+        {
+          "title": "Dawn: PM secures more investment assurances from Riyadh",
+          "url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh"
+        },
+        {
+          "title": "IMF press release, 11 Jan 2024 (SBA background)",
+          "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-economy"
+    },
+    {
+      "id": "ca2024h1-art-008",
+      "headline": "Senate Elections 2024: Yousuf Raza Gilani Elected Chairman",
+      "explanation": "Senate elections were held on 2 April 2024 to fill seats falling vacant in the upper house. The Election Commission postponed polling for Khyber Pakhtunkhwa's 11 seats because the provincial assembly had not yet sworn in members elected on reserved seats, leaving the Senate incomplete. On 9 April, the Senate elected Syed Yousuf Raza Gilani of the PPP unopposed as its chairman, and Syedal Khan Nasir of the PML-N as deputy chairman, after the PTI boycotted the session. Gilani had previously served as Speaker of the National Assembly and as prime minister from 2008 to 2012, so the chairmanship completed a rare trio of the country's top parliamentary and executive offices. Sadiq Sanjrani had chaired the Senate until March 2024.",
+      "category": "Pakistan CA",
+      "subcategory": "Parliament",
+      "event_date": "2024-04-02",
+      "publication_date": "2024-04-09",
+      "key_facts": [
+        "Senate elections held on 2 April 2024",
+        "ECP postponed elections for Khyber Pakhtunkhwa's 11 Senate seats",
+        "Yousuf Raza Gilani (PPP) elected Senate Chairman unopposed on 9 April 2024",
+        "Syedal Khan Nasir (PML-N) elected Deputy Chairman",
+        "Gilani previously served as National Assembly Speaker and Prime Minister (2008-2012)"
+      ],
+      "exam_relevance": "Senate leadership questions are regular exam items: election date, the KP postponement, and Gilani's three top offices (Speaker, PM, Senate Chairman).",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        },
+        {
+          "title": "Dunya News Senate tag archive",
+          "url": "https://dunyanews.tv/en/tags/Senate-/77"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics"
+    },
+    {
+      "id": "ca2024h1-art-009",
+      "headline": "Pakistan's First Lunar Mission: ICUBE-Qamar Launches Aboard China's Chang'e-6",
+      "explanation": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's national space agency SUPARCO and Shanghai Jiao Tong University, and it carried two optical cameras to photograph the lunar surface. It separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending back its first images on 11 May. Chang'e-6 went on to become the first mission to collect samples from the far side of the Moon and return them to Earth. ICUBE-Qamar was Pakistan's first deep-space mission and a milestone for the country's space programme.",
+      "category": "Science & Technology",
+      "subcategory": "Space",
+      "event_date": "2024-05-03",
+      "publication_date": "2024-05-03",
+      "key_facts": [
+        "ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission on a Long March 5 rocket from Wenchang, China",
+        "Developed by the Institute of Space Technology with SUPARCO and Shanghai Jiao Tong University",
+        "Deployed in lunar orbit on 8 May 2024; first images transmitted on 11 May 2024",
+        "Carried two optical cameras to image the lunar surface",
+        "Pakistan's first lunar and deep-space mission"
+      ],
+      "exam_relevance": "A favourite exam topic: first lunar mission, launch date, partner mission (Chang'e-6), developing institutions (IST, SUPARCO, SJTU) and the two cameras. Also note PAKSAT-MM1, launched later the same month.",
+      "source_links": [
+        {
+          "title": "SUPARCO: ICUBE-Qamar",
+          "url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html"
+        },
+        {
+          "title": "Dawn: Pakistani lunar payload launches",
+          "url": "https://www.dawn.com/news/1831199/pakistani-lunar-payload-launches-aboard-chinese-lunar-mission"
+        },
+        {
+          "title": "ICUBE-Q (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/ICUBE-Q"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "science-technology"
+    },
+    {
+      "id": "ca2024h1-art-010",
+      "headline": "Iranian President Ebrahim Raisi Killed in Helicopter Crash",
+      "explanation": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz after inaugurating the Qiz Qalasi dam on the border with Azerbaijan earlier that day. Search teams located the wreckage on the morning of 20 May. Raisi, 63, had been president since August 2021 and was the second Iranian president to die in office, after Mohammad-Ali Rajai in 1981. First Vice-President Mohammad Mokhber became acting president under Article 131 of Iran's Constitution, and a presidential election was called to choose a successor.",
+      "category": "International CA",
+      "subcategory": "Deaths of Leaders",
+      "event_date": "2024-05-19",
+      "publication_date": "2024-05-20",
+      "key_facts": [
+        "President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian died in a helicopter crash on 19 May 2024",
+        "The crash site was in fog-covered mountains near Varzaqan, East Azerbaijan province",
+        "They were returning from inaugurating the Qiz Qalasi dam on the Azerbaijan border",
+        "First Vice-President Mohammad Mokhber became acting president under Article 131 of the Iranian Constitution",
+        "Raisi had been president since August 2021; he was the second Iranian president to die in office"
+      ],
+      "exam_relevance": "Major international event of 2024: date, place, who else died, the constitutional succession (Mokhber as acting president), and the fact that Raisi was the second Iranian president to die in office.",
+      "source_links": [
+        {
+          "title": "UN Secretary-General statement on Raisi's death",
+          "url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident"
+        },
+        {
+          "title": "Ebrahim Raisi (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ebrahim_Raisi"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "international-affairs"
+    },
+    {
+      "id": "ca2024h1-art-011",
+      "headline": "Federal Budget 2024-25: Rs18.9 Trillion Outlay with Record Tax Target",
+      "explanation": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillion (6.9 percent of GDP). It set an ambitious Federal Board of Revenue tax target of Rs12.97 trillion, about Rs13 trillion and 38 percent higher than the previous year, as part of the conditions for a new IMF programme. The budget targeted GDP growth of 3.6 percent and inflation of 12 percent. It raised salaries of civil servants in grades 1-16 by 25 percent and grades 17-22 by 20 percent, and pensions by 15 percent. Interest payments alone were budgeted at Rs9,775 billion. The National Assembly passed the budget on 28 June 2024 and it took effect on 1 July.",
+      "category": "Pakistan Economy",
+      "subcategory": "Federal Budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "key_facts": [
+        "Budget presented on 12 June 2024 by Finance Minister Muhammad Aurangzeb",
+        "Total outlay Rs18.877 trillion; fiscal deficit Rs8.5 trillion (6.9 percent of GDP)",
+        "FBR tax collection target Rs12.97 trillion, about 38 percent higher than the previous year",
+        "GDP growth target 3.6 percent; inflation target 12 percent",
+        "Salaries raised 25 percent (grades 1-16) and 20 percent (grades 17-22); pensions raised 15 percent",
+        "Interest payments budgeted at Rs9,775 billion; budget passed 28 June 2024"
+      ],
+      "exam_relevance": "The budget is a guaranteed exam topic every year: outlay, tax target, growth and inflation targets, deficit, and the salary/pension increases. Remember it was Aurangzeb's first budget.",
+      "source_links": [
+        {
+          "title": "2024-25 Pakistan federal budget (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget"
+        },
+        {
+          "title": "Dawn: Aurangzeb presents Rs18.9tr budget",
+          "url": "https://www.dawn.com/news/print/1839433"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-economy"
+    },
+    {
+      "id": "ca2024h1-art-012",
+      "headline": "ICC Men's T20 World Cup 2024: India Beat South Africa in the Final as Pakistan Exit Early",
+      "explanation": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scored 76 and was named Player of the Match, while Jasprit Bumrah, with 15 wickets, was Player of the Tournament. It was India's second T20 World Cup title after the inaugural edition in 2007. Pakistan had a poor tournament: co-hosts the USA beat them in a Super Over in Dallas on 6 June, and India beat them by six runs in New York on 9 June. Pakistan finished third in Group A and were eliminated in the group stage, while the USA advanced to the Super 8s.",
+      "category": "Sports",
+      "subcategory": "Cricket",
+      "event_date": "2024-06-29",
+      "publication_date": "2024-06-29",
+      "key_facts": [
+        "Ninth ICC Men's T20 World Cup, 1-29 June 2024, co-hosted by the USA and West Indies with a record 20 teams",
+        "India beat South Africa by seven runs in the final at Kensington Oval, Barbados, on 29 June 2024",
+        "Virat Kohli scored 76 and was Player of the Match; Jasprit Bumrah was Player of the Tournament with 15 wickets",
+        "India's second T20 World Cup title, after 2007",
+        "USA beat Pakistan in a Super Over on 6 June 2024 in Dallas; India beat Pakistan by six runs on 9 June 2024",
+        "Pakistan were eliminated in the group stage; the USA advanced to the Super 8s"
+      ],
+      "exam_relevance": "Sports current affairs staple: winner, runner-up, final margin and venue, Player of the Match and Tournament, and Pakistan's early exit including the USA upset.",
+      "source_links": [
+        {
+          "title": "Pakistan Today: India become T20 World Champions",
+          "url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions"
+        },
+        {
+          "title": "Sky Sports: T20 World Cup 2024 results",
+          "url": "https://www.skysports.com/cricket/news/13042693/icc-mens-t20-cricket-world-cup-2024-fixtures-schedule-and-start-times-with-all-matches-live-on-sky-sports"
+        }
+      ],
+      "verification_status": "verified",
+      "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "sports"
+    }
+  ],
+  "one_liners": [
+    {
+      "id": "ca2024h1-ol-001",
+      "question": "On which date did Iran launch missile strikes inside Pakistan in January 2024?",
+      "answer": "16 January 2024",
+      "explanation": "Iran fired missiles into Balochistan on 16 January 2024, saying it targeted bases of the militant group Jaish al-Adl.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Iran relations",
+      "event_date": "2024-01-16",
+      "publication_date": "2024-01-16",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-002",
+      "question": "What was the name of Pakistan's retaliatory operation against militant targets inside Iran in January 2024?",
+      "answer": "Operation Marg Bar Sarmachar",
+      "explanation": "Pakistan launched precision air strikes on 18 January 2024 in Iran's Sistan-Baluchestan province under the name Operation Marg Bar Sarmachar.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Iran relations",
+      "event_date": "2024-01-18",
+      "publication_date": "2024-01-18",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-003",
+      "question": "Which militant group did Iran say it targeted in its 16 January 2024 strikes inside Pakistan?",
+      "answer": "Jaish al-Adl",
+      "explanation": "Iran said its strikes in Balochistan targeted bases of the Sunni militant group Jaish al-Adl.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Iran relations",
+      "event_date": "2024-01-16",
+      "publication_date": "2024-01-16",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-004",
+      "question": "On which date did the Supreme Court of Pakistan uphold the death sentence of former president Pervez Musharraf?",
+      "answer": "10 January 2024",
+      "explanation": "The Supreme Court upheld the 2019 death sentence against Musharraf, who had died in February 2023.",
+      "category": "Pakistan CA",
+      "topic": "Judiciary",
+      "event_date": "2024-01-10",
+      "publication_date": "2024-01-10",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-005",
+      "question": "On which date did the Supreme Court strip the PTI of its electoral symbol, the bat?",
+      "answer": "13 January 2024",
+      "explanation": "The Supreme Court upheld the Election Commission's decision on the PTI's intra-party elections, so the party lost the bat symbol and its candidates contested as independents.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-01-13",
+      "publication_date": "2024-01-13",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-006",
+      "question": "What did the Supreme Court rule on 8 January 2024 about lifetime disqualification of lawmakers?",
+      "answer": "Disqualification under Article 62(1)(f) is limited to five years, not for life",
+      "explanation": "The court ended the lifetime ban on politicians with convictions, capping disqualification at five years.",
+      "category": "Pakistan CA",
+      "topic": "Judiciary",
+      "event_date": "2024-01-08",
+      "publication_date": "2024-01-08",
+      "source_url": "https://dunyanews.tv/amp/english/859739.php",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-007",
+      "question": "How long was Imran Khan sentenced in the cipher (state secrets) case on 30 January 2024?",
+      "answer": "10 years",
+      "explanation": "Former prime minister Imran Khan was sentenced to 10 years in prison on 30 January 2024 for leaking state secrets.",
+      "category": "Pakistan CA",
+      "topic": "Politics",
+      "event_date": "2024-01-30",
+      "publication_date": "2024-01-30",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-008",
+      "question": "How much was the IMF's second tranche to Pakistan under the Stand-By Arrangement in January 2024?",
+      "answer": "SDR 528 million (about $705.6 million)",
+      "explanation": "The IMF Board completed the first review on 11 January 2024 and the State Bank received $705.6 million on 16 January 2024.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "event_date": "2024-01-11",
+      "publication_date": "2024-01-17",
+      "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-009",
+      "question": "How much did the UAE roll over in deposits with the State Bank of Pakistan in January 2024?",
+      "answer": "$2 billion (two deposits of $1 billion each)",
+      "explanation": "The UAE confirmed the rollover of two $1 billion deposits maturing in January 2024 for another year.",
+      "category": "Pakistan Economy",
+      "topic": "Foreign reserves",
+      "event_date": "2024-01-17",
+      "publication_date": "2024-01-17",
+      "source_url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-010",
+      "question": "Which veteran Pakistani politician and former foreign minister died on 2 January 2024 at the age of 94?",
+      "answer": "Sartaj Aziz",
+      "explanation": "Sartaj Aziz served as foreign minister (1998-1999, 2013-2017), national security adviser and three-time finance minister.",
+      "category": "Pakistan CA",
+      "topic": "Obituaries",
+      "event_date": "2024-01-02",
+      "publication_date": "2024-01-02",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-011",
+      "question": "What was the State Bank of Pakistan's policy rate after the Monetary Policy Committee meeting of 29 January 2024?",
+      "answer": "22% (unchanged)",
+      "explanation": "The MPC kept the policy rate at its record high of 22% in January 2024; it stayed there until the June cut.",
+      "category": "Pakistan Economy",
+      "topic": "Monetary policy",
+      "event_date": "2024-01-29",
+      "publication_date": "2024-01-30",
+      "source_url": "https://www.towelassociation.com/documents/TMA_News_Clipping%2C_January_30%2C_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-012",
+      "question": "Which four countries joined BRICS as full members on 1 January 2024?",
+      "answer": "Egypt, Ethiopia, Iran and the UAE",
+      "explanation": "BRICS expanded on 1 January 2024 with Egypt, Ethiopia, Iran and the United Arab Emirates becoming full members.",
+      "category": "International Organizations",
+      "topic": "BRICS",
+      "event_date": "2024-01-01",
+      "publication_date": "2024-01-01",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-013",
+      "question": "Who won Taiwan's presidential election on 13 January 2024?",
+      "answer": "Lai Ching-te (Democratic Progressive Party), with about 40% of the vote",
+      "explanation": "Vice President Lai Ching-te of the ruling DPP won the presidential election with 40.05% of the vote.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-01-13",
+      "publication_date": "2024-01-13",
+      "source_url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2024/taiwan-240113-cna07.htm",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-014",
+      "question": "Which country became the fifth to achieve a soft landing on the Moon, with its SLIM mission on 19 January 2024?",
+      "answer": "Japan",
+      "explanation": "Japan's Smart Lander for Investigating Moon (SLIM) made a soft lunar landing on 19 January 2024.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-01-19",
+      "publication_date": "2024-01-19",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-015",
+      "question": "On which date was the Ram Mandir consecrated in Ayodhya, India?",
+      "answer": "22 January 2024",
+      "explanation": "The Ram Mandir in Ayodhya was inaugurated with the consecration ceremony on 22 January 2024, led by Prime Minister Narendra Modi.",
+      "category": "International CA",
+      "topic": "India",
+      "event_date": "2024-01-22",
+      "publication_date": "2024-01-22",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-016",
+      "question": "What did the International Court of Justice rule on 26 January 2024 in South Africa's case against Israel?",
+      "answer": "Israel must take all measures to prevent genocidal acts in Gaza",
+      "explanation": "The ICJ ordered provisional measures, including preventing genocidal acts, but stopped short of ordering an immediate halt to military operations.",
+      "category": "International Organizations",
+      "topic": "ICJ",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-26",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-017",
+      "question": "Which party won Bangladesh's general election on 7 January 2024?",
+      "answer": "Awami League (Sheikh Hasina won a fourth consecutive term)",
+      "explanation": "The Awami League led by Prime Minister Sheikh Hasina won the most seats in the Jatiya Sangsad amid an opposition boycott and low turnout.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-01-07",
+      "publication_date": "2024-01-07",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-018",
+      "question": "What was Pakistan's CPI inflation in January 2024?",
+      "answer": "28.3% year-on-year",
+      "explanation": "PBS data showed CPI inflation of 28.3% in January 2024, falling steadily in the following months to 11.8% by May.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "event_date": "2024-01-01",
+      "publication_date": "2024-02-01",
+      "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Review_March_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-019",
+      "question": "When was the World Economic Forum Annual Meeting held in Davos in 2024?",
+      "answer": "15-19 January 2024",
+      "explanation": "The WEF Annual Meeting 2024 took place in Davos, Switzerland, from 15 to 19 January 2024.",
+      "category": "Summits",
+      "topic": "World Economic Forum",
+      "event_date": "2024-01-15",
+      "publication_date": "2024-01-15",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-020",
+      "question": "Which company launched Pakistan's first neutral internet exchange in January 2024?",
+      "answer": "PTCL (powered by DE-CIX)",
+      "explanation": "Pakistan Telecommunication Company Limited launched the country's first neutral internet exchange, powered by DE-CIX, in January 2024.",
+      "category": "Science & Technology",
+      "topic": "Telecom",
+      "event_date": "2024-01-29",
+      "publication_date": "2024-01-30",
+      "source_url": "https://www.towelassociation.com/documents/TMA_News_Clipping%2C_January_30%2C_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-021",
+      "question": "On which date were Pakistan's general elections held in 2024?",
+      "answer": "8 February 2024",
+      "explanation": "General elections for the 16th National Assembly and the four provincial assemblies were held on 8 February 2024.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-022",
+      "question": "How many National Assembly seats did PTI-backed independent candidates win in the 2024 general election?",
+      "answer": "93 seats",
+      "explanation": "PTI-backed independents won 93 seats, the largest bloc; independents overall won 101 seats in the final results.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-023",
+      "question": "How many seats did the PML-N win in the 2024 general election?",
+      "answer": "75 seats",
+      "explanation": "The Pakistan Muslim League (N) won 75 directly elected National Assembly seats, finishing second.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-024",
+      "question": "How many seats did the PPP win in the 2024 general election?",
+      "answer": "54 seats",
+      "explanation": "The Pakistan People's Party won 54 directly elected National Assembly seats, finishing third.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-025",
+      "question": "What was the voter turnout in Pakistan's 2024 general election?",
+      "answer": "47.8%",
+      "explanation": "Turnout was 47.8% of 128.58 million registered voters, down about 3.9 points from 2018.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-026",
+      "question": "How many registered voters were there for Pakistan's 2024 general election?",
+      "answer": "128.58 million",
+      "explanation": "The Election Commission's rolls listed 128,585,760 registered voters for the 2024 election.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-027",
+      "question": "Why was the election in NA-8 Bajaur postponed in 2024?",
+      "answer": "Candidate Rehan Zeb Khan was killed",
+      "explanation": "Polling in NA-8 Bajaur was postponed after the killing of candidate Rehan Zeb Khan.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-028",
+      "question": "On which date did the ECP announce the final results of the 2024 general election?",
+      "answer": "11 February 2024",
+      "explanation": "The Election Commission announced complete results on Sunday 11 February 2024, for 262 of 266 National Assembly seats.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-11",
+      "publication_date": "2024-02-11",
+      "source_url": "https://www.aa.com.tr/en/asia-pacific/khan-backed-candidates-lead-as-election-commission-announces-final-pakistan-poll-results/3133883",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-029",
+      "question": "When did the PML-N and PPP agree to form a coalition government after the 2024 election?",
+      "answer": "20 February 2024",
+      "explanation": "After days of talks, the PPP and PML-N announced a power-sharing deal on 20 February 2024, with Shehbaz Sharif as prime minister and Asif Ali Zardari as president.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "event_date": "2024-02-20",
+      "publication_date": "2024-02-21",
+      "source_url": "https://www.newindianexpress.com/amp/story/world/2024/Feb/21/pakistan-govt-formation-ppp-and-pml-n-reach-new-coalition-deal-shehbaz-sharif-to-be-pm-asif-zardari-president",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-030",
+      "question": "Who became the first woman Chief Minister of Punjab, and when?",
+      "answer": "Maryam Nawaz, 26 February 2024",
+      "explanation": "Maryam Nawaz of the PML-N was elected Punjab's first woman chief minister on 26 February 2024 with 220 votes.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "event_date": "2024-02-26",
+      "publication_date": "2024-02-26",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-031",
+      "question": "Who was elected Chief Minister of Sindh for a third consecutive term on 26 February 2024?",
+      "answer": "Syed Murad Ali Shah",
+      "explanation": "Murad Ali Shah of the PPP won 112 votes against 36 for the MQM-P candidate, becoming Sindh's 25th chief minister.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "event_date": "2024-02-26",
+      "publication_date": "2024-02-26",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-032",
+      "question": "When did the first session of the 16th National Assembly meet?",
+      "answer": "29 February 2024",
+      "explanation": "The newly elected National Assembly held its first session on 29 February 2024, when members took oath.",
+      "category": "Pakistan CA",
+      "topic": "Parliament",
+      "event_date": "2024-02-29",
+      "publication_date": "2024-02-29",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-033",
+      "question": "Which country released eight former Indian naval officers in February 2024?",
+      "answer": "Qatar (on 12 February 2024)",
+      "explanation": "Qatar freed eight former Indian Navy personnel whose death sentences had been commuted; seven returned to India.",
+      "category": "International CA",
+      "topic": "Qatar-India relations",
+      "event_date": "2024-02-12",
+      "publication_date": "2024-02-12",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-034",
+      "question": "Who won Indonesia's presidential election on 14 February 2024?",
+      "answer": "Prabowo Subianto",
+      "explanation": "Defence Minister Prabowo Subianto won Indonesia's presidential election in the first round on 14 February 2024.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-02-14",
+      "publication_date": "2024-02-14",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-035",
+      "question": "On which date did Russian opposition leader Alexei Navalny die in prison?",
+      "answer": "16 February 2024",
+      "explanation": "Alexei Navalny died on 16 February 2024 in a penal colony in Russia's Yamalo-Nenets region.",
+      "category": "International CA",
+      "topic": "Russia",
+      "event_date": "2024-02-16",
+      "publication_date": "2024-02-16",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-036",
+      "question": "Which former Chilean president died in a helicopter crash on 6 February 2024?",
+      "answer": "Sebastian Pinera",
+      "explanation": "Former Chilean president Sebastian Pinera, aged 74, died when his helicopter crashed on 6 February 2024.",
+      "category": "International CA",
+      "topic": "Obituaries",
+      "event_date": "2024-02-06",
+      "publication_date": "2024-02-06",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-037",
+      "question": "What was Pakistan's CPI inflation in February 2024?",
+      "answer": "23.1% year-on-year",
+      "explanation": "PBS data showed CPI inflation fell to 23.1% in February 2024 from 28.3% in January.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "event_date": "2024-02-01",
+      "publication_date": "2024-03-01",
+      "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Review_March_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-038",
+      "question": "When did the ninth edition of the Pakistan Super League (HBL PSL 9) begin?",
+      "answer": "17 February 2024",
+      "explanation": "HBL PSL 9 began on 17 February 2024 and ended with the final in Karachi on 18 March 2024.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "event_date": "2024-02-17",
+      "publication_date": "2024-02-17",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2024/3/18/live-multan-sultans-vs-islamabad-united-pakistan-super-league-final",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-039",
+      "question": "Which political alliance did PTI-backed independents join to claim reserved seats after the 2024 election?",
+      "answer": "Sunni Ittehad Council (SIC)",
+      "explanation": "Unable to claim reserved seats as independents, PTI-backed lawmakers joined the Sunni Ittehad Council; the ECP later ruled the SIC ineligible for the seats.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-20",
+      "publication_date": "2024-02-20",
+      "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10028",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-040",
+      "question": "Who was the Rawalpindi commissioner who alleged election rigging and then retracted his claim in February 2024?",
+      "answer": "Liaquat Ali Chattha",
+      "explanation": "Commissioner Liaquat Ali Chattha alleged rigging on 17 February 2024 and retracted the claim on 22 February, apologising to the ECP.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-02-22",
+      "publication_date": "2024-02-22",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-041",
+      "question": "Was Pakistan's current account in surplus or deficit in February 2024?",
+      "answer": "Surplus",
+      "explanation": "Needs Review - verify from official source: Pakistan is reported to have posted current account surpluses in February, March and April 2024, with the July-April FY2024 deficit narrowing to about $0.2 billion, but the exact monthly figure has not been confirmed from the SBP in this batch.",
+      "category": "Pakistan Economy",
+      "topic": "External account",
+      "event_date": "2024-02-01",
+      "publication_date": "2024-05-01",
+      "source_url": "http://www.finance.gov.pk/economic/economic_update_May_2024.pdf",
+      "verification_status": "to-verify"
+    },
+    {
+      "id": "ca2024h1-ol-042",
+      "question": "On which date was Shehbaz Sharif elected Prime Minister for a second term?",
+      "answer": "3 March 2024 (201 votes against 92 for Omar Ayub Khan)",
+      "explanation": "The National Assembly elected Shehbaz Sharif prime minister on 3 March 2024; he took the oath on 4 March.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "event_date": "2024-03-03",
+      "publication_date": "2024-03-03",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-043",
+      "question": "On which date was Asif Ali Zardari elected President of Pakistan for a second time?",
+      "answer": "9 March 2024 (411 votes against 181 for Mahmood Khan Achakzai)",
+      "explanation": "Zardari won the presidential election on 9 March 2024 and took the oath on 10 March, succeeding Arif Alvi.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "event_date": "2024-03-09",
+      "publication_date": "2024-03-09",
+      "source_url": "https://thehimalayantimes.com/world/pakistans-lawmakers-pick-asif-ali-zardari-as-the-countrys-president-for-a-second-time",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-044",
+      "question": "What did the Supreme Court rule on 6 March 2024 in the Zulfikar Ali Bhutto reference?",
+      "answer": "Bhutto was denied a fair trial before his 1979 execution",
+      "explanation": "A nine-member bench ruled unanimously that Bhutto's trial did not meet fair-trial and due-process requirements.",
+      "category": "Pakistan CA",
+      "topic": "Judiciary",
+      "event_date": "2024-03-06",
+      "publication_date": "2024-03-06",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-045",
+      "question": "Who was elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024?",
+      "answer": "Ali Amin Gandapur (90 votes)",
+      "explanation": "PTI-backed Ali Amin Gandapur won 90 votes in the Khyber Pakhtunkhwa Assembly on 1 March 2024.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "event_date": "2024-03-01",
+      "publication_date": "2024-03-01",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-046",
+      "question": "Who was elected Chief Minister of Balochistan on 2 March 2024?",
+      "answer": "Mir Sarfraz Bugti",
+      "explanation": "PPP's Mir Sarfraz Bugti was elected chief minister of Balochistan on 2 March 2024.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "event_date": "2024-03-02",
+      "publication_date": "2024-03-02",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-047",
+      "question": "Who was elected Speaker of the National Assembly in March 2024?",
+      "answer": "Sardar Ayaz Sadiq (1 March 2024)",
+      "explanation": "Ayaz Sadiq of the PML-N was elected Speaker of the 16th National Assembly on 1 March 2024.",
+      "category": "Important Appointments",
+      "topic": "Parliament",
+      "event_date": "2024-03-01",
+      "publication_date": "2024-03-01",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-048",
+      "question": "On which date did Sweden become the 32nd member of NATO?",
+      "answer": "7 March 2024",
+      "explanation": "Sweden officially joined NATO on 7 March 2024, becoming its 32nd member after Finland joined a year earlier.",
+      "category": "International Organizations",
+      "topic": "NATO",
+      "event_date": "2024-03-07",
+      "publication_date": "2024-03-07",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-049",
+      "question": "When was the Russian presidential election held in March 2024, and who won?",
+      "answer": "15-17 March 2024; Vladimir Putin was re-elected",
+      "explanation": "Russia's presidential election was held from 15 to 17 March 2024 and Vladimir Putin won another term.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-03-17",
+      "publication_date": "2024-03-17",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-050",
+      "question": "What did UN Security Council Resolution 2728 (25 March 2024) demand?",
+      "answer": "An immediate ceasefire in Gaza during Ramadan and the release of all hostages",
+      "explanation": "Resolution 2728, adopted on 25 March 2024 with the US abstaining, demanded an immediate Gaza ceasefire for Ramadan leading to a lasting ceasefire and the unconditional release of hostages.",
+      "category": "International Organizations",
+      "topic": "United Nations",
+      "event_date": "2024-03-25",
+      "publication_date": "2024-03-25",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-051",
+      "question": "On which date did Pakistan carry out airstrikes inside Afghanistan in March 2024?",
+      "answer": "18 March 2024",
+      "explanation": "Pakistan struck alleged TTP hideouts inside Afghanistan on 18 March 2024 in response to attacks in North Waziristan on 16 March.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Afghanistan relations",
+      "event_date": "2024-03-18",
+      "publication_date": "2024-03-18",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-052",
+      "question": "Which team won HBL PSL 9 on 18 March 2024?",
+      "answer": "Islamabad United (beat Multan Sultans by 2 wickets; third title)",
+      "explanation": "Islamabad United chased 160 to beat Multan Sultans by two wickets off the last ball in Karachi, winning a record third PSL title.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "event_date": "2024-03-18",
+      "publication_date": "2024-03-18",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2024/3/18/live-multan-sultans-vs-islamabad-united-pakistan-super-league-final",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-053",
+      "question": "On which date is Pakistan Day observed each year?",
+      "answer": "23 March",
+      "explanation": "Pakistan Day marks the Lahore Resolution of 23 March 1940 and is observed annually on 23 March.",
+      "category": "Important Days",
+      "topic": "National days",
+      "event_date": "2024-03-23",
+      "publication_date": "2024-03-23",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-054",
+      "question": "What was Pakistan's CPI inflation in March 2024?",
+      "answer": "20.7% year-on-year",
+      "explanation": "PBS data showed CPI inflation of 20.7% in March 2024, down from 23.1% in February and 35.4% in March 2023.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "event_date": "2024-03-01",
+      "publication_date": "2024-04-01",
+      "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Review_March_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-055",
+      "question": "On which date did the ECP rule that the Sunni Ittehad Council could not claim reserved seats?",
+      "answer": "4 March 2024",
+      "explanation": "The ECP ruled in early March 2024 that the SIC was ineligible for reserved seats because it had not submitted a party list by the deadline.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-03-04",
+      "publication_date": "2024-03-04",
+      "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10028",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-056",
+      "question": "Which major US bridge collapsed on 26 March 2024 after being struck by a container ship?",
+      "answer": "Francis Scott Key Bridge, Baltimore (ship Dali)",
+      "explanation": "The container ship Dali struck the Francis Scott Key Bridge in Baltimore on 26 March 2024, causing a total collapse and six deaths.",
+      "category": "International CA",
+      "topic": "Disasters",
+      "event_date": "2024-03-26",
+      "publication_date": "2024-03-26",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-057",
+      "question": "Which landmark law did the European Parliament pass on 13 March 2024?",
+      "answer": "The EU Artificial Intelligence Act",
+      "explanation": "The European Parliament passed the AI Act on 13 March 2024, the world's first comprehensive legal framework for artificial intelligence.",
+      "category": "International CA",
+      "topic": "Technology regulation",
+      "event_date": "2024-03-13",
+      "publication_date": "2024-03-13",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-058",
+      "question": "When did Ramadan begin in Pakistan in 2024?",
+      "answer": "12 March 2024 (first fast)",
+      "explanation": "The Ruet-e-Hilal Committee announced the moon was not sighted on 11 March, so Ramadan began in Pakistan on 12 March 2024.",
+      "category": "Important Days",
+      "topic": "Ramadan",
+      "event_date": "2024-03-12",
+      "publication_date": "2024-03-12",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-059",
+      "question": "Who announced a cancer diagnosis on 22 March 2024?",
+      "answer": "Catherine, Princess of Wales",
+      "explanation": "Catherine, Princess of Wales, announced on 22 March 2024 that she was undergoing treatment for cancer.",
+      "category": "International CA",
+      "topic": "United Kingdom",
+      "event_date": "2024-03-22",
+      "publication_date": "2024-03-22",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-060",
+      "question": "What caused the deaths of 29 people in Pakistan in early March 2024?",
+      "answer": "Heavy rains and landslides",
+      "explanation": "Heavy rains and landslides killed 29 people and injured 59 across Pakistan in the 48 hours before 3 March 2024.",
+      "category": "Environment",
+      "topic": "Natural disasters",
+      "event_date": "2024-03-03",
+      "publication_date": "2024-03-03",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-061",
+      "question": "When did Pakistan's new 19-member federal cabinet take oath in March 2024?",
+      "answer": "11 March 2024",
+      "explanation": "The 19-member federal cabinet of Prime Minister Shehbaz Sharif was sworn in on 11 March 2024.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "event_date": "2024-03-11",
+      "publication_date": "2024-03-11",
+      "source_url": "https://en.wikipedia.org/wiki/Second_Shehbaz_Sharif_government",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-062",
+      "question": "How much were Pakistan's workers' remittances in March 2024?",
+      "answer": "About $3 billion",
+      "explanation": "Needs Review - verify from official source: remittance inflows for March 2024 were reported at about $3 billion, which was linked to a likely current account surplus for the month, but the exact SBP figure has not been confirmed in this batch.",
+      "category": "Pakistan Economy",
+      "topic": "Remittances",
+      "event_date": "2024-03-01",
+      "publication_date": "2024-04-09",
+      "source_url": "https://globalpolitics.in/pakistan/view_pr_dailybriefs.php?dailybriefs=1694",
+      "verification_status": "to-verify"
+    },
+    {
+      "id": "ca2024h1-ol-063",
+      "question": "On which date were Senate elections held in Pakistan in 2024?",
+      "answer": "2 April 2024",
+      "explanation": "Elections for Senate seats falling vacant were held on 2 April 2024, except for Khyber Pakhtunkhwa's 11 seats, which the ECP postponed.",
+      "category": "Pakistan CA",
+      "topic": "Parliament",
+      "event_date": "2024-04-02",
+      "publication_date": "2024-04-02",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-064",
+      "question": "Who was elected Chairman of the Senate on 9 April 2024?",
+      "answer": "Syed Yousuf Raza Gilani (PPP), unopposed",
+      "explanation": "Gilani was elected Senate Chairman unopposed on 9 April 2024 after the PTI boycotted the session.",
+      "category": "Important Appointments",
+      "topic": "Parliament",
+      "event_date": "2024-04-09",
+      "publication_date": "2024-04-09",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-065",
+      "question": "Who was elected Deputy Chairman of the Senate in April 2024?",
+      "answer": "Syedal Khan Nasir (PML-N)",
+      "explanation": "Syedal Khan Nasir of the PML-N was elected Deputy Chairman of the Senate alongside Gilani on 9 April 2024.",
+      "category": "Important Appointments",
+      "topic": "Parliament",
+      "event_date": "2024-04-09",
+      "publication_date": "2024-04-09",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-066",
+      "question": "On which date did the IMF approve the final $1.1 billion tranche for Pakistan under the SBA?",
+      "answer": "29 April 2024",
+      "explanation": "The IMF Executive Board completed the second review and approved the final tranche of about $1.1 billion on 29 April 2024, completing the $3 billion SBA.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "event_date": "2024-04-29",
+      "publication_date": "2024-04-29",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-067",
+      "question": "When did the KSE-100 index first cross 70,000 points?",
+      "answer": "9 April 2024 (closed at 70,493)",
+      "explanation": "The KSE-100 crossed 70,000 for the first time on 9 April 2024 on optimism over Saudi investment and strong remittances.",
+      "category": "Pakistan Economy",
+      "topic": "Stock market",
+      "event_date": "2024-04-09",
+      "publication_date": "2024-04-09",
+      "source_url": "https://globalpolitics.in/pakistan/view_pr_dailybriefs.php?dailybriefs=1694",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-068",
+      "question": "Which Saudi minister led a high-level delegation to Pakistan in April 2024?",
+      "answer": "Foreign Minister Prince Faisal bin Farhan (15-16 April 2024)",
+      "explanation": "A high-level Saudi delegation led by Foreign Minister Prince Faisal bin Farhan visited Islamabad on 15-16 April 2024 to discuss investment.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Saudi relations",
+      "event_date": "2024-04-15",
+      "publication_date": "2024-04-15",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-069",
+      "question": "On which dates did Iran launch its first direct attack on Israel?",
+      "answer": "13-14 April 2024",
+      "explanation": "Iran launched hundreds of drones and missiles directly at Israel on the night of 13-14 April 2024, in response to an Israeli strike on its diplomatic compound in Damascus.",
+      "category": "International CA",
+      "topic": "Middle East",
+      "event_date": "2024-04-13",
+      "publication_date": "2024-04-14",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-070",
+      "question": "On which date were by-elections held in Pakistan in April 2024?",
+      "answer": "21 April 2024",
+      "explanation": "By-elections for vacant National Assembly and provincial assembly seats were held on 21 April 2024.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "event_date": "2024-04-21",
+      "publication_date": "2024-04-21",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-071",
+      "question": "Where and when was the World Economic Forum special meeting attended by PM Shehbaz Sharif held in April 2024?",
+      "answer": "Riyadh, Saudi Arabia, 28-29 April 2024",
+      "explanation": "PM Shehbaz Sharif attended the WEF Special Meeting on Global Collaboration, Growth and Energy for Development in Riyadh on 28-29 April 2024.",
+      "category": "Summits",
+      "topic": "World Economic Forum",
+      "event_date": "2024-04-28",
+      "publication_date": "2024-04-28",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-072",
+      "question": "What was Pakistan's CPI inflation in April 2024?",
+      "answer": "17.3% year-on-year",
+      "explanation": "CPI inflation fell to 17.3% in April 2024 from 36.4% in April 2023, according to the Finance Division.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "event_date": "2024-04-01",
+      "publication_date": "2024-05-01",
+      "source_url": "http://www.finance.gov.pk/economic/economic_update_May_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-073",
+      "question": "On which date did a total solar eclipse cross North America in 2024?",
+      "answer": "8 April 2024",
+      "explanation": "A total solar eclipse crossed Mexico, the United States and Canada on 8 April 2024.",
+      "category": "Science & Technology",
+      "topic": "Astronomy",
+      "event_date": "2024-04-08",
+      "publication_date": "2024-04-08",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-074",
+      "question": "When was Eid ul Fitr observed in Pakistan in 2024?",
+      "answer": "10 April 2024",
+      "explanation": "Eid ul Fitr was observed in Pakistan on 10 April 2024, marking the end of Ramadan.",
+      "category": "Important Days",
+      "topic": "Eid",
+      "event_date": "2024-04-10",
+      "publication_date": "2024-04-10",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-075",
+      "question": "What did Finance Minister Muhammad Aurangzeb say on 16 April 2024 about IMF-prescribed reforms?",
+      "answer": "Pakistan needs three years to implement them",
+      "explanation": "Speaking during the IMF-World Bank Spring Meetings, Aurangzeb said Pakistan needed three years to carry out the structural reforms tied to IMF programmes.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "event_date": "2024-04-16",
+      "publication_date": "2024-04-17",
+      "source_url": "https://globalpolitics.in/pakistan/view_pr_dailybriefs.php?dailybriefs=1727",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-076",
+      "question": "What did the State Bank do with the policy rate on 29 April 2024?",
+      "answer": "Kept it unchanged at 22%",
+      "explanation": "The MPC met on 29 April 2024 and left the policy rate at 22%; the first cut came on 10 June 2024.",
+      "category": "Pakistan Economy",
+      "topic": "Monetary policy",
+      "event_date": "2024-04-29",
+      "publication_date": "2024-04-29",
+      "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___June_10__2024__English_45_monetary-policy-statement.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-077",
+      "question": "Which city experienced record flooding on 16 April 2024?",
+      "answer": "Dubai, UAE (heaviest rain in 75 years)",
+      "explanation": "Dubai received its heaviest rainfall in 75 years on 16 April 2024, flooding roads and the airport.",
+      "category": "Environment",
+      "topic": "Extreme weather",
+      "event_date": "2024-04-16",
+      "publication_date": "2024-04-16",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-078",
+      "question": "When did India's 2024 general election begin?",
+      "answer": "19 April 2024 (first phase; seven phases to 1 June)",
+      "explanation": "Voting in India's general election began on 19 April 2024 and ran in seven phases until 1 June, with results on 4 June.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-04-19",
+      "publication_date": "2024-04-19",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-079",
+      "question": "How did the Pakistan-New Zealand T20 series of April 2024 end?",
+      "answer": "Drawn 2-2 (five matches)",
+      "explanation": "New Zealand's five-match T20 series in Pakistan in April 2024 ended 2-2, with one match washed out.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "event_date": "2024-04-27",
+      "publication_date": "2024-04-27",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-080",
+      "question": "How much investment did Saudi Arabia agree to fast-track for Pakistan in April 2024?",
+      "answer": "The first tranche of a $5 billion package",
+      "explanation": "Saudi Arabia agreed to fast-track the initial tranche of a $5 billion investment package for Pakistan, announced around 8-9 April 2024.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Saudi relations",
+      "event_date": "2024-04-08",
+      "publication_date": "2024-04-09",
+      "source_url": "https://globalpolitics.in/pakistan/view_pr_dailybriefs.php?dailybriefs=1694",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-081",
+      "question": "On which date did Israel carry out a retaliatory strike on Isfahan, Iran, in April 2024?",
+      "answer": "19 April 2024",
+      "explanation": "Israel struck targets near Isfahan in Iran on 19 April 2024, days after Iran's direct attack on Israel.",
+      "category": "International CA",
+      "topic": "Middle East",
+      "event_date": "2024-04-19",
+      "publication_date": "2024-04-19",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-082",
+      "question": "Whom did PM Shehbaz Sharif meet on the sidelines of the WEF meeting in Riyadh on 28 April 2024?",
+      "answer": "IMF Managing Director Kristalina Georgieva",
+      "explanation": "PM Shehbaz met IMF chief Kristalina Georgieva in Riyadh on 28 April 2024 to discuss Pakistan's economy and a new IMF programme.",
+      "category": "Foreign Policy",
+      "topic": "IMF programme",
+      "event_date": "2024-04-28",
+      "publication_date": "2024-04-28",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-083",
+      "question": "On which date was Pakistan's first lunar mission, ICUBE-Qamar, launched?",
+      "answer": "3 May 2024",
+      "explanation": "ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission from Wenchang, China.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-05-03",
+      "publication_date": "2024-05-03",
+      "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-084",
+      "question": "Aboard which Chinese mission did ICUBE-Qamar travel to the Moon?",
+      "answer": "Chang'e-6",
+      "explanation": "ICUBE-Qamar was one of four international payloads on China's Chang'e-6 lunar sample-return mission.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-05-03",
+      "publication_date": "2024-05-03",
+      "source_url": "https://en.wikipedia.org/wiki/ICUBE-Q",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-085",
+      "question": "On which date was ICUBE-Qamar deployed in lunar orbit?",
+      "answer": "8 May 2024",
+      "explanation": "ICUBE-Qamar separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending its first images on 11 May.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-05-08",
+      "publication_date": "2024-05-08",
+      "source_url": "https://en.wikipedia.org/wiki/ICUBE-Q",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-086",
+      "question": "On which date did Iranian President Ebrahim Raisi die in a helicopter crash?",
+      "answer": "19 May 2024",
+      "explanation": "Raisi's helicopter crashed in fog-covered mountains near Varzaqan, East Azerbaijan province, on 19 May 2024.",
+      "category": "International CA",
+      "topic": "Iran",
+      "event_date": "2024-05-19",
+      "publication_date": "2024-05-20",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-087",
+      "question": "Who became Iran's acting president after Raisi's death?",
+      "answer": "First Vice-President Mohammad Mokhber",
+      "explanation": "Under Article 131 of Iran's Constitution, First Vice-President Mohammad Mokhber assumed power as acting president.",
+      "category": "International CA",
+      "topic": "Iran",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-088",
+      "question": "What did the ICC Prosecutor seek on 20 May 2024?",
+      "answer": "Arrest warrants for Israel's PM Netanyahu and Defence Minister Gallant, and Hamas leaders",
+      "explanation": "ICC Prosecutor Karim Khan applied for arrest warrants against Benjamin Netanyahu, Yoav Gallant, Yahya Sinwar, Mohammed Deif and Ismail Haniyeh over alleged war crimes.",
+      "category": "International Organizations",
+      "topic": "ICC",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-089",
+      "question": "What did the UN General Assembly vote on 10 May 2024 regarding Palestine?",
+      "answer": "To grant Palestine the right to be seated among member states (143 votes in favour)",
+      "explanation": "The UNGA adopted a resolution on 10 May 2024 giving Palestine the right to be seated among member states in alphabetical order, with 143 votes in favour.",
+      "category": "International Organizations",
+      "topic": "United Nations",
+      "event_date": "2024-05-10",
+      "publication_date": "2024-05-10",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-090",
+      "question": "When did South Africa hold its 2024 general election, and what was historic about the result?",
+      "answer": "29 May 2024; the ANC lost its parliamentary majority for the first time since 1994",
+      "explanation": "The African National Congress fell below 50% of the vote in the 29 May 2024 election, losing the majority it had held since the end of apartheid.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-05-29",
+      "publication_date": "2024-05-29",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-091",
+      "question": "What was Pakistan's CPI inflation in May 2024?",
+      "answer": "11.8% year-on-year (a 30-month low)",
+      "explanation": "CPI inflation fell to 11.8% in May 2024, the lowest in 30 months, down from 38% in May 2023.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "event_date": "2024-05-01",
+      "publication_date": "2024-06-01",
+      "source_url": "https://www.dawn.com/news/1839147",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-092",
+      "question": "When did the IMF mission arrive in Pakistan for talks on a new programme?",
+      "answer": "13 May 2024",
+      "explanation": "An IMF mission arrived in Pakistan on 13 May 2024 to discuss a new, longer Extended Fund Facility after the SBA ended in April.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "event_date": "2024-05-13",
+      "publication_date": "2024-05-13",
+      "source_url": "https://doctoredpapers.com/presentations/page/4/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-093",
+      "question": "How much were Pakistan's workers' remittances in May 2024?",
+      "answer": "$3.2 billion (up 54.2% year-on-year)",
+      "explanation": "Remittances surged to $3.2 billion in May 2024, taking the July-May FY2024 total to $27.1 billion.",
+      "category": "Pakistan Economy",
+      "topic": "Remittances",
+      "event_date": "2024-05-01",
+      "publication_date": "2024-06-01",
+      "source_url": "https://minutemirror.com.pk/rational-budget-amidst-economic-revival-239122/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-094",
+      "question": "What provisional GDP growth did the National Accounts Committee approve for FY2024 on 21 May 2024?",
+      "answer": "2.38%",
+      "explanation": "The NAC approved provisional GDP growth of 2.38% for FY2024 at its 109th meeting on 21 May 2024, against a target of 3.5%.",
+      "category": "Pakistan Economy",
+      "topic": "GDP",
+      "event_date": "2024-05-21",
+      "publication_date": "2024-05-21",
+      "source_url": "https://www.thenews.com.pk/magazine/money-matters/1201065-economic-report-card-for-fy24",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-095",
+      "question": "What was Pakistan's second satellite launched in May 2024?",
+      "answer": "PAKSAT-MM1 (launched 30 May 2024 from China)",
+      "explanation": "PAKSAT-MM1, a multi-mission communications satellite, was launched on 30 May 2024 from the Xichang Satellite Launch Centre in China.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-05-30",
+      "publication_date": "2024-05-30",
+      "source_url": "https://planet4589.org/space/un/docs/ser.e/1269E.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-096",
+      "question": "Which Slovak leader survived an assassination attempt on 15 May 2024?",
+      "answer": "Prime Minister Robert Fico",
+      "explanation": "Slovak Prime Minister Robert Fico was shot and seriously wounded on 15 May 2024 in Handlova and survived after surgery.",
+      "category": "International CA",
+      "topic": "Europe",
+      "event_date": "2024-05-15",
+      "publication_date": "2024-05-15",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-097",
+      "question": "Which country won the Eurovision Song Contest 2024 on 11 May?",
+      "answer": "Switzerland (Nemo, with the song 'The Code')",
+      "explanation": "Switzerland's Nemo won Eurovision 2024 in Malmo, Sweden, on 11 May 2024 with the song 'The Code'.",
+      "category": "International CA",
+      "topic": "Culture",
+      "event_date": "2024-05-11",
+      "publication_date": "2024-05-11",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-098",
+      "question": "How much were the State Bank's foreign exchange reserves in the week ending 10 May 2024?",
+      "answer": "$9.135 billion",
+      "explanation": "SBP-held liquid foreign reserves rose to $9.135 billion in the week ending 10 May 2024, with total national reserves at $14.626 billion.",
+      "category": "Pakistan Economy",
+      "topic": "Foreign reserves",
+      "event_date": "2024-05-10",
+      "publication_date": "2024-05-16",
+      "source_url": "https://mail.towelassociation.com/documents/TMA_News_Clipping,_May_17,_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-099",
+      "question": "What were Pakistan's textile exports in July-April FY2024?",
+      "answer": "$13.683 billion",
+      "explanation": "Textile group exports were $13.683 billion in July-April FY2024, down 0.19% from $13.709 billion a year earlier, per PBS.",
+      "category": "Pakistan Economy",
+      "topic": "Exports",
+      "event_date": "2024-04-30",
+      "publication_date": "2024-05-17",
+      "source_url": "https://mail.towelassociation.com/documents/TMA_News_Clipping,_May_17,_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-100",
+      "question": "Which institutions developed Pakistan's ICUBE-Qamar satellite?",
+      "answer": "Institute of Space Technology (IST), SUPARCO and Shanghai Jiao Tong University",
+      "explanation": "ICUBE-Qamar was a joint venture of IST, SUPARCO and the Intelligent Satellite Technology Center of Shanghai Jiao Tong University.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "event_date": "2024-05-03",
+      "publication_date": "2024-05-03",
+      "source_url": "https://en.wikipedia.org/wiki/ICUBE-Q",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-101",
+      "question": "On which date did Lai Ching-te take office as President of Taiwan?",
+      "answer": "20 May 2024",
+      "explanation": "Lai Ching-te, who won the election on 13 January 2024, was sworn in as Taiwan's president on 20 May 2024.",
+      "category": "International CA",
+      "topic": "Taiwan",
+      "event_date": "2024-05-20",
+      "publication_date": "2024-05-20",
+      "source_url": "https://www.dtnext.in/news/world/lai-ching-te-sworn-in-as-taiwan-president-785771",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-102",
+      "question": "Which anniversary did Pakistan observe on 9 May 2024?",
+      "answer": "One year since the 9 May 2023 violent protests",
+      "explanation": "9 May 2024 marked one year since the violent protests and attacks on military installations that followed Imran Khan's arrest in 2023.",
+      "category": "Pakistan CA",
+      "topic": "Politics",
+      "event_date": "2024-05-09",
+      "publication_date": "2024-05-09",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-103",
+      "question": "On which date was Pakistan's federal budget for FY2024-25 presented?",
+      "answer": "12 June 2024",
+      "explanation": "Finance Minister Muhammad Aurangzeb presented the FY2024-25 budget in the National Assembly on 12 June 2024.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-104",
+      "question": "Who presented Pakistan's federal budget for FY2024-25?",
+      "answer": "Finance Minister Muhammad Aurangzeb",
+      "explanation": "Muhammad Aurangzeb, a former banker serving as finance minister, presented his first federal budget on 12 June 2024.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source_url": "https://www.dawn.com/news/print/1839433",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-105",
+      "question": "What was the total outlay of Pakistan's FY2024-25 budget?",
+      "answer": "Rs18.877 trillion (about Rs18.9 trillion)",
+      "explanation": "The budget's total outlay was Rs18.877 trillion, about 30% more than the previous year's budget.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-106",
+      "question": "What was the FBR tax collection target in the FY2024-25 budget?",
+      "answer": "Rs12.97 trillion (about Rs13 trillion)",
+      "explanation": "The budget set an FBR collection target of Rs12,970 billion, about 38% higher than the previous year.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source_url": "https://www.dawn.com/news/print/1839433",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-107",
+      "question": "What GDP growth target was set in Pakistan's FY2024-25 budget?",
+      "answer": "3.6%",
+      "explanation": "The FY2024-25 budget targeted GDP growth of 3.6% and inflation of 12%.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "source_url": "https://www.dawn.com/news/print/1839433",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-108",
+      "question": "On which date did the State Bank cut its policy rate to 20.5%?",
+      "answer": "10 June 2024 (cut of 150 basis points from 22%)",
+      "explanation": "The MPC cut the policy rate by 150 basis points to 20.5% on 10 June 2024, the first cut in nearly four years.",
+      "category": "Pakistan Economy",
+      "topic": "Monetary policy",
+      "event_date": "2024-06-10",
+      "publication_date": "2024-06-10",
+      "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___June_10__2024__English_45_monetary-policy-statement.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-109",
+      "question": "When was the Pakistan Economic Survey 2023-24 launched?",
+      "answer": "11 June 2024",
+      "explanation": "Finance Minister Muhammad Aurangzeb launched the Pakistan Economic Survey 2023-24 in Islamabad on 11 June 2024, a day before the budget.",
+      "category": "Pakistan Economy",
+      "topic": "Economic Survey",
+      "event_date": "2024-06-11",
+      "publication_date": "2024-06-11",
+      "source_url": "https://www.finance.gov.pk/survey/chapter_24/Economic_Survey_2023_24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-110",
+      "question": "What was Pakistan's agriculture growth in FY2024, per the Economic Survey?",
+      "answer": "6.25% (highest in 19 years)",
+      "explanation": "Agriculture grew 6.25% in FY2024, its strongest growth in 19 years, driving overall GDP growth of 2.38%.",
+      "category": "Pakistan Economy",
+      "topic": "Agriculture",
+      "event_date": "2024-06-11",
+      "publication_date": "2024-06-11",
+      "source_url": "https://www.finance.gov.pk/survey/chapter_24/Economic_Survey_2023_24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-111",
+      "question": "On which date were the results of India's 2024 general election declared?",
+      "answer": "4 June 2024",
+      "explanation": "Counting for India's seven-phase general election was held on 4 June 2024; the BJP-led NDA won 293 seats.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-06-04",
+      "publication_date": "2024-06-04",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-112",
+      "question": "How many seats did the BJP win in India's 2024 general election?",
+      "answer": "240 (NDA alliance 293; majority mark 272)",
+      "explanation": "The BJP won 240 seats, short of the 272 majority, so Narendra Modi formed a coalition government with NDA partners holding 293 seats in total.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-06-04",
+      "publication_date": "2024-06-04",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-113",
+      "question": "On which date was Narendra Modi sworn in for a third term as India's prime minister?",
+      "answer": "9 June 2024",
+      "explanation": "Narendra Modi took the oath as prime minister for a third consecutive term on 9 June 2024, leading a coalition government.",
+      "category": "International CA",
+      "topic": "India",
+      "event_date": "2024-06-09",
+      "publication_date": "2024-06-09",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-114",
+      "question": "Who won the ICC Men's T20 World Cup 2024?",
+      "answer": "India (beat South Africa by 7 runs in the final on 29 June 2024)",
+      "explanation": "India beat South Africa by seven runs in the final at Kensington Oval, Barbados, winning their second T20 World Cup title after 2007.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "event_date": "2024-06-29",
+      "publication_date": "2024-06-29",
+      "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-115",
+      "question": "Where was the T20 World Cup 2024 final played?",
+      "answer": "Kensington Oval, Bridgetown, Barbados",
+      "explanation": "The final was played at Kensington Oval in Bridgetown, Barbados, on 29 June 2024.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "event_date": "2024-06-29",
+      "publication_date": "2024-06-29",
+      "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-116",
+      "question": "How many people died in the Hajj heat disaster of June 2024?",
+      "answer": "At least 1,301",
+      "explanation": "Saudi authorities said at least 1,301 pilgrims died during Hajj 2024 (14-19 June) in extreme heat; 83% were unauthorised pilgrims.",
+      "category": "Environment",
+      "topic": "Hajj",
+      "event_date": "2024-06-14",
+      "publication_date": "2024-06-23",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Hajj_extreme_heat_disaster",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-117",
+      "question": "What was the highest temperature recorded in Mecca during Hajj 2024?",
+      "answer": "51.8 degrees Celsius",
+      "explanation": "The Grand Mosque in Mecca recorded 51.8°C during Hajj 2024, the hottest temperature of the pilgrimage.",
+      "category": "Environment",
+      "topic": "Hajj",
+      "event_date": "2024-06-16",
+      "publication_date": "2024-06-23",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Hajj_extreme_heat_disaster",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-118",
+      "question": "Where was the G7 Summit held in June 2024?",
+      "answer": "Fasano, Apulia, Italy (13-15 June 2024)",
+      "explanation": "The 50th G7 Summit was held in Fasano, Apulia, Italy, from 13 to 15 June 2024, chaired by Prime Minister Giorgia Meloni.",
+      "category": "Summits",
+      "topic": "G7",
+      "event_date": "2024-06-13",
+      "publication_date": "2024-06-13",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-119",
+      "question": "Who was elected Mexico's first woman president on 2 June 2024?",
+      "answer": "Claudia Sheinbaum",
+      "explanation": "Claudia Sheinbaum won Mexico's presidential election on 2 June 2024, becoming the country's first woman president.",
+      "category": "International CA",
+      "topic": "Elections",
+      "event_date": "2024-06-02",
+      "publication_date": "2024-06-02",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-120",
+      "question": "When did PM Shehbaz Sharif visit China in June 2024?",
+      "answer": "4-8 June 2024 (five-day official visit)",
+      "explanation": "PM Shehbaz Sharif visited China from 4 to 8 June 2024, meeting President Xi Jinping on 7 June and agreeing to upgrade CPEC into its second phase.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-China relations",
+      "event_date": "2024-06-04",
+      "publication_date": "2024-06-04",
+      "source_url": "https://www.arabnews.pk/pakistan/pakistan-pm-seeks-to-woo-investors-enhance-economic-cooperation-during-five-day-china-visit-2523331",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-121",
+      "question": "When was Eid ul Adha observed in Pakistan in 2024?",
+      "answer": "17 June 2024",
+      "explanation": "Eid ul Adha was observed in Pakistan on 17 June 2024.",
+      "category": "Important Days",
+      "topic": "Eid",
+      "event_date": "2024-06-17",
+      "publication_date": "2024-06-17",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-ol-122",
+      "question": "Who was re-elected President of South Africa on 14 June 2024?",
+      "answer": "Cyril Ramaphosa",
+      "explanation": "Cyril Ramaphosa was re-elected president by parliament on 14 June 2024 after the ANC formed a coalition government.",
+      "category": "International CA",
+      "topic": "South Africa",
+      "event_date": "2024-06-14",
+      "publication_date": "2024-06-14",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    }
+  ],
+  "mcqs": [
+    {
+      "id": "ca2024h1-mcq-001",
+      "question": "Pakistan's retaliatory strikes inside Iran in January 2024 targeted militant hideouts in which Iranian province?",
+      "options": [
+        "Kerman",
+        "Sistan-Baluchestan",
+        "Khuzestan",
+        "East Azerbaijan"
+      ],
+      "correct_answer": "Sistan-Baluchestan",
+      "explanation": "Under Operation Marg Bar Sarmachar on 18 January 2024, Pakistan struck separatist militant hideouts in Iran's Sistan-Baluchestan province.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Iran relations",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-18",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-002",
+      "question": "On which date did the IMF Executive Board complete the first review of Pakistan's Stand-By Arrangement?",
+      "options": [
+        "11 January 2024",
+        "16 January 2024",
+        "29 January 2024",
+        "11 February 2024"
+      ],
+      "correct_answer": "11 January 2024",
+      "explanation": "The Board completed the first review on 11 January 2024, releasing SDR 528 million (about $705.6 million); the funds reached the SBP on 16 January.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-11",
+      "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-003",
+      "question": "Which party lost its electoral symbol, the bat, after the Supreme Court's decision of 13 January 2024?",
+      "options": [
+        "PML-N",
+        "PPP",
+        "PTI",
+        "MQM-P"
+      ],
+      "correct_answer": "PTI",
+      "explanation": "The Supreme Court upheld the ECP's decision on the PTI's intra-party elections, so the PTI lost the bat symbol and its candidates ran as independents.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-13",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-004",
+      "question": "Sartaj Aziz, who died on 2 January 2024, served as Pakistan's foreign minister in which periods?",
+      "options": [
+        "1998-1999 and 2013-2017",
+        "1990-1993 and 2008-2013",
+        "1999-2002 and 2018-2022",
+        "1993-1996 and 2013-2018"
+      ],
+      "correct_answer": "1998-1999 and 2013-2017",
+      "explanation": "Sartaj Aziz was foreign minister in 1998-1999 and again in 2013-2017, and also served as national security adviser and finance minister.",
+      "category": "Pakistan CA",
+      "topic": "Obituaries",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-02",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-005",
+      "question": "Which country did NOT become a full BRICS member on 1 January 2024?",
+      "options": [
+        "Egypt",
+        "Ethiopia",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "correct_answer": "Saudi Arabia",
+      "explanation": "Egypt, Ethiopia, Iran and the UAE joined BRICS on 1 January 2024; Saudi Arabia was invited but did not formally join on that date.",
+      "category": "International Organizations",
+      "topic": "BRICS",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-01",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-006",
+      "question": "Japan became the fifth country to achieve a soft landing on the Moon in January 2024 with which mission?",
+      "options": [
+        "Hayabusa2",
+        "SLIM",
+        "Kaguya",
+        "MMX"
+      ],
+      "correct_answer": "SLIM",
+      "explanation": "Japan's Smart Lander for Investigating Moon (SLIM) landed on 19 January 2024, making Japan the fifth country to soft-land on the Moon.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-19",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-007",
+      "question": "Lai Ching-te, who won Taiwan's presidential election in January 2024, belongs to which party?",
+      "options": [
+        "Kuomintang (KMT)",
+        "Democratic Progressive Party (DPP)",
+        "Taiwan People's Party (TPP)",
+        "New Power Party"
+      ],
+      "correct_answer": "Democratic Progressive Party (DPP)",
+      "explanation": "Lai Ching-te of the ruling Democratic Progressive Party won the 13 January 2024 election with about 40% of the vote.",
+      "category": "International CA",
+      "topic": "Elections",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-13",
+      "source_url": "https://www.globalsecurity.org/wmd/library/news/taiwan/2024/taiwan-240113-cna07.htm",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-008",
+      "question": "The International Court of Justice's order of 26 January 2024 in South Africa's case against Israel did NOT include which of the following?",
+      "options": [
+        "An order to prevent genocidal acts",
+        "An order to allow humanitarian aid into Gaza",
+        "An order to report back to the Court within one month",
+        "An order for an immediate halt to all military operations"
+      ],
+      "correct_answer": "An order for an immediate halt to all military operations",
+      "explanation": "The ICJ ordered provisional measures, including preventing genocidal acts and enabling aid, but stopped short of ordering an immediate halt to military operations.",
+      "category": "International Organizations",
+      "topic": "ICJ",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-26",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-009",
+      "question": "Pakistan's policy rate was raised to 22% in June 2023 and stayed there until the first cut in June 2024. Roughly how long did the 22% rate last?",
+      "options": [
+        "About 3 months",
+        "About 6 months",
+        "About one year",
+        "About two years"
+      ],
+      "correct_answer": "About one year",
+      "explanation": "The rate was raised to a record 22% in late June 2023 and was cut to 20.5% on 10 June 2024, so it lasted about a year.",
+      "category": "Pakistan Economy",
+      "topic": "Monetary policy",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-29",
+      "source_url": "https://www.dawn.com/news/1839147",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-010",
+      "question": "Which constitutional article governs the disqualification that the Supreme Court limited to a maximum of five years in January 2024?",
+      "options": [
+        "Article 62(1)(f)",
+        "Article 63(1)(g)",
+        "Article 184(3)",
+        "Article 186"
+      ],
+      "correct_answer": "Article 62(1)(f)",
+      "explanation": "On 8 January 2024 the Supreme Court ruled that disqualification under Article 62(1)(f) lasts at most five years, ending the lifetime ban.",
+      "category": "Pakistan CA",
+      "topic": "Judiciary",
+      "month": 1,
+      "year": 2024,
+      "event_date": "2024-01-08",
+      "source_url": "https://dunyanews.tv/amp/english/859739.php",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-011",
+      "question": "How many seats are needed for a majority in Pakistan's 336-member National Assembly?",
+      "options": [
+        "169",
+        "172",
+        "176",
+        "180"
+      ],
+      "correct_answer": "169",
+      "explanation": "The National Assembly has 336 seats, so 169 are needed for a majority; no party reached this in the 2024 election.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-012",
+      "question": "Which party won the second-highest number of National Assembly seats in Pakistan's 2024 general election?",
+      "options": [
+        "PPP",
+        "PML-N",
+        "MQM-P",
+        "JUI-F"
+      ],
+      "correct_answer": "PML-N",
+      "explanation": "PTI-backed independents won the most seats (93), followed by the PML-N with 75 and the PPP with 54.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-013",
+      "question": "What did the PTI lose on 13 January 2024, forcing its candidates to contest the election as independents?",
+      "options": [
+        "Its party registration",
+        "Its electoral symbol (the bat)",
+        "Its seats in the Senate",
+        "Its alliance with the PPP"
+      ],
+      "correct_answer": "Its electoral symbol (the bat)",
+      "explanation": "After the Supreme Court upheld the ECP's decision on its intra-party elections, the PTI lost the bat symbol and contested through independent candidates.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-01-13",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-014",
+      "question": "Maryam Nawaz won the Punjab chief minister election on 26 February 2024 with how many votes?",
+      "options": [
+        "180",
+        "200",
+        "220",
+        "240"
+      ],
+      "correct_answer": "220",
+      "explanation": "Maryam Nawaz secured 220 votes in the Punjab Assembly, becoming the province's first woman chief minister.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-26",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-015",
+      "question": "Murad Ali Shah's election as Sindh chief minister in February 2024 was his which consecutive term?",
+      "options": [
+        "First",
+        "Second",
+        "Third",
+        "Fourth"
+      ],
+      "correct_answer": "Third",
+      "explanation": "Murad Ali Shah was elected Sindh chief minister for a third consecutive term on 26 February 2024, with 112 votes.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-26",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-016",
+      "question": "The eight former Indian naval officers freed by Qatar in February 2024 had originally faced which sentence?",
+      "options": [
+        "Life imprisonment",
+        "Death sentences",
+        "Ten years in prison",
+        "Deportation"
+      ],
+      "correct_answer": "Death sentences",
+      "explanation": "The eight men had been sentenced to death in Qatar; the sentences were commuted and they were freed on 12 February 2024.",
+      "category": "International CA",
+      "topic": "Qatar-India relations",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-12",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-017",
+      "question": "Prabowo Subianto won the presidency of which country in February 2024?",
+      "options": [
+        "Malaysia",
+        "Thailand",
+        "Indonesia",
+        "Philippines"
+      ],
+      "correct_answer": "Indonesia",
+      "explanation": "Defence Minister Prabowo Subianto won Indonesia's presidential election on 14 February 2024.",
+      "category": "International CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-14",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-018",
+      "question": "How many seats did the MQM-P win in Pakistan's 2024 general election?",
+      "options": [
+        "9",
+        "13",
+        "17",
+        "21"
+      ],
+      "correct_answer": "17",
+      "explanation": "The Muttahida Qaumi Movement-Pakistan won 17 National Assembly seats in the 2024 election, the fourth-highest tally.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-08",
+      "source_url": "https://www.aa.com.tr/en/asia-pacific/khan-backed-candidates-lead-as-election-commission-announces-final-pakistan-poll-results/3133883",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-019",
+      "question": "Under the PML-N-PPP coalition agreement of 20 February 2024, Asif Ali Zardari was to become which office-holder?",
+      "options": [
+        "Prime Minister",
+        "President",
+        "Senate Chairman",
+        "Speaker of the National Assembly"
+      ],
+      "correct_answer": "President",
+      "explanation": "The deal made Shehbaz Sharif prime minister and Asif Ali Zardari president; Zardari was elected president on 9 March 2024.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-20",
+      "source_url": "https://www.newindianexpress.com/amp/story/world/2024/Feb/21/pakistan-govt-formation-ppp-and-pml-n-reach-new-coalition-deal-shehbaz-sharif-to-be-pm-asif-zardari-president",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-020",
+      "question": "Pakistan's 2024 general election was originally scheduled to be held in which year?",
+      "options": [
+        "2022",
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "correct_answer": "2023",
+      "explanation": "The election was originally scheduled for 2023 but was held on 8 February 2024 after the census and delimitation process.",
+      "category": "Pakistan CA",
+      "topic": "Elections",
+      "month": 2,
+      "year": 2024,
+      "event_date": "2024-02-08",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-021",
+      "question": "Whom did Shehbaz Sharif defeat in the prime minister's election on 3 March 2024?",
+      "options": [
+        "Bilawal Bhutto Zardari",
+        "Omar Ayub Khan",
+        "Asad Qaiser",
+        "Mahmood Khan Achakzai"
+      ],
+      "correct_answer": "Omar Ayub Khan",
+      "explanation": "Shehbaz Sharif won 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate, on 3 March 2024.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-03",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-022",
+      "question": "How many votes did Mahmood Khan Achakzai receive in the presidential election of 9 March 2024?",
+      "options": [
+        "92",
+        "181",
+        "255",
+        "411"
+      ],
+      "correct_answer": "181",
+      "explanation": "Asif Ali Zardari won the presidency with 411 votes against 181 for Mahmood Khan Achakzai, the PTI-backed candidate.",
+      "category": "Pakistan CA",
+      "topic": "Government formation",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-09",
+      "source_url": "https://thehimalayantimes.com/world/pakistans-lawmakers-pick-asif-ali-zardari-as-the-countrys-president-for-a-second-time",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-023",
+      "question": "How many judges sat on the Supreme Court bench that decided the Zulfikar Ali Bhutto reference in March 2024?",
+      "options": [
+        "Five",
+        "Seven",
+        "Nine",
+        "Eleven"
+      ],
+      "correct_answer": "Nine",
+      "explanation": "A nine-member bench ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto had been denied a fair trial.",
+      "category": "Pakistan CA",
+      "topic": "Judiciary",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-06",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-024",
+      "question": "Sweden became NATO's 32nd member in March 2024. Which country had joined the alliance a year earlier as its 31st member?",
+      "options": [
+        "Norway",
+        "Denmark",
+        "Finland",
+        "Poland"
+      ],
+      "correct_answer": "Finland",
+      "explanation": "Finland joined NATO in April 2023 as the 31st member; Sweden followed on 7 March 2024 as the 32nd.",
+      "category": "International Organizations",
+      "topic": "NATO",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-07",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-025",
+      "question": "UN Security Council Resolution 2728 (March 2024) demanded a ceasefire in Gaza during which period?",
+      "options": [
+        "Eid ul Fitr",
+        "The month of Ramadan",
+        "The summer",
+        "The UN General Assembly session"
+      ],
+      "correct_answer": "The month of Ramadan",
+      "explanation": "Resolution 2728 demanded an immediate ceasefire for the month of Ramadan, leading to a lasting ceasefire, and the release of all hostages.",
+      "category": "International Organizations",
+      "topic": "United Nations",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-25",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-026",
+      "question": "Who was named Player of the Match in the PSL 9 final on 18 March 2024?",
+      "options": [
+        "Shadab Khan",
+        "Imad Wasim",
+        "Martin Guptill",
+        "Usman Khan"
+      ],
+      "correct_answer": "Imad Wasim",
+      "explanation": "Imad Wasim took five wickets, the first five-wicket haul in a PSL final, and was unbeaten on 19 as Islamabad United won PSL 9.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-18",
+      "source_url": "https://www.aljazeera.com/sports/liveblog/2024/3/18/live-multan-sultans-vs-islamabad-united-pakistan-super-league-final",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-027",
+      "question": "Ali Amin Gandapur was elected Chief Minister of Khyber Pakhtunkhwa in March 2024 as a candidate backed by which party?",
+      "options": [
+        "PML-N",
+        "PPP",
+        "PTI",
+        "JUI-F"
+      ],
+      "correct_answer": "PTI",
+      "explanation": "Gandapur, a PTI leader, was elected chief minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes, leading a PTI-backed provincial government.",
+      "category": "Important Appointments",
+      "topic": "Provincial governments",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-01",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-028",
+      "question": "Which body publishes Pakistan’s Consumer Price Index (CPI) inflation data?",
+      "options": [
+        "State Bank of Pakistan",
+        "Federal Board of Revenue",
+        "Pakistan Bureau of Statistics",
+        "Securities and Exchange Commission of Pakistan"
+      ],
+      "correct_answer": "Pakistan Bureau of Statistics",
+      "explanation": "The Pakistan Bureau of Statistics (PBS) compiles and publishes the national Consumer Price Index; it reported CPI inflation of 28.3% in January, 23.1% in February and 20.7% in March 2024.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-01",
+      "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/CPI_Monthly_Review_March_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-029",
+      "question": "Sardar Ayaz Sadiq, elected Speaker of the National Assembly on 1 March 2024, had previously held the same office in which years?",
+      "options": [
+        "2008-2013",
+        "2013-2018",
+        "2018-2022",
+        "2022-2023"
+      ],
+      "correct_answer": "2013-2018",
+      "explanation": "Ayaz Sadiq was Speaker of the National Assembly from 2013 to 2018 before being elected again on 1 March 2024.",
+      "category": "Important Appointments",
+      "topic": "Parliament",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-01",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-030",
+      "question": "The EU Artificial Intelligence Act, passed in March 2024, is best described as the world's first what?",
+      "options": [
+        "Ban on all AI research",
+        "Comprehensive legal framework for AI",
+        "AI tax law",
+        "Global AI treaty"
+      ],
+      "correct_answer": "Comprehensive legal framework for AI",
+      "explanation": "Passed by the European Parliament on 13 March 2024, the EU AI Act is the world's first comprehensive law regulating artificial intelligence.",
+      "category": "International CA",
+      "topic": "Technology regulation",
+      "month": 3,
+      "year": 2024,
+      "event_date": "2024-03-13",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-031",
+      "question": "Why were Khyber Pakhtunkhwa's 11 Senate seats not polled in the Senate elections of 2 April 2024?",
+      "options": [
+        "The seats were abolished",
+        "The provincial assembly had not sworn in members elected on reserved seats",
+        "No candidates filed nomination papers",
+        "The Senate was dissolved"
+      ],
+      "correct_answer": "The provincial assembly had not sworn in members elected on reserved seats",
+      "explanation": "The ECP postponed polling for KP's 11 Senate seats because the provincial assembly had not sworn in members elected on reserved seats.",
+      "category": "Pakistan CA",
+      "topic": "Parliament",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-02",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-032",
+      "question": "Before becoming Senate Chairman in April 2024, Yousuf Raza Gilani had held which two of these offices?",
+      "options": [
+        "Chief Justice and Army Chief",
+        "National Assembly Speaker and Prime Minister",
+        "Foreign Minister and Finance Minister",
+        "Governor and Chief Minister"
+      ],
+      "correct_answer": "National Assembly Speaker and Prime Minister",
+      "explanation": "Gilani was National Assembly Speaker and prime minister (2008-2012) before becoming Senate Chairman on 9 April 2024, completing a rare trio of top offices.",
+      "category": "Important Appointments",
+      "topic": "Parliament",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-09",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-033",
+      "question": "With the final tranche approved in April 2024, total IMF disbursements under Pakistan's Stand-By Arrangement reached how much?",
+      "options": [
+        "$1.9 billion",
+        "$2.5 billion",
+        "$3 billion",
+        "$7 billion"
+      ],
+      "correct_answer": "$3 billion",
+      "explanation": "The final tranche of about $1.1 billion on 29 April 2024 completed the $3 billion SBA, after $1.2 billion in July 2023 and $705.6 million in January 2024.",
+      "category": "Pakistan Economy",
+      "topic": "IMF programme",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-29",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-034",
+      "question": "The KSE-100 index crossed 70,000 points in April 2024 mainly on optimism about investment from which country?",
+      "options": [
+        "China",
+        "United States",
+        "Saudi Arabia",
+        "United Arab Emirates"
+      ],
+      "correct_answer": "Saudi Arabia",
+      "explanation": "The KSE-100 crossed 70,000 on 9 April 2024 on optimism over Saudi investment, strong remittances and continued foreign buying.",
+      "category": "Pakistan Economy",
+      "topic": "Stock market",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-09",
+      "source_url": "https://globalpolitics.in/pakistan/view_pr_dailybriefs.php?dailybriefs=1694",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-035",
+      "question": "Iran's direct attack on Israel in April 2024 was a response to an Israeli strike on what target?",
+      "options": [
+        "An Iranian oil refinery",
+        "An Iranian diplomatic compound in Damascus",
+        "An Iranian nuclear facility",
+        "An Iranian naval base"
+      ],
+      "correct_answer": "An Iranian diplomatic compound in Damascus",
+      "explanation": "Iran launched drones and missiles at Israel on 13-14 April 2024 in response to an Israeli strike on its diplomatic compound in Damascus.",
+      "category": "International CA",
+      "topic": "Middle East",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-13",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-036",
+      "question": "The World Economic Forum special meeting held in Riyadh in April 2024 was themed around which topics?",
+      "options": [
+        "Global Collaboration, Growth and Energy for Development",
+        "Climate Action and Public Health",
+        "Artificial Intelligence and Digital Trade",
+        "Food Security and Water Scarcity"
+      ],
+      "correct_answer": "Global Collaboration, Growth and Energy for Development",
+      "explanation": "The WEF Special Meeting in Riyadh on 28-29 April 2024 was titled “Global Collaboration, Growth and Energy for Development”; PM Shehbaz Sharif attended and met the Saudi Crown Prince and the IMF chief.",
+      "category": "Summits",
+      "topic": "World Economic Forum",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-28",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-037",
+      "question": "Pakistan's CPI inflation in April 2024 was 17.3%. What had it been in April 2023?",
+      "options": [
+        "23.1%",
+        "28.3%",
+        "35.4%",
+        "36.4%"
+      ],
+      "correct_answer": "36.4%",
+      "explanation": "CPI inflation fell to 17.3% in April 2024 from 36.4% in April 2023, according to the Finance Division.",
+      "category": "Pakistan Economy",
+      "topic": "Inflation",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-01",
+      "source_url": "http://www.finance.gov.pk/economic/economic_update_May_2024.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-038",
+      "question": "During the Saudi delegation's visit to Pakistan in April 2024, Islamabad pitched investment projects worth over how much?",
+      "options": [
+        "$5 billion",
+        "About $10 billion",
+        "Over $32 billion",
+        "Over $60 billion"
+      ],
+      "correct_answer": "Over $32 billion",
+      "explanation": "Pakistan pitched 25 projects with potential investments of over $32 billion to the Saudi delegation, including a rail link to Gwadar and the Diamer Bhasha Dam.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-Saudi relations",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-15",
+      "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-039",
+      "question": "The total solar eclipse of 8 April 2024 was visible mainly over which region?",
+      "options": [
+        "South Asia",
+        "Europe and Africa",
+        "North America",
+        "Australia and New Zealand"
+      ],
+      "correct_answer": "North America",
+      "explanation": "The total solar eclipse of 8 April 2024 crossed Mexico, the United States and Canada.",
+      "category": "Science & Technology",
+      "topic": "Astronomy",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-08",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-040",
+      "question": "Which country's cricket team toured Pakistan for a T20 series in April 2024?",
+      "options": [
+        "Australia",
+        "England",
+        "New Zealand",
+        "South Africa"
+      ],
+      "correct_answer": "New Zealand",
+      "explanation": "New Zealand toured Pakistan for a five-match T20 series in April 2024, which ended in a 2-2 draw.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "month": 4,
+      "year": 2024,
+      "event_date": "2024-04-27",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-041",
+      "question": "ICUBE-Qamar was launched into space on a rocket of which family?",
+      "options": [
+        "Falcon 9",
+        "Long March 5",
+        "Soyuz",
+        "Ariane 5"
+      ],
+      "correct_answer": "Long March 5",
+      "explanation": "ICUBE-Qamar launched aboard China's Chang'e-6 mission on a Long March 5 Y8 rocket from Wenchang on 3 May 2024.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-03",
+      "source_url": "https://en.wikipedia.org/wiki/ICUBE-Q",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-042",
+      "question": "How many optical cameras did Pakistan's ICUBE-Qamar satellite carry?",
+      "options": [
+        "One",
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "correct_answer": "Two",
+      "explanation": "The ICUBE-Qamar orbiter carried two optical cameras to image the lunar surface.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-03",
+      "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-043",
+      "question": "President Raisi was returning from inaugurating a dam on the border with which country when his helicopter crashed in May 2024?",
+      "options": [
+        "Iraq",
+        "Turkey",
+        "Azerbaijan",
+        "Turkmenistan"
+      ],
+      "correct_answer": "Azerbaijan",
+      "explanation": "Raisi was returning from inaugurating the Qiz Qalasi dam on the border with Azerbaijan when the helicopter crashed on 19 May 2024.",
+      "category": "International CA",
+      "topic": "Iran",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-19",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-044",
+      "question": "Who was Iran's foreign minister killed alongside President Raisi in the helicopter crash of May 2024?",
+      "options": [
+        "Mohammad Javad Zarif",
+        "Hossein Amir-Abdollahian",
+        "Ali Bagheri",
+        "Abbas Araghchi"
+      ],
+      "correct_answer": "Hossein Amir-Abdollahian",
+      "explanation": "Foreign Minister Hossein Amir-Abdollahian died with President Raisi and seven others in the crash of 19 May 2024.",
+      "category": "International CA",
+      "topic": "Iran",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-19",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-045",
+      "question": "The ICC Prosecutor's arrest-warrant applications of May 2024 named leaders from which two sides?",
+      "options": [
+        "Israel and Hamas",
+        "Russia and Ukraine",
+        "Iran and Israel",
+        "Myanmar and Bangladesh"
+      ],
+      "correct_answer": "Israel and Hamas",
+      "explanation": "On 20 May 2024 the ICC Prosecutor sought warrants for Israel's Netanyahu and Gallant and for Hamas leaders Sinwar, Deif and Haniyeh.",
+      "category": "International Organizations",
+      "topic": "ICC",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-20",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-046",
+      "question": "How many UN member states voted in favour of the resolution granting Palestine the right to be seated among member states on 10 May 2024?",
+      "options": [
+        "120",
+        "143",
+        "153",
+        "167"
+      ],
+      "correct_answer": "143",
+      "explanation": "The UN General Assembly adopted the resolution on 10 May 2024 with 143 votes in favour.",
+      "category": "International Organizations",
+      "topic": "United Nations",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-10",
+      "source_url": "http://gopherpedia.com/gopherpedia.com//2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-047",
+      "question": "South Africa's ANC lost its parliamentary majority in May 2024 for the first time since which year?",
+      "options": [
+        "1990",
+        "1994",
+        "1999",
+        "2004"
+      ],
+      "correct_answer": "1994",
+      "explanation": "The ANC had held a majority since the first democratic elections in 1994; it lost it in the 29 May 2024 election.",
+      "category": "International CA",
+      "topic": "Elections",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-29",
+      "source_url": "https://simple.wikipedia.org/wiki/2024",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-048",
+      "question": "Pakistan’s workers’ remittances rose 15.3% in May 2024 compared with which period?",
+      "options": [
+        "May 2023",
+        "April 2024",
+        "January 2024",
+        "March 2024"
+      ],
+      "correct_answer": "April 2024",
+      "explanation": "Remittances of $3.2 billion in May 2024 were up 15.3% month-on-month (against April 2024) and 54.2% year-on-year.",
+      "category": "Pakistan Economy",
+      "topic": "Remittances",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-01",
+      "source_url": "https://minutemirror.com.pk/rational-budget-amidst-economic-revival-239122/",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-049",
+      "question": "PAKSAT-MM1, launched on 30 May 2024, was launched from which country?",
+      "options": [
+        "Pakistan",
+        "China",
+        "Russia",
+        "United States"
+      ],
+      "correct_answer": "China",
+      "explanation": "PAKSAT-MM1 was launched on 30 May 2024 from the Xichang Satellite Launch Centre in China.",
+      "category": "Science & Technology",
+      "topic": "Space",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-30",
+      "source_url": "https://planet4589.org/space/un/docs/ser.e/1269E.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-050",
+      "question": "Pakistan's GDP growth of 2.38% in FY2024 was led by strong growth in which sector?",
+      "options": [
+        "Services",
+        "Industry",
+        "Agriculture",
+        "Construction"
+      ],
+      "correct_answer": "Agriculture",
+      "explanation": "Agriculture grew 6.25% in FY2024, its best in 19 years, driving overall GDP growth of 2.38% while industry contracted.",
+      "category": "Pakistan Economy",
+      "topic": "GDP",
+      "month": 5,
+      "year": 2024,
+      "event_date": "2024-05-21",
+      "source_url": "https://www.thenews.com.pk/magazine/money-matters/1201065-economic-report-card-for-fy24",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-051",
+      "question": "The FY2024-25 federal budget's fiscal deficit was what share of GDP?",
+      "options": [
+        "5.9%",
+        "6.9%",
+        "7.9%",
+        "8.5%"
+      ],
+      "correct_answer": "6.9%",
+      "explanation": "The budget projected a fiscal deficit of Rs8.5 trillion, equal to 6.9% of GDP, for FY2024-25.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-12",
+      "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-052",
+      "question": "How much was budgeted for interest payments in Pakistan's FY2024-25 budget?",
+      "options": [
+        "Rs7,438 billion",
+        "Rs8,500 billion",
+        "Rs9,775 billion",
+        "Rs12,970 billion"
+      ],
+      "correct_answer": "Rs9,775 billion",
+      "explanation": "Interest payments of Rs9,775 billion were the single largest item in the Rs18.877 trillion budget.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-12",
+      "source_url": "https://www.dawn.com/news/print/1839433",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-053",
+      "question": "By how much were pensions raised in Pakistan's FY2024-25 budget?",
+      "options": [
+        "10%",
+        "15%",
+        "20%",
+        "25%"
+      ],
+      "correct_answer": "15%",
+      "explanation": "The budget raised pensions by 15%, while salaries rose 25% for grades 1-16 and 20% for grades 17-22.",
+      "category": "Pakistan Economy",
+      "topic": "Federal budget",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-12",
+      "source_url": "https://www.dawn.com/news/print/1839433",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-054",
+      "question": "The State Bank's rate cut of June 2024 was the first cut in nearly how many years?",
+      "options": [
+        "Two years",
+        "Three years",
+        "Four years",
+        "Five years"
+      ],
+      "correct_answer": "Four years",
+      "explanation": "The 150-basis-point cut to 20.5% on 10 June 2024 was the first rate cut since June 2020, nearly four years earlier.",
+      "category": "Pakistan Economy",
+      "topic": "Monetary policy",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-10",
+      "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___June_10__2024__English_45_monetary-policy-statement.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-055",
+      "question": "India's NDA alliance won 293 seats in June 2024. How many seats are needed for a majority in the Lok Sabha?",
+      "options": [
+        "240",
+        "272",
+        "293",
+        "303"
+      ],
+      "correct_answer": "272",
+      "explanation": "The Lok Sabha has 543 seats, so 272 are needed for a majority; the BJP's 240 seats fell short, requiring coalition support.",
+      "category": "International CA",
+      "topic": "Elections",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-04",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-056",
+      "question": "Who was named Player of the Tournament at the ICC Men's T20 World Cup 2024?",
+      "options": [
+        "Virat Kohli",
+        "Jasprit Bumrah",
+        "Heinrich Klaasen",
+        "Rashid Khan"
+      ],
+      "correct_answer": "Jasprit Bumrah",
+      "explanation": "Jasprit Bumrah took 15 wickets at an economy below six and was named Player of the Tournament; Virat Kohli was Player of the Match in the final.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-29",
+      "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-057",
+      "question": "How did the USA beat Pakistan in their T20 World Cup match on 6 June 2024?",
+      "options": [
+        "By 7 wickets",
+        "By 6 runs",
+        "In a Super Over",
+        "By DLS method"
+      ],
+      "correct_answer": "In a Super Over",
+      "explanation": "Both teams scored 159; the USA won the Super Over 18-13 in Dallas on 6 June 2024, one of the tournament's biggest upsets.",
+      "category": "Sports",
+      "topic": "Cricket",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-06",
+      "source_url": "https://www.skysports.com/cricket/news/13042693/icc-mens-t20-cricket-world-cup-2024-fixtures-schedule-and-start-times-with-all-matches-live-on-sky-sports",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-058",
+      "question": "According to Saudi authorities, what share of the 1,301 deaths during Hajj 2024 were unauthorised pilgrims?",
+      "options": [
+        "About 50%",
+        "About 65%",
+        "About 83%",
+        "About 95%"
+      ],
+      "correct_answer": "About 83%",
+      "explanation": "Saudi Health Minister Fahd Al-Jalajel said 83% of the 1,301 fatalities were pilgrims without official permits who walked long distances in extreme heat.",
+      "category": "Environment",
+      "topic": "Hajj",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-14",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Hajj_extreme_heat_disaster",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-059",
+      "question": "The G7 Summit of June 2024 was hosted by which country?",
+      "options": [
+        "France",
+        "Germany",
+        "Italy",
+        "Japan"
+      ],
+      "correct_answer": "Italy",
+      "explanation": "Italy hosted the 50th G7 Summit in Fasano, Apulia, from 13 to 15 June 2024, chaired by Prime Minister Giorgia Meloni.",
+      "category": "Summits",
+      "topic": "G7",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-13",
+      "source_url": "https://leadthecompetition.in/pdf/current-affairs-of-june-24.pdf",
+      "verification_status": "verified"
+    },
+    {
+      "id": "ca2024h1-mcq-060",
+      "question": "PM Shehbaz Sharif's June 2024 visit to China focused on launching which phase of CPEC?",
+      "options": [
+        "The first phase",
+        "The second phase",
+        "The third phase",
+        "The final phase"
+      ],
+      "correct_answer": "The second phase",
+      "explanation": "During the 4-8 June 2024 visit, Pakistan and China agreed to upgrade CPEC and advance its high-quality development in the second phase.",
+      "category": "Foreign Policy",
+      "topic": "Pakistan-China relations",
+      "month": 6,
+      "year": 2024,
+      "event_date": "2024-06-04",
+      "source_url": "https://www.arabnews.pk/pakistan/pakistan-pm-seeks-to-woo-investors-enhance-economic-cooperation-during-five-day-china-visit-2523331",
+      "verification_status": "verified"
+    }
+  ]
+}

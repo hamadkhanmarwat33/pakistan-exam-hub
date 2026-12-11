@@ -1,0 +1,59 @@
+{
+ "schema_version": 1,
+ "record_type": "collection",
+ "year": 2024,
+ "month": 12,
+ "items": [
+  {
+   "id": "ca-collection-2024-12",
+   "record_type": "collection",
+   "year": 2024,
+   "month": 12,
+   "category": "important-events",
+   "topic": "Monthly collection",
+   "event_date": "2024-12-01",
+   "publication_date": "2024-12-01",
+   "source_url": "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/current-affairs/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "revision_summary": "Current affairs collection for 2024-12: 2 event articles, 19 one-liners and 10 MCQs.",
+   "article_ids": [
+    "ca-2024-12-002",
+    "ca-2024-12-001"
+   ],
+   "one_liner_ids": [
+    "ca-ol-2024-12-006",
+    "ca-ol-2024-12-007",
+    "ca-ol-2024-12-008",
+    "ca-ol-2024-12-009",
+    "ca-ol-2024-12-010",
+    "ca-ol-2024-12-001",
+    "ca-ol-2024-12-004",
+    "ca-ol-2024-12-017",
+    "ca-ol-2024-12-015",
+    "ca-ol-2024-12-011",
+    "ca-ol-2024-12-012",
+    "ca-ol-2024-12-002",
+    "ca-ol-2024-12-016",
+    "ca-ol-2024-12-013",
+    "ca-ol-2024-12-005",
+    "ca-ol-2024-12-003",
+    "ca-ol-2024-12-014",
+    "ca-ol-2024-12-019",
+    "ca-ol-2024-12-018"
+   ],
+   "mcq_ids": [
+    "ca-mcq-2024-12-004",
+    "ca-mcq-2024-12-005",
+    "ca-mcq-2024-12-006",
+    "ca-mcq-2024-12-001",
+    "ca-mcq-2024-12-002",
+    "ca-mcq-2024-12-008",
+    "ca-mcq-2024-12-007",
+    "ca-mcq-2024-12-003",
+    "ca-mcq-2024-12-009",
+    "ca-mcq-2024-12-010"
+   ]
+  }
+ ]
+}

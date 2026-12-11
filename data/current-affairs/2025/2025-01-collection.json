@@ -1,0 +1,65 @@
+{
+ "schema_version": 1,
+ "record_type": "collection",
+ "year": 2025,
+ "month": 1,
+ "items": [
+  {
+   "id": "ca-collection-2025-01",
+   "record_type": "collection",
+   "year": 2025,
+   "month": 1,
+   "category": "important-events",
+   "topic": "Monthly collection",
+   "event_date": "2025-01-01",
+   "publication_date": "2025-01-01",
+   "source_url": "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/current-affairs/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "revision_summary": "Current affairs collection for 2025-01: 2 event articles, 24 one-liners and 11 MCQs.",
+   "article_ids": [
+    "ca-2025-01-002",
+    "ca-2025-01-001"
+   ],
+   "one_liner_ids": [
+    "ca-ol-2025-01-001",
+    "ca-ol-2025-01-002",
+    "ca-ol-2025-01-003",
+    "ca-ol-2025-01-004",
+    "ca-ol-2025-01-005",
+    "ca-ol-2025-01-007",
+    "ca-ol-2025-01-016",
+    "ca-ol-2025-01-010",
+    "ca-ol-2025-01-011",
+    "ca-ol-2025-01-012",
+    "ca-ol-2025-01-013",
+    "ca-ol-2025-01-014",
+    "ca-ol-2025-01-018",
+    "ca-ol-2025-01-024",
+    "ca-ol-2025-01-019",
+    "ca-ol-2025-01-022",
+    "ca-ol-2025-01-023",
+    "ca-ol-2025-01-009",
+    "ca-ol-2025-01-017",
+    "ca-ol-2025-01-015",
+    "ca-ol-2025-01-006",
+    "ca-ol-2025-01-021",
+    "ca-ol-2025-01-020",
+    "ca-ol-2025-01-008"
+   ],
+   "mcq_ids": [
+    "ca-mcq-2025-01-001",
+    "ca-mcq-2025-01-006",
+    "ca-mcq-2025-01-009",
+    "ca-mcq-2025-01-004",
+    "ca-mcq-2025-01-007",
+    "ca-mcq-2025-01-002",
+    "ca-mcq-2025-01-010",
+    "ca-mcq-2025-01-003",
+    "ca-mcq-2025-01-005",
+    "ca-mcq-2025-01-008",
+    "ca-mcq-2025-01-011"
+   ]
+  }
+ ]
+}

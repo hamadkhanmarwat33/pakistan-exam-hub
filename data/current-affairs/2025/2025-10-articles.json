@@ -1,0 +1,102 @@
+{
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2025,
+ "month": 10,
+ "items": [
+  {
+   "id": "ca-2025-10-001",
+   "record_type": "article",
+   "headline": "Pakistan-Afghanistan border clashes and the Doha ceasefire, October 2025",
+   "explanation": "In October 2025 Pakistan and Afghanistan's Taliban authorities fought their most serious clashes in decades. Pakistan carried out airstrikes in Afghanistan's Paktika province and Kabul on 9 October, Taliban fighters attacked Pakistani checkpoints on 11 October, and fighting resumed on 14 October before a 48-hour ceasefire mediated by Qatar took effect on 15 October. The UN mission in Afghanistan documented 37 civilians killed and 425 injured in a week of clashes. Delegations met in Doha on 19 October and declared an immediate ceasefire, and talks continued in Istanbul from 25 to 28 October, where the sides agreed to keep the ceasefire and set up a monitoring mechanism, though no lasting settlement was reached.",
+   "summary": "In October 2025 Pakistan and Afghanistan's Taliban authorities fought their most serious clashes in decades. Pakistan carried out airstrikes in Afghanistan's Paktika province and Kabul on 9 October, Taliban fighters attacked Pakistani checkpoints on 11 October, and fighting resumed on 14 October before a 48-hour ceasefire mediated by Qatar took effect on 15 October. The UN mission in Afghanistan documented 37 civilians killed and 425 injured in a week of clashes. Delegations met in Doha on 19 October and declared an immediate ceasefire, and talks continued in Istanbul from 25 to 28 October, where the sides agreed to keep the ceasefire and set up a monitoring mechanism, though no lasting settlement was reached.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "event_date": "2025-10-09",
+   "publication_date": "2025-10-09",
+   "month": 10,
+   "year": 2025,
+   "key_facts": [
+    "Clashes began with Pakistani airstrikes on 9 October 2025.",
+    "A Qatar-mediated 48-hour ceasefire took effect on 15 October.",
+    "Doha talks on 19 October declared an immediate ceasefire.",
+    "Istanbul talks, 25-28 October, agreed to continue the ceasefire and create a monitoring mechanism.",
+    "UNAMA documented 37 civilians killed and 425 injured in one week."
+   ],
+   "exam_relevance": "Border security, ceasefire mediation and the roles of Qatar and Turkiye are key exam themes.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.crisisgroup.org/crisiswatch/database"
+    }
+   ],
+   "source_url": "https://www.crisisgroup.org/crisiswatch/database",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-afghanistan-clashes-2025",
+   "topic": "Pakistan-Afghanistan clashes 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "In October 2025 Pakistan and Afghanistan's Taliban authorities fought their most serious clashes in decades. Pakistan carried out airstrikes in Afghanistan's Paktika province and Kabul on 9 October, Taliban fighters attacked Pakistani checkpoints on 11 October, and fighting resumed on 14 October before a 48-hour ceasefire mediated by Qatar took effect on 15 October. The UN mission in Afghanistan documented 37 civilians killed and 425 injured in a week of clashes. Delegations met in Doha on 19 October and declared an immediate ceasefire, and talks continued in Istanbul from 25 to 28 October, where the sides agreed to keep the ceasefire and set up a monitoring mechanism, though no lasting settlement was reached."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Border security, ceasefire mediation and the roles of Qatar and Turkiye are key exam themes."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-2025-10-002",
+   "record_type": "article",
+   "headline": "Nobel Prizes 2025: winners across six categories",
+   "explanation": "The 2025 Nobel Prizes were announced in Stockholm and Oslo between 6 and 13 October 2025 and presented on 10 December. The medicine prize went to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for discoveries on peripheral immune tolerance. Physics went to John Clarke, Michel Devoret and John Martinis for macroscopic quantum tunnelling in electric circuits. Chemistry went to Susumu Kitagawa, Richard Robson and Omar Yaghi for metal-organic frameworks. Literature went to Hungarian author Laszlo Krasznahorkai, peace to Venezuelan opposition leader Maria Corina Machado, and economics to Joel Mokyr, Philippe Aghion and Peter Howitt for work on innovation-driven growth.",
+   "summary": "The 2025 Nobel Prizes were announced in Stockholm and Oslo between 6 and 13 October 2025 and presented on 10 December. The medicine prize went to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for discoveries on peripheral immune tolerance. Physics went to John Clarke, Michel Devoret and John Martinis for macroscopic quantum tunnelling in electric circuits. Chemistry went to Susumu Kitagawa, Richard Robson and Omar Yaghi for metal-organic frameworks. Literature went to Hungarian author Laszlo Krasznahorkai, peace to Venezuelan opposition leader Maria Corina Machado, and economics to Joel Mokyr, Philippe Aghion and Peter Howitt for work on innovation-driven growth.",
+   "category": "awards-and-honours",
+   "subcategory": "Nobel Prizes",
+   "event_date": "2025-10-13",
+   "publication_date": "2025-10-13",
+   "month": 10,
+   "year": 2025,
+   "key_facts": [
+    "Medicine: Brunkow, Ramsdell and Sakaguchi — peripheral immune tolerance.",
+    "Physics: Clarke, Devoret and Martinis — quantum tunnelling in electric circuits.",
+    "Chemistry: Kitagawa, Robson and Yaghi — metal-organic frameworks.",
+    "Literature: Laszlo Krasznahorkai of Hungary.",
+    "Peace: Maria Corina Machado of Venezuela.",
+    "Economics: Mokyr, Aghion and Howitt — innovation-driven growth.",
+    "Fourteen laureates in total across six prizes."
+   ],
+   "exam_relevance": "Nobel winners and their fields appear every year in current-affairs papers.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information.pdf"
+    }
+   ],
+   "source_url": "https://www.nobelprize.org/uploads/2025/12/nobel-week-2025-detailed-information.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "nobel-prizes-2025",
+   "topic": "Nobel Prizes 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 2025 Nobel Prizes were announced in Stockholm and Oslo between 6 and 13 October 2025 and presented on 10 December. The medicine prize went to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for discoveries on peripheral immune tolerance. Physics went to John Clarke, Michel Devoret and John Martinis for macroscopic quantum tunnelling in electric circuits. Chemistry went to Susumu Kitagawa, Richard Robson and Omar Yaghi for metal-organic frameworks. Literature went to Hungarian author Laszlo Krasznahorkai, peace to Venezuelan opposition leader Maria Corina Machado, and economics to Joel Mokyr, Philippe Aghion and Peter Howitt for work on innovation-driven growth."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Nobel winners and their fields appear every year in current-affairs papers."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  }
+ ]
+}

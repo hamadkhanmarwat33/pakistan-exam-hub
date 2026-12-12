@@ -343,6 +343,40 @@
    "record_type": "one-liner",
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-07-901",
+   "question": "To what level did S&P Global raise Pakistan's long-term sovereign rating on 22 July 2026?",
+   "answer": "'B' with a stable outlook, from 'B-'",
+   "explanation": "S&P cited stronger institutional capacity, IMF-backed reforms, improved fiscal performance and rebuilt reserves, restoring a rating Pakistan last held in 2016-19.",
+   "category": "pakistan-economy",
+   "topic": "sp-rating-2026",
+   "event_date": "2026-07-22",
+   "publication_date": "2026-07-22",
+   "source_url": "https://www.geo.tv/latest/674257-sp-lifts-pakistans-credit-rating-to-b-on-institutional-stability-imf-reform-progress",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 7,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-07-902",
+   "question": "Who won the Golden Boot at the 2026 FIFA World Cup, and with how many goals?",
+   "answer": "Kylian Mbappe of France, 10 goals",
+   "explanation": "Mbappe finished top scorer with 10 goals; Lionel Messi scored eight for runners-up Argentina.",
+   "category": "sports-current-affairs",
+   "topic": "fifa-world-cup-2026",
+   "event_date": "2026-07-19",
+   "publication_date": "2026-07-19",
+   "source_url": "https://biz.chosun.com/en/en-international/2026/07/20/4MNS75LEFRBEHJGPSG7ASDAMLE/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026,
+   "month": 7,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

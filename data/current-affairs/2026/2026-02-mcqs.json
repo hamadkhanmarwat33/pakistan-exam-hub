@@ -243,6 +243,54 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-02-901",
+   "record_type": "mcq",
+   "question": "Who bought the original Multan Sultans franchise on 9 February 2026, and for how much?",
+   "options": [
+    "FKS Group, Rs1.75 billion",
+    "Walee Technologies, Rs2.45 billion",
+    "OZ Developers, Rs1.85 billion",
+    "CD Ventures, Rs2.0 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Walee Technologies won the resold Multan franchise for a record Rs2.45 billion and moved it to Rawalpindi as Rawalpindiz.",
+   "category": "sports-current-affairs",
+   "topic": "psl-franchises",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-09",
+   "publication_date": "2026-02-09",
+   "source_url": "https://pkportals.pk/new-psl-teams/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-02-902",
+   "record_type": "mcq",
+   "question": "How many runs did Sahibzada Farhan score in the 2026 T20 World Cup, a record for one edition?",
+   "options": [
+    "319",
+    "350",
+    "383",
+    "402"
+   ],
+   "answer_index": 2,
+   "explanation": "Farhan finished with 383 runs, including a century against Sri Lanka on 28 February, though Pakistan missed the semi-finals on net run rate.",
+   "category": "sports-current-affairs",
+   "topic": "t20-world-cup-2026",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-28",
+   "publication_date": "2026-02-28",
+   "source_url": "https://www.thestatesman.com/sports/pakistan-vs-sri-lanka-t20-world-cup-2026-super-8-match-updates-pallekele-1503564346.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

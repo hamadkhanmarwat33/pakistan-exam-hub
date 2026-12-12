@@ -363,6 +363,57 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-02-901",
+   "question": "By what margin did Pakistan beat Australia in the third T20I in Lahore on 1 February 2026 to complete a 3-0 sweep?",
+   "answer": "111 runs",
+   "explanation": "Pakistan posted 207-6 and bowled Australia out for 96, inflicting Australia's heaviest T20I defeat; Mohammad Nawaz took a career-best 5-18.",
+   "category": "sports-current-affairs",
+   "topic": "pakistan-australia-t20",
+   "event_date": "2026-02-01",
+   "publication_date": "2026-02-01",
+   "source_url": "https://www.arabnews.pk/pakistan/pakistan-trounce-australia-by-111-runs-to-complete-a-3-0-t20-series-sweep-2631393",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 2,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-02-902",
+   "question": "Who became ad-hoc president of the Pakistan Hockey Federation after Tariq Hussain Bugti resigned in February 2026?",
+   "answer": "Mohiyuddin Ahmed Wani",
+   "explanation": "The prime minister accepted Bugti's resignation and appointed IPC Federal Secretary Mohiyuddin Ahmed Wani as ad-hoc PHF president amid the Australia tour controversy.",
+   "category": "important-appointments",
+   "topic": "phf-president",
+   "event_date": "2026-02-19",
+   "publication_date": "2026-02-19",
+   "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=20_02_2026_001_002",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026,
+   "month": 2,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-02-903",
+   "question": "Which country topped the Milan-Cortina 2026 Winter Olympics medal table, and with how many medals?",
+   "answer": "Norway, 41 medals (18 gold)",
+   "explanation": "Norway won a record 41 medals including 18 golds at the 6-22 February Games, ahead of the United States with 33.",
+   "category": "sports-current-affairs",
+   "topic": "winter-olympics-2026",
+   "event_date": "2026-02-22",
+   "publication_date": "2026-02-22",
+   "source_url": "https://www.nbcolympics.com/news/final-medal-count-2026-milan-cortina-winter-olympics-and-paralympics",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 2,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

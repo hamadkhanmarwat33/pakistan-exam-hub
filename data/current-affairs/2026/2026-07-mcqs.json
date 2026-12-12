@@ -233,6 +233,30 @@
    "publication_date": "2026-07-02",
    "source_note": "",
    "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2026-07-901",
+   "record_type": "mcq",
+   "question": "What growth did S&P forecast for Pakistan in FY2027 when it upgraded the rating in July 2026?",
+   "options": [
+    "2.5%",
+    "3.5%",
+    "4.5%",
+    "5.5%"
+   ],
+   "answer_index": 1,
+   "explanation": "S&P projected 3.5 per cent growth in FY2027, supported by IMF programme reforms.",
+   "category": "pakistan-economy",
+   "topic": "sp-rating-2026",
+   "month": 7,
+   "year": 2026,
+   "event_date": "2026-07-22",
+   "publication_date": "2026-07-22",
+   "source_url": "https://www.brecorder.com/news/40431261/sampp-raises-pakistans-sovereign-rating-to-b-citing-reforms-implementation",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

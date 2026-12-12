@@ -233,6 +233,102 @@
    "publication_date": "2025-09-09",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-09-901",
+   "record_type": "mcq",
+   "question": "Which country formally recognised the State of Palestine at the UN on 22 September 2025?",
+   "options": [
+    "Germany",
+    "France",
+    "Italy",
+    "Japan"
+   ],
+   "answer_index": 1,
+   "explanation": "President Emmanuel Macron announced France's recognition at a two-state solution conference co-hosted with Saudi Arabia.",
+   "category": "international-current-affairs",
+   "topic": "France recognises Palestine",
+   "month": 9,
+   "year": 2025,
+   "event_date": "2025-09-22",
+   "publication_date": "2025-09-22",
+   "source_url": "https://www.dailymaverick.co.za/article/2025-09-22-palestinian-state-why-recognising-it-matters/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-09-902",
+   "record_type": "mcq",
+   "question": "Who did President Macron appoint as France's prime minister on 9 September 2025?",
+   "options": [
+    "Francois Bayrou",
+    "Sebastien Lecornu",
+    "Michel Barnier",
+    "Gabriel Attal"
+   ],
+   "answer_index": 1,
+   "explanation": "Lecornu, the defence minister, replaced Bayrou after the government lost a confidence vote.",
+   "category": "important-appointments",
+   "topic": "French prime minister 2025",
+   "month": 9,
+   "year": 2025,
+   "event_date": "2025-09-09",
+   "publication_date": "2025-09-09",
+   "source_url": "https://arynews.tv/sebastien-lecornu-frances-macron-names-loyalist-as-new-pm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-09-903",
+   "record_type": "mcq",
+   "question": "Which Japanese prime minister announced his resignation on 7 September 2025?",
+   "options": [
+    "Fumio Kishida",
+    "Shigeru Ishiba",
+    "Shinzo Abe",
+    "Yoshihide Suga"
+   ],
+   "answer_index": 1,
+   "explanation": "Ishiba stepped down after his party's electoral setback in July 2025.",
+   "category": "international-current-affairs",
+   "topic": "Ishiba resignation",
+   "month": 9,
+   "year": 2025,
+   "event_date": "2025-09-07",
+   "publication_date": "2025-09-07",
+   "source_url": "https://www.globalsouthworld.com/article/three-prime-ministers-gone-in-three-days-global-shakeup-in-japan-france-nepal?feed=EU%20governments",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-09-904",
+   "record_type": "mcq",
+   "question": "At the 2025 SCO Tianjin summit, member states adopted a development strategy covering what period?",
+   "options": [
+    "Five years",
+    "Ten years",
+    "Fifteen years",
+    "Twenty years"
+   ],
+   "answer_index": 1,
+   "explanation": "The summit formulated a 10-year development strategy for the Shanghai Cooperation Organization.",
+   "category": "summits-and-conferences",
+   "topic": "SCO Tianjin summit",
+   "month": 9,
+   "year": 2025,
+   "event_date": "2025-09-01",
+   "publication_date": "2025-09-01",
+   "source_url": "https://www.fmprc.gov.cn/eng/zy/jj/dstzgzz/dszs/202510/t20251029_11743163.html",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

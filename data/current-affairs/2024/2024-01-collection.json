@@ -16,7 +16,7 @@
    "source_url": "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/current-affairs/",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "revision_summary": "Current affairs collection for 2024-01: 2 event articles, 20 one-liners and 11 MCQs.",
+   "revision_summary": "Current affairs collection for 2024-01: 2 event articles, 22 one-liners and 12 MCQs.",
    "article_ids": [
     "ca-2024-01-002",
     "ca-2024-01-001"
@@ -41,7 +41,9 @@
     "ca-ol-2024-01-004",
     "ca-ol-2024-01-002",
     "ca-ol-2024-01-010",
-    "ca-ol-2024-01-019"
+    "ca-ol-2024-01-019",
+    "ca-ol-2024-01-901",
+    "ca-ol-2024-01-902"
    ],
    "mcq_ids": [
     "ca-mcq-2024-01-008",
@@ -54,8 +56,10 @@
     "ca-mcq-2024-01-010",
     "ca-mcq-2024-01-011",
     "ca-mcq-2024-01-003",
-    "ca-mcq-2024-01-007"
-   ]
+    "ca-mcq-2024-01-007",
+    "ca-mcq-2024-01-901"
+   ],
+   "updated_date": "2026-12-12"
   }
  ]
 }

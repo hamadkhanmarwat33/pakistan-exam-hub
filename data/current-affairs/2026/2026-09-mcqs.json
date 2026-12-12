@@ -210,6 +210,102 @@
    "publication_date": "2026-09-25",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2026-09-901",
+   "record_type": "mcq",
+   "question": "What is the theme of Pakistan's 2026-27 SCO chairmanship?",
+   "options": [
+    "Connectivity for Shared Prosperity",
+    "Turning Vision into Action: Connectivity, Innovation, and Shared Prosperity",
+    "One Earth, One Family, One Future",
+    "Digital SCO, Green SCO"
+   ],
+   "answer_index": 1,
+   "explanation": "Pakistan set the theme 'Turning Vision into Action: Connectivity, Innovation, and Shared Prosperity' for its chairmanship year.",
+   "category": "international-organizations",
+   "topic": "sco-chairmanship",
+   "month": 9,
+   "year": 2026,
+   "event_date": "2026-09-01",
+   "publication_date": "2026-09-01",
+   "source_url": "https://digitalpakistan.pk/sco-talks-to-begin-in-islamabad/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-09-902",
+   "record_type": "mcq",
+   "question": "To what record level did State Bank-held reserves rise in the week ended 11 September 2026 after the Eurobond inflow?",
+   "options": [
+    "$18.33 billion",
+    "$19.69 billion",
+    "$21.39 billion",
+    "$26.79 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "SBP reserves jumped $3.06 billion to a record $21.39 billion; total liquid reserves including commercial banks reached $26.79 billion.",
+   "category": "pakistan-economy",
+   "topic": "reserves-2026",
+   "month": 9,
+   "year": 2026,
+   "event_date": "2026-09-11",
+   "publication_date": "2026-09-11",
+   "source_url": "https://epaper.dawn.com/news/print/21_09_2026_602_003",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-09-903",
+   "record_type": "mcq",
+   "question": "Which submarine carried out Pakistan's maiden Hangor-class live weapon firing in the North Arabian Sea in September 2026?",
+   "options": [
+    "PNS/M Khalid",
+    "PNS/M Hangor",
+    "PNS/M Saad",
+    "PNS/M Hamza"
+   ],
+   "answer_index": 1,
+   "explanation": "PNS/M Hangor launched an anti-ship cruise missile at a designated target at extended range, witnessed by Naval Chief Admiral Naveed Ashraf.",
+   "category": "pakistan-current-affairs",
+   "topic": "hangor-submarine",
+   "month": 9,
+   "year": 2026,
+   "event_date": "2026-09-27",
+   "publication_date": "2026-09-27",
+   "source_url": "https://www.globalsecurity.org/wmd/library/news/pakistan/2026/pakistan-260928-globaltimes01.htm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-09-904",
+   "record_type": "mcq",
+   "question": "How much did workers remit to Pakistan in September 2026?",
+   "options": [
+    "$3.18 billion",
+    "$3.59 billion",
+    "$3.89 billion",
+    "$10.88 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "September remittances were $3.59 billion, up 12.7 per cent year on year; July-September inflows totalled $10.88 billion.",
+   "category": "pakistan-economy",
+   "topic": "remittances-fy27",
+   "month": 9,
+   "year": 2026,
+   "event_date": "2026-09-30",
+   "publication_date": "2026-09-30",
+   "source_url": "https://tolaassociates.com/wp-content/uploads/2026/10/Pakonomics-Sept-2026.pdf",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

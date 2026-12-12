@@ -343,6 +343,57 @@
    "record_type": "one-liner",
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-08-901",
+   "question": "What was Pakistan's year-on-year CPI inflation in August 2026?",
+   "answer": "11.1%",
+   "explanation": "Headline inflation rose to 11.1 per cent in August from 9.2 per cent in July, driven by food and fuel pass-through, the State Bank reported.",
+   "category": "pakistan-economy",
+   "topic": "inflation-2026",
+   "event_date": "2026-08-31",
+   "publication_date": "2026-08-31",
+   "source_url": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-Sep-2026.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2026,
+   "month": 8,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-08-902",
+   "question": "Who became Leader of the Opposition in the AJK Legislative Assembly in August 2026?",
+   "answer": "Chaudhry Muhammad Yasin of the PPP",
+   "explanation": "The PPP regional president was appointed opposition leader as the assembly's parliamentary setup was completed.",
+   "category": "important-appointments",
+   "topic": "ajk-government-2026",
+   "event_date": "2026-08-28",
+   "publication_date": "2026-08-28",
+   "source_url": "https://tribune.com.pk/story/2626236/barrister-iftikhar-gilani-elected-17th-ajk-prime-minister",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 8,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-08-903",
+   "question": "How much did overseas Pakistanis remit in July-August FY2027?",
+   "answer": "$7.29 billion, up 14.7% year on year",
+   "explanation": "Remittances rose 14.7 per cent to $7.29 billion in the first two months of FY27, exceeding the goods and services deficit of $6.75 billion.",
+   "category": "pakistan-economy",
+   "topic": "remittances-fy27",
+   "event_date": "2026-08-31",
+   "publication_date": "2026-08-31",
+   "source_url": "https://profit.pakistantoday.com.pk/2026/10/01/economic-activity-to-strengthen-in-fy27-september-inflation-seen-at-10-11percent-finance-division",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 8,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

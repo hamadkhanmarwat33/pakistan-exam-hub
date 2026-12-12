@@ -103,6 +103,59 @@
     }
    ],
    "topic": "IMF Programme"
+  },
+  {
+   "id": "ca-2026-10-901",
+   "record_type": "article",
+   "headline": "Pakistan ends Asian Games 2026 with 10 medals, its best haul since 2002",
+   "explanation": "Pakistan concluded the 20th Asian Games in Aichi-Nagoya, Japan, with 10 medals - two silver and eight bronze - its best tally since 2002, finishing 29th overall without a gold. The silvers came in men's cricket, where Pakistan lost the final to India, and the men's squash team event. Bronzes were won in women's cricket, men's hockey, men's volleyball, two squash singles, modern MMA, shooting and PUBG esports. The volleyball bronze ended a 64-year wait since 1962, hockey returned to the podium for the first time since 2014, and cricket medalled for the first time since 2014.",
+   "summary": "Pakistan concluded the 20th Asian Games in Aichi-Nagoya, Japan, with 10 medals - two silver and eight bronze - its best tally since 2002, finishing 29th overall without a gold. The silvers came in men's cricket, where Pakistan lost the final to India, and the men's squash team event. Bronzes were won in women's cricket, men's hockey, men's volleyball, two squash singles, modern MMA, shooting and PUBG esports. The volleyball bronze ended a 64-year wait since 1962, hockey returned to the podium for the first time since 2014, and cricket medalled for the first time since 2014.",
+   "category": "sports-current-affairs",
+   "subcategory": "Olympics",
+   "event_date": "2026-10-04",
+   "publication_date": "2026-10-04",
+   "month": 10,
+   "year": 2026,
+   "key_facts": [
+    "10 medals: 2 silver, 8 bronze; 29th place",
+    "Silver: men's cricket and men's team squash",
+    "Best haul since 2002; no gold",
+    "Volleyball first medal since 1962; hockey first since 2014",
+    "Squash most productive sport with three medals"
+   ],
+   "exam_relevance": "Medal counts, silver sports and drought-ending results are prime sports current-affairs questions.",
+   "source_links": [
+    {
+     "title": "Business Recorder",
+     "url": "https://www.brecorder.com/news/40442580"
+    }
+   ],
+   "source_url": "https://www.brecorder.com/news/40442580",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "asian-games-2026",
+   "topic": "asian-games-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan concluded the 20th Asian Games in Aichi-Nagoya, Japan, with 10 medals - two silver and eight bronze - its best tally since 2002, finishing 29th overall without a gold. The silvers came in men's cricket, where Pakistan lost the final to India, and the men's squash team event. Bronzes were won in women's cricket, men's hockey, men's volleyball, two squash singles, modern MMA, shooting and PUBG esports. The volleyball bronze ended a 64-year wait since 1962, hockey returned to the podium for the first time since 2014, and cricket medalled for the first time since 2014."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Medal counts, silver sports and drought-ending results are prime sports current-affairs questions."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "10 medals: 2 silver, 8 bronze; 29th place; Silver: men's cricket and men's team squash; Best haul since 2002; no gold; Volleyball first medal since 1962; hockey first since 2014; Squash most productive sport with three medals"
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
   }
  ]
 }

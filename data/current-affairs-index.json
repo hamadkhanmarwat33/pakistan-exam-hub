@@ -142,6 +142,16 @@
    "source_file": "data/current-affairs/2024/2024-01-mcqs.json"
   },
   {
+   "id": "ca-mcq-2024-01-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 1,
+   "category": "climate-and-environment",
+   "headline": "What was the magnitude of the earthquake that struck Japan's Noto Peninsula on 1 January 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-01-mcqs.json"
+  },
+  {
    "id": "ca-ol-2024-01-011",
    "record_type": "one-liner",
    "year": 2024,
@@ -342,6 +352,26 @@
    "source_file": "data/current-affairs/2024/2024-01-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-01-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 1,
+   "category": "sports-current-affairs",
+   "headline": "Who won the men's singles title at the 2024 Australian Open?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-01-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 1,
+   "category": "international-current-affairs",
+   "headline": "Which two countries launched the first strikes on Houthi targets in Yemen in January 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-01-one-liners.json"
+  },
+  {
    "id": "ca-2024-02-001",
    "record_type": "article",
    "year": 2024,
@@ -458,6 +488,26 @@
    "month": 2,
    "category": "pakistan-current-affairs",
    "headline": "Pakistan's 2024 general election was originally scheduled to be held in which year?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-02-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "Which team won Super Bowl LVIII in February 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-02-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's current account in February 2024 recorded what result?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-02-mcqs.json"
   },
@@ -668,7 +718,27 @@
    "month": 2,
    "category": "pakistan-economy",
    "headline": "Was Pakistan's current account in surplus or deficit in February 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-02-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 2,
+   "category": "awards-and-honours",
+   "headline": "Which album gave Taylor Swift a record fourth Album of the Year Grammy in February 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-02-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "How much did overseas Pakistanis remit home in February 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-02-one-liners.json"
   },
   {
@@ -799,6 +869,16 @@
    "category": "international-current-affairs",
    "headline": "The EU Artificial Intelligence Act, passed in March 2024, is best described as the world's first what?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-03-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 3,
+   "category": "international-current-affairs",
+   "headline": "The March 2024 attack on Crocus City Hall, which killed 145 people, took place near which city?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2024/2024-03-mcqs.json"
   },
   {
@@ -1008,7 +1088,27 @@
    "month": 3,
    "category": "pakistan-economy",
    "headline": "How much were Pakistan's workers' remittances in March 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-03-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 3,
+   "category": "awards-and-honours",
+   "headline": "Which film won Best Picture at the Academy Awards held in March 2024?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-03-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 3,
+   "category": "pakistan-economy",
+   "headline": "What did IMF staff and Pakistan agree on 20 March 2024?",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2024/2024-03-one-liners.json"
   },
   {
@@ -1138,6 +1238,26 @@
    "month": 4,
    "category": "sports-current-affairs",
    "headline": "Which country's cricket team toured Pakistan for a T20 series in April 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-04-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 4,
+   "category": "climate-and-environment",
+   "headline": "The strong earthquake that struck Taiwan on 3 April 2024 was centred near which county?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-04-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 4,
+   "category": "foreign-policy",
+   "headline": "During President Raisi's April 2024 visit, Pakistan and Iran set a target to raise bilateral trade to what level?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-04-mcqs.json"
   },
@@ -1352,6 +1472,16 @@
    "source_file": "data/current-affairs/2024/2024-04-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-04-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 4,
+   "category": "foreign-policy",
+   "headline": "Which foreign head of state was the first to visit Pakistan after its February 2024 election?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-04-one-liners.json"
+  },
+  {
    "id": "ca-2024-05-001",
    "record_type": "article",
    "year": 2024,
@@ -1369,6 +1499,16 @@
    "category": "international-current-affairs",
    "headline": "Iranian President Ebrahim Raisi Killed in Helicopter Crash",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-05-articles.json"
+  },
+  {
+   "id": "ca-2024-05-901",
+   "record_type": "article",
+   "year": 2024,
+   "month": 5,
+   "category": "pakistan-current-affairs",
+   "headline": "Azad Kashmir Protests and the Rs23 Billion Subsidy Package",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-05-articles.json"
   },
   {
@@ -1479,6 +1619,36 @@
    "category": "pakistan-economy",
    "headline": "Pakistan's GDP growth of 2.38% in FY2024 was led by strong growth in which sector?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-05-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 5,
+   "category": "international-organizations",
+   "headline": "In its 24 May 2024 order, the International Court of Justice directed Israel to do what?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-05-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 5,
+   "category": "international-current-affairs",
+   "headline": "On how many counts was Donald Trump convicted in his New York hush-money trial in May 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-05-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 5,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's current account in May 2024 returned to what position?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2024/2024-05-mcqs.json"
   },
   {
@@ -1672,6 +1842,66 @@
    "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-05-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "international-relations",
+   "headline": "Which three European countries announced in May 2024 that they would recognise a Palestinian state?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-05-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "science-and-technology",
+   "headline": "What was the purpose of China's Chang'e-6 mission launched on 3 May 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-05-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "climate-and-environment",
+   "headline": "What temperature was recorded at Mohenjo Daro during Pakistan's May 2024 heatwave?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-05-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "international-current-affairs",
+   "headline": "On what date did Prime Minister Rishi Sunak announce Britain's 2024 general election would be held?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-05-905",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "climate-and-environment",
+   "headline": "Where did a major landslide strike Papua New Guinea in May 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-05-906",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 5,
+   "category": "pakistan-economy",
+   "headline": "What were Pakistan's merchandise exports in May 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-05-one-liners.json"
+  },
+  {
    "id": "ca-2024-06-001",
    "record_type": "article",
    "year": 2024,
@@ -1798,6 +2028,36 @@
    "month": 6,
    "category": "foreign-policy",
    "headline": "PM Shehbaz Sharif's June 2024 visit to China focused on launching which phase of CPEC?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-06-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 6,
+   "category": "science-and-technology",
+   "headline": "Boeing's Starliner carried its first crew to the International Space Station in June 2024. Who were the two astronauts?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-06-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 6,
+   "category": "science-and-technology",
+   "headline": "How much lunar material did Chang'e-6 bring back to Earth in June 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-06-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in June 2024?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-06-mcqs.json"
   },
@@ -2002,6 +2262,46 @@
    "source_file": "data/current-affairs/2024/2024-06-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-06-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 6,
+   "category": "sports-current-affairs",
+   "headline": "Which club won the 2024 UEFA Champions League final, and by what score?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-06-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 6,
+   "category": "summits-and-conferences",
+   "headline": "Where was the June 2024 Summit on Peace in Ukraine held?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-06-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 6,
+   "category": "international-current-affairs",
+   "headline": "Which political group won the most seats in the June 2024 European Parliament election?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-06-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account deficit in June 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-06-one-liners.json"
+  },
+  {
    "id": "ca-2024-07-001",
    "record_type": "article",
    "year": 2024,
@@ -2019,6 +2319,16 @@
    "category": "pakistan-current-affairs",
    "headline": "Supreme Court declares PTI eligible for reserved seats in an 8-5 verdict",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-articles.json"
+  },
+  {
+   "id": "ca-2024-07-901",
+   "record_type": "article",
+   "year": 2024,
+   "month": 7,
+   "category": "science-and-technology",
+   "headline": "The CrowdStrike Outage of July 2024",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2024/2024-07-articles.json"
   },
   {
@@ -2128,6 +2438,26 @@
    "month": 7,
    "category": "sports-current-affairs",
    "headline": "What was the score in the Euro 2024 final?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-07-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 7,
+   "category": "international-current-affairs",
+   "headline": "Bangladesh's Supreme Court ruled in July 2024 that what share of government jobs should be filled on merit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-07-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan in July 2024 were closest to which figure?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-07-mcqs.json"
   },
@@ -2298,7 +2628,7 @@
    "month": 7,
    "category": "international-current-affairs",
    "headline": "On which date did Donald Trump survive an assassination attempt at a campaign rally in July 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
   },
   {
@@ -2308,7 +2638,7 @@
    "month": 7,
    "category": "sports-current-affairs",
    "headline": "On which date did the Paris 2024 Olympic Games open?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
   },
   {
@@ -2318,7 +2648,7 @@
    "month": 7,
    "category": "pakistan-economy",
    "headline": "Which rating agency upgraded Pakistan's credit rating in July 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
   },
   {
@@ -2328,6 +2658,46 @@
    "month": 7,
    "category": "sports-current-affairs",
    "headline": "Who was the youngest scorer at Euro 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-07-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year inflation rate in July 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-07-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "What were Pakistan's merchandise exports in July 2024, the first month of FY2024-25?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-07-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "How large was Pakistan's current account deficit in July 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-07-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 7,
+   "category": "important-appointments",
+   "headline": "Who was confirmed for a second term as European Commission president in July 2024, and by what vote?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-07-one-liners.json"
   },
@@ -2428,7 +2798,7 @@
    "month": 8,
    "category": "sports-current-affairs",
    "headline": "In which city were both Tests of the Bangladesh-Pakistan series played in 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-08-mcqs.json"
   },
   {
@@ -2459,6 +2829,36 @@
    "category": "sports-current-affairs",
    "headline": "Whose Olympic javelin record did Arshad Nadeem break at Paris 2024?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-08-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 8,
+   "category": "important-appointments",
+   "headline": "Who became Thailand's prime minister in August 2024 at the age of 37?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-08-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan in August 2024 rose by about 40 percent year on year to what amount?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-08-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 8,
+   "category": "international-current-affairs",
+   "headline": "Which Russian town did Ukrainian forces capture during the August 2024 Kursk offensive?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2024/2024-08-mcqs.json"
   },
   {
@@ -2648,7 +3048,7 @@
    "month": 8,
    "category": "sports-current-affairs",
    "headline": "What was Bangladesh's margin of victory in the first Test against Pakistan in August 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
   },
   {
@@ -2658,7 +3058,7 @@
    "month": 8,
    "category": "sports-current-affairs",
    "headline": "On which date did the Paris 2024 Olympic Games close?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
   },
   {
@@ -2669,6 +3069,46 @@
    "category": "pakistan-economy",
    "headline": "What was Pakistan's headline inflation rate in August 2024?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-08-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 8,
+   "category": "international-current-affairs",
+   "headline": "What major military operation did Ukraine launch on 6 August 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-08-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "To what level did Moody's upgrade Pakistan's sovereign credit rating in August 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-08-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account position in August 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-08-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "What were Pakistan's merchandise exports in August 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2024/2024-08-one-liners.json"
   },
   {
@@ -2689,6 +3129,26 @@
    "category": "international-organizations",
    "headline": "UN Summit of the Future adopts the Pact for the Future",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-09-articles.json"
+  },
+  {
+   "id": "ca-2024-09-901",
+   "record_type": "article",
+   "year": 2024,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Lebanon Pager Explosions of September 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-09-articles.json"
+  },
+  {
+   "id": "ca-2024-09-902",
+   "record_type": "article",
+   "year": 2024,
+   "month": 9,
+   "category": "science-and-technology",
+   "headline": "Polaris Dawn and the First Commercial Spacewalk",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-09-articles.json"
   },
   {
@@ -2799,6 +3259,36 @@
    "category": "international-organizations",
    "headline": "Which of the following is an annex of the Pact for the Future?",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-09-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's current account in September 2024 recorded which result?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-09-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Which party finished first in Austria's September 2024 parliamentary election?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-09-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's year-on-year inflation in September 2024 fell to what level?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-09-mcqs.json"
   },
   {
@@ -2992,6 +3482,56 @@
    "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-09-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 9,
+   "category": "important-appointments",
+   "headline": "Who won the leadership of Japan's ruling Liberal Democratic Party in September 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-09-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Where did the second assassination attempt on Donald Trump take place in September 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-09-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 9,
+   "category": "foreign-policy",
+   "headline": "What did Prime Minister Shehbaz Sharif call for in his September 2024 UN General Assembly address?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-09-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "How much did overseas Pakistanis remit in September 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-09-905",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "What operation did Israel announce in southern Lebanon at the end of September 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-09-one-liners.json"
+  },
+  {
    "id": "ca-2024-10-002",
    "record_type": "article",
    "year": 2024,
@@ -3118,6 +3658,36 @@
    "month": 10,
    "category": "foreign-policy",
    "headline": "Which meeting of the SCO Council of Heads of Government was held in Islamabad in 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-10-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan won its home Test series against England in October 2024 by what margin?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-10-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 10,
+   "category": "international-organizations",
+   "headline": "Who was chosen as the next Commonwealth secretary-general at the October 2024 summit in Samoa?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-10-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Who replaced Babar Azam as Pakistan's white-ball captain in October 2024?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-10-mcqs.json"
   },
@@ -3328,7 +3898,47 @@
    "month": 10,
    "category": "international-current-affairs",
    "headline": "On which date was Hamas leader Yahya Sinwar killed in Gaza in 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-10-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 10,
+   "category": "international-current-affairs",
+   "headline": "What was the codename of Israel's October 2024 air strikes on Iran?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-10-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 10,
+   "category": "international-current-affairs",
+   "headline": "What happened to Japan's ruling coalition in the October 2024 general election?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-10-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Who resigned as Pakistan's white-ball cricket captain in October 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-10-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year inflation rate in October 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-10-one-liners.json"
   },
   {
@@ -3458,7 +4068,37 @@
    "month": 11,
    "category": "international-current-affairs",
    "headline": "What did the November 2024 Israel-Hezbollah agreement provide for?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-11-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan's ODI series win in Australia in November 2024 was its first there since which year?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-11-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "The KSE-100 index crossed which milestone for the first time on 28 November 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-11-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 11,
+   "category": "summits-and-conferences",
+   "headline": "What was the motto of Brazil's 2024 G20 presidency?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-11-mcqs.json"
   },
   {
@@ -3578,7 +4218,7 @@
    "month": 11,
    "category": "international-current-affairs",
    "headline": "How many of the seven swing states did Donald Trump win in 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
   },
   {
@@ -3628,7 +4268,7 @@
    "month": 11,
    "category": "international-organizations",
    "headline": "On which date did the ICC issue arrest warrants for Benjamin Netanyahu and Yoav Gallant?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
   },
   {
@@ -3658,7 +4298,7 @@
    "month": 11,
    "category": "international-current-affairs",
    "headline": "On which date did the Israel-Hezbollah ceasefire take effect in November 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
   },
   {
@@ -3668,7 +4308,7 @@
    "month": 11,
    "category": "pakistan-economy",
    "headline": "To what level did the SBP cut its policy rate on 4 November 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
   },
   {
@@ -3692,6 +4332,46 @@
    "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
   },
   {
+   "id": "ca-ol-2024-11-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 11,
+   "category": "summits-and-conferences",
+   "headline": "Where and when was the 2024 G20 leaders' summit held?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-11-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 11,
+   "category": "pakistan-current-affairs",
+   "headline": "What was the PTI's November 2024 Islamabad protest known as, and where did it aim to gather?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-11-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year inflation rate in November 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-11-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Who was named player of the series in Pakistan's November 2024 ODI series in Australia?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-11-one-liners.json"
+  },
+  {
    "id": "ca-2024-12-002",
    "record_type": "article",
    "year": 2024,
@@ -3709,6 +4389,26 @@
    "category": "international-current-affairs",
    "headline": "South Korea's president declares martial law — and lifts it within hours",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-12-articles.json"
+  },
+  {
+   "id": "ca-2024-12-901",
+   "record_type": "article",
+   "year": 2024,
+   "month": 12,
+   "category": "important-events",
+   "headline": "Jeju Air Crash at Muan Airport",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-12-articles.json"
+  },
+  {
+   "id": "ca-2024-12-902",
+   "record_type": "article",
+   "year": 2024,
+   "month": 12,
+   "category": "pakistan-current-affairs",
+   "headline": "Pakistan's Polio Resurgence in 2024",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2024/2024-12-articles.json"
   },
   {
@@ -3808,7 +4508,7 @@
    "month": 12,
    "category": "pakistan-economy",
    "headline": "By how many basis points did the SBP cut its policy rate on 16 December 2024?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-12-mcqs.json"
   },
   {
@@ -3818,7 +4518,37 @@
    "month": 12,
    "category": "sports-current-affairs",
    "headline": "At which neutral venue were India's matches in the Champions Trophy 2025 played?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-12-901",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan's 3-0 ODI series win in South Africa in December 2024 was notable because it was what?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-12-902",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "German Chancellor Olaf Scholz lost a confidence vote in December 2024 by what margin of votes in favour?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2024-12-903",
+   "record_type": "mcq",
+   "year": 2024,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan in December 2024 were closest to which figure?",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2024/2024-12-mcqs.json"
   },
   {
@@ -3998,7 +4728,7 @@
    "month": 12,
    "category": "sports-current-affairs",
    "headline": "On which date did the ICC confirm the hybrid model for the Champions Trophy 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
   },
   {
@@ -4008,7 +4738,87 @@
    "month": 12,
    "category": "pakistan-economy",
    "headline": "To what level did the SBP cut its policy rate on 16 December 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-901",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "Which former US president died in December 2024 at the age of 100?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-902",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "important-events",
+   "headline": "Where did an Azerbaijan Airlines passenger plane crash on 25 December 2024?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-903",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "Which teams were to play the opening match of the 2025 Champions Trophy, as announced in December 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-904",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "important-appointments",
+   "headline": "Who became France's prime minister in December 2024 after Michel Barnier's government fell?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-905",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "summits-and-conferences",
+   "headline": "Where was the 11th D-8 summit held in December 2024?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-906",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "pakistan-current-affairs",
+   "headline": "What agreement was reached in Kurram district at the start of December 2024?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-907",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year inflation rate in December 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2024-12-908",
+   "record_type": "one-liner",
+   "year": 2024,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "How large was Pakistan's merchandise trade deficit in December 2024?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2024/2024-12-one-liners.json"
   },
   {
@@ -4108,7 +4918,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "Under the PECA Amendment Act 2025, what is the maximum fine for spreading fake news?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
   },
   {
@@ -4118,7 +4928,7 @@
    "month": 1,
    "category": "science-and-technology",
    "headline": "Starlink, registered in Pakistan in January 2025, is operated by which company?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
   },
   {
@@ -4128,7 +4938,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "The migrant boat that capsized near Dakhla in January 2025, killing 44 Pakistanis, had departed from which country?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
   },
   {
@@ -4148,6 +4958,46 @@
    "month": 1,
    "category": "sports-current-affairs",
    "headline": "On what date was Pakistan's squad for the ICC Champions Trophy 2025 announced?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-01-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's January 2025 inflation of 2.4% was described as the lowest in about how long?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-01-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 1,
+   "category": "science-and-technology",
+   "headline": "Which law, approved by both houses in January 2025, created a National Digital Commission chaired by the prime minister?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-01-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-current-affairs",
+   "headline": "How many polio cases did Pakistan report in total in 2024, as stated when the first 2025 case was confirmed?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-01-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 1,
+   "category": "sports-current-affairs",
+   "headline": "Who was player of the match in Pakistan's January 2025 Multan Test win over West Indies?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-mcqs.json"
   },
@@ -4198,7 +5048,7 @@
    "month": 1,
    "category": "science-and-technology",
    "headline": "On which date was Starlink, the satellite internet service, registered in Pakistan in January 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4288,7 +5138,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "Under the PECA Amendment Act 2025, spreading fake news can attract imprisonment of up to how many years?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4348,7 +5198,7 @@
    "month": 1,
    "category": "international-current-affairs",
    "headline": "On what date did the Israel-Hamas ceasefire come into effect in January 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4358,7 +5208,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "What was Pakistan's rank in the Henley Passport Index 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4368,7 +5218,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "On 23 January 2025, the Pakistan Navy assumed command of which combined task force for the 11th time?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4378,7 +5228,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "On 22 January 2025, Punjab Chief Minister Maryam Nawaz launched which card for minority communities?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4388,7 +5238,67 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "Which border crossing became the fifth official Pakistan-Iran crossing point in January 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year CPI inflation in January 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-economy",
+   "headline": "How much did overseas Pakistanis remit in January 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account balance in January 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "important-appointments",
+   "headline": "Who chairs the National Digital Commission created under the Digital Nation Pakistan Act 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "pakistan-current-affairs",
+   "headline": "In which district was Pakistan's first wild poliovirus type 1 case of 2025 confirmed?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-01-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 1,
+   "category": "sports-current-affairs",
+   "headline": "By what margin did Pakistan beat West Indies in the first Test at Multan in January 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-01-one-liners.json"
   },
   {
@@ -4409,6 +5319,16 @@
    "category": "pakistan-economy",
    "headline": "IMF begins first review of Pakistan's $7 billion EFF programme",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-02-articles.json"
+  },
+  {
+   "id": "ca-2025-02-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 2,
+   "category": "international-relations",
+   "headline": "Pakistan and Turkiye sign 24 accords and renew $5 billion trade target",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-02-articles.json"
   },
   {
@@ -4498,7 +5418,7 @@
    "month": 2,
    "category": "international-current-affairs",
    "headline": "Who led the CDU/CSU bloc that won the German federal election of 23 February 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
   },
   {
@@ -4508,6 +5428,86 @@
    "month": 2,
    "category": "sports-current-affairs",
    "headline": "Why did India play its Champions Trophy 2025 matches in Dubai?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "international-relations",
+   "headline": "Pakistan and Turkiye set a bilateral trade volume target of what amount in February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "During his February 2025 China visit, President Zardari attended the opening of which event in Harbin?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "The $41 million Saudi Fund loan signed in February 2025 finances a gravity-flow water scheme in which district?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "agreements-and-treaties",
+   "headline": "Which new body did Pakistan and Uzbekistan decide to establish during the February 2025 Tashkent visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-905",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "foreign-policy",
+   "headline": "Who made his first official visit to Pakistan as Abu Dhabi crown prince on 27 February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-906",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "agreements-and-treaties",
+   "headline": "Which Azerbaijani state company signed energy MoUs with Pakistani firms during the February 2025 Baku visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-907",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "Which country was the largest source of remittances to Pakistan in February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-02-908",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's February 2025 inflation of 1.5% was the lowest since which month?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-02-mcqs.json"
   },
@@ -4678,7 +5678,7 @@
    "month": 2,
    "category": "international-current-affairs",
    "headline": "Which bloc won the German federal election held on 23 February 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
   },
   {
@@ -4688,6 +5688,116 @@
    "month": 2,
    "category": "sports-current-affairs",
    "headline": "Who performed the official song of the Champions Trophy 2025 at the Lahore Fort ceremony?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "agreements-and-treaties",
+   "headline": "How many agreements and MoUs did Pakistan and Turkiye sign during President Erdogan's February 2025 visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "summits-and-conferences",
+   "headline": "The February 2025 Pakistan-Turkiye meeting in Islamabad was which session of the High-Level Strategic Cooperation Council?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "foreign-policy",
+   "headline": "President Zardari's state visit to China in February 2025 ran from which dates?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "How much Saudi oil financing on deferred payment did Pakistan secure on 3 February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "international-relations",
+   "headline": "Pakistan and Uzbekistan agreed in February 2025 to raise bilateral trade from about $400 million to what level?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "agreements-and-treaties",
+   "headline": "How many accords did Pakistan and the UAE sign during the Abu Dhabi crown prince's visit on 27 February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "awards-and-honours",
+   "headline": "Which award did President Zardari confer on the Abu Dhabi crown prince during his February 2025 visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-908",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "Azerbaijan's planned investment portfolio in Pakistan, discussed in Baku in February 2025, was worth how much?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-909",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "How much did workers' remittances reach in February 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-910",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "Which team won the ODI tri-nation series final in Karachi on 14 February 2025, and by what margin?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-02-911",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 2,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account balance in February 2025, reported in March?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-02-one-liners.json"
   },
@@ -4708,6 +5818,16 @@
    "month": 3,
    "category": "pakistan-economy",
    "headline": "Pakistan and IMF reach staff-level agreement: $1 billion EFF tranche and $1.3 billion climate facility",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-03-articles.json"
+  },
+  {
+   "id": "ca-2025-03-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "FIFA lifts suspension on Pakistan Football Federation",
    "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2025/2025-03-articles.json"
   },
@@ -4818,7 +5938,47 @@
    "month": 3,
    "category": "science-and-technology",
    "headline": "Which authority granted Starlink a no-objection certificate in Pakistan in March 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-03-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "FIFA lifted the Pakistan Football Federation's suspension on 2 March 2025 after the PFF Congress approved what?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-03-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 3,
+   "category": "pakistan-current-affairs",
+   "headline": "Pakistan's Illegal Foreigners Repatriation Programme (IFRP) has been implemented since when?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-03-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "Hasan Nawaz's 44-ball T20I hundred in March 2025 broke whose Pakistan record of 49 balls?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-03-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 3,
+   "category": "important-appointments",
+   "headline": "Who chaired the Central Ruet-e-Hilal Committee meeting that announced Eid-ul-Fitr 2025 in Pakistan?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-03-mcqs.json"
   },
   {
@@ -5048,7 +6208,7 @@
    "month": 3,
    "category": "pakistan-economy",
    "headline": "How much windfall tax had been collected from banks by March 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
   },
   {
@@ -5058,7 +6218,57 @@
    "month": 3,
    "category": "pakistan-economy",
    "headline": "In March 2025, Pakistan announced the formation of which body for crypto regulation?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-03-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "On what date had FIFA imposed the 2025 suspension on the Pakistan Football Federation?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-03-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 3,
+   "category": "pakistan-current-affairs",
+   "headline": "What deadline did Pakistan set in March 2025 for Afghan Citizen Card holders to leave voluntarily?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-03-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "Who scored the fastest T20I century by a Pakistan batter, off 44 balls, in March 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-03-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 3,
+   "category": "important-events",
+   "headline": "On what date was Eid-ul-Fitr observed in Pakistan in 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-03-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 3,
+   "category": "pakistan-economy",
+   "headline": "Finance Minister Aurangzeb said in March 2025 that Pakistan hoped to receive record remittances of about how much in FY25?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-03-one-liners.json"
   },
   {
@@ -5098,7 +6308,7 @@
    "month": 4,
    "category": "international-economy",
    "headline": "What did US President Donald Trump call the day he announced reciprocal tariffs, 2 April 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
   },
   {
@@ -5158,7 +6368,7 @@
    "month": 4,
    "category": "international-current-affairs",
    "headline": "At what age did Pope Francis die on 21 April 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
   },
   {
@@ -5168,7 +6378,7 @@
    "month": 4,
    "category": "science-and-technology",
    "headline": "The Shenzhou-20 mission launched by China on 24 April 2025 travelled to which destination?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
   },
   {
@@ -5188,7 +6398,57 @@
    "month": 4,
    "category": "international-economy",
    "headline": "In its April 2025 World Economic Outlook, the IMF cut its 2025 global growth forecast from 3.3% to 2.8%. What had the earlier forecast been?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-04-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 4,
+   "category": "pakistan-economy",
+   "headline": "The IMF's April 2025 outlook cut Pakistan's FY25 growth forecast to what?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-04-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 4,
+   "category": "summits-and-conferences",
+   "headline": "The April 2025 Pakistan-Kazakhstan commission meeting in Islamabad was which session of the Joint Intergovernmental Commission?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-04-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 4,
+   "category": "pakistan-economy",
+   "headline": "Which framework was unveiled at the Pakistan Minerals Investment Forum in April 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-04-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 4,
+   "category": "science-and-technology",
+   "headline": "Changpeng Zhao, appointed to advise the Pakistan Crypto Council in April 2025, founded which exchange?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-04-905",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 4,
+   "category": "sports-current-affairs",
+   "headline": "Who captained Pakistan's women in the April 2025 World Cup Qualifier in Lahore?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-mcqs.json"
   },
   {
@@ -5198,7 +6458,7 @@
    "month": 4,
    "category": "international-economy",
    "headline": "On what date did US President Donald Trump announce reciprocal tariffs, calling it 'Liberation Day'?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
@@ -5208,7 +6468,7 @@
    "month": 4,
    "category": "international-economy",
    "headline": "On 9 April 2025, the United States paused its reciprocal tariffs for how long?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
@@ -5238,7 +6498,7 @@
    "month": 4,
    "category": "international-current-affairs",
    "headline": "On what date did Pope Francis die in 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
@@ -5348,7 +6608,7 @@
    "month": 4,
    "category": "international-economy",
    "headline": "In its April 2025 World Economic Outlook, the IMF cut global growth for 2025 to what?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
@@ -5358,7 +6618,7 @@
    "month": 4,
    "category": "science-and-technology",
    "headline": "When did China launch the Shenzhou-20 crewed mission in 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
@@ -5392,6 +6652,76 @@
    "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-04-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "pakistan-economy",
+   "headline": "What FY25 GDP growth did the World Bank project for Pakistan in its April 2025 Pakistan Development Update?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "international-organizations",
+   "headline": "What is the title of the World Bank's April 2025 Pakistan Development Update?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "agreements-and-treaties",
+   "headline": "Pakistan and Kazakhstan agreed in April 2025 to finalise a transit trade agreement giving Kazakh goods access through which three ports?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "summits-and-conferences",
+   "headline": "On which dates was the Pakistan Minerals Investment Forum 2025 held in Islamabad?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "important-appointments",
+   "headline": "Who was appointed strategic adviser to the Pakistan Crypto Council on 7 April 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan's women sealed World Cup qualification on 17 April 2025 by beating which team in Lahore?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-04-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 4,
+   "category": "sports-current-affairs",
+   "headline": "How many runs did Sidra Amin score in Pakistan women's qualifier win over Thailand in April 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-04-one-liners.json"
+  },
+  {
    "id": "ca-2025-05-001",
    "record_type": "article",
    "year": 2025,
@@ -5408,6 +6738,16 @@
    "month": 5,
    "category": "pakistan-economy",
    "headline": "IMF Board approves Pakistan's first EFF review and the $1.3 billion climate facility",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-articles.json"
+  },
+  {
+   "id": "ca-2025-05-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 5,
+   "category": "international-organizations",
+   "headline": "Pakistan becomes founding signatory of International Organisation for Mediation",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-05-articles.json"
   },
@@ -5498,7 +6838,7 @@
    "month": 5,
    "category": "international-current-affairs",
    "headline": "Friedrich Merz, elected Chancellor of Germany in May 2025, leads which party?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
   },
   {
@@ -5518,6 +6858,66 @@
    "month": 5,
    "category": "pakistan-current-affairs",
    "headline": "Youm-e-Tashakkur, observed in Pakistan on 16 May 2025, means what?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "international-current-affairs",
+   "headline": "Pope Leo XIV, elected in May 2025, is the first pope from which country?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "pakistan-current-affairs",
+   "headline": "WHO had validated Pakistan's elimination of trachoma as a public health problem in which month?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "pakistan-current-affairs",
+   "headline": "Under the ICT Child Marriage Restraint Act 2025, a nikah khawan who solemnises an underage marriage faces up to what penalty?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "international-organizations",
+   "headline": "The International Organisation for Mediation (IOMed), established in May 2025, is headquartered in which city?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-905",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "Mohsen Gilani won the May 2025 PFF presidential election by what vote margin?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-05-906",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "Arshad Nadeem's May 2025 Asian title was Pakistan's first Asian Athletics Championships gold since which year?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-05-mcqs.json"
   },
@@ -5688,7 +7088,7 @@
    "month": 5,
    "category": "international-current-affairs",
    "headline": "Who was elected Chancellor of Germany in May 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
   },
   {
@@ -5728,6 +7128,86 @@
    "month": 5,
    "category": "pakistan-economy",
    "headline": "What was Pakistan's year-on-year CPI inflation in May 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "international-current-affairs",
+   "headline": "Who was elected pope on 8 May 2025, succeeding Pope Francis?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "international-current-affairs",
+   "headline": "How many cardinal electors took part in the May 2025 papal conclave?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "awards-and-honours",
+   "headline": "At which May 2025 assembly was Pakistan honoured by WHO for eliminating trachoma as a public health problem?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "pakistan-current-affairs",
+   "headline": "What minimum marriage age did the Islamabad Capital Territory Child Marriage Restraint Act 2025 set?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "foreign-policy",
+   "headline": "Who signed the International Organisation for Mediation convention on behalf of Pakistan on 30 May 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "important-appointments",
+   "headline": "Who was elected the 17th president of the Pakistan Football Federation on 27 May 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "What distance won Arshad Nadeem the Asian Athletics Championships javelin gold on 31 May 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-05-908",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 5,
+   "category": "science-and-technology",
+   "headline": "How much surplus electricity did Pakistan say it would allocate in a first phase for Bitcoin mining and AI data centres in May 2025?",
    "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2025/2025-05-one-liners.json"
   },
@@ -5748,6 +7228,16 @@
    "month": 6,
    "category": "foreign-policy",
    "headline": "Trump hosts Field Marshal Asim Munir for lunch at the White House",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-articles.json"
+  },
+  {
+   "id": "ca-2025-06-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "Economic Survey 2024-25: growth of 2.68% as stabilisation continues",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-06-articles.json"
   },
@@ -5858,7 +7348,47 @@
    "month": 6,
    "category": "summits-and-conferences",
    "headline": "The G7 summit of June 2025 in Kananaskis was hosted by which country's prime minister?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-06-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "Which sector held the largest share of Pakistan's GDP in FY25, at about 58.4%, per the Economic Survey?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-06-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "Per capita income in Pakistan rose to what level in FY25, per the Economic Survey 2024-25?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-06-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's current account surplus for July-May FY25, reported in June 2025, was about what?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-06-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 6,
+   "category": "international-organizations",
+   "headline": "Which country chairs the UN Security Council's 1373 Counter-Terrorism Committee in 2025, with Pakistan as a vice-chair?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-06-mcqs.json"
   },
   {
@@ -6058,7 +7588,7 @@
    "month": 6,
    "category": "summits-and-conferences",
    "headline": "Where was the G7 summit held in June 2025?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
   },
   {
@@ -6068,7 +7598,57 @@
    "month": 6,
    "category": "international-organizations",
    "headline": "In June 2025, Pakistan was named vice-chair of which UN Security Council committee?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-06-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "What real GDP growth did the Pakistan Economic Survey 2024-25 report for FY25?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-06-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "By how much did Pakistan's major crops contract in FY25, according to the Economic Survey?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-06-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "How much did workers' remittances total in July-May FY25, reported in June 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-06-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 6,
+   "category": "international-organizations",
+   "headline": "Pakistan was appointed in June 2025 to chair which UN Security Council sanctions committee?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-06-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "What pay and pension increases did the federal budget 2025-26 propose for government employees and pensioners?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-06-one-liners.json"
   },
   {
@@ -6088,6 +7668,16 @@
    "month": 7,
    "category": "science-and-technology",
    "headline": "Pakistan launches a remote sensing satellite with China in July 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-articles.json"
+  },
+  {
+   "id": "ca-2025-07-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "Pakistan receives record remittances in fiscal year 2024-25",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-07-articles.json"
   },
@@ -6199,6 +7789,46 @@
    "category": "pakistan-economy",
    "headline": "How many electric bikes was the federal EV scheme of July 2025 to provide?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-07-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 7,
+   "category": "international-organizations",
+   "headline": "Which country took part in a BRICS summit as a full member for the first time in July 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-07-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 7,
+   "category": "sports-current-affairs",
+   "headline": "England retained the Women's Euro 2025 title by beating which team on penalties in the final?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-07-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 7,
+   "category": "sports-current-affairs",
+   "headline": "Tadej Pogacar's victory in the 2025 Tour de France was which title of his career?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-07-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 7,
+   "category": "pakistan-current-affairs",
+   "headline": "Who won the Punjab Senate by-election held in July 2025 for the seat vacated by Sajid Mir's death?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2025/2025-07-mcqs.json"
   },
   {
@@ -6402,6 +8032,76 @@
    "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-07-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "international-organizations",
+   "headline": "Which country held the rotating presidency of the UN Security Council in July 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "international-organizations",
+   "headline": "Which Security Council resolution on peaceful settlement of disputes was adopted during Pakistan's July 2025 presidency?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "summits-and-conferences",
+   "headline": "Where and when was the 17th BRICS summit held in 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "pakistan-current-affairs",
+   "headline": "How were the 11 Khyber Pakhtunkhwa Senate seats divided in the July 2025 election?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's information technology exports reached what record level in fiscal year 2024-25?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "foreign-policy",
+   "headline": "Whom did Foreign Minister Ishaq Dar meet in Washington on 25 July 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-07-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 7,
+   "category": "sports-current-affairs",
+   "headline": "Which team won the July 2025 T20I series between Bangladesh and Pakistan in Dhaka?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2025/2025-07-one-liners.json"
+  },
+  {
    "id": "ca-2025-08-001",
    "record_type": "article",
    "year": 2025,
@@ -6418,6 +8118,16 @@
    "month": 8,
    "category": "foreign-policy",
    "headline": "Pakistan attends the SCO summit in Tianjin, August-September 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-articles.json"
+  },
+  {
+   "id": "ca-2025-08-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 8,
+   "category": "foreign-policy",
+   "headline": "Iranian president visits Pakistan as trade target is renewed",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-08-articles.json"
   },
@@ -6529,6 +8239,46 @@
    "category": "pakistan-current-affairs",
    "headline": "The Pakistan Land Port Authority Act established:",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-08-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "Pakistan and Iran agreed in August 2025 to raise annual bilateral trade to what target?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-08-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 8,
+   "category": "international-current-affairs",
+   "headline": "Which group did the United States add to its Foreign Terrorist Organisation list in August 2025?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2025/2025-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-08-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 8,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan won the T20I series on its 2025 West Indies tour by what margin?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-08-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 8,
+   "category": "climate-and-environment",
+   "headline": "What was the magnitude of the earthquake that struck eastern Afghanistan on 31 August 2025?",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2025/2025-08-mcqs.json"
   },
   {
@@ -6732,6 +8482,76 @@
    "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-08-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in July 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "agreements-and-treaties",
+   "headline": "How many agreements and MoUs did Pakistan and Iran exchange during President Pezeshkian's August 2025 visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "pakistan-current-affairs",
+   "headline": "What denomination was the commemorative coin issued in August 2025 to honour the armed forces for Marka-e-Haq?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "international-current-affairs",
+   "headline": "Where did Presidents Donald Trump and Vladimir Putin meet on 15 August 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "sports-current-affairs",
+   "headline": "What was the result of the August 2025 ODI series between West Indies and Pakistan?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "agreements-and-treaties",
+   "headline": "How many agreements did Pakistan and Bangladesh sign during Ishaq Dar's August 2025 visit to Dhaka?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-08-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 8,
+   "category": "foreign-policy",
+   "headline": "In which city was the August 2025 Pakistan-US Counterterrorism Dialogue held?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-08-one-liners.json"
+  },
+  {
    "id": "ca-2025-09-001",
    "record_type": "article",
    "year": 2025,
@@ -6748,6 +8568,16 @@
    "month": 9,
    "category": "sports-current-affairs",
    "headline": "India wins the Asia Cup 2025 final against Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-articles.json"
+  },
+  {
+   "id": "ca-2025-09-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Nepal gets its first woman prime minister after Gen Z protests",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-09-articles.json"
   },
@@ -6858,6 +8688,46 @@
    "month": 9,
    "category": "international-organizations",
    "headline": "When did the 80th session of the UN General Assembly open in 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-09-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Which country formally recognised the State of Palestine at the UN on 22 September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-09-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 9,
+   "category": "important-appointments",
+   "headline": "Who did President Macron appoint as France's prime minister on 9 September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-09-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Which Japanese prime minister announced his resignation on 7 September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-09-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 9,
+   "category": "summits-and-conferences",
+   "headline": "At the 2025 SCO Tianjin summit, member states adopted a development strategy covering what period?",
    "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2025/2025-09-mcqs.json"
   },
@@ -7062,6 +8932,76 @@
    "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-09-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in August 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What did the State Bank decide about the policy rate on 15 September 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "important-appointments",
+   "headline": "Who became Nepal's first woman prime minister in September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Which three G7-linked Western countries recognised a Palestinian state on 21 September 2025, alongside Portugal?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "American conservative activist Charlie Kirk was shot dead at which university on 10 September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "Which Nepalese prime minister resigned on 9 September 2025 amid youth-led protests?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-09-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 9,
+   "category": "international-current-affairs",
+   "headline": "How many points did the Gaza peace plan unveiled by President Trump on 29 September 2025 contain?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-09-one-liners.json"
+  },
+  {
    "id": "ca-2025-10-001",
    "record_type": "article",
    "year": 2025,
@@ -7079,6 +9019,16 @@
    "category": "awards-and-honours",
    "headline": "Nobel Prizes 2025: winners across six categories",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-10-articles.json"
+  },
+  {
+   "id": "ca-2025-10-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 10,
+   "category": "international-current-affairs",
+   "headline": "Gaza ceasefire takes effect under US-backed plan",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-10-articles.json"
   },
   {
@@ -7188,6 +9138,46 @@
    "month": 10,
    "category": "pakistan-economy",
    "headline": "How large was Pakistan's federal fiscal surplus in Q1 FY26?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-10-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 10,
+   "category": "international-current-affairs",
+   "headline": "How many living Israeli hostages did Hamas release on 13 October 2025 under the Gaza ceasefire?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-10-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "The October 2025 Test series between Pakistan and South Africa ended with what result?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-10-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan during July-September FY26 totalled about how much?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-10-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 10,
+   "category": "summits-and-conferences",
+   "headline": "The October 2025 ASEAN summit in Kuala Lumpur was which edition of the summit?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-10-mcqs.json"
   },
@@ -7392,6 +9382,76 @@
    "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-10-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in September 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What did the State Bank decide about the policy rate on 27 October 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "international-current-affairs",
+   "headline": "On what date did the October 2025 Gaza ceasefire take effect?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "important-appointments",
+   "headline": "Who became Japan's first woman prime minister in October 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "international-relations",
+   "headline": "Presidents Trump and Xi Jinping held their first face-to-face meeting since 2019 in which country on 30 October 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "agreements-and-treaties",
+   "headline": "The Kuala Lumpur Peace Accord of October 2025 was signed between which two countries?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-10-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 10,
+   "category": "international-relations",
+   "headline": "The Pakistan-Bangladesh Joint Economic Commission met in Dhaka in October 2025 after a gap of how long?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-10-one-liners.json"
+  },
+  {
    "id": "ca-2025-11-001",
    "record_type": "article",
    "year": 2025,
@@ -7408,6 +9468,16 @@
    "month": 11,
    "category": "climate-and-environment",
    "headline": "COP30 climate summit in Belem, November 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-articles.json"
+  },
+  {
+   "id": "ca-2025-11-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "Bangladesh tribunal sentences Sheikh Hasina to death",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-11-articles.json"
   },
@@ -7519,6 +9589,46 @@
    "category": "pakistan-economy",
    "headline": "For which date was the IMF board meeting on Pakistan's $1.2 billion tranche scheduled?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-11-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 11,
+   "category": "agreements-and-treaties",
+   "headline": "How many MoUs and agreements did Pakistan and Jordan exchange during King Abdullah II's November 2025 visit?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-11-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 11,
+   "category": "important-appointments",
+   "headline": "Who was elected Virginia's first woman governor in November 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-11-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan in October 2025 were about how much?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-11-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan completed what result in its November 2025 home ODI series against Sri Lanka?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2025/2025-11-mcqs.json"
   },
   {
@@ -7722,6 +9832,76 @@
    "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-11-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in October 2025?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Which team won the ICC Women's Cricket World Cup in November 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Babar Azam's century against Sri Lanka in November 2025 was which ODI hundred of his career?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan beat which team in the final of the November 2025 T20I tri-series in Rawalpindi?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "summits-and-conferences",
+   "headline": "Where was the 2025 G20 leaders' summit held?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "Which former Bangladeshi prime minister was sentenced to death by a tribunal on 17 November 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-11-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "The US government shutdown that ended on 12 November 2025 had lasted how long?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-11-one-liners.json"
+  },
+  {
    "id": "ca-2025-12-002",
    "record_type": "article",
    "year": 2025,
@@ -7738,6 +9918,16 @@
    "month": 12,
    "category": "important-appointments",
    "headline": "Field Marshal Asim Munir becomes Pakistan's first Chief of Defence Forces",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-articles.json"
+  },
+  {
+   "id": "ca-2025-12-901",
+   "record_type": "article",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "Khaleda Zia, Bangladesh's first woman prime minister, dies",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-12-articles.json"
   },
@@ -7849,6 +10039,46 @@
    "category": "pakistan-economy",
    "headline": "At what level did the KSE-100 index close in December 2025?",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2025/2025-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-12-901",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "Who scored 172 for Pakistan in the Under-19 Asia Cup final against India?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-12-902",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "The United States carried out Christmas Day 2025 strikes against Islamic State militants in which country?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-12-903",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "Pakistan's total foreign exchange reserves by 19 December 2025 had reached about what level?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2025/2025-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2025-12-904",
+   "record_type": "mcq",
+   "year": 2025,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan's 2025 Under-19 Asia Cup triumph was described as its first what?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2025/2025-12-mcqs.json"
   },
   {
@@ -8052,6 +10282,76 @@
    "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
   },
   {
+   "id": "ca-ol-2025-12-901",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year consumer price inflation in November 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-902",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan beat which team by 191 runs to win the Under-19 Asia Cup final in December 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-903",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "Which former Bangladeshi prime minister and BNP chairperson died on 30 December 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-904",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "How many people were killed in the Bondi Beach Hanukkah shooting in Sydney on 14 December 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-905",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "BNP acting chairman Tarique Rahman returned to Bangladesh on 25 December 2025 after how many years in exile?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-906",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "international-current-affairs",
+   "headline": "Thailand and Cambodia agreed a renewed ceasefire on what date in December 2025?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2025-12-907",
+   "record_type": "one-liner",
+   "year": 2025,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "Workers' remittances to Pakistan in November 2025 were about how much?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2025/2025-12-one-liners.json"
+  },
+  {
    "id": "ca-2026-01-001",
    "record_type": "article",
    "year": 2026,
@@ -8178,6 +10478,16 @@
    "month": 1,
    "category": "sports-current-affairs",
    "headline": "Who led OZ Developers, buyers of the Sialkot franchise?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-01-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-01-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 1,
+   "category": "pakistan-current-affairs",
+   "headline": "What compensation did the Sindh government announce for each family bereaved in the Gul Plaza fire?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-mcqs.json"
   },
@@ -8388,7 +10698,7 @@
    "month": 1,
    "category": "important-appointments",
    "headline": "Who was appointed chairman of the Securities and Exchange Commission of Pakistan in January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8398,7 +10708,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "What did the Punjab government propose renaming police stations to in January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8408,7 +10718,7 @@
    "month": 1,
    "category": "important-appointments",
    "headline": "Who was appointed Inspector General of Sindh Police on 1 January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8418,7 +10728,7 @@
    "month": 1,
    "category": "important-appointments",
    "headline": "Whom did the Prime Minister appoint as coordinator for Islamic and Gulf nations in January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8428,7 +10738,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "By how much did the expanded Wagah Border arena's seating capacity rise when it was inaugurated in January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8438,7 +10748,7 @@
    "month": 1,
    "category": "science-and-technology",
    "headline": "When was the first supermoon of 2026, the Wolf Moon, visible in Pakistan?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8448,7 +10758,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "What was Pakistan's rank in the 2026 passport index?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8458,7 +10768,7 @@
    "month": 1,
    "category": "climate-and-environment",
    "headline": "Where did the Climate Risk Index 2026 place Pakistan?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8468,7 +10778,7 @@
    "month": 1,
    "category": "pakistan-current-affairs",
    "headline": "What was the 13th Pakistan-US bilateral joint military exercise held 8-16 January 2026 called?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8478,7 +10788,7 @@
    "month": 1,
    "category": "foreign-policy",
    "headline": "Which country did Defence Minister Khawaja Asif visit on 12 January 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8489,6 +10799,26 @@
    "category": "pakistan-current-affairs",
    "headline": "Who initiated the Karachi Bachao movement in Karachi in January 2026?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-01-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 1,
+   "category": "pakistan-current-affairs",
+   "headline": "When did the Gul Plaza fire break out in Karachi, and roughly how many shops did the complex house?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-01-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 1,
+   "category": "pakistan-current-affairs",
+   "headline": "To what figure had the Gul Plaza death toll risen by 25 January 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-01-one-liners.json"
   },
   {
@@ -8618,6 +10948,26 @@
    "month": 2,
    "category": "pakistan-economy",
    "headline": "How long was the window given to the consortium to buy PIA's remaining 25 percent stake?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-02-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "Who bought the original Multan Sultans franchise on 9 February 2026, and for how much?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-02-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-02-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "How many runs did Sahibzada Farhan score in the 2026 T20 World Cup, a record for one edition?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-02-mcqs.json"
   },
@@ -8822,6 +11172,36 @@
    "source_file": "data/current-affairs/2026/2026-02-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-02-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "By what margin did Pakistan beat Australia in the third T20I in Lahore on 1 February 2026 to complete a 3-0 sweep?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-02-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 2,
+   "category": "important-appointments",
+   "headline": "Who became ad-hoc president of the Pakistan Hockey Federation after Tariq Hussain Bugti resigned in February 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-02-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-02-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 2,
+   "category": "sports-current-affairs",
+   "headline": "Which country topped the Milan-Cortina 2026 Winter Olympics medal table, and with how many medals?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-02-one-liners.json"
+  },
+  {
    "id": "ca-2026-03-001",
    "record_type": "article",
    "year": 2026,
@@ -8949,6 +11329,16 @@
    "category": "pakistan-economy",
    "headline": "How long is the Resilience and Sustainability Facility arrangement with Pakistan?",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-03-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-03-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "Who was Player of the Tournament at the 2026 T20 World Cup?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-03-mcqs.json"
   },
   {
@@ -9158,7 +11548,47 @@
    "month": 3,
    "category": "pakistan-economy",
    "headline": "How much tax had the FBR collected by March 2026 against its target?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-03-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "Who won the 2026 ICC Men's T20 World Cup final, and by what margin?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-03-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "What did the Sialkot Stallionz PSL franchise become on 3 March 2026?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-03-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 3,
+   "category": "sports-current-affairs",
+   "headline": "Which two teams played the PSL 11 opener on 26 March 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-03-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-04-014",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 3,
+   "category": "pakistan-economy",
+   "headline": "In which district did OGDC and its partners announce a gas and condensate appraisal at the Bilitang-1 ST-1 well in March 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-03-one-liners.json"
   },
   {
@@ -9289,6 +11719,26 @@
    "category": "international-economy",
    "headline": "What does MENAP stand for in the IMF's regional grouping?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-04-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 4,
+   "category": "pakistan-current-affairs",
+   "headline": "What did the Pakistan Navy test on 15 April 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-04-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-04-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 4,
+   "category": "pakistan-current-affairs",
+   "headline": "How many Hangor-class submarines is Pakistan acquiring under its programme with China?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2026/2026-04-mcqs.json"
   },
   {
@@ -9498,7 +11948,7 @@
    "month": 4,
    "category": "pakistan-current-affairs",
    "headline": "Which constitutional amendment faced legal challenges and led to transfers of Islamabad High Court judges in late April 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
   },
   {
@@ -9507,18 +11957,8 @@
    "year": 2026,
    "month": 4,
    "category": "important-appointments",
-   "headline": "Who was appointed Pakistan's High Commissioner to the United Kingdom in April 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
-   "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
-  },
-  {
-   "id": "ca-ol-2026-04-014",
-   "record_type": "one-liner",
-   "year": 2026,
-   "month": 4,
-   "category": "pakistan-economy",
-   "headline": "Where did OGDC announce a record oil and gas discovery in April 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "headline": "Who was appointed Pakistan's High Commissioner to the United Kingdom in 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
   },
   {
@@ -9528,7 +11968,37 @@
    "month": 4,
    "category": "pakistan-economy",
    "headline": "What were petrol and diesel prices reported at on 3 April 2026?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-04-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 4,
+   "category": "science-and-technology",
+   "headline": "Which four astronauts flew on NASA's Artemis II lunar flyby launched on 1 April 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-04-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 4,
+   "category": "pakistan-current-affairs",
+   "headline": "What missile did the Pakistan Navy live-fire on 21 April 2026?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-04-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 4,
+   "category": "pakistan-current-affairs",
+   "headline": "Where was PNS/M Hangor, Pakistan's first Hangor-class submarine, commissioned on 30 April 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-04-one-liners.json"
   },
   {
@@ -9549,6 +12019,16 @@
    "category": "foreign-policy",
    "headline": "Prime Minister Shehbaz Sharif visits China and Pakistan-China business ties deepen in Hangzhou",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-05-articles.json"
+  },
+  {
+   "id": "ca-2026-05-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 5,
+   "category": "pakistan-economy",
+   "headline": "Pakistan enters China's onshore bond market with its first Panda bond",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-05-articles.json"
   },
   {
@@ -9659,6 +12139,16 @@
    "category": "pakistan-economy",
    "headline": "What were total disbursements under the EFF and RSF after the May 2026 Board approval?",
    "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-05-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-05-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "Who was Player of the Tournament in PSL 11, with 22 wickets?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-05-mcqs.json"
   },
   {
@@ -9868,7 +12358,7 @@
    "month": 5,
    "category": "pakistan-current-affairs",
    "headline": "What missile did the Army Rocket Force Command test on 14 May 2026, and what is its estimated range?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-05-one-liners.json"
   },
   {
@@ -9878,6 +12368,26 @@
    "month": 5,
    "category": "foreign-policy",
    "headline": "Where did Field Marshal Asim Munir travel for strategic talks in May 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-05-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "Who won PSL 11 on 3 May 2026, and whom did they beat in the final?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-05-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-05-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 5,
+   "category": "sports-current-affairs",
+   "headline": "What prize money did the PSL 11 winners and runners-up receive?",
    "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2026/2026-05-one-liners.json"
   },
@@ -10008,6 +12518,26 @@
    "month": 6,
    "category": "sports-current-affairs",
    "headline": "At which stadium will the 2026 World Cup final be played on 19 July?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-06-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 6,
+   "category": "pakistan-current-affairs",
+   "headline": "In the final Gilgit-Baltistan results announced in June 2026, how many general seats did the PPP win?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-06-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-06-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "What is the PIA consortium's total investment commitment, split between government proceeds and fresh equity?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-06-mcqs.json"
   },
@@ -10218,7 +12748,7 @@
    "month": 6,
    "category": "pakistan-current-affairs",
    "headline": "Which party was to form the government in Gilgit-Baltistan after the June 2026 decision, with PML-N in opposition?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-06-one-liners.json"
   },
   {
@@ -10228,7 +12758,27 @@
    "month": 6,
    "category": "foreign-policy",
    "headline": "Where was a US-Iran agreement expected to be discussed in June 2026, with Pakistan present?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-06-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 6,
+   "category": "pakistan-current-affairs",
+   "headline": "On what date were the 2026 Gilgit-Baltistan Assembly elections held, and for how many general seats?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-06-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-06-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 6,
+   "category": "pakistan-economy",
+   "headline": "When did management control of PIA formally pass to the Arif Habib consortium?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-06-one-liners.json"
   },
   {
@@ -10249,6 +12799,16 @@
    "category": "pakistan-current-affairs",
    "headline": "Azad Kashmir holds phased assembly elections amid a violent July in the west",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-07-articles.json"
+  },
+  {
+   "id": "ca-2026-07-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 7,
+   "category": "sports-current-affairs",
+   "headline": "Spain beat Argentina in extra time to win the 2026 FIFA World Cup",
+   "verification_status": "L1_OFFICIAL",
    "source_file": "data/current-affairs/2026/2026-07-articles.json"
   },
   {
@@ -10358,6 +12918,16 @@
    "month": 7,
    "category": "international-current-affairs",
    "headline": "The Gaza conflict crossed how many days in early July 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-07-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-07-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "What growth did S&P forecast for Pakistan in FY2027 when it upgraded the rating in July 2026?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-07-mcqs.json"
   },
@@ -10562,6 +13132,26 @@
    "source_file": "data/current-affairs/2026/2026-07-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-07-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 7,
+   "category": "pakistan-economy",
+   "headline": "To what level did S&P Global raise Pakistan's long-term sovereign rating on 22 July 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-07-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-07-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 7,
+   "category": "sports-current-affairs",
+   "headline": "Who won the Golden Boot at the 2026 FIFA World Cup, and with how many goals?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-07-one-liners.json"
+  },
+  {
    "id": "ca-2026-08-001",
    "record_type": "article",
    "year": 2026,
@@ -10688,6 +13278,16 @@
    "month": 8,
    "category": "science-and-technology",
    "headline": "What did Google announce for students in Pakistan at the inauguration of its office in August 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-08-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-08-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 8,
+   "category": "pakistan-current-affairs",
+   "headline": "By what vote did Iftikhar Ali Gillani win the AJK prime minister election on 28 August 2026?",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-08-mcqs.json"
   },
@@ -10892,6 +13492,36 @@
    "source_file": "data/current-affairs/2026/2026-08-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-08-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year CPI inflation in August 2026?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-08-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 8,
+   "category": "important-appointments",
+   "headline": "Who became Leader of the Opposition in the AJK Legislative Assembly in August 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-08-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-08-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 8,
+   "category": "pakistan-economy",
+   "headline": "How much did overseas Pakistanis remit in July-August FY2027?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-08-one-liners.json"
+  },
+  {
    "id": "ca-2026-09-001",
    "record_type": "article",
    "year": 2026,
@@ -10908,6 +13538,16 @@
    "month": 9,
    "category": "pakistan-economy",
    "headline": "Pakistan opens IMF fourth-review talks with about $1.2 billion at stake",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-articles.json"
+  },
+  {
+   "id": "ca-2026-09-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "Pakistan raises a record $3 billion in its largest single Eurobond issue",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-09-articles.json"
   },
@@ -11009,6 +13649,46 @@
    "category": "foreign-policy",
    "headline": "What was the theme of the 81st session of the UN General Assembly?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-09-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 9,
+   "category": "international-organizations",
+   "headline": "What is the theme of Pakistan's 2026-27 SCO chairmanship?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-09-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "To what record level did State Bank-held reserves rise in the week ended 11 September 2026 after the Eurobond inflow?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-09-903",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-current-affairs",
+   "headline": "Which submarine carried out Pakistan's maiden Hangor-class live weapon firing in the North Arabian Sea in September 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-09-904",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "How much did workers remit to Pakistan in September 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2026/2026-09-mcqs.json"
   },
   {
@@ -11212,6 +13892,96 @@
    "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-09-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "international-organizations",
+   "headline": "From which country did Pakistan take over the SCO Council of Heads of State chairmanship for 2026-27?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "international-organizations",
+   "headline": "Which Pakistani city was designated SCO Tourism and Cultural Capital for 2026-27?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What did the State Bank's Monetary Policy Committee decide on 14 September 2026, and by what vote?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-904",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "international-economy",
+   "headline": "What growth and inflation did the ADB forecast for Pakistan in FY2027 in its September 2026 outlook?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-905",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "Who inaugurated the Pasban Remittance Reward Scheme on 25 September 2026, and under whose auspices is it run?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-906",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What first did Prime Minister Shehbaz Sharif achieve at the London Stock Exchange on 29 September 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-907",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year CPI inflation in September 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-908",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account position in the first quarter of FY2027?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-09-909",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 9,
+   "category": "pakistan-economy",
+   "headline": "How much foreign direct investment did Pakistan receive in July-September FY2027?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-09-one-liners.json"
+  },
+  {
    "id": "ca-2026-10-002",
    "record_type": "article",
    "year": 2026,
@@ -11228,6 +13998,16 @@
    "month": 10,
    "category": "pakistan-economy",
    "headline": "IMF reaches staff-level agreement with Pakistan, unlocking about $1.2 billion",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-articles.json"
+  },
+  {
+   "id": "ca-2026-10-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Pakistan ends Asian Games 2026 with 10 medals, its best haul since 2002",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-10-articles.json"
   },
@@ -11339,6 +14119,46 @@
    "category": "pakistan-current-affairs",
    "headline": "Who took charge of the KP administration after governor's rule was imposed on 11 October 2026?",
    "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-10-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-current-affairs",
+   "headline": "How did ISPR describe the Fatah-2 ER tested on 13 October 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-10-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's current account balance in October 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-10-903",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-current-affairs",
+   "headline": "Who was the former army chief who died in Rawalpindi in late October 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-10-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-10-904",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "How many income tax returns had the FBR received by 31 October 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2026/2026-10-mcqs.json"
   },
   {
@@ -11508,7 +14328,7 @@
    "month": 10,
    "category": "pakistan-current-affairs",
    "headline": "What did the 2026 Global Hunger Index show about Pakistan in South Asia?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
   },
   {
@@ -11542,6 +14362,96 @@
    "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-10-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-current-affairs",
+   "headline": "What missile did the Army Rocket Force Command test on 6 October 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "How was the roughly $1.2 billion under the October 2026 IMF staff-level agreement split between the EFF and RSF?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "By how much did the State Bank raise the policy rate on 26 October 2026, and to what level?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-904",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "How much did overseas Pakistanis remit in October 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-905",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What was Pakistan's year-on-year CPI inflation in October 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-906",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Which sport gave Pakistan the most medals at the 2026 Asian Games?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-907",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "sports-current-affairs",
+   "headline": "Who won bronze for Pakistan in the men's 25m rapid-fire pistol at the 2026 Asian Games?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-908",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "international-organizations",
+   "headline": "Where and when did the 25th SCO Council of Heads of Government meet in October 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-10-909",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 10,
+   "category": "pakistan-economy",
+   "headline": "What level had State Bank reserves reached by 9 October 2026, according to Governor Jameel Ahmad?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-10-one-liners.json"
+  },
+  {
    "id": "ca-2026-11-002",
    "record_type": "article",
    "year": 2026,
@@ -11558,6 +14468,26 @@
    "month": 11,
    "category": "pakistan-current-affairs",
    "headline": "Pakistan test-fires the Fatah-3 supersonic cruise missile",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-articles.json"
+  },
+  {
+   "id": "ca-2026-11-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-current-affairs",
+   "headline": "Pakistan flight-tests Fa'az, its first home-built air-to-air missile",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-articles.json"
+  },
+  {
+   "id": "ca-2026-11-902",
+   "record_type": "article",
+   "year": 2026,
+   "month": 11,
+   "category": "climate-and-environment",
+   "headline": "COP31 ends in Antalya without a cover decision",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-11-articles.json"
   },
@@ -11598,7 +14528,7 @@
    "month": 11,
    "category": "pakistan-current-affairs",
    "headline": "What speed range have unofficial estimates put forward for the Fatah-3 missile?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
   },
   {
@@ -11668,6 +14598,46 @@
    "month": 11,
    "category": "pakistan-current-affairs",
    "headline": "Which city was named ECO Tourism Capital for 2027?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-11-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "How many aircraft did PIA say it planned to order in early 2027?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-11-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "What cumulative export target does the Autos and Auto Parts Manufacturing Policy 2026-31 set?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-11-903",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "Which party won control of both chambers of the US Congress in the 3 November 2026 midterm elections?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-11-904",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "How much did the Economic Coordination Committee clear in grants on 10 November 2026, including for five water projects?",
    "verification_status": "L3_NEEDS_REVIEW",
    "source_file": "data/current-affairs/2026/2026-11-mcqs.json"
   },
@@ -11768,7 +14738,7 @@
    "month": 11,
    "category": "science-and-technology",
    "headline": "What milestone was reported at the Chashma-5 nuclear power plant in November 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
   },
   {
@@ -11838,7 +14808,7 @@
    "month": 11,
    "category": "pakistan-current-affairs",
    "headline": "How many police officers were killed in the Gumbat ambush in Kohat in November 2026?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
   },
   {
@@ -11872,6 +14842,86 @@
    "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
   },
   {
+   "id": "ca-ol-2026-11-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "important-appointments",
+   "headline": "Who took charge as PIA chief executive in November 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "What aviation first did PIA achieve on 1 November 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "international-organizations",
+   "headline": "Who assumed chairmanship of the SCO Interbank Consortium for 2026-27 on 2 November 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-904",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "international-economy",
+   "headline": "Which bloc of developing nations did Pakistan become chair of on 1 November 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-905",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "How much does the auto policy allocate to the Vendor Upgradation and Technology Transfer Programme, and for how many parts makers?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-906",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "pakistan-economy",
+   "headline": "What did Saudi Arabia roll over for Pakistan, as confirmed on 4 November 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-907",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "Who became the first Muslim elected to the US Senate in November 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-11-908",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 11,
+   "category": "international-current-affairs",
+   "headline": "How many US House seats had Democrats secured by 22 November 2026, their largest majority since when?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-11-one-liners.json"
+  },
+  {
    "id": "ca-2026-12-002",
    "record_type": "article",
    "year": 2026,
@@ -11888,6 +14938,16 @@
    "month": 12,
    "category": "international-organizations",
    "headline": "UNDP moves Pakistan back to medium human development in its 2026 report",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-articles.json"
+  },
+  {
+   "id": "ca-2026-12-901",
+   "record_type": "article",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "IMF Board completes Pakistan's fourth EFF review and clears about $1.2 billion",
    "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-12-articles.json"
   },
@@ -12002,6 +15062,106 @@
    "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
   },
   {
+   "id": "ca-mcq-2026-12-901",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "How was the roughly $1.2 billion cleared by the IMF Board for Pakistan on 11 December 2026 split between facilities?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-902",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "agreements-and-treaties",
+   "headline": "The Ganga Water Sharing Treaty that lapsed on 12 December 2026 regulated water sharing at which barrage?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-903",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-current-affairs",
+   "headline": "Pakistan's final nationwide polio campaign of 2026, launched 12 December, covered how many districts?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-904",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "By how much was high-speed diesel cut in the fuel revision announced on 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-905",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "foreign-policy",
+   "headline": "Who led Pakistan's delegation at the fourth Pakistan-China DG-level consultations on South Asia in Beijing on 11 December 2026?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-906",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "By what margin did Pakistan Women Under-19 beat Thailand Women Under-19 in their ACC Women's U19 Asia Cup opener on 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-907",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "international-organizations",
+   "headline": "The UN Security Council's 11 December 2026 rollover kept an arms embargo in place over which Sudanese region?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-908",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "Since which year has Pakistan Steel Mills been shut, as recalled in the Senate on 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-909",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "What did PM Shehbaz Sharif direct for the sale of LPG after cancelling the 11 December 2026 bidding?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
+   "id": "ca-mcq-2026-12-910",
+   "record_type": "mcq",
+   "year": 2026,
+   "month": 12,
+   "category": "summits-and-conferences",
+   "headline": "Where was the final G20 sherpa meeting ahead of the 2026 Leaders' Summit held on 10-12 December 2026?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-12-mcqs.json"
+  },
+  {
    "id": "ca-ol-2026-12-001",
    "record_type": "one-liner",
    "year": 2026,
@@ -12108,7 +15268,7 @@
    "month": 12,
    "category": "pakistan-economy",
    "headline": "When was the IMF Executive Board due to decide on about $1.21 billion for Pakistan?",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
   },
   {
@@ -12198,7 +15358,127 @@
    "month": 12,
    "category": "climate-and-environment",
    "headline": "What did the UN weather agency say about the current El Nino on 4 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-901",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "To about how much did total IMF disbursements to Pakistan rise after the Board's 11 December 2026 approvals?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-902",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "What were Pakistan's petrol and diesel prices after the cut announced on 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-903",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "foreign-policy",
+   "headline": "What did the government tell the Senate on 11 December 2026 about Pak-Afghan border crossings?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-904",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "With which country's company has an MoU been signed to revive Pakistan Steel Mills, the Senate was told on 11 December 2026?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-905",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "Why did PM Shehbaz Sharif cancel the LPG bidding scheduled for 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-906",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "foreign-policy",
+   "headline": "Where and when was the fourth Pakistan-China Director General-level consultation on South Asia held?",
+   "verification_status": "L1_OFFICIAL",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-907",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-current-affairs",
+   "headline": "How many children did Pakistan's final polio campaign of 2026, starting 12 December, aim to vaccinate?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-908",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "agreements-and-treaties",
+   "headline": "Which 30-year treaty lapsed on 12 December 2026 without a renewal agreement?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-909",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "international-organizations",
+   "headline": "For how long did the UN Security Council roll over the Sudan sanctions regime on 11 December 2026?",
    "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-910",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "science-and-technology",
+   "headline": "Which Chinese mapping satellite was launched on a Long March 4B on 11 December 2026?",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-911",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "sports-current-affairs",
+   "headline": "By what margin did Pakistan women beat West Indies women in the second T20I at Roseau in December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
+  },
+  {
+   "id": "ca-ol-2026-12-912",
+   "record_type": "one-liner",
+   "year": 2026,
+   "month": 12,
+   "category": "pakistan-economy",
+   "headline": "At what level did the KSE-100 index close on 11 December 2026?",
+   "verification_status": "L2_MULTI_SOURCE",
    "source_file": "data/current-affairs/2026/2026-12-one-liners.json"
   }
  ]

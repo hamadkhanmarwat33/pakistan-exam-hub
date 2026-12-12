@@ -70,7 +70,7 @@
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "publication_date": "2025-08-13",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://www.dawn.com/news/1930657",
    "answer_index": 1
   },
   {
@@ -233,6 +233,102 @@
    "publication_date": "2025-08-28",
    "source_note": "",
    "answer_index": 0
+  },
+  {
+   "id": "ca-mcq-2025-08-901",
+   "record_type": "mcq",
+   "question": "Pakistan and Iran agreed in August 2025 to raise annual bilateral trade to what target?",
+   "options": [
+    "$5 billion",
+    "$8 billion",
+    "$10 billion",
+    "$15 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Both sides reaffirmed the $10 billion target, up from roughly $3 billion at the time.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan-Iran trade target",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-03",
+   "publication_date": "2025-08-03",
+   "source_url": "https://www.arabnews.pk/node/2610481/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-08-902",
+   "record_type": "mcq",
+   "question": "Which group did the United States add to its Foreign Terrorist Organisation list in August 2025?",
+   "options": [
+    "Tehreek-e-Taliban Pakistan",
+    "Balochistan Liberation Army",
+    "Lashkar-e-Taiba",
+    "Jaish-e-Mohammed"
+   ],
+   "answer_index": 1,
+   "explanation": "Washington designated the BLA and its alias, the Majeed Brigade, on 11 August 2025.",
+   "category": "international-current-affairs",
+   "topic": "BLA designation",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-11",
+   "publication_date": "2025-08-11",
+   "source_url": "https://asianews.network/united-states-committed-to-countering-terrorism-in-all-forms-with-pakistan-amid-growing-ties/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-08-903",
+   "record_type": "mcq",
+   "question": "Pakistan won the T20I series on its 2025 West Indies tour by what margin?",
+   "options": [
+    "3-0",
+    "2-1",
+    "1-2",
+    "The series was drawn"
+   ],
+   "answer_index": 1,
+   "explanation": "Pakistan won the first and third T20Is to take the series 2-1.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan-West Indies T20I series",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-04",
+   "publication_date": "2025-08-04",
+   "source_url": "https://crictotal.com/series/wi-pak-2025/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-08-904",
+   "record_type": "mcq",
+   "question": "What was the magnitude of the earthquake that struck eastern Afghanistan on 31 August 2025?",
+   "options": [
+    "5.4",
+    "5.8",
+    "6.0",
+    "6.6"
+   ],
+   "answer_index": 2,
+   "explanation": "The shallow magnitude 6.0 quake hit near Jalalabad and devastated parts of Kunar and neighbouring provinces.",
+   "category": "climate-and-environment",
+   "topic": "Afghanistan earthquake 2025",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-31",
+   "publication_date": "2025-08-31",
+   "source_url": "https://healthcluster.who.int/publications/m/item/afghanistan-earthquake-health-cluster-situation-report-3-(8-september-2025)",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

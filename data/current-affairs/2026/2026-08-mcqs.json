@@ -233,6 +233,30 @@
    "publication_date": "2026-08-21",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2026-08-901",
+   "record_type": "mcq",
+   "question": "By what vote did Iftikhar Ali Gillani win the AJK prime minister election on 28 August 2026?",
+   "options": [
+    "27-17",
+    "30-14",
+    "32-12",
+    "25-19"
+   ],
+   "answer_index": 1,
+   "explanation": "PML-N's Gillani secured 30 votes against PPP candidate Sardar Mukhtar Ahmed Abbasi's 14 to become AJK's 17th prime minister.",
+   "category": "pakistan-current-affairs",
+   "topic": "ajk-government-2026",
+   "month": 8,
+   "year": 2026,
+   "event_date": "2026-08-28",
+   "publication_date": "2026-08-28",
+   "source_url": "https://www.dawn.com/news/2025902",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

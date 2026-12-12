@@ -233,6 +233,102 @@
    "publication_date": "2025-11-13",
    "source_note": "",
    "answer_index": 0
+  },
+  {
+   "id": "ca-mcq-2025-11-901",
+   "record_type": "mcq",
+   "question": "How many MoUs and agreements did Pakistan and Jordan exchange during King Abdullah II's November 2025 visit?",
+   "options": [
+    "Two",
+    "Three",
+    "Four",
+    "Six"
+   ],
+   "answer_index": 2,
+   "explanation": "The four documents covered culture, media and education, including Urdu and Pakistan Studies chairs at the University of Jordan.",
+   "category": "agreements-and-treaties",
+   "topic": "Pakistan-Jordan MoUs",
+   "month": 11,
+   "year": 2025,
+   "event_date": "2025-11-15",
+   "publication_date": "2025-11-15",
+   "source_url": "https://www.pakistantoday.com.pk/2025/11/16/pakistan-jordan-strengthen-ties-with-four-agreements-in-media-culture",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-11-902",
+   "record_type": "mcq",
+   "question": "Who was elected Virginia's first woman governor in November 2025?",
+   "options": [
+    "Winsome Earle-Sears",
+    "Abigail Spanberger",
+    "Mikie Sherrill",
+    "Kathy Hochul"
+   ],
+   "answer_index": 1,
+   "explanation": "Spanberger defeated Lieutenant Governor Winsome Earle-Sears in the 4 November election.",
+   "category": "important-appointments",
+   "topic": "Virginia governor election",
+   "month": 11,
+   "year": 2025,
+   "event_date": "2025-11-04",
+   "publication_date": "2025-11-04",
+   "source_url": "https://virginiabusiness.com/abigail-spanberger-elected-virginia-governor-in-a-historic-first-that-boosts-democrats-ahead-of-2026/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-11-903",
+   "record_type": "mcq",
+   "question": "Workers' remittances to Pakistan in October 2025 were about how much?",
+   "options": [
+    "$2.9 billion",
+    "$3.2 billion",
+    "$3.4 billion",
+    "$3.8 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "October inflows reached about $3.42 billion, up roughly 12 percent year on year.",
+   "category": "pakistan-economy",
+   "topic": "Remittances October 2025",
+   "month": 11,
+   "year": 2025,
+   "event_date": "2025-11-10",
+   "publication_date": "2025-11-10",
+   "source_url": "https://profit.pakistantoday.com.pk/2025/11/29/govt-terms-economic-outlook-cautiously-optimistic-with-november-inflation-projected-at-5-6",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-11-904",
+   "record_type": "mcq",
+   "question": "Pakistan completed what result in its November 2025 home ODI series against Sri Lanka?",
+   "options": [
+    "Lost 0-3",
+    "Won 2-1",
+    "Won 3-0",
+    "Drew 1-1"
+   ],
+   "answer_index": 2,
+   "explanation": "Pakistan swept the three-match ODI series, with Babar Azam its highest run-scorer.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan-Sri Lanka ODI series",
+   "month": 11,
+   "year": 2025,
+   "event_date": "2025-11-16",
+   "publication_date": "2025-11-16",
+   "source_url": "https://www.crictracker.com/cricket-news/babar-azam-fined-for-breaching-icc-code-of-conduct-in-sri-lanka-odi-series/?amp=1",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

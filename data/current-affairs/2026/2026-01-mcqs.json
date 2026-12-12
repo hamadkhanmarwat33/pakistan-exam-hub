@@ -243,6 +243,30 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-01-901",
+   "record_type": "mcq",
+   "question": "What compensation did the Sindh government announce for each family bereaved in the Gul Plaza fire?",
+   "options": [
+    "Rs1 million",
+    "Rs5 million",
+    "Rs10 million",
+    "Rs25 million"
+   ],
+   "answer_index": 2,
+   "explanation": "Chief Minister Murad Ali Shah announced Rs10 million for the family of each deceased victim.",
+   "category": "pakistan-current-affairs",
+   "topic": "gul-plaza-fire",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-20",
+   "publication_date": "2026-01-20",
+   "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=20_01_2026_001_003",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

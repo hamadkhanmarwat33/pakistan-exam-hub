@@ -243,6 +243,54 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-04-901",
+   "record_type": "mcq",
+   "question": "What did the Pakistan Navy test on 15 April 2026?",
+   "options": [
+    "Fa'az air-to-air missile",
+    "SMASH ship-launched anti-ship ballistic missile",
+    "Fatah-3 cruise missile",
+    "CM-708UNB submarine missile"
+   ],
+   "answer_index": 1,
+   "explanation": "The Navy announced a successful live firing of the indigenous ship-launched SMASH anti-ship ballistic missile, engaging its target at extended range.",
+   "category": "pakistan-current-affairs",
+   "topic": "smash-missile",
+   "month": 4,
+   "year": 2026,
+   "event_date": "2026-04-15",
+   "publication_date": "2026-04-15",
+   "source_url": "https://www.navalnews.com/naval-news/2026/04/pakistan-navy-demonstrates-precision-strike-capabilities-with-asbm-test/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-04-902",
+   "record_type": "mcq",
+   "question": "How many Hangor-class submarines is Pakistan acquiring under its programme with China?",
+   "options": [
+    "Four",
+    "Six",
+    "Eight",
+    "Ten"
+   ],
+   "answer_index": 2,
+   "explanation": "The programme agreed with China envisages eight submarines, four built in China and four in Pakistan with technology transfer.",
+   "category": "pakistan-current-affairs",
+   "topic": "hangor-submarine",
+   "month": 4,
+   "year": 2026,
+   "event_date": "2026-04-30",
+   "publication_date": "2026-04-30",
+   "source_url": "https://southasiatimes.org/hangors-first-shot-and-strategic-stability-in-the-indian-ocean-region/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

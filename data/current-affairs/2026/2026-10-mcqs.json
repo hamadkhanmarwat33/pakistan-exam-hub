@@ -233,6 +233,102 @@
    "publication_date": "2026-10-11",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2026-10-901",
+   "record_type": "mcq",
+   "question": "How did ISPR describe the Fatah-2 ER tested on 13 October 2026?",
+   "options": [
+    "Subsonic cruise missile",
+    "Hypersonic ballistic missile",
+    "Air-to-air missile",
+    "Anti-ship ballistic missile"
+   ],
+   "answer_index": 1,
+   "explanation": "ISPR called the Fatah-2 extended range a hypersonic ballistic missile whose trajectory and manoeuvrability help defeat missile defences; its range was not disclosed.",
+   "category": "pakistan-current-affairs",
+   "topic": "fatah-missiles",
+   "month": 10,
+   "year": 2026,
+   "event_date": "2026-10-13",
+   "publication_date": "2026-10-13",
+   "source_url": "https://tribune.com.pk/story/2634624/pakistan-successfully-test-fires-first-extended-range-fatah-2-hypersonic-ballistic-missile?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-10-902",
+   "record_type": "mcq",
+   "question": "What was Pakistan's current account balance in October 2026?",
+   "options": [
+    "Deficit of $371 million",
+    "Deficit of $307 million",
+    "Surplus of $39 million",
+    "Surplus of $874 million"
+   ],
+   "answer_index": 2,
+   "explanation": "The account swung to a $39 million surplus in October from a $371 million September deficit, helped by $3.89 billion of remittances.",
+   "category": "pakistan-economy",
+   "topic": "current-account-fy27",
+   "month": 10,
+   "year": 2026,
+   "event_date": "2026-10-31",
+   "publication_date": "2026-10-31",
+   "source_url": "https://independent-pakistan.com/news/pakistan-swings-to-current-account-surplus-in-october-on-remittance-surge/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-10-903",
+   "record_type": "mcq",
+   "question": "Who was the former army chief who died in Rawalpindi in late October 2026?",
+   "options": [
+    "Gen Abdul Waheed Kakar",
+    "Gen Mirza Aslam Beg",
+    "Gen Jehangir Karamat",
+    "Gen Ashfaq Kayani"
+   ],
+   "answer_index": 0,
+   "explanation": "Former Chief of Army Staff General Abdul Waheed Kakar passed away in Rawalpindi, Dawn reported on 26 October 2026.",
+   "category": "pakistan-current-affairs",
+   "topic": "obituaries-2026",
+   "month": 10,
+   "year": 2026,
+   "event_date": "2026-10-26",
+   "publication_date": "2026-10-26",
+   "source_url": "https://www.dawn.com/pakistan/2026-10-26",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-10-904",
+   "record_type": "mcq",
+   "question": "How many income tax returns had the FBR received by 31 October 2026?",
+   "options": [
+    "5.9 million",
+    "6.8 million",
+    "7.66 million",
+    "8.4 million"
+   ],
+   "answer_index": 2,
+   "explanation": "The FBR received 7.66 million returns by 31 October, up 28.93 per cent year on year, though four-month revenue missed target by Rs96 billion.",
+   "category": "pakistan-economy",
+   "topic": "fbr-revenue-fy27",
+   "month": 10,
+   "year": 2026,
+   "event_date": "2026-10-31",
+   "publication_date": "2026-10-31",
+   "source_url": "https://www.dawn.com/trends/macro-fiscal/3",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

@@ -243,6 +243,54 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-06-901",
+   "record_type": "mcq",
+   "question": "In the final Gilgit-Baltistan results announced in June 2026, how many general seats did the PPP win?",
+   "options": [
+    "Six",
+    "Nine",
+    "Eleven",
+    "Fourteen"
+   ],
+   "answer_index": 2,
+   "explanation": "The PPP emerged largest with 11 of 24 general seats, ahead of PML-N with six; four independents joined IPP, PTI-backed candidates won two and MWM one.",
+   "category": "pakistan-current-affairs",
+   "topic": "gb-election-2026",
+   "month": 6,
+   "year": 2026,
+   "event_date": "2026-06-17",
+   "publication_date": "2026-06-17",
+   "source_url": "https://www.dawn.com/news/2008713",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-06-902",
+   "record_type": "mcq",
+   "question": "What is the PIA consortium's total investment commitment, split between government proceeds and fresh equity?",
+   "options": [
+    "Rs135bn: Rs55bn and Rs80bn",
+    "Rs180bn: Rs55bn and Rs125bn",
+    "Rs180bn: Rs125bn and Rs55bn",
+    "Rs125bn: Rs45bn and Rs80bn"
+   ],
+   "answer_index": 1,
+   "explanation": "Of the Rs180 billion commitment, Rs55 billion goes to the government and Rs125 billion into the airline as fresh equity.",
+   "category": "pakistan-economy",
+   "topic": "pia-privatisation",
+   "month": 6,
+   "year": 2026,
+   "event_date": "2026-06-29",
+   "publication_date": "2026-06-29",
+   "source_url": "https://tribune.com.pk/story/2615595/arif-habib-consortium-takes-over-pia-management-as-govt-formally-completes-privatisation-process",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

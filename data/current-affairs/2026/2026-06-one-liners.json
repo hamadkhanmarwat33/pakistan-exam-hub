@@ -369,7 +369,7 @@
    "record_type": "one-liner",
    "question": "Which party was to form the government in Gilgit-Baltistan after the June 2026 decision, with PML-N in opposition?",
    "answer": "The Pakistan Peoples Party",
-   "explanation": "Reported in a broadcast transcript; the arrangement still needs confirmation from official election or assembly sources.",
+   "explanation": "Under the June 2026 power-sharing agreement after the Gilgit-Baltistan elections, the Pakistan Peoples Party was to form the government with the chief ministership, while PML(N) took the Leader of the Opposition post.",
    "category": "pakistan-current-affairs",
    "topic": "Gilgit-Baltistan government",
    "event_date": "2026-06-13",
@@ -377,17 +377,17 @@
    "month": 6,
    "year": 2026,
    "source_url": "https://archive.org/details/PTVNEWS_20260613_060000",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Needs Review - verify from official source before treating as established fact. Single source only; not yet confirmed by an official source or a second independent source."
+   "source_note": " Re-verified 2026-12-12: https://gmnpk.com/ppp-pml-n-power-sharing-deal-gb-government-cabinet-formula-ipp-alliance-2026/"
   },
   {
    "id": "ca-ol-2026-06-019",
    "record_type": "one-liner",
    "question": "Where was a US-Iran agreement expected to be discussed in June 2026, with Pakistan present?",
-   "answer": "Geneva (G7 meeting)",
-   "explanation": "Reported as a prospect based on unnamed officials, not a confirmed event; it still needs confirmation from official sources.",
+   "answer": "Geneva",
+   "explanation": "A US-Iran agreement, mediated with Pakistan's involvement, was expected to be signed in Geneva in June 2026.",
    "category": "foreign-policy",
    "topic": "US-Iran talks",
    "event_date": "2026-06-12",
@@ -395,10 +395,44 @@
    "month": 6,
    "year": 2026,
    "source_url": "https://archive.org/details/GEONEWS_20260612_140000",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Needs Review - verify from official source before treating as established fact. Single source only; not yet confirmed by an official source or a second independent source."
+   "source_note": " Re-verified 2026-12-12: https://timesofoman.com/article/173066-us-and-iran-reach-landmark-agreement-to-end-war-signing-set-for-geneva"
+  },
+  {
+   "id": "ca-ol-2026-06-901",
+   "question": "On what date were the 2026 Gilgit-Baltistan Assembly elections held, and for how many general seats?",
+   "answer": "7 June 2026, for 24 general seats",
+   "explanation": "Polling filled 24 of the 33 assembly seats, the remaining nine being reserved seats for women and technocrats.",
+   "category": "pakistan-current-affairs",
+   "topic": "gb-election-2026",
+   "event_date": "2026-06-07",
+   "publication_date": "2026-06-07",
+   "source_url": "https://tribune.com.pk/story/2613648/ppp-leads-with-11-seats-as-g-b-election-commissioner-announces-final-results",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 6,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-06-902",
+   "question": "When did management control of PIA formally pass to the Arif Habib consortium?",
+   "answer": "29 June 2026",
+   "explanation": "The first financial close transferred control to PIA Equity Ltd; the consortium paid Rs10 billion to the government and injected Rs80 billion of fresh equity at closing.",
+   "category": "pakistan-economy",
+   "topic": "pia-privatisation",
+   "event_date": "2026-06-29",
+   "publication_date": "2026-06-29",
+   "source_url": "https://www.arabnews.pk/pakistan/pakistan-transfers-pia-control-to-new-owners-advancing-landmark-privatization-2648985",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 6,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

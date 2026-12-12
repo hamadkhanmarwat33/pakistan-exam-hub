@@ -243,6 +243,30 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-05-901",
+   "record_type": "mcq",
+   "question": "Who was Player of the Tournament in PSL 11, with 22 wickets?",
+   "options": [
+    "Babar Azam",
+    "Aaron Hardie",
+    "Sufiyan Muqeem",
+    "Hunain Shah"
+   ],
+   "answer_index": 2,
+   "explanation": "Zalmi spinner Sufiyan Muqeem took 22 wickets and was player of the tournament; Babar Azam was top scorer with 588 runs.",
+   "category": "sports-current-affairs",
+   "topic": "psl-11",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-03",
+   "publication_date": "2026-05-03",
+   "source_url": "https://www.mediaspring.pk/hardies-heroics-crown-peshawar-zalmi-champions-in-a-thrilling-psl-11-final/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

@@ -210,6 +210,54 @@
    "publication_date": "2024-02-08",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-02-901",
+   "record_type": "mcq",
+   "question": "Which team won Super Bowl LVIII in February 2024?",
+   "options": [
+    "San Francisco 49ers",
+    "Kansas City Chiefs",
+    "Baltimore Ravens",
+    "Detroit Lions"
+   ],
+   "answer_index": 1,
+   "explanation": "Kansas City beat San Francisco 25-22 in overtime in Las Vegas to retain the title, with Patrick Mahomes named most valuable player.",
+   "category": "sports-current-affairs",
+   "topic": "Super Bowl LVIII",
+   "month": 2,
+   "year": 2024,
+   "event_date": "2024-02-11",
+   "publication_date": "2024-02-11",
+   "source_url": "https://www.aljazeera.com/news/2024/2/12/kansas-city-chiefs-defeat-san-francisco-49ers-to-win-super-bowl",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-02-902",
+   "record_type": "mcq",
+   "question": "Pakistan's current account in February 2024 recorded what result?",
+   "options": [
+    "A $128 million surplus",
+    "A $303 million deficit",
+    "A $1 billion surplus",
+    "Balance, neither surplus nor deficit"
+   ],
+   "answer_index": 0,
+   "explanation": "The current account swung to a $128 million surplus in February 2024 after a revised $303 million deficit in January, helped by lower imports.",
+   "category": "pakistan-economy",
+   "topic": "Current account",
+   "month": 2,
+   "year": 2024,
+   "event_date": "2024-02-29",
+   "publication_date": "2024-02-29",
+   "source_url": "https://www.brecorder.com/news/40294405",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

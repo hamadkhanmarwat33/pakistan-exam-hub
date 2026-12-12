@@ -102,6 +102,59 @@
     }
    ],
    "topic": "Politics and Security"
+  },
+  {
+   "id": "ca-2026-07-901",
+   "record_type": "article",
+   "headline": "Spain beat Argentina in extra time to win the 2026 FIFA World Cup",
+   "explanation": "Spain defeated defending champions Argentina 1-0 after extra time in the World Cup final at MetLife Stadium, New Jersey, on 19 July 2026. Substitute Ferran Torres scored the only goal in the 106th minute, after Argentina's Enzo Fernandez had been sent off late in normal time. It was Spain's second World Cup title, 16 years after their first in 2010, and made them the first country to hold the men's and women's World Cups at the same time. Rodri won the Golden Ball and France's Kylian Mbappe the Golden Boot with 10 goals.",
+   "summary": "Spain defeated defending champions Argentina 1-0 after extra time in the World Cup final at MetLife Stadium, New Jersey, on 19 July 2026. Substitute Ferran Torres scored the only goal in the 106th minute, after Argentina's Enzo Fernandez had been sent off late in normal time. It was Spain's second World Cup title, 16 years after their first in 2010, and made them the first country to hold the men's and women's World Cups at the same time. Rodri won the Golden Ball and France's Kylian Mbappe the Golden Boot with 10 goals.",
+   "category": "sports-current-affairs",
+   "subcategory": "Football - World Cup",
+   "event_date": "2026-07-19",
+   "publication_date": "2026-07-19",
+   "month": 7,
+   "year": 2026,
+   "key_facts": [
+    "Final 19 July 2026, MetLife Stadium: Spain 1-0 Argentina after extra time",
+    "Ferran Torres scored in the 106th minute",
+    "Spain's second title, first since 2010",
+    "Rodri Golden Ball; Mbappe Golden Boot with 10 goals",
+    "48 teams, 104 matches in the expanded tournament"
+   ],
+   "exam_relevance": "World Cup winners, scorers and award holders are standard one-liner and MCQ material.",
+   "source_links": [
+    {
+     "title": "FIFA",
+     "url": "https://www.fifa.com/en/articles/competitions-tournaments-world-cups-hosted-united-states-usa"
+    }
+   ],
+   "source_url": "https://www.fifa.com/en/articles/competitions-tournaments-world-cups-hosted-united-states-usa",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "fifa-world-cup-2026-final",
+   "topic": "fifa-world-cup-2026-final",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Spain defeated defending champions Argentina 1-0 after extra time in the World Cup final at MetLife Stadium, New Jersey, on 19 July 2026. Substitute Ferran Torres scored the only goal in the 106th minute, after Argentina's Enzo Fernandez had been sent off late in normal time. It was Spain's second World Cup title, 16 years after their first in 2010, and made them the first country to hold the men's and women's World Cups at the same time. Rodri won the Golden Ball and France's Kylian Mbappe the Golden Boot with 10 goals."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "World Cup winners, scorers and award holders are standard one-liner and MCQ material."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Final 19 July 2026, MetLife Stadium: Spain 1-0 Argentina after extra time; Ferran Torres scored in the 106th minute; Spain's second title, first since 2010; Rodri Golden Ball; Mbappe Golden Boot with 10 goals; 48 teams, 104 matches in the expanded tournament"
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
   }
  ]
 }

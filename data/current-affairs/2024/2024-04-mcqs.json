@@ -233,6 +233,54 @@
    "publication_date": "2024-04-27",
    "source_note": "",
    "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-04-901",
+   "record_type": "mcq",
+   "question": "The strong earthquake that struck Taiwan on 3 April 2024 was centred near which county?",
+   "options": [
+    "Taipei",
+    "Hualien",
+    "Kaohsiung",
+    "Tainan"
+   ],
+   "answer_index": 1,
+   "explanation": "The magnitude 7.4 earthquake near Hualien was Taiwan's strongest in about 25 years.",
+   "category": "climate-and-environment",
+   "topic": "Taiwan earthquake 2024",
+   "month": 4,
+   "year": 2024,
+   "event_date": "2024-04-03",
+   "publication_date": "2024-04-03",
+   "source_url": "https://www.straitstimes.com/asia/east-asia/72-magnitude-earthquake-hits-near-taiwan-triggers-tsunami-warning-in-near-okinawa-japan",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-04-902",
+   "record_type": "mcq",
+   "question": "During President Raisi's April 2024 visit, Pakistan and Iran set a target to raise bilateral trade to what level?",
+   "options": [
+    "$3 billion",
+    "$5 billion",
+    "$10 billion",
+    "$20 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "The two governments agreed to work towards expanding annual bilateral trade to $10 billion.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-Iran trade",
+   "month": 4,
+   "year": 2024,
+   "event_date": "2024-04-24",
+   "publication_date": "2024-04-24",
+   "source_url": "https://www.arabnews.com/node/2497001/amp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

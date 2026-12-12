@@ -103,6 +103,55 @@
      "body": "High-yield for judiciary, elections and constitutional questions in CSS/PMS."
     }
    ]
+  },
+  {
+   "id": "ca-2024-07-901",
+   "headline": "The CrowdStrike Outage of July 2024",
+   "explanation": "On 19 July 2024, a defective software update from cybersecurity firm CrowdStrike crashed Windows computers around the world. Microsoft estimated about 8.5 million systems were affected. Airlines cancelled flights, hospitals and banks struggled to operate, and emergency services were disrupted in several countries. The incident was caused by a faulty update, not a cyberattack, but it exposed how dependent critical services are on a small number of technology providers.",
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "event_date": "2024-07-19",
+   "publication_date": "2024-07-19",
+   "key_facts": [
+    "A faulty CrowdStrike Falcon update crashed Windows systems on 19 July 2024",
+    "Microsoft estimated about 8.5 million devices were affected",
+    "Airlines, healthcare, banking and emergency services were disrupted",
+    "The outage was a software failure, not a cyberattack"
+   ],
+   "exam_relevance": "Relevant to science, technology and cybersecurity questions: remember the date, the company, the 8.5 million estimate and that it was not a hack.",
+   "source_links": [
+    {
+     "title": "US Congressional Research Service report",
+     "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12392/IN12392.2.pdf"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12392/IN12392.2.pdf",
+   "review_date": "2026-12-12",
+   "updated_date": "2026-12-12",
+   "subject_slug": "current-affairs",
+   "topic_slug": "crowdstrike-outage-2024",
+   "year": 2024,
+   "month": 7,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 19 July 2024, a defective software update from cybersecurity firm CrowdStrike crashed Windows computers around the world.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 19 July 2024, a defective software update from cybersecurity firm CrowdStrike crashed Windows computers around the world. Microsoft estimated about 8.5 million systems were affected. Airlines cancelled flights, hospitals and banks struggled to operate, and emergency services were disrupted in several countries. The incident was caused by a faulty update, not a cyberattack, but it exposed how dependent critical services are on a small number of technology providers."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• A faulty CrowdStrike Falcon update crashed Windows systems on 19 July 2024\n• Microsoft estimated about 8.5 million devices were affected\n• Airlines, healthcare, banking and emergency services were disrupted\n• The outage was a software failure, not a cyberattack"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Relevant to science, technology and cybersecurity questions: remember the date, the company, the 8.5 million estimate and that it was not a hack."
+    }
+   ],
+   "topic": "CrowdStrike outage 2024"
   }
  ]
 }

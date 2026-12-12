@@ -233,6 +233,78 @@
    "publication_date": "2024-06-04",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-06-901",
+   "record_type": "mcq",
+   "question": "Boeing's Starliner carried its first crew to the International Space Station in June 2024. Who were the two astronauts?",
+   "options": [
+    "Butch Wilmore and Suni Williams",
+    "Doug Hurley and Bob Behnken",
+    "Nick Hague and Christina Koch",
+    "Victor Glover and Shannon Walker"
+   ],
+   "answer_index": 0,
+   "explanation": "Wilmore and Williams launched on 5 June 2024 aboard the first crewed flight of Boeing's Starliner capsule.",
+   "category": "science-and-technology",
+   "topic": "Boeing Starliner",
+   "month": 6,
+   "year": 2024,
+   "event_date": "2024-06-05",
+   "publication_date": "2024-06-05",
+   "source_url": "https://www.nasa.gov/centers-and-facilities/marshall/the-marshall-star-for-june-5-2024/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-06-902",
+   "record_type": "mcq",
+   "question": "How much lunar material did Chang'e-6 bring back to Earth in June 2024?",
+   "options": [
+    "About 500 grams",
+    "1,935.3 grams",
+    "3.5 kilograms",
+    "5 kilograms"
+   ],
+   "answer_index": 1,
+   "explanation": "The return capsule landed in Inner Mongolia on 25 June 2024 carrying 1,935.3 grams of soil and rock, the first samples ever collected from the Moon's far side.",
+   "category": "science-and-technology",
+   "topic": "Chang'e-6 sample return",
+   "month": 6,
+   "year": 2024,
+   "event_date": "2024-06-25",
+   "publication_date": "2024-06-25",
+   "source_url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-06-903",
+   "record_type": "mcq",
+   "question": "What was Pakistan's year-on-year consumer price inflation in June 2024?",
+   "options": [
+    "9.6 percent",
+    "12.6 percent",
+    "17.3 percent",
+    "23.1 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Inflation eased to 12.6 percent in June 2024 as the disinflation trend from the previous year's peak continued.",
+   "category": "pakistan-economy",
+   "topic": "Inflation",
+   "month": 6,
+   "year": 2024,
+   "event_date": "2024-06-30",
+   "publication_date": "2024-06-30",
+   "source_url": "https://aric.adb.org/database/economic-financial-indicators-result?mode=preview&cty=101&frq=3&predefined=15&prec=3",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

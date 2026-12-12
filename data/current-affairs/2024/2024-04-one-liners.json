@@ -360,6 +360,23 @@
    "record_type": "one-liner",
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-ol-2024-04-901",
+   "question": "Which foreign head of state was the first to visit Pakistan after its February 2024 election?",
+   "answer": "Iranian President Ebrahim Raisi",
+   "explanation": "Raisi visited Pakistan from 22 to 24 April 2024, the first head-of-state visit to the country following the general election.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-Iran relations",
+   "event_date": "2024-04-22",
+   "publication_date": "2024-04-22",
+   "source_url": "https://en.mfa.ir/portal/newsview/744140/JOINT-Statement-of-Official-Visit-of-President-of-the-IR-of-Iran-to-the-IR-of-Pakistan",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024,
+   "month": 4,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

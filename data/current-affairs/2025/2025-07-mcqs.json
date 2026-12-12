@@ -233,6 +233,102 @@
    "publication_date": "2025-07-30",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-07-901",
+   "record_type": "mcq",
+   "question": "Which country took part in a BRICS summit as a full member for the first time in July 2025?",
+   "options": [
+    "Indonesia",
+    "Malaysia",
+    "Vietnam",
+    "Thailand"
+   ],
+   "answer_index": 0,
+   "explanation": "Indonesia was welcomed as a BRICS member at the Rio summit; the other three were partner countries.",
+   "category": "international-organizations",
+   "topic": "BRICS membership",
+   "month": 7,
+   "year": 2025,
+   "event_date": "2025-07-06",
+   "publication_date": "2025-07-06",
+   "source_url": "https://www.contexto.org/_files/ugd/a23982_92205c413a8c491687a1053a7b1a6adf.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-07-902",
+   "record_type": "mcq",
+   "question": "England retained the Women's Euro 2025 title by beating which team on penalties in the final?",
+   "options": [
+    "Germany",
+    "Spain",
+    "France",
+    "Netherlands"
+   ],
+   "answer_index": 1,
+   "explanation": "The Basel final finished 1-1 after extra time and England won the shootout 3-1.",
+   "category": "sports-current-affairs",
+   "topic": "Women's Euro 2025",
+   "month": 7,
+   "year": 2025,
+   "event_date": "2025-07-27",
+   "publication_date": "2025-07-27",
+   "source_url": "https://www.thephuketnews.com/sport-world-page-20.php",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-07-903",
+   "record_type": "mcq",
+   "question": "Tadej Pogacar's victory in the 2025 Tour de France was which title of his career?",
+   "options": [
+    "Second",
+    "Third",
+    "Fourth",
+    "Fifth"
+   ],
+   "answer_index": 2,
+   "explanation": "The Slovenian sealed his fourth Tour title as the race ended in Paris on 27 July 2025.",
+   "category": "sports-current-affairs",
+   "topic": "Tour de France 2025",
+   "month": 7,
+   "year": 2025,
+   "event_date": "2025-07-27",
+   "publication_date": "2025-07-27",
+   "source_url": "https://gorgenewscenter.com/2025/07/27/7-27-sports-brief/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-07-904",
+   "record_type": "mcq",
+   "question": "Who won the Punjab Senate by-election held in July 2025 for the seat vacated by Sajid Mir's death?",
+   "options": [
+    "Mehr Abdul Sattar",
+    "Hafiz Abdul Kareem",
+    "Talha Mahmood",
+    "Azam Swati"
+   ],
+   "answer_index": 1,
+   "explanation": "The PML-N candidate secured 243 votes against 99 for his opponent.",
+   "category": "pakistan-current-affairs",
+   "topic": "Punjab Senate by-election",
+   "month": 7,
+   "year": 2025,
+   "event_date": "2025-07-21",
+   "publication_date": "2025-07-21",
+   "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=22_07_2025_001_005",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

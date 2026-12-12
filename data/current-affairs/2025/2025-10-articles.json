@@ -97,6 +97,50 @@
    ],
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-2025-10-901",
+   "record_type": "article",
+   "headline": "Gaza ceasefire takes effect under US-backed plan",
+   "explanation": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
+   "summary": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "event_date": "2025-10-10",
+   "publication_date": "2025-10-10",
+   "month": 10,
+   "year": 2025,
+   "key_facts": [
+    "The ceasefire took effect on 10 October 2025.",
+    "Hamas released 20 living hostages on 13 October 2025.",
+    "Israel released about 1,968 Palestinian prisoners and detainees."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released"
+    }
+   ],
+   "source_url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-12",
+   "updated_date": "2026-12-12",
+   "subject_slug": "current-affairs",
+   "topic_slug": "gaza-ceasefire-october-2025",
+   "topic": "Gaza ceasefire October 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

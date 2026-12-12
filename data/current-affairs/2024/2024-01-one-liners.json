@@ -343,6 +343,40 @@
    "record_type": "one-liner",
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-ol-2024-01-901",
+   "question": "Who won the men's singles title at the 2024 Australian Open?",
+   "answer": "Jannik Sinner",
+   "explanation": "Sinner recovered from two sets down to beat Daniil Medvedev in the final, claiming his first Grand Slam title and becoming the first Italian champion in the event's singles history.",
+   "category": "sports-current-affairs",
+   "topic": "Australian Open 2024",
+   "event_date": "2024-01-28",
+   "publication_date": "2024-01-28",
+   "source_url": "https://www.atptour.com/en/news/sinner-australian-open-2024-final",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024,
+   "month": 1,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2024-01-902",
+   "question": "Which two countries launched the first strikes on Houthi targets in Yemen in January 2024?",
+   "answer": "The United States and the United Kingdom",
+   "explanation": "The strikes, part of Operation Poseidon Archer, began on 12 January 2024 in response to Houthi attacks on shipping in the Red Sea.",
+   "category": "international-current-affairs",
+   "topic": "Red Sea crisis",
+   "event_date": "2024-01-12",
+   "publication_date": "2024-01-12",
+   "source_url": "https://www.iiss.org/online-analysis/military-balance/2025/03/operation-poseidon-archer-assessing-one-year-of-strikes-on-houthi-targets/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2024,
+   "month": 1,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

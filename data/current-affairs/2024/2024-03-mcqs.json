@@ -233,6 +233,30 @@
    "publication_date": "2024-03-13",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-03-901",
+   "record_type": "mcq",
+   "question": "The March 2024 attack on Crocus City Hall, which killed 145 people, took place near which city?",
+   "options": [
+    "Kyiv",
+    "Minsk",
+    "Moscow",
+    "St Petersburg"
+   ],
+   "answer_index": 2,
+   "explanation": "Gunmen attacked the concert venue outside Moscow on 22 March 2024; Islamic State claimed responsibility for the assault.",
+   "category": "international-current-affairs",
+   "topic": "Crocus City Hall attack",
+   "month": 3,
+   "year": 2024,
+   "event_date": "2024-03-22",
+   "publication_date": "2024-03-22",
+   "source_url": "https://www.aa.com.tr/en/asia-pacific/russia-unveils-memorial-dedicated-to-victims-of-crocus-city-hall-terrorist-attack/3517284",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

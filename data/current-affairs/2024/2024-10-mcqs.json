@@ -233,6 +233,78 @@
    "publication_date": "2024-10-16",
    "source_note": "",
    "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-10-901",
+   "record_type": "mcq",
+   "question": "Pakistan won its home Test series against England in October 2024 by what margin?",
+   "options": [
+    "1-0",
+    "2-0",
+    "2-1",
+    "3-0"
+   ],
+   "answer_index": 2,
+   "explanation": "After losing the first Test, Pakistan won in Multan and then by nine wickets in Rawalpindi to take the series 2-1, its first home series win since 2021.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan-England Test series",
+   "month": 10,
+   "year": 2024,
+   "event_date": "2024-10-26",
+   "publication_date": "2024-10-26",
+   "source_url": "https://www.aljazeera.com/sports/2024/10/26/pakistan-thrash-england-to-win-test-series-after-noman-sajid-heroics",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-10-902",
+   "record_type": "mcq",
+   "question": "Who was chosen as the next Commonwealth secretary-general at the October 2024 summit in Samoa?",
+   "options": [
+    "Patricia Scotland",
+    "Shirley Ayorkor Botchwey",
+    "Mamadou Tangara",
+    "Kamalesh Sharma"
+   ],
+   "answer_index": 1,
+   "explanation": "Ghana's foreign minister Shirley Ayorkor Botchwey was selected at CHOGM in Apia to succeed Patricia Scotland from April 2025, becoming the first African woman in the role.",
+   "category": "international-organizations",
+   "topic": "Commonwealth leadership",
+   "month": 10,
+   "year": 2024,
+   "event_date": "2024-10-26",
+   "publication_date": "2024-10-26",
+   "source_url": "https://www.commonwealthportal.org/chogm-release/chogm-2024-samoa-communique-one-resilient-common-future/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-10-903",
+   "record_type": "mcq",
+   "question": "Who replaced Babar Azam as Pakistan's white-ball captain in October 2024?",
+   "options": [
+    "Shaheen Shah Afridi",
+    "Shan Masood",
+    "Mohammad Rizwan",
+    "Salman Ali Agha"
+   ],
+   "answer_index": 2,
+   "explanation": "The PCB appointed wicketkeeper-batter Mohammad Rizwan on 27 October 2024, with Salman Ali Agha as his deputy.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan cricket captaincy",
+   "month": 10,
+   "year": 2024,
+   "event_date": "2024-10-27",
+   "publication_date": "2024-10-27",
+   "source_url": "https://www.thenews.com.pk/latest/1244538-pcb-hands-white-ball-captaincy-to-mohammad-rizwan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

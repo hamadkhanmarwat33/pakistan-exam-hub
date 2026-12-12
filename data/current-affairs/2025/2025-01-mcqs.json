@@ -151,18 +151,18 @@
     "Rs2 million",
     "Rs5 million"
    ],
-   "explanation": "The amendments, assented to on 29 January 2025, provide up to three years in prison and a fine of up to Rs2 million for fake news. [Needs Review — verify from official source.]",
+   "explanation": "The amendments, assented to on 29 January 2025, provide up to three years in prison and a fine of up to Rs2 million for fake news.",
    "category": "pakistan-current-affairs",
    "topic": "Law and media",
    "month": 1,
    "year": 2025,
    "event_date": "2025-01-29",
    "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/january-2025-bulletin",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2025-01-29",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://cpj.org/2025/01/free-speech-fears-mount-as-pakistans-senate-approves-bill-criminalizing-false-news/",
    "answer_index": 2
   },
   {
@@ -174,18 +174,18 @@
     "OneWeb",
     "Telesat"
    ],
-   "explanation": "Starlink is the satellite internet service operated by SpaceX; it was registered in Pakistan on 4 January 2025. [Needs Review — verify from official source.]",
+   "explanation": "Starlink is the satellite internet service operated by SpaceX; its registration in Pakistan was confirmed in January 2025.",
    "category": "science-and-technology",
    "topic": "Telecom and space",
    "month": 1,
    "year": 2025,
    "event_date": "2025-01-04",
    "source_url": "https://quizwing.com/pakistan-national-current-affairs-2025-mcqs-with-answers/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2025-01-04",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://rakalogics.com/starlink-pakistan-registered-not-licensed-six-firms-wait-approval/",
    "answer_index": 1
   },
   {
@@ -197,18 +197,18 @@
     "Mauritania",
     "Libya"
    ],
-   "explanation": "The boat carrying 86 migrants had departed from Mauritania on its way to Spain's Canary Islands when it capsized near Dakhla. [Needs Review — verify from official source.]",
+   "explanation": "The boat carrying 86 migrants had departed from Mauritania on its way to Spain's Canary Islands when it capsized near Dakhla.",
    "category": "pakistan-current-affairs",
    "topic": "Migration",
    "month": 1,
    "year": 2025,
    "event_date": "2025-01-16",
    "source_url": "https://www.scribd.com/document/959535546/One-Liner-Pakistan-Current-Affairs-January-June-2025",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2025-01-16",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://en.hespress.com/101186-44-pakistanis-confirmed-among-dead-in-dakhla-boat-tragedy-repatriation-in-progress.html",
    "answer_index": 2
   },
   {
@@ -256,6 +256,102 @@
    "publication_date": "2025-01-31",
    "source_note": "",
    "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2025-01-901",
+   "record_type": "mcq",
+   "question": "Pakistan's January 2025 inflation of 2.4% was described as the lowest in about how long?",
+   "options": [
+    "Three years",
+    "Five years",
+    "Nine years",
+    "Fifteen years"
+   ],
+   "answer_index": 2,
+   "explanation": "The January 2025 CPI reading of 2.4% was reported as a nine-year low.",
+   "category": "pakistan-economy",
+   "topic": "Inflation",
+   "month": 1,
+   "year": 2025,
+   "event_date": "2025-01-31",
+   "publication_date": "2025-01-31",
+   "source_url": "https://www.dawn.com/news/1889655",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-01-902",
+   "record_type": "mcq",
+   "question": "Which law, approved by both houses in January 2025, created a National Digital Commission chaired by the prime minister?",
+   "options": [
+    "Digital Nation Pakistan Act",
+    "PECA Amendment Act",
+    "Personal Data Protection Act",
+    "E-Commerce Act"
+   ],
+   "answer_index": 0,
+   "explanation": "The Digital Nation Pakistan Bill, approved by both houses in January 2025, established a National Digital Commission led by the prime minister.",
+   "category": "science-and-technology",
+   "topic": "Digital governance",
+   "month": 1,
+   "year": 2025,
+   "event_date": "2025-01-28",
+   "publication_date": "2025-01-28",
+   "source_url": "https://pid.gov.pk/site/press_detail/27860",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-01-903",
+   "record_type": "mcq",
+   "question": "How many polio cases did Pakistan report in total in 2024, as stated when the first 2025 case was confirmed?",
+   "options": [
+    "39",
+    "54",
+    "68",
+    "73"
+   ],
+   "answer_index": 3,
+   "explanation": "Officials put the final 2024 tally at 73 cases when confirming the first case of 2025 in January.",
+   "category": "pakistan-current-affairs",
+   "topic": "Public health",
+   "month": 1,
+   "year": 2025,
+   "event_date": "2025-01-22",
+   "publication_date": "2025-01-22",
+   "source_url": "https://www.arabnews.pk/pakistan/pakistan-reports-first-polio-case-of-2025-from-countrys-northwest-2587408",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-01-904",
+   "record_type": "mcq",
+   "question": "Who was player of the match in Pakistan's January 2025 Multan Test win over West Indies?",
+   "options": [
+    "Babar Azam",
+    "Sajid Khan",
+    "Shaheen Shah Afridi",
+    "Shan Masood"
+   ],
+   "answer_index": 1,
+   "explanation": "Sajid Khan's nine-wicket match haul earned him the player-of-the-match award.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 1,
+   "year": 2025,
+   "event_date": "2025-01-19",
+   "publication_date": "2025-01-19",
+   "source_url": "https://www.tribuneindia.com/news/sports/sajid-khans-impressive-nine-wicket-haul-powers-pakistan-to-127-run-win-over-west-indies-in-1st-test/amp/?utm=relatedarticles",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

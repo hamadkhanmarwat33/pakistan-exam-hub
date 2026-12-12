@@ -233,6 +233,78 @@
    "publication_date": "2024-05-21",
    "source_note": "",
    "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-05-901",
+   "record_type": "mcq",
+   "question": "In its 24 May 2024 order, the International Court of Justice directed Israel to do what?",
+   "options": [
+    "Withdraw from the West Bank",
+    "Halt its Rafah offensive and open the Rafah crossing for aid",
+    "Pay reparations to Gaza residents",
+    "Accept a permanent ceasefire"
+   ],
+   "answer_index": 1,
+   "explanation": "By 13 votes to 2, the court ordered Israel to stop military action in Rafah that could destroy conditions of life there, keep the crossing open for humanitarian aid and report back within a month.",
+   "category": "international-organizations",
+   "topic": "ICJ Rafah order",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-24",
+   "publication_date": "2024-05-24",
+   "source_url": "https://www.aljazeera.com/news/2024/5/24/icj-orders-israel-to-halt-its-offensive-on-rafah-gaza-in-new-ruling",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-05-902",
+   "record_type": "mcq",
+   "question": "On how many counts was Donald Trump convicted in his New York hush-money trial in May 2024?",
+   "options": [
+    "12",
+    "24",
+    "34",
+    "40"
+   ],
+   "answer_index": 2,
+   "explanation": "A Manhattan jury found Trump guilty on all 34 counts of falsifying business records on 30 May 2024, making him the first former US president convicted of a crime.",
+   "category": "international-current-affairs",
+   "topic": "Trump hush-money trial",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-30",
+   "publication_date": "2024-05-30",
+   "source_url": "https://www.nprillinois.org/2024-05-31/former-president-trump-found-guilty-on-all-34-felony-charges-in-hush-money-trial",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-05-903",
+   "record_type": "mcq",
+   "question": "Pakistan's current account in May 2024 returned to what position?",
+   "options": [
+    "A $270 million deficit",
+    "A $270 million surplus",
+    "A $1 billion deficit",
+    "Exact balance"
+   ],
+   "answer_index": 0,
+   "explanation": "After a run of surpluses, the current account slipped back to a deficit of about $270 million in May 2024.",
+   "category": "pakistan-economy",
+   "topic": "Current account",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-31",
+   "publication_date": "2024-05-31",
+   "source_url": "https://e.thenews.com.pk/detail?id=317924",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

@@ -16,10 +16,11 @@
    "source_url": "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/current-affairs/",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "revision_summary": "Current affairs collection for 2025-06: 2 event articles, 21 one-liners and 10 MCQs.",
+   "revision_summary": "Current affairs collection for 2025-06: 3 event articles, 26 one-liners and 14 MCQs.",
    "article_ids": [
     "ca-2025-06-001",
-    "ca-2025-06-002"
+    "ca-2025-06-002",
+    "ca-2025-06-901"
    ],
    "one_liner_ids": [
     "ca-ol-2025-06-004",
@@ -42,7 +43,12 @@
     "ca-ol-2025-06-020",
     "ca-ol-2025-06-015",
     "ca-ol-2025-06-014",
-    "ca-ol-2025-06-021"
+    "ca-ol-2025-06-021",
+    "ca-ol-2025-06-901",
+    "ca-ol-2025-06-902",
+    "ca-ol-2025-06-903",
+    "ca-ol-2025-06-904",
+    "ca-ol-2025-06-905"
    ],
    "mcq_ids": [
     "ca-mcq-2025-06-003",
@@ -54,8 +60,13 @@
     "ca-mcq-2025-06-002",
     "ca-mcq-2025-06-001",
     "ca-mcq-2025-06-007",
-    "ca-mcq-2025-06-008"
-   ]
+    "ca-mcq-2025-06-008",
+    "ca-mcq-2025-06-901",
+    "ca-mcq-2025-06-902",
+    "ca-mcq-2025-06-903",
+    "ca-mcq-2025-06-904"
+   ],
+   "updated_date": "2026-12-12"
   }
  ]
 }

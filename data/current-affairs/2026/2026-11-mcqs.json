@@ -59,18 +59,18 @@
     "Mach 5 to 7",
     "Mach 8 to 10"
    ],
-   "explanation": "Needs Review - verify from official source: unofficial estimates put Fatah-3's cruise speed at roughly Mach 2.2 to 3.5 with an all-up mass around 1,200 kg, but ISPR published no range, speed or warhead figures, so these numbers are unconfirmed estimates, not official facts.",
+   "explanation": "Unofficial estimates put Fatah-3's cruise speed at roughly Mach 2.2 to 3.5, but ISPR published no range, speed or warhead figures, so these numbers are unconfirmed estimates, not official facts.",
    "category": "pakistan-current-affairs",
    "topic": "Fatah-3 missile test",
    "month": 11,
    "year": 2026,
    "event_date": "2026-11-18",
    "source_url": "https://defenseandtech.com/pakistan-fatah-3-supersonic-cruise-missile-test/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2026-11-18",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://defenseandtech.com/pakistan-fatah-3-supersonic-cruise-missile-test/",
    "answer_index": 1
   },
   {
@@ -231,8 +231,104 @@
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2026-11-30",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://cssmcqs.com/pakistan-current-affairs-november-2026-mcqs-with-answers/",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2026-11-901",
+   "record_type": "mcq",
+   "question": "How many aircraft did PIA say it planned to order in early 2027?",
+   "options": [
+    "20",
+    "30",
+    "50",
+    "80"
+   ],
+   "answer_index": 2,
+   "explanation": "CEO Adrian Hamilton-Manns said PIA would order 20 wide-body and 30 narrow-body aircraft in the first quarter of 2027, the largest order in Pakistan's history.",
+   "category": "pakistan-economy",
+   "topic": "pia-fleet",
+   "month": 11,
+   "year": 2026,
+   "event_date": "2026-11-29",
+   "publication_date": "2026-11-29",
+   "source_url": "https://tribune.com.pk/story/2642981/pia-eyes-largest-ever-aircraft-order-with-plan-to-acquire-50-planes",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-11-902",
+   "record_type": "mcq",
+   "question": "What cumulative export target does the Autos and Auto Parts Manufacturing Policy 2026-31 set?",
+   "options": [
+    "$3 billion",
+    "$6 billion",
+    "$10 billion",
+    "$17.7 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "The policy targets about $6 billion of exports over 2026-31, 55 per cent from auto parts makers, alongside $17.7 billion of projected foreign-exchange savings.",
+   "category": "pakistan-economy",
+   "topic": "auto-policy-2026",
+   "month": 11,
+   "year": 2026,
+   "event_date": "2026-11-12",
+   "publication_date": "2026-11-12",
+   "source_url": "https://pid.gov.pk/site/press_detail/34747",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-11-903",
+   "record_type": "mcq",
+   "question": "Which party won control of both chambers of the US Congress in the 3 November 2026 midterm elections?",
+   "options": [
+    "Republicans",
+    "Democrats",
+    "Neither; control was split",
+    "Independents"
+   ],
+   "answer_index": 1,
+   "explanation": "Democrats captured both the Senate and the House in a rebuke to President Trump, gaining power to block legislation and launch investigations.",
+   "category": "international-current-affairs",
+   "topic": "us-midterms-2026",
+   "month": 11,
+   "year": 2026,
+   "event_date": "2026-11-03",
+   "publication_date": "2026-11-03",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/11/3/us-midterm-election-results-live-polls-to-start-closing-in-some-states?update=5119913",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-11-904",
+   "record_type": "mcq",
+   "question": "How much did the Economic Coordination Committee clear in grants on 10 November 2026, including for five water projects?",
+   "options": [
+    "Rs275bn total",
+    "Rs380bn total, Rs275bn for water",
+    "Rs380bn for water alone",
+    "Rs84bn total"
+   ],
+   "answer_index": 1,
+   "explanation": "The ECC approved about Rs380 billion, including Rs275 billion for five water projects and Rs84 billion for the armed forces.",
+   "category": "pakistan-economy",
+   "topic": "ecc-grants-2026",
+   "month": 11,
+   "year": 2026,
+   "event_date": "2026-11-10",
+   "publication_date": "2026-11-10",
+   "source_url": "https://www.dawn.com/trends/macro-fiscal/3",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

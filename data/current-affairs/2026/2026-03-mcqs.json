@@ -243,6 +243,30 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-03-901",
+   "record_type": "mcq",
+   "question": "Who was Player of the Tournament at the 2026 T20 World Cup?",
+   "options": [
+    "Sahibzada Farhan",
+    "Sanju Samson",
+    "Jasprit Bumrah",
+    "Suryakumar Yadav"
+   ],
+   "answer_index": 1,
+   "explanation": "Sanju Samson scored 321 runs in five matches, including 89 in the final; Jasprit Bumrah was player of the final with 4-15.",
+   "category": "sports-current-affairs",
+   "topic": "t20-world-cup-2026",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-08",
+   "publication_date": "2026-03-08",
+   "source_url": "https://www.timesnownews.com/sports/cricket/jackpot-for-india-men-in-blue-set-to-earn-5x-more-than-pakistan-after-2026-t20-world-cup-win-article-153809901",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

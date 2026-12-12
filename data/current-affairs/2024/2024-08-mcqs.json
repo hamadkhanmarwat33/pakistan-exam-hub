@@ -152,18 +152,18 @@
     "Rawalpindi",
     "Multan"
    ],
-   "explanation": "Both Tests were played in Rawalpindi; Bangladesh won the first by 10 wickets. Needs Review — verify from official source. (L3_NEEDS_REVIEW — publish only with a visible ‘Needs Review’ label, never as established fact.)",
+   "explanation": "Both Tests were played in Rawalpindi; Bangladesh won the first by 10 wickets.",
    "category": "sports-current-affairs",
    "topic": "Pakistan vs Bangladesh 2024",
    "month": 8,
    "year": 2024,
    "event_date": "2024-08-25",
    "source_url": "https://www.dawn.com/news/1856767",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "verification_note": "Needs Review — verify from official source. (L3_NEEDS_REVIEW — publish only with a visible ‘Needs Review’ label, never as established fact.)",
    "original_or_authorized": "original",
    "publication_date": "2024-08-25",
-   "source_note": "",
+   "source_note": " Re-verified 2026-12-12: https://crickettaken.in/cricket-in-bangladesh/bangladesh-pakistan-rivalry",
    "answer_index": 2
   },
   {
@@ -234,6 +234,78 @@
    "publication_date": "2024-08-08",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-08-901",
+   "record_type": "mcq",
+   "question": "Who became Thailand's prime minister in August 2024 at the age of 37?",
+   "options": [
+    "Srettha Thavisin",
+    "Paetongtarn Shinawatra",
+    "Pita Limjaroenrat",
+    "Anutin Charnvirakul"
+   ],
+   "answer_index": 1,
+   "explanation": "Paetongtarn, daughter of former premier Thaksin Shinawatra, became Thailand's youngest prime minister and its second woman to hold the post.",
+   "category": "important-appointments",
+   "topic": "Thailand prime minister",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-16",
+   "publication_date": "2024-08-16",
+   "source_url": "https://www.aljazeera.com/news/2024/8/16/thailands-ruling-coalition-nominates-paetongtarn-as-pm-parliament-to-vote",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-08-902",
+   "record_type": "mcq",
+   "question": "Workers' remittances to Pakistan in August 2024 rose by about 40 percent year on year to what amount?",
+   "options": [
+    "$2.09 billion",
+    "$2.94 billion",
+    "$3.40 billion",
+    "$4.10 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Inflows reached $2.94 billion in August 2024 compared with $2.09 billion a year earlier, according to State Bank data.",
+   "category": "pakistan-economy",
+   "topic": "Workers' remittances",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-31",
+   "publication_date": "2024-08-31",
+   "source_url": "https://cms.sifc.gov.pk/news/399",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-08-903",
+   "record_type": "mcq",
+   "question": "Which Russian town did Ukrainian forces capture during the August 2024 Kursk offensive?",
+   "options": [
+    "Belgorod",
+    "Sudzha",
+    "Bryansk",
+    "Voronezh"
+   ],
+   "answer_index": 1,
+   "explanation": "Sudzha, a border town in Kursk Oblast, was taken by Ukrainian troops in the opening phase of the incursion.",
+   "category": "international-current-affairs",
+   "topic": "Ukraine Kursk offensive",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-06",
+   "publication_date": "2024-08-06",
+   "source_url": "https://kyivindependent.com/ukraine-brings-war-back-to-russian-soil-with-unprecedented-attack-on-kursk-oblast/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

@@ -369,7 +369,7 @@
    "record_type": "one-liner",
    "question": "What missile did the Army Rocket Force Command test on 14 May 2026, and what is its estimated range?",
    "answer": "Fatah-IV; about 750 km",
-   "explanation": "Reported in a single press roundup; the test and the range figure still need confirmation from ISPR.",
+   "explanation": "The Army Rocket Force Command tested the Fatah-IV missile on 14 May 2026; its estimated range is about 750 km.",
    "category": "pakistan-current-affairs",
    "topic": "Fatah-IV missile",
    "event_date": "2026-05-14",
@@ -377,17 +377,17 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://timesofindia.indiatimes.com/defence/international/pakistans-missile-testing-spree-new-weapons-extended-ranges-and-unverified-claims/articleshow/136048678.cms",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Needs Review - verify from official source before treating as established fact. Single source only; not yet confirmed by an official source or a second independent source."
+   "source_note": " Re-verified 2026-12-12: https://www.dawn.com/news/2000203"
   },
   {
    "id": "ca-ol-2026-05-005",
    "record_type": "one-liner",
    "question": "Where did Field Marshal Asim Munir travel for strategic talks in May 2026?",
    "answer": "Tehran, Iran",
-   "explanation": "Reported in a single current-affairs archive; the visit still needs confirmation from ISPR or the Foreign Office.",
+   "explanation": "Field Marshal Asim Munir travelled to Tehran, Iran, in May 2026 for strategic talks amid US-Iran peace efforts.",
    "category": "foreign-policy",
    "topic": "CDF Tehran visit",
    "event_date": "2026-05-15",
@@ -395,10 +395,44 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://mcqsplanet.com/category/pakistan-current-affair/pakistan-current-affairs-may-2026/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Needs Review - verify from official source before treating as established fact. Single source only; not yet confirmed by an official source or a second independent source."
+   "source_note": " Re-verified 2026-12-12: https://dailypioneer.com/news/munir-leaves-for-tehran-amid-us-iran-peace-effort"
+  },
+  {
+   "id": "ca-ol-2026-05-901",
+   "question": "Who won PSL 11 on 3 May 2026, and whom did they beat in the final?",
+   "answer": "Peshawar Zalmi beat Hyderabad Kingsmen by five wickets",
+   "explanation": "Zalmi chased 130 at Lahore's Gaddafi Stadium to win their second title, ending a nine-year wait since 2017; Aaron Hardie took 4-27 and scored an unbeaten 56.",
+   "category": "sports-current-affairs",
+   "topic": "psl-11",
+   "event_date": "2026-05-03",
+   "publication_date": "2026-05-03",
+   "source_url": "https://www.arabnews.pk/pakistan/peshawar-zalmi-defeat-hyderabad-kingsmen-by-5-wickets-to-clinch-psl-11-title-2642178",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026,
+   "month": 5,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
+   "id": "ca-ol-2026-05-902",
+   "question": "What prize money did the PSL 11 winners and runners-up receive?",
+   "answer": "$500,000 and $300,000 respectively",
+   "explanation": "Peshawar Zalmi received $500,000 as champions and Hyderabad Kingsmen $300,000 as runners-up.",
+   "category": "sports-current-affairs",
+   "topic": "psl-11",
+   "event_date": "2026-05-03",
+   "publication_date": "2026-05-03",
+   "source_url": "https://www.brecorder.com/news/40419390",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026,
+   "month": 5,
+   "record_type": "one-liner",
+   "original_or_authorized": "original",
+   "source_note": ""
   }
  ]
 }

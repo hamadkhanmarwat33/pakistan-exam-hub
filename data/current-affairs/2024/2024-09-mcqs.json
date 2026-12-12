@@ -233,6 +233,78 @@
    "publication_date": "2024-09-22",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-09-901",
+   "record_type": "mcq",
+   "question": "Pakistan's current account in September 2024 recorded which result?",
+   "options": [
+    "A $119 million surplus",
+    "A $218 million surplus",
+    "A $119 million deficit",
+    "A $500 million deficit"
+   ],
+   "answer_index": 0,
+   "explanation": "The account posted a $119 million surplus in September 2024, reversing a $218 million deficit in the same month a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "Current account",
+   "month": 9,
+   "year": 2024,
+   "event_date": "2024-09-30",
+   "publication_date": "2024-09-30",
+   "source_url": "https://www.brecorder.com/news/40328207",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-09-902",
+   "record_type": "mcq",
+   "question": "Which party finished first in Austria's September 2024 parliamentary election?",
+   "options": [
+    "People's Party (OVP)",
+    "Social Democrats (SPO)",
+    "Freedom Party (FPO)",
+    "The Greens"
+   ],
+   "answer_index": 2,
+   "explanation": "The Freedom Party under Herbert Kickl won 28.8 percent of the vote and 57 seats, becoming Austria's largest party for the first time.",
+   "category": "international-current-affairs",
+   "topic": "Austria election 2024",
+   "month": 9,
+   "year": 2024,
+   "event_date": "2024-09-29",
+   "publication_date": "2024-09-29",
+   "source_url": "https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20240929/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-09-903",
+   "record_type": "mcq",
+   "question": "Pakistan's year-on-year inflation in September 2024 fell to what level?",
+   "options": [
+    "4.9 percent",
+    "6.9 percent",
+    "9.6 percent",
+    "11.1 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Inflation dropped to about 6.9 percent in September 2024, its lowest in several years at that point.",
+   "category": "pakistan-economy",
+   "topic": "Inflation",
+   "month": 9,
+   "year": 2024,
+   "event_date": "2024-09-30",
+   "publication_date": "2024-09-30",
+   "source_url": "https://aric.adb.org/database/economic-financial-indicators-result?mode=preview&cty=101&frq=3&predefined=15&prec=3",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

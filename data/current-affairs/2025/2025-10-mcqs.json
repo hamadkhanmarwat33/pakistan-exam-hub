@@ -233,6 +233,102 @@
    "publication_date": "2025-10-28",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-10-901",
+   "record_type": "mcq",
+   "question": "How many living Israeli hostages did Hamas release on 13 October 2025 under the Gaza ceasefire?",
+   "options": [
+    "10",
+    "15",
+    "20",
+    "28"
+   ],
+   "answer_index": 2,
+   "explanation": "All 20 remaining living hostages were freed as Israel released about 1,968 Palestinian prisoners and detainees.",
+   "category": "international-current-affairs",
+   "topic": "Gaza hostage release",
+   "month": 10,
+   "year": 2025,
+   "event_date": "2025-10-13",
+   "publication_date": "2025-10-13",
+   "source_url": "https://tribune.com.pk/story/2634219/one-year-after-ceasefire-gazas-promised-day-after-has-yet-to-arrive?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-10-902",
+   "record_type": "mcq",
+   "question": "The October 2025 Test series between Pakistan and South Africa ended with what result?",
+   "options": [
+    "Pakistan won 2-0",
+    "South Africa won 2-0",
+    "Drawn 1-1",
+    "Drawn 0-0"
+   ],
+   "answer_index": 2,
+   "explanation": "Pakistan won in Lahore and South Africa levelled the series with an eight-wicket win in Rawalpindi.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan-South Africa Tests",
+   "month": 10,
+   "year": 2025,
+   "event_date": "2025-10-23",
+   "publication_date": "2025-10-23",
+   "source_url": "https://www.wisden.com/series/pakistan-vs-south-africa-m-2025/wisden-cricketers-almanack/pakistan-v-south-africa-202526-wisden-almanack",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-10-903",
+   "record_type": "mcq",
+   "question": "Workers' remittances to Pakistan during July-September FY26 totalled about how much?",
+   "options": [
+    "$6.4 billion",
+    "$9.5 billion",
+    "$12.9 billion",
+    "$16.1 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Remittances rose 8.4 percent year on year to $9.5 billion in the first quarter of FY26.",
+   "category": "pakistan-economy",
+   "topic": "Remittances Q1 FY26",
+   "month": 10,
+   "year": 2025,
+   "event_date": "2025-10-28",
+   "publication_date": "2025-10-28",
+   "source_url": "https://epaper.brecorder.com/2025/10/28/1-page/1072029-news.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-10-904",
+   "record_type": "mcq",
+   "question": "The October 2025 ASEAN summit in Kuala Lumpur was which edition of the summit?",
+   "options": [
+    "45th",
+    "46th",
+    "47th",
+    "48th"
+   ],
+   "answer_index": 2,
+   "explanation": "Thailand and Cambodia signed their peace accord on the sidelines of the 47th ASEAN Summit.",
+   "category": "summits-and-conferences",
+   "topic": "ASEAN summit 2025",
+   "month": 10,
+   "year": 2025,
+   "event_date": "2025-10-26",
+   "publication_date": "2025-10-26",
+   "source_url": "https://www.csis.org/blogs/latest-southeast-asia/latest-southeast-asia-thailand-cambodia-disputes-ongoing-one-year-after",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

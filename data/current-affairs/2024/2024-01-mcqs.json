@@ -256,6 +256,30 @@
    "publication_date": "2024-01-13",
    "source_note": "",
    "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-01-901",
+   "record_type": "mcq",
+   "question": "What was the magnitude of the earthquake that struck Japan's Noto Peninsula on 1 January 2024?",
+   "options": [
+    "6.4",
+    "7.0",
+    "7.6",
+    "8.1"
+   ],
+   "answer_index": 2,
+   "explanation": "The New Year's Day quake in Ishikawa Prefecture was measured at magnitude 7.6 by Japan's meteorological agency and triggered a tsunami along the Sea of Japan coast.",
+   "category": "climate-and-environment",
+   "topic": "Noto Peninsula earthquake",
+   "month": 1,
+   "year": 2024,
+   "event_date": "2024-01-01",
+   "publication_date": "2024-01-01",
+   "source_url": "https://www.bousai.go.jp/en/documentation/white_paper/pdf/2025/01_chap_01.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
   }
  ]
 }

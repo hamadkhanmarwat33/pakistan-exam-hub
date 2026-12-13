@@ -281,6 +281,387 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-07-903",
+   "record_type": "mcq",
+   "question": "Which set of countries, with Belarus, made up the SCO's ten members after July 2024?",
+   "options": [
+    "Russia, China, Mongolia, Vietnam, Laos, Cambodia, Myanmar, Thailand and Malaysia",
+    "Turkey, Azerbaijan, Georgia, Armenia, Ukraine, Moldova, Kazakhstan, Uzbekistan and Kyrgyzstan",
+    "India, Iran, Kazakhstan, China, Kyrgyzstan, Pakistan, Russia, Tajikistan and Uzbekistan",
+    "Pakistan, India, Bangladesh, Nepal, Sri Lanka, Bhutan, Maldives, Afghanistan and Iran"
+   ],
+   "answer_index": 2,
+   "explanation": "The other nine members are India, Iran, Kazakhstan, China, Kyrgyzstan, Pakistan, Russia, Tajikistan and Uzbekistan; Kazakhstan chaired the Astana summit.",
+   "category": "international-organizations",
+   "topic": "SCO",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-04",
+   "publication_date": "2024-07-04",
+   "source_url": "https://english.www.gov.cn/news/202407/04/content_WS66866147c6d0868f4e8e8dc0.html",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Chinese government portal summit report."
+  },
+  {
+   "id": "ca-mcq-2024-07-904",
+   "record_type": "mcq",
+   "question": "Before becoming Iran's president in 2024, Masoud Pezeshkian had served as:",
+   "options": [
+    "Chief justice",
+    "Foreign minister",
+    "Oil minister",
+    "Health minister"
+   ],
+   "answer_index": 3,
+   "explanation": "Pezeshkian is a former health minister; he won about 16.38 million votes in the runoff.",
+   "category": "international-current-affairs",
+   "topic": "Iran election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-06",
+   "publication_date": "2024-07-06",
+   "source_url": "https://english.news.cn/20240706/f23e56735c3048638f8e46ad35c0fa84/c.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Masoud Pezeshkian"
+   ],
+   "source_note": "Checked against Xinhua and Al Jazeera reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-905",
+   "record_type": "mcq",
+   "question": "In France's 7 July 2024 second round, the National Rally bloc, which had led the first round, finished:",
+   "options": [
+    "Third, with about 143 seats",
+    "First with a majority",
+    "Second",
+    "Without any seats"
+   ],
+   "answer_index": 0,
+   "explanation": "Tactical voting pushed the National Rally and allies into third place with about 143 seats, behind the New Popular Front and Ensemble.",
+   "category": "international-current-affairs",
+   "topic": "France election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-07",
+   "publication_date": "2024-07-07",
+   "source_url": "https://www.pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2048-2024.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against PISM analysis and NBG roundup."
+  },
+  {
+   "id": "ca-mcq-2024-07-906",
+   "record_type": "mcq",
+   "question": "The NATO Washington summit declaration of 10 July 2024 described China as a:",
+   "options": [
+    "Future ally",
+    "Decisive enabler of Russia's war effort",
+    "Minor trading partner",
+    "Neutral mediator"
+   ],
+   "answer_index": 1,
+   "explanation": "The declaration called China a decisive enabler of Russia's war against Ukraine and spoke of a bridge to Ukraine's NATO membership.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-10",
+   "publication_date": "2024-07-10",
+   "source_url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "NATO Washington Summit Declaration, official text."
+  },
+  {
+   "id": "ca-mcq-2024-07-907",
+   "record_type": "mcq",
+   "question": "NATO's July 2024 declaration called which country the most significant and direct threat to allies?",
+   "options": [
+    "North Korea",
+    "China",
+    "Russia",
+    "Iran"
+   ],
+   "answer_index": 2,
+   "explanation": "The declaration identified Russia as the most significant and direct threat to allied security.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-10",
+   "publication_date": "2024-07-10",
+   "source_url": "https://commonslibrary.parliament.uk/natos-washington-summit/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "UK House of Commons Library briefing, cross-checked with NATO declaration."
+  },
+  {
+   "id": "ca-mcq-2024-07-908",
+   "record_type": "mcq",
+   "question": "Barbora Krejcikova, Wimbledon champion in July 2024, was seeded:",
+   "options": [
+    "First",
+    "Fifth",
+    "Unseeded",
+    "31st"
+   ],
+   "answer_index": 3,
+   "explanation": "The 31st seed won her second Grand Slam singles title, beating Jasmine Paolini in three sets.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-13",
+   "publication_date": "2024-07-13",
+   "source_url": "https://www.sportsnet.ca/atp/wimbledon-takeaways-alcaraz-delivers-krejcikova-endears/sn-amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Barbora Krejcikova"
+   ],
+   "source_note": "Checked against Sportsnet and BNP Paribas Open reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-909",
+   "record_type": "mcq",
+   "question": "Carlos Alcaraz's July 2024 Wimbledon title completed the 'Channel Slam', meaning he won in the same year:",
+   "options": [
+    "Roland Garros and Wimbledon",
+    "Wimbledon and the US Open",
+    "The Olympics and Wimbledon",
+    "The Australian Open and Wimbledon"
+   ],
+   "answer_index": 0,
+   "explanation": "Alcaraz won the French Open in June and Wimbledon in July 2024, the Channel Slam across the English Channel.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-14",
+   "publication_date": "2024-07-14",
+   "source_url": "https://bnpparibasopen.com/news/carlos-alcaraz-and-barbora-krejcikova-shine-2024-wimbledon-champions",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz"
+   ],
+   "source_note": "Checked against BNP Paribas Open and Sportsnet reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-910",
+   "record_type": "mcq",
+   "question": "The ICJ advisory opinion of 19 July 2024 was requested by which body, and is it binding?",
+   "options": [
+    "The Arab League; non-binding",
+    "The UN General Assembly; non-binding",
+    "The Security Council; binding",
+    "The ICC; binding"
+   ],
+   "answer_index": 1,
+   "explanation": "The General Assembly requested the opinion; advisory opinions are not legally binding, though they carry legal weight.",
+   "category": "international-organizations",
+   "topic": "International Court of Justice",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-19",
+   "publication_date": "2024-07-19",
+   "source_url": "https://www.un.org/unispal/document/advisory-opinion-icj-19jul24/?utm_source=chatgpt.com",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "United Nations page on the advisory opinion."
+  },
+  {
+   "id": "ca-mcq-2024-07-911",
+   "record_type": "mcq",
+   "question": "The ICJ's July 2024 opinion said other states must:",
+   "options": [
+    "Impose sanctions on Israel",
+    "Send peacekeepers",
+    "Not recognise the situation as legal or render aid maintaining it",
+    "Cut diplomatic ties with Palestine"
+   ],
+   "answer_index": 2,
+   "explanation": "The Court said states must not recognise as legal the situation arising from Israel's unlawful presence, nor aid in maintaining it, and that reparations are due.",
+   "category": "international-organizations",
+   "topic": "International Court of Justice",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-19",
+   "publication_date": "2024-07-19",
+   "source_url": "https://www.un.org/unispal/document/israels-continued-occupation-unlawful-19jul24",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "United Nations summary of the opinion."
+  },
+  {
+   "id": "ca-mcq-2024-07-912",
+   "record_type": "mcq",
+   "question": "After Ismail Haniyeh was killed in Tehran on 31 July 2024, which statement reflects reporting at the time?",
+   "options": [
+    "Iran blamed the United States",
+    "Hamas said it was an accident",
+    "Israel immediately claimed responsibility",
+    "Hamas blamed Israel; Israel made no claim or comment at the time"
+   ],
+   "answer_index": 3,
+   "explanation": "Hamas blamed Israel for the killing, in which a bodyguard also died; Israel did not claim responsibility or comment at the time.",
+   "category": "international-current-affairs",
+   "topic": "Middle East",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-31",
+   "publication_date": "2024-07-31",
+   "source_url": "https://www.aljazeera.com/news/2024/7/31/hamass-political-chief-ismail-haniyeh-assassinated-in-iran-state-media",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ismail Haniyeh"
+   ],
+   "source_note": "Checked against Al Jazeera and Dawn reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-913",
+   "record_type": "mcq",
+   "question": "Edmundo Gonzalez stood in Venezuela's July 2024 election as a substitute for:",
+   "options": [
+    "Maria Corina Machado",
+    "Leopoldo Lopez",
+    "Henrique Capriles",
+    "Juan Guaido"
+   ],
+   "answer_index": 0,
+   "explanation": "Gonzalez replaced opposition leader Maria Corina Machado after she was barred from running; officials credited him with 44.2 percent.",
+   "category": "international-current-affairs",
+   "topic": "Venezuela election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-28",
+   "publication_date": "2024-07-28",
+   "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12354/IN12354.3.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Edmundo Gonzalez",
+    "Maria Corina Machado"
+   ],
+   "source_note": "US Congressional Research Service insight."
+  },
+  {
+   "id": "ca-mcq-2024-07-914",
+   "record_type": "mcq",
+   "question": "Days after the July 2024 PTI ban announcement, Defence Minister Khawaja Asif admitted that the announcement had been:",
+   "options": [
+    "Secretly approved by courts",
+    "Premature",
+    "A translation error",
+    "Demanded by the IMF"
+   ],
+   "answer_index": 1,
+   "explanation": "Asif said on 18 July that the announcement was premature; the government also planned a review petition against the reserved-seats ruling.",
+   "category": "pakistan-current-affairs",
+   "topic": "Politics",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-18",
+   "publication_date": "2024-07-18",
+   "source_url": "https://www.thenews.com.pk/latest/1209982-govt-to-file-review-plea-against-supreme-courts-reserved-seats-ruling",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Khawaja Asif",
+    "Attaullah Tarar"
+   ],
+   "source_note": "Checked against The News, Tribune and Business Recorder reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-915",
+   "record_type": "mcq",
+   "question": "Donald Trump announced JD Vance as his running mate during the Republican National Convention in which city?",
+   "options": [
+    "Houston",
+    "Las Vegas",
+    "Milwaukee",
+    "Chicago"
+   ],
+   "answer_index": 2,
+   "explanation": "The announcement came on 15 July 2024 during the convention in Milwaukee, Wisconsin.",
+   "category": "international-current-affairs",
+   "topic": "US election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-15",
+   "publication_date": "2024-07-15",
+   "source_url": "https://www.aljazeera.com/news/2024/7/15/trump-picks-senator-jd-vance-of-ohio-as-his-republican-running-mate",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "JD Vance"
+   ],
+   "source_note": "Checked against Al Jazeera and other reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-916",
+   "record_type": "mcq",
+   "question": "The 2024 Tour de France finished outside Paris for the first time, ending instead in Nice, because:",
+   "options": [
+    "A strike closed the Champs-Elysees",
+    "Paris roads were flooded",
+    "The riders voted to move it",
+    "Paris was preparing to host the Olympic Games"
+   ],
+   "answer_index": 3,
+   "explanation": "The final time trial ran from Monaco to Nice as Paris prepared for the Olympics; Pogacar won six stages in all.",
+   "category": "sports-current-affairs",
+   "topic": "Cycling",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-21",
+   "publication_date": "2024-07-21",
+   "source_url": "https://www.nbcsports.com/news/tadej-pogacar-tour-de-france-2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Tadej Pogacar"
+   ],
+   "source_note": "Checked against NBC Sports and Rappler reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-917",
+   "record_type": "mcq",
+   "question": "Jamaat-e-Islami's July 2024 sit-in, led by Hafiz Naeemur Rehman, included a demand to renegotiate agreements with:",
+   "options": [
+    "Independent power producers (IPPs)",
+    "Mobile phone companies",
+    "Oil marketing companies",
+    "Private universities"
+   ],
+   "answer_index": 0,
+   "explanation": "Among the party's ten demands was renegotiating IPP contracts blamed for high electricity prices; talks with the government began on 28 July.",
+   "category": "pakistan-current-affairs",
+   "topic": "Protests",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-28",
+   "publication_date": "2024-07-28",
+   "source_url": "https://www.thenews.com.pk/amp/1214326-govt-ji-hold-first-round-of-talks-as-anti-inflation-sit-in-enters-3rd-day",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Hafiz Naeemur Rehman"
+   ],
+   "source_note": "Checked against The News reports."
   }
  ]
 }

@@ -138,6 +138,94 @@
    ],
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-2025-09-902",
+   "record_type": "article",
+   "headline": "Pakistan's 2025 floods: NDMA puts deaths above 1,000",
+   "explanation": "By 21 September 2025 the National Disaster Management Authority reported 1,006 deaths from monsoon rains and floods since 26 June, with more than 3.02 million people rescued. Khyber Pakhtunkhwa recorded 504 deaths and Punjab 304. The UN estimated 5.8 million people were affected and released $5 million from its emergency fund.",
+   "summary": "By 21 September 2025 the National Disaster Management Authority reported 1,006 deaths from monsoon rains and floods since 26 June, with more than 3.02 million people rescued. Khyber Pakhtunkhwa recorded 504 deaths and Punjab 304. The UN estimated 5.8 million people were affected and released $5 million from its emergency fund.",
+   "category": "climate-and-environment",
+   "subcategory": "Floods and climate",
+   "event_date": "2025-09-21",
+   "publication_date": "2025-09-21",
+   "month": 9,
+   "year": 2025,
+   "key_facts": [
+    "1,006 deaths recorded by 21 September 2025.",
+    "Over 3.02 million people rescued in 5,768 operations.",
+    "OCHA estimated 5.8 million people affected; CERF allocated $5 million."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.pakistantoday.com.pk/2025/09/22/rains-floods-claimed-1006-lives-with-over-3m-people-rescued-across-country-ndma"
+    }
+   ],
+   "source_url": "https://www.pakistantoday.com.pk/2025/09/22/rains-floods-claimed-1006-lives-with-over-3m-people-rescued-across-country-ndma",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-floods-2025-ndma-toll",
+   "topic": "Pakistan floods 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "By 21 September 2025 the National Disaster Management Authority reported 1,006 deaths from monsoon rains and floods since 26 June, with more than 3.02 million people rescued. Khyber Pakhtunkhwa recorded 504 deaths and Punjab 304. The UN estimated 5.8 million people were affected and released $5 million from its emergency fund."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "id": "ca-2025-09-903",
+   "record_type": "article",
+   "headline": "SCO Tianjin summit: declaration, development bank and a new Chinese initiative",
+   "explanation": "Leaders at the 25th SCO summit in Tianjin on 1 September 2025 adopted a declaration condemning the Pahalgam, Jaffar Express and Khuzdar attacks. President Xi Jinping proposed a Global Governance Initiative, members agreed to set up an SCO development bank, and Laos joined as a partner, taking the grouping to 27 states.",
+   "summary": "Leaders at the 25th SCO summit in Tianjin on 1 September 2025 adopted a declaration condemning the Pahalgam, Jaffar Express and Khuzdar attacks. President Xi Jinping proposed a Global Governance Initiative, members agreed to set up an SCO development bank, and Laos joined as a partner, taking the grouping to 27 states.",
+   "category": "international-organizations",
+   "subcategory": "SCO",
+   "event_date": "2025-09-01",
+   "publication_date": "2025-09-01",
+   "month": 9,
+   "year": 2025,
+   "key_facts": [
+    "Tianjin Declaration condemned three major attacks in the region.",
+    "Xi Jinping proposed the Global Governance Initiative.",
+    "Laos became a partner; the SCO reached 10 members and 17 partners."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.thehindu.com/news/international/sco-leaders-adopt-tianjin-declaration-which-strongly-condemns-pahalgam-attack/article69998925.ece/amp/"
+    }
+   ],
+   "source_url": "https://www.thehindu.com/news/international/sco-leaders-adopt-tianjin-declaration-which-strongly-condemns-pahalgam-attack/article69998925.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "sco-tianjin-summit-2025",
+   "topic": "SCO Tianjin summit",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Leaders at the 25th SCO summit in Tianjin on 1 September 2025 adopted a declaration condemning the Pahalgam, Jaffar Express and Khuzdar attacks. President Xi Jinping proposed a Global Governance Initiative, members agreed to set up an SCO development bank, and Laos joined as a partner, taking the grouping to 27 states."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Checked against cited source, December 2026 expansion."
   }
  ]
 }

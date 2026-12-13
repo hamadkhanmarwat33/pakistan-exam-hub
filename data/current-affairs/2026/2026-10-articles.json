@@ -156,6 +156,106 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "category": "international-current-affairs",
+   "event_date": "2026-10-25",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Brazilian President Luiz Inacio Lula da Silva won a fourth term on 25 October 2026, defeating right-wing Senator Flavio Bolsonaro in a runoff after losing the first round to him. His re-election was welcomed at the COP31 climate summit in Antalya as protecting Amazon deforestation policies, which supporters said had brought forest loss to 40-year lows.",
+   "headline": "Lula wins a fourth term as Brazil's president",
+   "id": "ca-2026-10-902",
+   "key_facts": [
+    "Runoff: 25 October 2026",
+    "Lula won a fourth term",
+    "Opponent: Flavio Bolsonaro",
+    "Amazon policy central to the campaign"
+   ],
+   "month": 10,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Brazilian President Luiz Inacio Lula da Silva won a fourth term on 25 October 2026, defeating right-wing Senator Flavio Bolsonaro in a runoff after losing the first round to him. His re-election was welcomed at the COP31 climate summit in Antalya as protecting Amazon deforestation policies, which supporters said had brought forest loss to 40-year lows.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Runoff: 25 October 2026\n• Lula won a fourth term\n• Opponent: Flavio Bolsonaro\n• Amazon policy central to the campaign",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://newsroom.gy/2026/11/11/jagdeo-praises-lulas-comeback-win-as-victory-for-climate-leadership-youre-accustomed-to-defying-odds/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://newsroom.gy/2026/11/11/jagdeo-praises-lulas-comeback-win-as-victory-for-climate-leadership-youre-accustomed-to-defying-odds/",
+   "subcategory": "Global Politics",
+   "subject_slug": "current-affairs",
+   "summary": "Luiz Inacio Lula da Silva beat Flavio Bolsonaro in the 25 October 2026 runoff.",
+   "topic": "Brazil presidential election 2026",
+   "topic_slug": "brazil-presidential-election-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "sports-current-affairs",
+   "event_date": "2026-10-31",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Pakistan won the 2026 ODI tri-series at home, beating Sri Lanka by three wickets in the final at Gaddafi Stadium, Lahore, on 31 October 2026. Fakhar Zaman scored 127 as Pakistan reached 331 for seven chasing 326, after Kamindu Mendis had made 131 for Sri Lanka. England finished third in the tournament, which ran from 18 to 31 October in Rawalpindi and Lahore.",
+   "headline": "Pakistan win home tri-series, beating Sri Lanka in the final",
+   "id": "ca-2026-10-903",
+   "key_facts": [
+    "Final: 31 October 2026, Lahore",
+    "Pakistan 331/7 beat Sri Lanka 325/8",
+    "Fakhar Zaman scored 127",
+    "England finished third"
+   ],
+   "month": 10,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Pakistan won the 2026 ODI tri-series at home, beating Sri Lanka by three wickets in the final at Gaddafi Stadium, Lahore, on 31 October 2026. Fakhar Zaman scored 127 as Pakistan reached 331 for seven chasing 326, after Kamindu Mendis had made 131 for Sri Lanka. England finished third in the tournament, which ran from 18 to 31 October in Rawalpindi and Lahore.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Final: 31 October 2026, Lahore\n• Pakistan 331/7 beat Sri Lanka 325/8\n• Fakhar Zaman scored 127\n• England finished third",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Pakistan_ODI_Tri-Series"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Pakistan_ODI_Tri-Series",
+   "subcategory": "Cricket",
+   "subject_slug": "current-affairs",
+   "summary": "Pakistan chased 326 to beat Sri Lanka by three wickets on 31 October 2026.",
+   "topic": "Pakistan ODI tri-series 2026",
+   "topic_slug": "pakistan-odi-tri-series-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

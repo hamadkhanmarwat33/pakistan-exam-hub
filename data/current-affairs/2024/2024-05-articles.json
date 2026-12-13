@@ -168,6 +168,110 @@
     }
    ],
    "topic": "Azad Kashmir protests 2024"
+  },
+  {
+   "id": "ca-2024-05-902",
+   "record_type": "article",
+   "headline": "EU Gives Final Approval to Landmark AI Act",
+   "explanation": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
+   "summary": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "event_date": "2024-05-21",
+   "publication_date": "2024-05-21",
+   "month": 5,
+   "year": 2024,
+   "key_facts": [
+    "Final approval by the Council of the EU on 21 May 2024",
+    "European Parliament had approved the text on 13 March 2024",
+    "Risk-based approach: unacceptable-risk uses such as social scoring are banned",
+    "High-risk AI systems face strict transparency and oversight duties",
+    "A European AI Office oversees implementation"
+   ],
+   "exam_relevance": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office.",
+   "source_links": [
+    {
+     "title": "TechCrunch: EU Council gives final nod to AI Act",
+     "url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/"
+    }
+   ],
+   "source_url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "eu-ai-act-2024",
+   "topic": "EU AI Act 2024",
+   "original_or_authorized": "original",
+   "source_note": "Checked against TechCrunch report quoting the EU Council decision.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Final approval by the Council of the EU on 21 May 2024\n• European Parliament had approved the text on 13 March 2024\n• Risk-based approach: unacceptable-risk uses such as social scoring are banned\n• High-risk AI systems face strict transparency and oversight duties\n• A European AI Office oversees implementation"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-05-903",
+   "record_type": "article",
+   "headline": "Biden Outlines Three-Phase Gaza Ceasefire Proposal",
+   "explanation": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
+   "summary": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "event_date": "2024-05-31",
+   "publication_date": "2024-05-31",
+   "month": 5,
+   "year": 2024,
+   "key_facts": [
+    "Announced by President Joe Biden on 31 May 2024",
+    "Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day",
+    "Phase two: permanent end to hostilities and full Israeli withdrawal",
+    "Phase three: reconstruction of Gaza",
+    "Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
+   ],
+   "exam_relevance": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735.",
+   "source_links": [
+    {
+     "title": "US Congressional Research Service report on the Israel-Hamas war",
+     "url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf"
+    },
+    {
+     "title": "New Indian Express: Biden details three-phase hostage deal",
+     "url": "https://www.newindianexpress.com/world/2024/May/31/biden-details-a-3-phase-hostage-deal-aimed-at-winding-down-the-israel-hamas-war"
+    }
+   ],
+   "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "biden-gaza-ceasefire-proposal-2024",
+   "topic": "Biden Gaza ceasefire proposal 2024",
+   "original_or_authorized": "original",
+   "source_note": "US Congressional Research Service report, cross-checked with news coverage.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Announced by President Joe Biden on 31 May 2024\n• Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day\n• Phase two: permanent end to hostilities and full Israeli withdrawal\n• Phase three: reconstruction of Gaza\n• Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735."
+    }
+   ]
   }
  ]
 }

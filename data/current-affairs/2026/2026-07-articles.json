@@ -155,6 +155,106 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2026-07-16",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
+   "headline": "Pakistan joins WAICO as a founding member in Shanghai",
+   "id": "ca-2026-07-902",
+   "key_facts": [
+    "Signing: 16 July 2026, Shanghai",
+    "Pakistan is a founding member of WAICO",
+    "Ishaq Dar signed for Pakistan",
+    "World AI Conference theme: Intelligent Partners, Co-create the Future"
+   ],
+   "month": 7,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Signing: 16 July 2026, Shanghai\n• Pakistan is a founding member of WAICO\n• Ishaq Dar signed for Pakistan\n• World AI Conference theme: Intelligent Partners, Co-create the Future",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/",
+   "subcategory": "Other Bodies",
+   "subject_slug": "current-affairs",
+   "summary": "Pakistan signed the founding agreement of the World Artificial Intelligence Cooperation Organization on 16 July 2026.",
+   "topic": "WAICO founding membership",
+   "topic_slug": "waico-founding-membership",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "international-current-affairs",
+   "event_date": "2026-07-20",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Andy Burnham, the former mayor of Greater Manchester, became prime minister of the United Kingdom on 20 July 2026 after King Charles III invited him to form a government. He had become Labour leader on 17 July, succeeding Keir Starmer, who left office two years after winning a landslide election. Burnham promised a ten-year plan for stability and economic revival and became the seventh British prime minister since 2016.",
+   "headline": "Andy Burnham becomes Britain's seventh prime minister in a decade",
+   "id": "ca-2026-07-903",
+   "key_facts": [
+    "Burnham took office: 20 July 2026",
+    "He succeeded Keir Starmer as Labour leader on 17 July",
+    "Seventh UK prime minister in a decade",
+    "Next election not required until 2029"
+   ],
+   "month": 7,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Andy Burnham, the former mayor of Greater Manchester, became prime minister of the United Kingdom on 20 July 2026 after King Charles III invited him to form a government. He had become Labour leader on 17 July, succeeding Keir Starmer, who left office two years after winning a landslide election. Burnham promised a ten-year plan for stability and economic revival and became the seventh British prime minister since 2016.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Burnham took office: 20 July 2026\n• He succeeded Keir Starmer as Labour leader on 17 July\n• Seventh UK prime minister in a decade\n• Next election not required until 2029",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.wvlt.tv/2026/07/20/starmer-says-his-work-is-done-andy-burnham-prepares-take-office-uk-prime-minister/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://www.wvlt.tv/2026/07/20/starmer-says-his-work-is-done-andy-burnham-prepares-take-office-uk-prime-minister/",
+   "subcategory": "Global Politics",
+   "subject_slug": "current-affairs",
+   "summary": "Andy Burnham took office on 20 July 2026 after Keir Starmer resigned.",
+   "topic": "UK prime minister change 2026",
+   "topic_slug": "uk-prime-minister-change",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

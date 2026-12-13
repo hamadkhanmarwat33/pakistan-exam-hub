@@ -267,6 +267,409 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-03-902",
+   "record_type": "mcq",
+   "question": "QatarEnergy first halted LNG production at Ras Laffan on which date in March 2026?",
+   "options": [
+    "28 February",
+    "2 March",
+    "10 March",
+    "18 March"
+   ],
+   "answer_index": 1,
+   "explanation": "Production stopped on 2 March after drone strikes; force majeure followed on 4 March.",
+   "category": "international-economy",
+   "topic": "Qatar LNG halt",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-02",
+   "publication_date": "2026-03-02",
+   "source_url": "https://www.oxfordenergy.org/wpcms/wp-content/uploads/2026/03/Comment-The-Iran-War-and-Disruption-to-LNG-.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-903",
+   "record_type": "mcq",
+   "question": "Who administered the oath to Nehal Hashmi as Sindh governor in March 2026?",
+   "options": [
+    "Chief Justice of Pakistan",
+    "Sindh High Court Chief Justice Zafar Ahmed Rajput",
+    "Chief Minister Murad Ali Shah",
+    "President Asif Ali Zardari"
+   ],
+   "answer_index": 1,
+   "explanation": "The oath was administered at Governor House Karachi on 13 March 2026.",
+   "category": "important-appointments",
+   "topic": "Sindh governor oath",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-13",
+   "publication_date": "2026-03-13",
+   "source_url": "https://www.dawn.com/news/1981671",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Nehal Hashmi",
+    "Zafar Ahmed Rajput"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-904",
+   "record_type": "mcq",
+   "question": "Nehal Hashmi replaced which MQM-P nominee as Governor of Sindh?",
+   "options": [
+    "Farooq Sattar",
+    "Mustafa Kamal",
+    "Kamran Tessori",
+    "Khalid Maqbool Siddiqui"
+   ],
+   "answer_index": 2,
+   "explanation": "Tessori was removed a day before Hashmi's oath, drawing protest from ally MQM-P.",
+   "category": "important-appointments",
+   "topic": "Sindh governor change",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-13",
+   "publication_date": "2026-03-13",
+   "source_url": "https://tribune.com.pk/story/2597386/nehal-hashmi-to-take-oath-as-sindhs-35th-governor-today",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Nehal Hashmi",
+    "Kamran Tessori"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-905",
+   "record_type": "mcq",
+   "question": "The Pakistan Citizenship (Amendment) Act 2026 was passed on which date?",
+   "options": [
+    "25 February 2026",
+    "25 March 2026",
+    "15 April 2026",
+    "1 January 2026"
+   ],
+   "answer_index": 1,
+   "explanation": "It clarified the retroactive effect of the 2000 reform to the 1951 Citizenship Act.",
+   "category": "pakistan-current-affairs",
+   "topic": "Citizenship amendment date",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-25",
+   "publication_date": "2026-03-25",
+   "source_url": "https://www.equalnationalityrights.org/261185-2/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-906",
+   "record_type": "mcq",
+   "question": "Which issue did the 2026 citizenship amendment leave unresolved?",
+   "options": [
+    "Children born abroad",
+    "Spousal citizenship for foreign husbands of Pakistani women",
+    "Dual nationality",
+    "CNIC renewal fees"
+   ],
+   "answer_index": 1,
+   "explanation": "A foreign wife of a Pakistani man can get citizenship through marriage, but the same right is not available to a foreign husband.",
+   "category": "pakistan-current-affairs",
+   "topic": "Citizenship spousal gap",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-25",
+   "publication_date": "2026-03-25",
+   "source_url": "https://www.equalnationalityrights.org/261185-2/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-907",
+   "record_type": "mcq",
+   "question": "Where did Ishaq Dar and Wang Yi agree the five-point Middle East initiative on 31 March 2026?",
+   "options": [
+    "Islamabad",
+    "Beijing",
+    "Doha",
+    "Ankara"
+   ],
+   "answer_index": 1,
+   "explanation": "Dar flew to Beijing for a one-day visit; the initiative was released simultaneously from both capitals.",
+   "category": "foreign-policy",
+   "topic": "Five-point initiative venue",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-31",
+   "publication_date": "2026-03-31",
+   "source_url": "https://www.thenews.pk/print/1407511-pakistan-china-call-for-end-to-hostilities-push-for-peace-talks",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ishaq Dar",
+    "Wang Yi"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-908",
+   "record_type": "mcq",
+   "question": "Which shipping lane did point four of the Pakistan-China initiative single out?",
+   "options": [
+    "Bab el-Mandeb",
+    "Suez Canal",
+    "Strait of Hormuz",
+    "Malacca Strait"
+   ],
+   "answer_index": 2,
+   "explanation": "The plan called for protecting stranded ships and restoring normal passage through Hormuz.",
+   "category": "foreign-policy",
+   "topic": "Five-point initiative Hormuz",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-31",
+   "publication_date": "2026-03-31",
+   "source_url": "http://sd.china-embassy.gov.cn/eng/zgyw/202604/t20260403_11886872.htm",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-909",
+   "record_type": "mcq",
+   "question": "Ali Zafar had originally sought how much in his defamation suit against Meesha Shafi?",
+   "options": [
+    "Rs50 million",
+    "Rs100 million",
+    "Rs1 billion",
+    "Rs2 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "The court awarded Rs5 million in general damages, finding special damages unproved.",
+   "category": "pakistan-current-affairs",
+   "topic": "Defamation claim amount",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-31",
+   "publication_date": "2026-03-31",
+   "source_url": "https://www.geo.tv/latest/657957-lahore-court-orders-meesha-shafi-to-pay-rs5m-to-ali-zafar-in-defamation-case",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ali Zafar",
+    "Meesha Shafi"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-910",
+   "record_type": "mcq",
+   "question": "Under which law was Ali Zafar's defamation suit against Meesha Shafi filed?",
+   "options": [
+    "PECA 2016",
+    "Defamation Ordinance 2002",
+    "Pakistan Penal Code",
+    "Contempt of Court Act"
+   ],
+   "answer_index": 1,
+   "explanation": "The suit, filed in June 2018, spanned about eight years and 284 hearings.",
+   "category": "pakistan-current-affairs",
+   "topic": "Defamation law",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-31",
+   "publication_date": "2026-03-31",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/4/1/ali-zafar-wins-defamation-case-against-meesha-shafi-why-it-matters",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ali Zafar",
+    "Meesha Shafi"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-911",
+   "record_type": "mcq",
+   "question": "After the 7 March 2026 hike, Pakistan's petrol price stood at what level?",
+   "options": [
+    "Rs266.17 per litre",
+    "Rs321.17 per litre",
+    "Rs378 per litre",
+    "Rs458.40 per litre"
+   ],
+   "answer_index": 1,
+   "explanation": "The Rs55 increase took petrol from Rs266.17 to Rs321.17 a litre.",
+   "category": "pakistan-economy",
+   "topic": "Petrol price March 2026",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-07",
+   "publication_date": "2026-03-07",
+   "source_url": "https://petrolcast.com/blog/pakistan-petrol-price-increase-march-2026",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-912",
+   "record_type": "mcq",
+   "question": "From March 2026, how often did Pakistan decide to review fuel prices?",
+   "options": [
+    "Every fortnight",
+    "Every week",
+    "Every month",
+    "Every day"
+   ],
+   "answer_index": 1,
+   "explanation": "Prices were set for seven days at a time instead of a fortnight during the oil shock.",
+   "category": "pakistan-economy",
+   "topic": "Weekly fuel reviews",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-07",
+   "publication_date": "2026-03-07",
+   "source_url": "https://petrolcast.com/blog/pakistan-petrol-price-increase-march-2026",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-913",
+   "record_type": "mcq",
+   "question": "Which countries requested the Pakistan-Afghanistan Eid pause in March 2026?",
+   "options": [
+    "China, Russia and Iran",
+    "Saudi Arabia, Qatar and Turkiye",
+    "UAE, Oman and Kuwait",
+    "US, UK and France"
+   ],
+   "answer_index": 1,
+   "explanation": "Both Islamabad and Kabul said the three Islamic countries had asked for the Eidul Fitr halt.",
+   "category": "international-relations",
+   "topic": "Eid pause mediators",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-18",
+   "publication_date": "2026-03-18",
+   "source_url": "https://www.thehindu.com/news/international/pakistan-and-afghanistan-announce-eid-pause-in-hostilities/article70759365.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-914",
+   "record_type": "mcq",
+   "question": "Mojtaba Khamenei became which numbered Supreme Leader of Iran?",
+   "options": [
+    "Second",
+    "Third",
+    "Fourth",
+    "Fifth"
+   ],
+   "answer_index": 1,
+   "explanation": "The Assembly of Experts appointed him as the third leader of the Islamic Republic.",
+   "category": "important-appointments",
+   "topic": "Iran third supreme leader",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-08",
+   "publication_date": "2026-03-08",
+   "source_url": "https://www.taiwannews.com.tw/news/6316424",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mojtaba Khamenei"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-915",
+   "record_type": "mcq",
+   "question": "How many members sit on Iran's Assembly of Experts, which chose Mojtaba Khamenei?",
+   "options": [
+    "48",
+    "68",
+    "88",
+    "108"
+   ],
+   "answer_index": 2,
+   "explanation": "The 88-member clerical body voted on 8 March 2026 despite threats it would be targeted.",
+   "category": "international-current-affairs",
+   "topic": "Assembly of Experts",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-08",
+   "publication_date": "2026-03-08",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/3/8/iran-names-khameneis-son-as-new-supreme-leader-after-fathers-killing-2",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-916",
+   "record_type": "mcq",
+   "question": "Australia-EU FTA talks that concluded in March 2026 had begun in which year?",
+   "options": [
+    "2015",
+    "2018",
+    "2021",
+    "2023"
+   ],
+   "answer_index": 1,
+   "explanation": "Negotiations launched in June 2018 and concluded after eight years on 24 March 2026.",
+   "category": "agreements-and-treaties",
+   "topic": "Australia-EU FTA talks",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-24",
+   "publication_date": "2026-03-24",
+   "source_url": "https://www.thehindu.com/news/international/eu-and-australia-agree-on-text-of-free-trade-pact-announce-a-new-defence-partnership/article70778114.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-917",
+   "record_type": "mcq",
+   "question": "Who confirmed on 26 March 2026 that the US 15-point plan went to Iran via Pakistan?",
+   "options": [
+    "JD Vance",
+    "Steve Witkoff",
+    "Marco Rubio",
+    "Jared Kushner"
+   ],
+   "answer_index": 1,
+   "explanation": "Witkoff told a White House cabinet meeting the plan was circulated through Pakistan as mediator.",
+   "category": "foreign-policy",
+   "topic": "Witkoff confirmation",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-26",
+   "publication_date": "2026-03-26",
+   "source_url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260327-pdo02.htm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Steve Witkoff"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
   }
  ]
 }

@@ -156,6 +156,106 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "category": "summits-and-conferences",
+   "event_date": "2026-09-13",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "India hosted the 18th BRICS Summit at Bharat Mandapam in New Delhi on 12-13 September 2026 under its chairship theme of resilience, innovation, cooperation and sustainability. Leaders adopted the New Delhi Declaration covering trade, health, artificial intelligence and tourism, and reaffirmed climate action under the Paris Agreement. China takes over the BRICS chair in 2027.",
+   "headline": "India hosts the 18th BRICS Summit in New Delhi",
+   "id": "ca-2026-09-902",
+   "key_facts": [
+    "Summit: 12-13 September 2026, Bharat Mandapam",
+    "Outcome: New Delhi Declaration",
+    "India chaired BRICS in 2026",
+    "China chairs BRICS in 2027"
+   ],
+   "month": 9,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "India hosted the 18th BRICS Summit at Bharat Mandapam in New Delhi on 12-13 September 2026 under its chairship theme of resilience, innovation, cooperation and sustainability. Leaders adopted the New Delhi Declaration covering trade, health, artificial intelligence and tourism, and reaffirmed climate action under the Paris Agreement. China takes over the BRICS chair in 2027.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Summit: 12-13 September 2026, Bharat Mandapam\n• Outcome: New Delhi Declaration\n• India chaired BRICS in 2026\n• China chairs BRICS in 2027",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://clatbuddy.com/september-2026-current-affairs-for-clat-and-olets/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://clatbuddy.com/september-2026-current-affairs-for-clat-and-olets/",
+   "subcategory": "International Summits",
+   "subject_slug": "current-affairs",
+   "summary": "BRICS leaders adopted the New Delhi Declaration on 13 September 2026.",
+   "topic": "BRICS Summit New Delhi 2026",
+   "topic_slug": "brics-summit-new-delhi",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2026-09-24",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "On 24 September 2026, during the 81st session of the UN General Assembly in New York, member states adopted the Assembly's first-ever Declaration on Sea-Level Rise. The declaration covers early warning, disaster-risk reduction and data sharing, and affirms continued statehood and fixed maritime boundaries for states threatened by rising seas, a key demand of low-lying island nations.",
+   "headline": "UN General Assembly adopts first declaration on sea-level rise",
+   "id": "ca-2026-09-903",
+   "key_facts": [
+    "Adopted: 24 September 2026",
+    "First UNGA declaration on sea-level rise",
+    "Affirms continued statehood despite territory loss",
+    "Covers early warning and data sharing"
+   ],
+   "month": 9,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "On 24 September 2026, during the 81st session of the UN General Assembly in New York, member states adopted the Assembly's first-ever Declaration on Sea-Level Rise. The declaration covers early warning, disaster-risk reduction and data sharing, and affirms continued statehood and fixed maritime boundaries for states threatened by rising seas, a key demand of low-lying island nations.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Adopted: 24 September 2026\n• First UNGA declaration on sea-level rise\n• Affirms continued statehood despite territory loss\n• Covers early warning and data sharing",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://darlingsir.in/monthly-current-affairs/september-2026/headlines/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://darlingsir.in/monthly-current-affairs/september-2026/headlines/",
+   "subcategory": "United Nations",
+   "subject_slug": "current-affairs",
+   "summary": "The General Assembly adopted its first-ever sea-level rise declaration on 24 September 2026.",
+   "topic": "UN sea-level rise declaration",
+   "topic_slug": "un-sea-level-rise-declaration",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
   }
  ]
 }

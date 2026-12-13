@@ -103,6 +103,106 @@
     }
    ],
    "topic": "Digital Economy and Ratings"
+  },
+  {
+   "category": "foreign-policy",
+   "event_date": "2026-08-31",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "The Court of Arbitration hearing the Indus Waters dispute at The Hague issued two decisions on 31 August 2026 holding that the 1960 Indus Waters Treaty remains fully in force and that India continues to be bound by it. India rejected the award. Pakistan said the following day that the treaty remains fully applicable and binding, keeping water-sharing between the two neighbours at the centre of bilateral tensions.",
+   "headline": "Hague court holds Indus Waters Treaty fully in force",
+   "id": "ca-2026-08-003",
+   "key_facts": [
+    "Decisions issued: 31 August 2026, The Hague",
+    "Treaty held fully in force and binding",
+    "India rejected the award",
+    "Treaty originally signed in 1960"
+   ],
+   "month": 8,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "The Court of Arbitration hearing the Indus Waters dispute at The Hague issued two decisions on 31 August 2026 holding that the 1960 Indus Waters Treaty remains fully in force and that India continues to be bound by it. India rejected the award. Pakistan said the following day that the treaty remains fully applicable and binding, keeping water-sharing between the two neighbours at the centre of bilateral tensions.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Decisions issued: 31 August 2026, The Hague\n• Treaty held fully in force and binding\n• India rejected the award\n• Treaty originally signed in 1960",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://currentaffairspulse.com/current-affairs/august-2026/international"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://currentaffairspulse.com/current-affairs/august-2026/international",
+   "subcategory": "Pakistan-India",
+   "subject_slug": "current-affairs",
+   "summary": "A Court of Arbitration at The Hague ruled on 31 August 2026 that the 1960 Indus Waters Treaty remains binding.",
+   "topic": "Indus Waters Treaty Hague award",
+   "topic_slug": "indus-waters-treaty-hague",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
+  },
+  {
+   "category": "summits-and-conferences",
+   "event_date": "2026-08-31",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Leaders including Xi Jinping, Vladimir Putin, Narendra Modi and Masoud Pezeshkian arrived in Bishkek for the Shanghai Cooperation Organisation summit marking 25 years of the bloc, held under the motto of sustainable peace, development and prosperity. Prime Minister Shehbaz Sharif attended as Pakistan prepared to assume the SCO Council of Heads of State chairmanship for 2026-27, with the US-Iran war, Ukraine and Afghanistan high on the agenda.",
+   "headline": "SCO leaders gather in Bishkek for the organisation's 25th anniversary summit",
+   "id": "ca-2026-08-004",
+   "key_facts": [
+    "Summit opened: 31 August 2026, Bishkek",
+    "SCO marked 25 years",
+    "Pakistan took the 2026-27 chairmanship",
+    "Agenda: Iran war, Ukraine, Afghanistan"
+   ],
+   "month": 8,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Leaders including Xi Jinping, Vladimir Putin, Narendra Modi and Masoud Pezeshkian arrived in Bishkek for the Shanghai Cooperation Organisation summit marking 25 years of the bloc, held under the motto of sustainable peace, development and prosperity. Prime Minister Shehbaz Sharif attended as Pakistan prepared to assume the SCO Council of Heads of State chairmanship for 2026-27, with the US-Iran war, Ukraine and Afghanistan high on the agenda.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Summit opened: 31 August 2026, Bishkek\n• SCO marked 25 years\n• Pakistan took the 2026-27 chairmanship\n• Agenda: Iran war, Ukraine, Afghanistan",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.aljazeera.com/news/2026/8/31/xi-modi-and-putin-set-to-meet-for-sco-summit-whats-on-the-agenda"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://www.aljazeera.com/news/2026/8/31/xi-modi-and-putin-set-to-meet-for-sco-summit-whats-on-the-agenda",
+   "subcategory": "International Summits",
+   "subject_slug": "current-affairs",
+   "summary": "The Shanghai Cooperation Organisation held its heads-of-state summit in Bishkek from 31 August 2026.",
+   "topic": "SCO Summit Bishkek 2026",
+   "topic_slug": "sco-summit-bishkek-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

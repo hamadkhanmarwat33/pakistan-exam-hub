@@ -306,6 +306,387 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-08-904",
+   "record_type": "mcq",
+   "question": "The 1 August 2024 prisoner exchange took place at which airport?",
+   "options": [
+    "Vienna International Airport",
+    "Ankara Esenboga Airport",
+    "Warsaw Chopin Airport",
+    "Istanbul Airport"
+   ],
+   "answer_index": 1,
+   "explanation": "The swap was carried out at Ankara's Esenboga Airport under Turkish coordination and was the biggest since the Cold War.",
+   "category": "international-relations",
+   "topic": "Prisoner exchange",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-01",
+   "publication_date": "2024-08-01",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240802-202290/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Reuters via Japan News and AP reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-905",
+   "record_type": "mcq",
+   "question": "Which of these people was released by Russia in the August 2024 Ankara exchange?",
+   "options": [
+    "Marc Fogel",
+    "Alexei Navalny",
+    "Vladimir Kara-Murza",
+    "Brittney Griner"
+   ],
+   "answer_index": 2,
+   "explanation": "Dissident Vladimir Kara-Murza and journalist Alsu Kurmasheva were among the 16 people Russia released.",
+   "category": "international-relations",
+   "topic": "Prisoner exchange",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-01",
+   "publication_date": "2024-08-01",
+   "source_url": "https://www.wvlt.tv/app/2024/08/01/reports-russia-agrees-prisoner-swap-free-evan-gershkovich-paul-whelan/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Vladimir Kara-Murza",
+    "Alsu Kurmasheva"
+   ],
+   "source_note": "Checked against WVLT/AP and Reuters reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-906",
+   "record_type": "mcq",
+   "question": "Before choosing Tim Walz, Kamala Harris had clinched the Democratic nomination through:",
+   "options": [
+    "A brokered convention vote",
+    "State primaries in August",
+    "A Supreme Court ruling",
+    "A virtual roll call of delegates ending 5 August 2024"
+   ],
+   "answer_index": 3,
+   "explanation": "Harris won about 99 percent of delegates in a virtual roll call that ended on 5 August 2024.",
+   "category": "international-current-affairs",
+   "topic": "US election",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-06",
+   "publication_date": "2024-08-06",
+   "source_url": "https://www.ap.org/news-highlights/elections/2024/harris-selects-minnesota-gov-tim-walz-as-running-mate-aiming-to-add-midwest-muscle-to-ticket/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Kamala Harris",
+    "Tim Walz"
+   ],
+   "source_note": "Checked against AP and Al Jazeera reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-907",
+   "record_type": "mcq",
+   "question": "Tim Walz was first elected governor of Minnesota in which year, and how old was he when chosen as running mate?",
+   "options": [
+    "2018; aged 60",
+    "2020; aged 62",
+    "2022; aged 58",
+    "2014; aged 55"
+   ],
+   "answer_index": 0,
+   "explanation": "Walz, aged 60 in August 2024, was first elected governor in 2018 and re-elected in 2022.",
+   "category": "international-current-affairs",
+   "topic": "US election",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-06",
+   "publication_date": "2024-08-06",
+   "source_url": "https://www.aljazeera.com/news/2024/8/6/kamala-harris-chooses-minnesota-governor-walz-as-running-mate-reports",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Tim Walz"
+   ],
+   "source_note": "Checked against Al Jazeera and AP reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-908",
+   "record_type": "mcq",
+   "question": "The global market sell-off of 5 August 2024 was driven mainly by:",
+   "options": [
+    "A Chinese property collapse that day",
+    "Weak US jobs data, a Bank of Japan rate rise and unwinding yen carry trades",
+    "An oil embargo",
+    "A eurozone debt default"
+   ],
+   "answer_index": 1,
+   "explanation": "Recession fears after weak US employment figures, the Bank of Japan's 31 July rate hike and the unwinding of yen-funded carry trades hit markets worldwide.",
+   "category": "international-economy",
+   "topic": "Global markets",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-05",
+   "publication_date": "2024-08-05",
+   "source_url": "https://www.thehindu.com/business/markets/japans-nikkei-225-index-plunges-124-as-world-markets-tremble-over-risks-to-the-us-economy/article68487441.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against The Hindu and Reuters reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-909",
+   "record_type": "mcq",
+   "question": "South Korea's Kospi index fell by about how much on 5 August 2024?",
+   "options": [
+    "1.2 percent",
+    "3.5 percent",
+    "8.8 percent",
+    "15 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "The Kospi dropped about 8.8 percent as Asian markets tumbled alongside Tokyo.",
+   "category": "international-economy",
+   "topic": "Global markets",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-05",
+   "publication_date": "2024-08-05",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240805-202848/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Reuters via Japan News and The Hindu reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-910",
+   "record_type": "mcq",
+   "question": "Under his August 2024 bail conditions in France, Pavel Durov was required to:",
+   "options": [
+    "Shut down Telegram",
+    "Pay 50 million euros",
+    "Leave France within a week",
+    "Stay in France and report to police twice a week"
+   ],
+   "answer_index": 3,
+   "explanation": "Durov was barred from leaving France and ordered to report to a police station twice weekly while the investigation continued.",
+   "category": "science-and-technology",
+   "topic": "Social media",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-28",
+   "publication_date": "2024-08-28",
+   "source_url": "https://gulfbusiness.com/en/2024/tech/telegram-founder-charges-paris/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Pavel Durov"
+   ],
+   "source_note": "Checked against Gulf Business report and other coverage."
+  },
+  {
+   "id": "ca-mcq-2024-08-911",
+   "record_type": "mcq",
+   "question": "China's final medal tally at Paris 2024 was:",
+   "options": [
+    "91 medals, including 40 gold and 27 silver",
+    "45 medals, including 20 gold",
+    "126 medals, including 44 gold",
+    "65 medals, including 14 gold"
+   ],
+   "answer_index": 0,
+   "explanation": "China finished second with 91 medals: 40 gold, 27 silver and 24 bronze.",
+   "category": "sports-current-affairs",
+   "topic": "Olympics",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-11",
+   "publication_date": "2024-08-11",
+   "source_url": "https://economictimes.indiatimes.com/news/international/us/paris-olympics-2024-medal-tally-final-usa-china-win-40-gold-each-france-japan-australia-spring-a-surprise/printarticle/112448356.cms",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Economic Times, NBC Olympics and Team USA reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-912",
+   "record_type": "mcq",
+   "question": "The Paris 2024 medal table was only settled by the final event, in which the United States beat France 67-66 in:",
+   "options": [
+    "Women's volleyball",
+    "Women's basketball",
+    "Men's handball",
+    "Women's water polo"
+   ],
+   "answer_index": 1,
+   "explanation": "The US women's basketball team's one-point win over France gave America its 40th gold, matching China and topping the table on silvers.",
+   "category": "sports-current-affairs",
+   "topic": "Olympics",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-11",
+   "publication_date": "2024-08-11",
+   "source_url": "https://www.tribuneindia.com/news/parisolympics2024/paris-olympics-2024-usa-pips-china-to-claim-top-spot-with-126-medals-india-finishes-71st/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Tribune India and NBC Olympics reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-913",
+   "record_type": "mcq",
+   "question": "During the 26 August 2024 Balochistan attacks, rail traffic with Quetta was suspended after militants damaged:",
+   "options": [
+    "Quetta station's signalling",
+    "A freight yard in Mastung",
+    "A railway bridge in Bolan district",
+    "A tunnel near Sibi"
+   ],
+   "answer_index": 2,
+   "explanation": "Blasts damaged a rail bridge in Bolan linking Quetta with the rest of Pakistan; six bodies were found nearby and Balochistan's chief minister put civilian deaths at 38.",
+   "category": "pakistan-current-affairs",
+   "topic": "Balochistan attacks",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-26",
+   "publication_date": "2024-08-26",
+   "source_url": "https://www.dawn.com/news/1854838",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sarfaraz Bugti"
+   ],
+   "source_note": "Checked against Dawn, Reuters and Daily Star reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-914",
+   "record_type": "mcq",
+   "question": "BLA, the group that claimed the August 2024 Balochistan attacks, stands for:",
+   "options": [
+    "Balochistan Labour Association",
+    "Baloch Liberation Alliance",
+    "Border Liberation Army",
+    "Balochistan Liberation Army"
+   ],
+   "answer_index": 3,
+   "explanation": "The Balochistan Liberation Army is the largest of several ethnic insurgent groups in Pakistan's biggest province by area.",
+   "category": "pakistan-current-affairs",
+   "topic": "Balochistan attacks",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-26",
+   "publication_date": "2024-08-26",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240827-207605/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Reuters via Japan News and Dawn reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-915",
+   "record_type": "mcq",
+   "question": "Who declared the Paris 2024 Paralympic Games open on 28 August 2024?",
+   "options": [
+    "French President Emmanuel Macron",
+    "IOC president Thomas Bach",
+    "IPC president Andrew Parsons",
+    "Paris mayor Anne Hidalgo"
+   ],
+   "answer_index": 0,
+   "explanation": "President Macron declared the Games open at Place de la Concorde; competition featured 549 medal events across 22 sports.",
+   "category": "sports-current-affairs",
+   "topic": "Paralympics",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-28",
+   "publication_date": "2024-08-28",
+   "source_url": "https://www.espn.ph/olympics/story/_/id/41031518/paralympics-open-paris-outdoor-ceremony",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Emmanuel Macron"
+   ],
+   "source_note": "Checked against ESPN, The Hindu and Xinhua reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-916",
+   "record_type": "mcq",
+   "question": "About how many Brazilians used X when its suspension was ordered in August 2024, and which regulator implemented it?",
+   "options": [
+    "100 million; the army",
+    "About 40 million; telecom regulator Anatel",
+    "1 million; the electoral court",
+    "5 million; the central bank"
+   ],
+   "answer_index": 1,
+   "explanation": "Roughly 40 million Brazilian users lost access as Anatel instructed internet providers to block the platform.",
+   "category": "international-current-affairs",
+   "topic": "Brazil",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-30",
+   "publication_date": "2024-08-30",
+   "source_url": "https://www.aljazeera.com/news/2024/8/31/brazil-moves-to-block-access-to-musks-x-amid-disinformation-row",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Elon Musk",
+    "Alexandre de Moraes"
+   ],
+   "source_note": "Checked against Al Jazeera and The Hindu reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-917",
+   "record_type": "mcq",
+   "question": "The August 2024 Voepass crash was Brazil's deadliest aviation accident since:",
+   "options": [
+    "A 1982 crash in Fortaleza",
+    "A 1996 crash in the Amazon",
+    "The 2007 TAM Airlines crash in Sao Paulo",
+    "The 2016 Chapecoense team crash in Colombia"
+   ],
+   "answer_index": 2,
+   "explanation": "It was Brazil's deadliest crash since TAM flight 3054 in July 2007, and the world's deadliest airline accident since the Yeti Airlines crash in Nepal in January 2023.",
+   "category": "important-events",
+   "topic": "Aviation accident",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-09",
+   "publication_date": "2024-08-09",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20240811-204362/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against AP via Japan News and Straits Times reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-918",
+   "record_type": "mcq",
+   "question": "Robert F. Kennedy Jr. said in August 2024 that he would remove his name from ballots in:",
+   "options": [
+    "All 50 states",
+    "Only New York",
+    "No states at all",
+    "About 10 battleground states"
+   ],
+   "answer_index": 3,
+   "explanation": "Kennedy said he would withdraw in about ten battleground states where he might spoil Trump's chances, while remaining on ballots elsewhere; his running mate was Nicole Shanahan.",
+   "category": "international-current-affairs",
+   "topic": "US election",
+   "month": 8,
+   "year": 2024,
+   "event_date": "2024-08-23",
+   "publication_date": "2024-08-23",
+   "source_url": "https://www.nprillinois.org/2024-08-23/robert-f-kennedy-suspends-his-independent-presidential-campaign-and-backs-trump",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Robert F. Kennedy Jr.",
+    "Nicole Shanahan",
+    "Donald Trump"
+   ],
+   "source_note": "Checked against NPR Illinois, Al Jazeera and Straits Times reports."
   }
  ]
 }

@@ -329,6 +329,388 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-06-905",
+   "record_type": "mcq",
+   "question": "Karol Nawrocki defeated which candidate in Poland's 2025 presidential runoff?",
+   "options": [
+    "Donald Tusk",
+    "Rafal Trzaskowski",
+    "Andrzej Duda",
+    "Slawomir Mentzen"
+   ],
+   "answer_index": 1,
+   "explanation": "Nawrocki won narrowly with about 50.89 percent.",
+   "category": "international-current-affairs",
+   "topic": "Poland election",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-01",
+   "publication_date": "2025-06-01",
+   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Karol Nawrocki"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-906",
+   "record_type": "mcq",
+   "question": "Lee Jae-myung won South Korea's June 2025 election with about what share of the vote?",
+   "options": [
+    "41.2 percent",
+    "49.4 percent",
+    "58.0 percent",
+    "65.6 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Kim Moon-soo finished second with about 41.15 percent.",
+   "category": "international-current-affairs",
+   "topic": "South Korea election",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-03",
+   "publication_date": "2025-06-03",
+   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Lee Jae-myung"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-907",
+   "record_type": "mcq",
+   "question": "How many votes did Annalena Baerbock receive in the UN General Assembly presidential election?",
+   "options": [
+    "88",
+    "120",
+    "167",
+    "193"
+   ],
+   "answer_index": 2,
+   "explanation": "She won the secret ballot demanded by Russia.",
+   "category": "international-organizations",
+   "topic": "UN General Assembly",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-02",
+   "publication_date": "2025-06-02",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Annalena Baerbock"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-908",
+   "record_type": "mcq",
+   "question": "Annalena Baerbock succeeded which president of the UN General Assembly?",
+   "options": [
+    "Philemon Yang of Cameroon",
+    "Csaba Korosi of Hungary",
+    "Abdulla Shahid of Maldives",
+    "Dennis Francis of Trinidad and Tobago"
+   ],
+   "answer_index": 0,
+   "explanation": "She took over at the start of the 80th session in September 2025.",
+   "category": "international-organizations",
+   "topic": "UN General Assembly",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-02",
+   "publication_date": "2025-06-02",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Annalena Baerbock",
+    "Philemon Yang"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-909",
+   "record_type": "mcq",
+   "question": "The Hague NATO summit of June 2025 was the first summit for which secretary general?",
+   "options": [
+    "Jens Stoltenberg",
+    "Mark Rutte",
+    "Anders Fogh Rasmussen",
+    "Jaap de Hoop Scheffer"
+   ],
+   "answer_index": 1,
+   "explanation": "Rutte, a former Dutch prime minister, hosted in his home city.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-24",
+   "publication_date": "2025-06-24",
+   "source_url": "https://en.wikipedia.org/wiki/2025_The_Hague_NATO_summit",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mark Rutte"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-910",
+   "record_type": "mcq",
+   "question": "How many people were on board Air India flight AI171 when it crashed in June 2025?",
+   "options": [
+    "230",
+    "242",
+    "260",
+    "279"
+   ],
+   "answer_index": 1,
+   "explanation": "There were 230 passengers and 12 crew; one passenger survived.",
+   "category": "important-events",
+   "topic": "Air India crash",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-12",
+   "publication_date": "2025-06-12",
+   "source_url": "https://www.thehindubusinessline.com/economy/logistics/air-india-flight-ai171-ahmedabad-crash-241-dead/article69689728.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-911",
+   "record_type": "mcq",
+   "question": "Carlos Alcaraz beat which player in the 2025 French Open men's final?",
+   "options": [
+    "Novak Djokovic",
+    "Lorenzo Musetti",
+    "Jannik Sinner",
+    "Alexander Zverev"
+   ],
+   "answer_index": 2,
+   "explanation": "Alcaraz came back from two sets down against the world number one.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-08",
+   "publication_date": "2025-06-08",
+   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz",
+    "Jannik Sinner"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-912",
+   "record_type": "mcq",
+   "question": "Coco Gauff's 2025 French Open title was which Grand Slam singles title of her career?",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "answer_index": 1,
+   "explanation": "Her first major was the 2023 US Open.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-07",
+   "publication_date": "2025-06-07",
+   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Coco Gauff"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-913",
+   "record_type": "mcq",
+   "question": "Who chaired the National Assembly session that passed the Finance Bill 2025 on 26 June?",
+   "options": [
+    "Yousaf Raza Gilani",
+    "Ayaz Sadiq",
+    "Asad Qaiser",
+    "Raja Pervaiz Ashraf"
+   ],
+   "answer_index": 1,
+   "explanation": "Speaker Ayaz Sadiq presided over the clause-by-clause vote.",
+   "category": "pakistan-current-affairs",
+   "topic": "Parliament and legislation",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-26",
+   "publication_date": "2025-06-26",
+   "source_url": "https://tribune.com.pk/story/2552813/budget-2025-26-sails-through-na-with-sweeping-tax-reforms",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ayaz Sadiq"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-914",
+   "record_type": "mcq",
+   "question": "The three judges whose transfer to the Islamabad High Court was upheld came from the high courts of Lahore, Sindh and where?",
+   "options": [
+    "Peshawar",
+    "Balochistan",
+    "Azad Kashmir",
+    "Gilgit-Baltistan"
+   ],
+   "answer_index": 1,
+   "explanation": "Justice Muhammad Asif was transferred from the Balochistan High Court.",
+   "category": "pakistan-current-affairs",
+   "topic": "Judiciary",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-19",
+   "publication_date": "2025-06-19",
+   "source_url": "https://www.dawn.com/news/1918332",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-915",
+   "record_type": "mcq",
+   "question": "Who co-chaired the Pakistan-UAE Joint Ministerial Commission for the UAE in June 2025?",
+   "options": [
+    "Sheikh Abdullah bin Zayed Al Nahyan",
+    "Mohamed bin Zayed Al Nahyan",
+    "Khaled bin Mohamed Al Nahyan",
+    "Anwar Gargash"
+   ],
+   "answer_index": 0,
+   "explanation": "Ishaq Dar co-chaired for Pakistan.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-UAE relations",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-24",
+   "publication_date": "2025-06-24",
+   "source_url": "https://www.pakistantoday.com.pk/2025/06/25/pakistan-uae-sign-mou-on-mutual-exemption-of-entry-visa-requirements",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ishaq Dar"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-916",
+   "record_type": "mcq",
+   "question": "Pakistan's goods exports in June 2025 were about what?",
+   "options": [
+    "$2.43 billion",
+    "$2.60 billion",
+    "$4.99 billion",
+    "$5.48 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Exports rose about 7 percent year-on-year in June.",
+   "category": "pakistan-economy",
+   "topic": "Trade",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-917",
+   "record_type": "mcq",
+   "question": "Pakistan's goods imports in June 2025 were about what?",
+   "options": [
+    "$2.60 billion",
+    "$3.41 billion",
+    "$4.99 billion",
+    "$5.48 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Imports fell month-on-month but were higher than a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "Trade",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-918",
+   "record_type": "mcq",
+   "question": "Pakistan's primary surplus in July-April FY25 reached what share of GDP?",
+   "options": [
+    "1.5 percent",
+    "3.2 percent",
+    "4.5 percent",
+    "5.0 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "The fiscal deficit narrowed to 3.2 percent of GDP in the same period.",
+   "category": "pakistan-economy",
+   "topic": "Fiscal policy",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.finance.gov.pk/economic/economic_outlook_june2025.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-919",
+   "record_type": "mcq",
+   "question": "Pakistan beat Bangladesh in the third T20I on 1 June 2025 by how many wickets?",
+   "options": [
+    "3 wickets",
+    "5 wickets",
+    "7 wickets",
+    "9 wickets"
+   ],
+   "answer_index": 2,
+   "explanation": "Mohammad Haris's century powered the chase of 197.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-01",
+   "publication_date": "2025-06-01",
+   "source_url": "https://www.dawn.com/news/1914787",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mohammad Haris"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
   }
  ]
 }

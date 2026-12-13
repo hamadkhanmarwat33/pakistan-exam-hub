@@ -160,6 +160,98 @@
     }
    ],
    "topic": "Football"
+  },
+  {
+   "id": "ca-2025-03-902",
+   "headline": "Myanmar's 7.7 magnitude earthquake of 28 March 2025",
+   "explanation": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
+   "summary": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
+   "category": "climate-and-environment",
+   "topic": "Myanmar earthquake",
+   "event_date": "2025-03-28",
+   "publication_date": "2025-03-28",
+   "key_facts": [
+    "Magnitude 7.7, depth about 10 km, on 28 March 2025.",
+    "Epicentre about 19 km north-west of Mandalay.",
+    "A 6.4 magnitude aftershock followed minutes later.",
+    "Emergency declared in six areas including Sagaing and Mandalay."
+   ],
+   "exam_relevance": "Natural disasters, fault lines and disaster management are asked in geography and current affairs papers.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Buildings and bridges collapsed across central Myanmar, including the old Sagaing Bridge, while aftershocks and damaged roads hampered rescue work. Thailand also reported deaths and missing workers at Bangkok construction sites."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The disaster exposed seismic risk along the Sagaing Fault and the vulnerability of distant high-rise buildings on soft soil, a key disaster-management lesson for the region."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "AHA Centre situation update",
+     "url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf"
+    },
+    {
+     "title": "Earthquake report",
+     "url": "https://www.dawn.com/news/1900847"
+    }
+   ],
+   "source_url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-03-903",
+   "headline": "Mark Carney becomes Canada's prime minister in March 2025",
+   "explanation": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
+   "summary": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
+   "category": "important-appointments",
+   "topic": "Canada government",
+   "event_date": "2025-03-14",
+   "publication_date": "2025-03-14",
+   "key_facts": [
+    "Carney won the Liberal leadership on 9 March 2025 with 85.9 percent.",
+    "He became the 24th prime minister on 14 March 2025.",
+    "He had headed the Bank of Canada and the Bank of England.",
+    "He called an election on 23 March for 28 April 2025."
+   ],
+   "exam_relevance": "Leadership changes in major democracies and Canada-United States relations are relevant international current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Governor General Mary Simon invited Carney to form the 30th Canadian Ministry. He had never held elected office before becoming prime minister, an unprecedented path in Canadian politics."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Carney took office amid a tariff dispute with the United States, making his central-banking experience central to Canada's economic response."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Premiership of Mark Carney",
+     "url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney"
+    },
+    {
+     "title": "Carney wins Liberal leadership",
+     "url": "https://canadaspotlight.com/2025/03/09/mark-carney-wins-liberal-leadership-2025/"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   }
  ]
 }

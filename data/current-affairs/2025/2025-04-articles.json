@@ -106,6 +106,98 @@
     }
    ],
    "topic": "Trade"
+  },
+  {
+   "id": "ca-2025-04-003",
+   "headline": "Canada's April 2025 election returns a Liberal minority government",
+   "explanation": "Canada voted on 28 April 2025 in an early federal election. Mark Carney's Liberals won 169 of 343 seats with 43.8 percent of the vote, three short of a majority, while Pierre Poilievre's Conservatives won 144 seats and Poilievre lost his own Carleton seat.",
+   "summary": "Canada voted on 28 April 2025 in an early federal election. Mark Carney's Liberals won 169 of 343 seats with 43.8 percent of the vote, three short of a majority, while Pierre Poilievre's Conservatives won 144 seats and Poilievre lost his own Carleton seat.",
+   "category": "international-current-affairs",
+   "topic": "Canada election",
+   "event_date": "2025-04-28",
+   "publication_date": "2025-04-28",
+   "key_facts": [
+    "Election held 28 April 2025 for 343 House of Commons seats.",
+    "Liberals won 169 seats; 172 were needed for a majority.",
+    "Conservatives won 144 seats with 41.3 percent of the vote.",
+    "Bloc Quebecois won 22 seats and the NDP seven."
+   ],
+   "exam_relevance": "Electoral systems, minority governments and North American politics are useful for comparative politics and current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Liberals won a fourth consecutive term but only a minority, needing support from smaller parties. Carney himself was elected from Nepean in his first parliamentary contest."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The campaign was dominated by United States tariffs and annexation threats, showing how foreign pressure can reshape a domestic election."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "IPU Parline Canada election",
+     "url": "https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428/"
+    },
+    {
+     "title": "House of Commons Library briefing",
+     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10244"
+    }
+   ],
+   "source_url": "https://data.ipu.org/parliament/CA/CA-LC01/election/CA-LC01-E20250428/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-04-004",
+   "headline": "Expo 2025 opens in Osaka under a future-society theme",
+   "explanation": "Expo 2025 Osaka Kansai opened to the public on 13 April 2025 on Yumeshima Island in Osaka Bay. Organised under the theme Designing Future Society for Our Lives, it ran for 184 days until 13 October 2025 with subthemes of Saving, Empowering and Connecting Lives.",
+   "summary": "Expo 2025 Osaka Kansai opened to the public on 13 April 2025 on Yumeshima Island in Osaka Bay. Organised under the theme Designing Future Society for Our Lives, it ran for 184 days until 13 October 2025 with subthemes of Saving, Empowering and Connecting Lives.",
+   "category": "summits-and-conferences",
+   "topic": "Expo 2025",
+   "event_date": "2025-04-13",
+   "publication_date": "2025-04-13",
+   "key_facts": [
+    "Opened to the public on 13 April 2025; ceremony on 12 April.",
+    "Theme: Designing Future Society for Our Lives.",
+    "Venue: Yumeshima Island, Osaka.",
+    "Duration: 184 days, to 13 October 2025."
+   ],
+   "exam_relevance": "International exhibitions, sustainable development and Japan's role in Asia are relevant to current affairs and geography.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pavilions were arranged in three districts reflecting the subthemes, presenting ideas on health, empowerment and connection as a people's living lab for future society."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "World Expos showcase technology and sustainable development goals, and Osaka's return as host linked the event to the legacy of Expo 1970."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "BIE: world convenes in Japan",
+     "url": "https://bie-paris.org/site/en/news-announcements/world-expo/the-world-convenes-in-japan-for-expo-2025-osaka-kansai"
+    },
+    {
+     "title": "Expo 2025 overview",
+     "url": "https://www.gov-online.go.jp/hlj/en/february_2025/february_2025-08.html"
+    }
+   ],
+   "source_url": "https://bie-paris.org/site/en/news-announcements/world-expo/the-world-convenes-in-japan-for-expo-2025-osaka-kansai",
+   "verification_status": "L1_OFFICIAL",
+   "month": 4,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   }
  ]
 }

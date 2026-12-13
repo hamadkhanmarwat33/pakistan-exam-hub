@@ -109,6 +109,118 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-2026-01-003",
+   "record_type": "article",
+   "headline": "US forces capture Venezuela's President Maduro in a night raid on Caracas",
+   "explanation": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
+   "summary": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "event_date": "2026-01-03",
+   "publication_date": "2026-01-03",
+   "month": 1,
+   "year": 2026,
+   "key_facts": [
+    "Capture in Caracas on 3 January 2026; codename Operation Absolute Resolve",
+    "About 150 aircraft took part, launched from 20 bases",
+    "Maduro and Cilia Flores flown to New York to face charges",
+    "Delcy Rodriguez sworn in as interim president on 5 January 2026"
+   ],
+   "exam_relevance": "A major world event for international relations papers: dates, codename, charges and the interim successor are all testable.",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452"
+    }
+   ],
+   "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "maduro-capture-2026",
+   "topic": "maduro-capture-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "US forces disabled Venezuelan air defences and landed helicopters at Maduro's compound at about 2 a.m. local time. President Donald Trump said the United States would 'run' Venezuela until a transition of power, a claim that drew strong reactions across Latin America and legal questions at home, since Congress had not authorised the action."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "It was the most assertive US regime-change action since the 2003 invasion of Iraq and came exactly 36 years after Panama's Manuel Noriega surrendered to US forces. Cuba said 32 of its personnel died during the operation."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember the chain: 3 January capture, Absolute Resolve, USS Iwo Jima, New York charges, and Delcy Rodriguez as interim president from 5 January."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Nicolas Maduro",
+    "Cilia Flores",
+    "Delcy Rodriguez"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-01-004",
+   "record_type": "article",
+   "headline": "Pakistan and China launch CPEC 2.0 and 75th anniversary celebrations in Beijing",
+   "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
+   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-China Relations",
+   "event_date": "2026-01-04",
+   "publication_date": "2026-01-04",
+   "month": 1,
+   "year": 2026,
+   "key_facts": [
+    "Seventh strategic dialogue held in Beijing on 4 January 2026",
+    "Dar was the first foreign minister received by China in 2026",
+    "75th anniversary of diplomatic relations marked in 2026",
+    "CPEC 2.0 to focus on industry, agriculture and mining",
+    "Next round to be held in Islamabad"
+   ],
+   "exam_relevance": "Core Pakistan-China material for CSS/PMS: round number, anniversary, CPEC 2.0 sectors and the next venue.",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm"
+    }
+   ],
+   "source_url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-china-dialogue-jan-2026",
+   "topic": "pakistan-china-dialogue-jan-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The joint communique covered political, defence, economic and people-to-people cooperation. Both sides pressed the Afghan Taliban for verifiable action against terrorism and reaffirmed an action plan for a closer community with a shared future for 2025-2029."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Starting China's diplomatic year with Pakistan signalled the weight Beijing gives the partnership, while CPEC 2.0 shifts the corridor from infrastructure toward production sectors."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Pair the facts: seventh round, Beijing, 4 January, 75th anniversary, CPEC 2.0, next round Islamabad."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ishaq Dar",
+    "Wang Yi"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
   }
  ]
 }

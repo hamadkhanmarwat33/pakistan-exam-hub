@@ -145,9 +145,13 @@ def find_duplicate_groups(records):
                 # passage vs presidential assent, both "21 October 2024").
                 # It only counts together with similar wording + same
                 # answer, which the branch above already covers.
+                # Same person + same date alone is NOT a duplicate either:
+                # distinct facts about one event (who won / vote share;
+                # sworn-in date / term end year) are separate records.
+                # Require the same answer as well.
                 pi = {normalise(p) for p in ri.get("personalities") or []}
                 pj = {normalise(p) for p in rj.get("personalities") or []}
-                if pi & pj:
+                if pi & pj and norm_ans[i] and norm_ans[i] == norm_ans[j]:
                     union(i, j, "same_date_personality", reasons)
     groups = {}
     for i in range(n):

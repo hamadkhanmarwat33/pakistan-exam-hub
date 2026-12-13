@@ -206,6 +206,109 @@
     }
    ],
    "topic": "Polio in Pakistan 2024"
+  },
+  {
+   "id": "ca-2024-12-903",
+   "record_type": "article",
+   "headline": "Notre Dame Cathedral reopens",
+   "explanation": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration.",
+   "summary": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof.",
+   "category": "important-events",
+   "subcategory": "International Events",
+   "event_date": "2024-12-07",
+   "publication_date": "2024-12-07",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Reopened 7 December 2024",
+    "The fire was in 2019",
+    "First service since the blaze"
+   ],
+   "exam_relevance": "Pair the 2019 fire with the December 2024 reopening.",
+   "source_links": [
+    {
+     "title": "Reopening ceremony report",
+     "url": "https://mospat.ru/en/news/92604/pdf/"
+    },
+    {
+     "title": "December 2024 chronology",
+     "url": "http://gopherpedia.com/gopherpedia.com//2024"
+    }
+   ],
+   "source_url": "https://mospat.ru/en/news/92604/pdf/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "notre-dame-reopening-2024",
+   "topic": "Notre Dame reopening",
+   "original_or_authorized": "original",
+   "source_note": "Researched and written in own words from the linked sources.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Reopened 7 December 2024\n• The fire was in 2019\n• First service since the blaze"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Pair the 2019 fire with the December 2024 reopening."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-12-904",
+   "record_type": "article",
+   "headline": "Gukesh becomes youngest world chess champion",
+   "explanation": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985.",
+   "summary": "India's D.",
+   "category": "sports-current-affairs",
+   "event_date": "2024-12-12",
+   "publication_date": "2024-12-12",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Gukesh won at age 18",
+    "Final score 7.5-6.5 against Ding Liren",
+    "Match played in Singapore, decided 12 December 2024"
+   ],
+   "exam_relevance": "Record questions ask the age, the opponent and whose record fell.",
+   "source_links": [
+    {
+     "title": "DD News report",
+     "url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/"
+    },
+    {
+     "title": "India Today report",
+     "url": "https://www.indiatodayne.in:443/sport/story/indias-d-gukesh-becomes-youngest-world-chess-champion-at-18-dethrones-ding-liren-1136791-2024-12-12"
+    }
+   ],
+   "source_url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "gukesh-world-chess-champion-2024",
+   "topic": "World Chess Championship",
+   "original_or_authorized": "original",
+   "source_note": "Researched and written in own words from the linked sources.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Gukesh won at age 18\n• Final score 7.5-6.5 against Ding Liren\n• Match played in Singapore, decided 12 December 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Record questions ask the age, the opponent and whose record fell."
+    }
+   ]
   }
  ]
 }

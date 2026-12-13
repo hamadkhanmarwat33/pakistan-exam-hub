@@ -329,6 +329,378 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-08-905",
+   "record_type": "mcq",
+   "question": "Punjab's August 2025 flooding was described as the worst in nearly how long?",
+   "options": [
+    "Ten years",
+    "Twenty years",
+    "Four decades",
+    "A century"
+   ],
+   "answer_index": 2,
+   "explanation": "All three eastern rivers reached exceptionally high levels together.",
+   "category": "climate-and-environment",
+   "topic": "Punjab floods",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-30",
+   "publication_date": "2025-08-30",
+   "source_url": "https://reliefweb.int/report/pakistan/pakistan-monsoon-floods-2025-flash-update-5-02-september-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-906",
+   "record_type": "mcq",
+   "question": "How many villages were inundated in Punjab's August 2025 floods?",
+   "options": [
+    "About 500",
+    "About 1,000",
+    "More than 2,000",
+    "More than 10,000"
+   ],
+   "answer_index": 2,
+   "explanation": "Over two million people were affected across the province.",
+   "category": "climate-and-environment",
+   "topic": "Punjab floods",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-30",
+   "publication_date": "2025-08-30",
+   "source_url": "https://reliefweb.int/report/pakistan/pakistan-monsoon-floods-2025-flash-update-5-02-september-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-907",
+   "record_type": "mcq",
+   "question": "IPC famine classification places an area in which phase?",
+   "options": [
+    "Phase 3",
+    "Phase 4",
+    "Phase 5",
+    "Phase 2"
+   ],
+   "answer_index": 2,
+   "explanation": "Phase 5 denotes catastrophic food insecurity.",
+   "category": "international-current-affairs",
+   "topic": "Gaza famine",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-22",
+   "publication_date": "2025-08-22",
+   "source_url": "https://www.thenewhumanitarian.org/news/2025/08/22/gaza-famine-civilian-deaths-sudan-gold-morocco-shrinking-oases-cheat-sheet",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-908",
+   "record_type": "mcq",
+   "question": "The Washington talks of 18 August 2025 followed Trump's meeting with Putin where?",
+   "options": [
+    "Anchorage, Alaska",
+    "Geneva, Switzerland",
+    "Riyadh, Saudi Arabia",
+    "Istanbul, Turkiye"
+   ],
+   "answer_index": 0,
+   "explanation": "European leaders joined Zelenskyy at the White House.",
+   "category": "international-relations",
+   "topic": "Ukraine diplomacy",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-18",
+   "publication_date": "2025-08-18",
+   "source_url": "https://kyivindependent.com/once-a-top-backer-poland-fades-from-ukraine-peace-talks-amid-domestic-turmoil",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "Vladimir Putin"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-909",
+   "record_type": "mcq",
+   "question": "Pakistan's goods trade deficit in August 2025 was about what?",
+   "options": [
+    "$437 million",
+    "$2.48 billion",
+    "$4.98 billion",
+    "$5.11 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Exports of $2.51 billion trailed imports of $4.98 billion.",
+   "category": "pakistan-economy",
+   "topic": "Trade",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-31",
+   "publication_date": "2025-08-31",
+   "source_url": "https://dunyanews.tv/amp/english/907243.php",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-910",
+   "record_type": "mcq",
+   "question": "Remittances in July-August FY26 totalled about what?",
+   "options": [
+    "$3.14 billion",
+    "$5.94 billion",
+    "$6.35 billion",
+    "$38.3 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Inflows rose about 7 percent year-on-year.",
+   "category": "pakistan-economy",
+   "topic": "Remittances",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-31",
+   "publication_date": "2025-08-31",
+   "source_url": "https://dunyanews.tv/amp/english/907243.php",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-911",
+   "record_type": "mcq",
+   "question": "Mohammed Siraj ended the 2025 England series with how many wickets?",
+   "options": [
+    "17",
+    "19",
+    "23",
+    "27"
+   ],
+   "answer_index": 2,
+   "explanation": "He was the leading wicket-taker on either side.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-04",
+   "publication_date": "2025-08-04",
+   "source_url": "https://www.thenews.com.pk/latest/1333138-india-beat-england-by-six-runs-in-fifth-test-thriller",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mohammed Siraj"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-912",
+   "record_type": "mcq",
+   "question": "India's six-run win at The Oval surpassed which previous narrowest Test win?",
+   "options": [
+    "13 runs against Australia in Mumbai, 2004",
+    "10 runs against England in 1971",
+    "16 runs against South Africa in 2006",
+    "8 runs against New Zealand in 1969"
+   ],
+   "answer_index": 0,
+   "explanation": "The Oval win became India's tightest Test victory by runs.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-04",
+   "publication_date": "2025-08-04",
+   "source_url": "https://www.thenews.com.pk/latest/1333138-india-beat-england-by-six-runs-in-fifth-test-thriller",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-913",
+   "record_type": "mcq",
+   "question": "Karol Nawrocki was sworn in as Poland's president for a term of how long?",
+   "options": [
+    "Four years",
+    "Five years",
+    "Six years",
+    "Seven years"
+   ],
+   "answer_index": 1,
+   "explanation": "He also assumed command of the armed forces.",
+   "category": "important-appointments",
+   "topic": "Poland presidency",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-06",
+   "publication_date": "2025-08-06",
+   "source_url": "https://en.bbn.gov.pl/en/news/901,The-swearing-in-of-Karol-Nawrocki-President-of-the-Republic-of-Poland.html",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Karol Nawrocki"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-914",
+   "record_type": "mcq",
+   "question": "How many countries took part in the Geneva plastics treaty session of August 2025?",
+   "options": [
+    "96",
+    "124",
+    "184",
+    "193"
+   ],
+   "answer_index": 2,
+   "explanation": "Neither draft text won support as a basis for negotiation.",
+   "category": "climate-and-environment",
+   "topic": "Plastics treaty",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-15",
+   "publication_date": "2025-08-15",
+   "source_url": "https://www.barchart.com/story/news/34183014/no-end-in-sight-to-plastic-pollution-crisis-as-treaty-negotiations-in-geneva-fail",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-915",
+   "record_type": "mcq",
+   "question": "Who chaired the plastics treaty negotiating committee in Geneva?",
+   "options": [
+    "Luis Vayas Valdivieso",
+    "Inger Andersen",
+    "Antonio Guterres",
+    "Mukhtar Babayev"
+   ],
+   "answer_index": 0,
+   "explanation": "His two draft texts were both rejected by delegates.",
+   "category": "climate-and-environment",
+   "topic": "Plastics treaty",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-15",
+   "publication_date": "2025-08-15",
+   "source_url": "https://www.barchart.com/story/news/34183014/no-end-in-sight-to-plastic-pollution-crisis-as-treaty-negotiations-in-geneva-fail",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Luis Vayas Valdivieso"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-916",
+   "record_type": "mcq",
+   "question": "The KSE-100's record close on 1 August 2025 followed a US tariff rate on Pakistani exports of what?",
+   "options": [
+    "10 percent",
+    "19 percent",
+    "29 percent",
+    "50 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "The rate was cut from an earlier 29 percent.",
+   "category": "pakistan-economy",
+   "topic": "Stock market",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-01",
+   "publication_date": "2025-08-01",
+   "source_url": "https://tribune.com.pk/story/2559225/psx-soars-to-record-high-above-141k?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-917",
+   "record_type": "mcq",
+   "question": "The KSE-100 closed August 2025 at what level?",
+   "options": [
+    "141,035 points",
+    "147,344 points",
+    "148,618 points",
+    "150,591 points"
+   ],
+   "answer_index": 2,
+   "explanation": "It gained over 9,200 points during the month.",
+   "category": "pakistan-economy",
+   "topic": "Stock market",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-29",
+   "publication_date": "2025-08-29",
+   "source_url": "https://tribune.com.pk/story/2564232/bourse-ends-august-on-high-note",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-918",
+   "record_type": "mcq",
+   "question": "Pakistan's primary income deficit in August 2025 was about what?",
+   "options": [
+    "$437 million",
+    "$562 million",
+    "$680 million",
+    "$1.49 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "It widened from $562 million a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "External account",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-31",
+   "publication_date": "2025-08-31",
+   "source_url": "https://tribune.com.pk/story/2567703/external-account-deficit-widens",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-08-919",
+   "record_type": "mcq",
+   "question": "Which two England batters scored centuries in the Oval run chase of August 2025?",
+   "options": [
+    "Joe Root and Harry Brook",
+    "Ben Duckett and Zak Crawley",
+    "Ollie Pope and Jamie Smith",
+    "Ben Stokes and Chris Woakes"
+   ],
+   "answer_index": 0,
+   "explanation": "Root made 105 and Brook 111 in a 195-run stand.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 8,
+   "year": 2025,
+   "event_date": "2025-08-04",
+   "publication_date": "2025-08-04",
+   "source_url": "https://www.ap.org/news-highlights/spotlights/2025/india-wins-test-series-finale-by-6-runs-against-england-in-oval-classic/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Joe Root",
+    "Harry Brook"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
   }
  ]
 }

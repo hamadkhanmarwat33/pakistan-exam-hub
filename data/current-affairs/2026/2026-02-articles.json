@@ -110,6 +110,116 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-2026-02-003",
+   "record_type": "article",
+   "headline": "BNP sweeps Bangladesh election as Tarique Rahman returns to power",
+   "explanation": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
+   "summary": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "event_date": "2026-02-12",
+   "publication_date": "2026-02-12",
+   "month": 2,
+   "year": 2026,
+   "key_facts": [
+    "Election held 12 February 2026 for the 13th Jatiya Sangsad",
+    "BNP 209 seats alone, 212 with allies; Jamaat-e-Islami 68",
+    "Turnout about 59-60 percent of over 127 million voters",
+    "Tarique Rahman sworn in as prime minister on 17 February 2026",
+    "July Charter referendum passed alongside the election"
+   ],
+   "exam_relevance": "South Asia politics is a staple of CSS/PMS papers: seat counts, turnout, the referendum and the new prime minister all matter.",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html"
+    }
+   ],
+   "source_url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "bangladesh-election-2026",
+   "topic": "bangladesh-election-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The National Citizen Party, formed by leaders of the 2024 student movement, won only six of the 30 seats it contested as part of the Jamaat-led alliance. Results for two Chattogram seats were withheld on court orders."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The result ended nearly two decades out of power for the BNP and gave it the numbers to amend the constitution, while Jamaat entered parliament as the main opposition for the first time."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember 209, 212, 68 and 17 February, and that the Awami League did not contest this election."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Tarique Rahman"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-02-004",
+   "record_type": "article",
+   "headline": "Pakistan declares open war on Afghan Taliban and launches Operation Ghazab Lil Haq",
+   "explanation": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
+   "summary": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "event_date": "2026-02-27",
+   "publication_date": "2026-02-27",
+   "month": 2,
+   "year": 2026,
+   "key_facts": [
+    "Afghan attacks on border posts on the night of 26 February 2026",
+    "Pakistani airstrikes on Kabul, Kandahar and Paktia on 27 February",
+    "Operation named Ghazab Lil Haq",
+    "Khawaja Asif declared 'open war' with Afghanistan",
+    "Casualty claims by both sides conflicted and were not independently verified"
+   ],
+   "exam_relevance": "Pakistan-Afghanistan relations and the Durand Line are recurring exam themes; the operation name and dates are key facts.",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true"
+    }
+   ],
+   "source_url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "operation-ghazab-lil-haq",
+   "topic": "operation-ghazab-lil-haq",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan said the operation answered unprovoked aggression; the Taliban said their attacks retaliated for the 22 February Pakistani strikes on alleged militant hideouts in the border areas."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "It was the most sustained cross-border conflict since the Taliban returned to power in 2021, and it pushed the 2,611 km Durand Line dispute back to the centre of regional politics."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Pair Ghazab Lil Haq with 27 February 2026 and Khawaja Asif's 'open war' statement; treat casualty numbers as claims, not settled facts."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Khawaja Asif"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
   }
  ]
 }

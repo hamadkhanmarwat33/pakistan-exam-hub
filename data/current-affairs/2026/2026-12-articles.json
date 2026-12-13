@@ -153,6 +153,106 @@
    "updated_date": null,
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2026-12-01",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Pakistan and Russia exchanged 16 agreements and memoranda of understanding on 1 December 2026 during Prime Minister Shehbaz Sharif's visit, covering pharmaceuticals, transport and railways, digitisation, energy and space technology, solar manufacturing, environment, culture and sports. The package included an intergovernmental agreement on peaceful exploration and use of outer space.",
+   "headline": "Pakistan and Russia exchange 16 agreements during Moscow visit",
+   "id": "ca-2026-12-902",
+   "key_facts": [
+    "Agreements exchanged: 16",
+    "Date: 1 December 2026",
+    "Includes a peaceful outer-space pact",
+    "Fields: energy, railways, IT, pharma, space"
+   ],
+   "month": 12,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Pakistan and Russia exchanged 16 agreements and memoranda of understanding on 1 December 2026 during Prime Minister Shehbaz Sharif's visit, covering pharmaceuticals, transport and railways, digitisation, energy and space technology, solar manufacturing, environment, culture and sports. The package included an intergovernmental agreement on peaceful exploration and use of outer space.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Agreements exchanged: 16\n• Date: 1 December 2026\n• Includes a peaceful outer-space pact\n• Fields: energy, railways, IT, pharma, space",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://spasht.herpenzatechnologies.in/story/russia-pakistan-space-pact-india-analysts-no-strategic-shift"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://spasht.herpenzatechnologies.in/story/russia-pakistan-space-pact-india-analysts-no-strategic-shift",
+   "subcategory": "Bilateral Relations",
+   "subject_slug": "current-affairs",
+   "summary": "The two countries exchanged 16 agreements and MoUs on 1 December 2026.",
+   "topic": "Pakistan Russia agreements 2026",
+   "topic_slug": "pakistan-russia-agreements-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
+  },
+  {
+   "category": "international-current-affairs",
+   "event_date": "2026-12-12",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Powerful explosions ripped through a state-owned explosives factory in Baric, a Belgrade suburb, in the early hours of 12 December 2026, killing 11 people and injuring more than 1,700. The blasts shattered windows and doors across the area and forced evacuations, while Bulgaria offered to treat injured Serbians and the EU offered help.",
+   "headline": "Explosions at Serbian explosives factory kill 11, injure over 1,700",
+   "id": "ca-2026-12-903",
+   "key_facts": [
+    "Date: 12 December 2026, Baric near Belgrade",
+    "11 killed, over 1,700 injured",
+    "State-owned explosives factory",
+    "Bulgaria and EU offered assistance"
+   ],
+   "month": 12,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Powerful explosions ripped through a state-owned explosives factory in Baric, a Belgrade suburb, in the early hours of 12 December 2026, killing 11 people and injuring more than 1,700. The blasts shattered windows and doors across the area and forced evacuations, while Bulgaria offered to treat injured Serbians and the EU offered help.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Date: 12 December 2026, Baric near Belgrade\n• 11 killed, over 1,700 injured\n• State-owned explosives factory\n• Bulgaria and EU offered assistance",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.newsbytesapp.com/news/world"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://www.newsbytesapp.com/news/world",
+   "subcategory": "Global Politics",
+   "subject_slug": "current-affairs",
+   "summary": "A series of blasts at Baric near Belgrade on 12 December 2026 caused mass casualties.",
+   "topic": "Serbia explosives factory blast",
+   "topic_slug": "serbia-explosives-factory-blast",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

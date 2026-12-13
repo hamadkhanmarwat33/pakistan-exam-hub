@@ -138,6 +138,94 @@
    ],
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-2025-11-902",
+   "record_type": "article",
+   "headline": "IMF governance diagnostic warns of state capture in Pakistan",
+   "explanation": "The IMF's Governance and Corruption Diagnostic Assessment for Pakistan, published in November 2025, described corruption as persistent and corrosive and warned of state capture by a narrow elite. The 186-page report made 15 priority recommendations and estimated governance reforms could raise GDP by 5 to 6.5 percent over five years.",
+   "summary": "The IMF's Governance and Corruption Diagnostic Assessment for Pakistan, published in November 2025, described corruption as persistent and corrosive and warned of state capture by a narrow elite. The 186-page report made 15 priority recommendations and estimated governance reforms could raise GDP by 5 to 6.5 percent over five years.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2025-11-19",
+   "publication_date": "2025-11-19",
+   "month": 11,
+   "year": 2025,
+   "key_facts": [
+    "186-page diagnostic published on 19 November 2025.",
+    "15 priority reform recommendations.",
+    "Potential GDP gain of 5 to 6.5 percent over five years."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.imf.org/en/publications/technical-assistance-reports/issues/2025/11/20/pakistan-technical-assistance-report-governance-and-corruption-diagnostic-assessment-571967"
+    }
+   ],
+   "source_url": "https://www.imf.org/en/publications/technical-assistance-reports/issues/2025/11/20/pakistan-technical-assistance-report-governance-and-corruption-diagnostic-assessment-571967",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-governance-diagnostic-pakistan-2025",
+   "topic": "IMF governance diagnostic Pakistan",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The IMF's Governance and Corruption Diagnostic Assessment for Pakistan, published in November 2025, described corruption as persistent and corrosive and warned of state capture by a narrow elite. The 186-page report made 15 priority recommendations and estimated governance reforms could raise GDP by 5 to 6.5 percent over five years."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "id": "ca-2025-11-903",
+   "record_type": "article",
+   "headline": "Hong Kong's Wang Fuk Court fire kills 168",
+   "explanation": "A fire at the Wang Fuk Court housing complex in Hong Kong's Tai Po district on 26 November 2025 killed 168 people and injured 79. Seven of the estate's eight blocks were engulfed and the blaze burned for about 43 hours, making it the city's deadliest fire since 1948.",
+   "summary": "A fire at the Wang Fuk Court housing complex in Hong Kong's Tai Po district on 26 November 2025 killed 168 people and injured 79. Seven of the estate's eight blocks were engulfed and the blaze burned for about 43 hours, making it the city's deadliest fire since 1948.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "event_date": "2025-11-26",
+   "publication_date": "2025-11-26",
+   "month": 11,
+   "year": 2025,
+   "key_facts": [
+    "168 people killed and 79 injured.",
+    "Seven of eight residential blocks engulfed.",
+    "Deadliest Hong Kong fire since 1948."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.bangkokpost.com/world/3361004/hong-kong-fire-one-year-on-five-things-to-know"
+    }
+   ],
+   "source_url": "https://www.bangkokpost.com/world/3361004/hong-kong-fire-one-year-on-five-things-to-know",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "hong-kong-wang-fuk-court-fire-2025",
+   "topic": "Hong Kong fire 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A fire at the Wang Fuk Court housing complex in Hong Kong's Tai Po district on 26 November 2025 killed 168 people and injured 79. Seven of the estate's eight blocks were engulfed and the blaze burned for about 43 hours, making it the city's deadliest fire since 1948."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Checked against cited source, December 2026 expansion."
   }
  ]
 }

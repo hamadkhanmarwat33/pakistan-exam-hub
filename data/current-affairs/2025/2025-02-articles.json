@@ -162,6 +162,98 @@
     }
    ],
    "topic": "Bilateral visits"
+  },
+  {
+   "id": "ca-2025-02-902",
+   "headline": "Germany's February 2025 election: conservatives first, AfD second",
+   "explanation": "Germany voted on 23 February 2025 in an early federal election after the collapse of Chancellor Olaf Scholz's coalition. The CDU/CSU bloc led by Friedrich Merz finished first with 28.6 percent, the far-right AfD doubled its share to 20.8 percent in second place, and the SPD fell to 16.4 percent.",
+   "summary": "Germany voted on 23 February 2025 in an early federal election after the collapse of Chancellor Olaf Scholz's coalition. The CDU/CSU bloc led by Friedrich Merz finished first with 28.6 percent, the far-right AfD doubled its share to 20.8 percent in second place, and the SPD fell to 16.4 percent.",
+   "category": "international-current-affairs",
+   "topic": "German election",
+   "event_date": "2025-02-23",
+   "publication_date": "2025-02-23",
+   "key_facts": [
+    "Election held 23 February 2025 for 630 Bundestag seats.",
+    "CDU/CSU won 28.6 percent and 208 seats.",
+    "AfD won 20.8 percent and 152 seats, finishing second.",
+    "SPD won 16.4 percent and 120 seats, its worst post-war result."
+   ],
+   "exam_relevance": "European elections, coalition politics and the rise of far-right parties are standard international current affairs topics.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The governing parties suffered heavy losses. The Greens fell to 11.6 percent while the Left rose to 8.8 percent, and smaller parties below the five percent threshold were excluded from parliament."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The result made a CDU/CSU-SPD grand coalition the practical route to government and showed the growing strength of the far right in Europe's largest economy."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "German election results",
+     "url": "https://www.aljazeera.com/news/liveblog/2025/2/23/german-election-results-live-cdu-afd-expect-to-make-gains-as-count-begins?update=3534096"
+    },
+    {
+     "title": "2025 German federal election",
+     "url": "https://en.wikipedia.org/wiki/2025_German_federal_election"
+    }
+   ],
+   "source_url": "https://www.aljazeera.com/news/liveblog/2025/2/23/german-election-results-live-cdu-afd-expect-to-make-gains-as-count-begins?update=3534096",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 2,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-02-903",
+   "headline": "AMAN-25: sixty nations join Pakistan Navy's maritime exercise",
+   "explanation": "The ninth Multinational Maritime Exercise AMAN-25 opened at Karachi on 7 February 2025 with 60 participating nations under the theme Together for Peace. It closed on 11 February with an International Fleet Review of 31 naval vessels, including 13 ships from 11 foreign nations.",
+   "summary": "The ninth Multinational Maritime Exercise AMAN-25 opened at Karachi on 7 February 2025 with 60 participating nations under the theme Together for Peace. It closed on 11 February with an International Fleet Review of 31 naval vessels, including 13 ships from 11 foreign nations.",
+   "category": "pakistan-current-affairs",
+   "topic": "AMAN-25",
+   "event_date": "2025-02-07",
+   "publication_date": "2025-02-07",
+   "key_facts": [
+    "AMAN-25 ran from 7 to 11 February 2025 in Karachi and the North Arabian Sea.",
+    "Sixty nations participated with ships, aircraft, special forces and observers.",
+    "The inaugural AMAN Dialogue was held on 9 to 10 February.",
+    "The closing fleet review included 13 foreign ships from 11 nations."
+   ],
+   "exam_relevance": "Pakistan's defence diplomacy and maritime security in the Arabian Sea are relevant to CSS and PMS current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Chief of the Naval Staff Admiral Naveed Ashraf's message stressed Pakistan's role as a stakeholder in Arabian Sea security, including Regional Maritime Security Patrols. China and Saudi Arabia each sent two vessels."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The exercise is a flagship of Pakistan's naval diplomacy, building interoperability against piracy, terrorism and other maritime threats in the Indian Ocean region."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "AMAN-25 opens in Karachi",
+     "url": "https://www.dawn.com/news/1890531"
+    },
+    {
+     "title": "AMAN-25 closing fleet review",
+     "url": "https://navy.mindef.gov.bn/2-royal-brunei-navy-officers-participated-in-exercise-aman-2025/"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1890531",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 2,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   }
  ]
 }

@@ -208,6 +208,105 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": ""
+  },
+  {
+   "category": "summits-and-conferences",
+   "event_date": "2026-11-19",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
+   "headline": "APEC leaders meet in Shenzhen for the 33rd summit",
+   "id": "ca-2026-11-903",
+   "key_facts": [
+    "Meeting: 18-19 November 2026, Shenzhen",
+    "33rd APEC Economic Leaders' Meeting",
+    "Host: China"
+   ],
+   "month": 11,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Meeting: 18-19 November 2026, Shenzhen\n• 33rd APEC Economic Leaders' Meeting\n• Host: China",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247",
+   "subcategory": "International Summits",
+   "subject_slug": "current-affairs",
+   "summary": "China hosted the 33rd APEC Economic Leaders' Meeting on 18-19 November 2026.",
+   "topic": "APEC Leaders Meeting 2026",
+   "topic_slug": "apec-leaders-meeting-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
+  },
+  {
+   "category": "pakistan-current-affairs",
+   "event_date": "2026-11-27",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "The federal government launched the National Framework to End Child Marriage on 27 November 2026, a five-year roadmap for 2027-2031 to enforce a minimum marriage age of 18. Law Minister Azam Nazeer Tarar launched the framework in Islamabad; it was prepared by the Ministry of Human Rights with UNFPA and UNICEF support and promises stronger marriage registration.",
+   "headline": "Pakistan launches five-year framework to end child marriage",
+   "id": "ca-2026-11-904",
+   "key_facts": [
+    "Launched: 27 November 2026, Islamabad",
+    "Period: 2027-2031",
+    "Minimum marriage age: 18",
+    "Prepared with UNFPA and UNICEF support"
+   ],
+   "month": 11,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "The federal government launched the National Framework to End Child Marriage on 27 November 2026, a five-year roadmap for 2027-2031 to enforce a minimum marriage age of 18. Law Minister Azam Nazeer Tarar launched the framework in Islamabad; it was prepared by the Ministry of Human Rights with UNFPA and UNICEF support and promises stronger marriage registration.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Launched: 27 November 2026, Islamabad\n• Period: 2027-2031\n• Minimum marriage age: 18\n• Prepared with UNFPA and UNICEF support",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.familylawkarachi.com/resources/national-framework-end-child-marriage-2026/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://www.familylawkarachi.com/resources/national-framework-end-child-marriage-2026/",
+   "subcategory": "Politics",
+   "subject_slug": "current-affairs",
+   "summary": "The National Framework to End Child Marriage 2027-2031 was launched on 27 November 2026.",
+   "topic": "Child marriage framework 2026",
+   "topic_slug": "child-marriage-framework-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
   }
  ]
 }

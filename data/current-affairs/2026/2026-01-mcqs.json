@@ -267,6 +267,381 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2026-01-902",
+   "record_type": "mcq",
+   "question": "Ambreen Jan, picked to head PEMRA in January 2026, had earlier served as what?",
+   "options": [
+    "Federal information secretary",
+    "Chief justice of Pakistan",
+    "Governor of Sindh",
+    "Chairman of the Senate"
+   ],
+   "answer_index": 0,
+   "explanation": "She is a retired grade-22 officer who had been federal secretary for information and broadcasting.",
+   "category": "important-appointments",
+   "topic": "PEMRA chairperson",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-02",
+   "publication_date": "2026-01-02",
+   "source_url": "https://www.dawn.com/news/1964833",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ambreen Jan"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-903",
+   "record_type": "mcq",
+   "question": "Nicolas Maduro was taken to which US city after his capture on 3 January 2026?",
+   "options": [
+    "Washington",
+    "Miami",
+    "New York",
+    "Houston"
+   ],
+   "answer_index": 2,
+   "explanation": "He and Cilia Flores were flown via the warship USS Iwo Jima to New York to face charges in the Southern District of New York.",
+   "category": "international-current-affairs",
+   "topic": "Maduro capture",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-03",
+   "publication_date": "2026-01-03",
+   "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Nicolas Maduro"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-904",
+   "record_type": "mcq",
+   "question": "Who administered Zohran Mamdani's midnight oath as New York mayor on 1 January 2026?",
+   "options": [
+    "Bernie Sanders",
+    "Letitia James",
+    "Alexandria Ocasio-Cortez",
+    "Kathy Hochul"
+   ],
+   "answer_index": 1,
+   "explanation": "New York Attorney General Letitia James administered the first oath; Senator Bernie Sanders led the public ceremony later that day.",
+   "category": "international-current-affairs",
+   "topic": "New York mayor",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-01",
+   "publication_date": "2026-01-01",
+   "source_url": "https://www.aljazeera.com/news/2026/1/1/zohran-mamdani-sworn-in-as-new-york-city-mayor",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Zohran Mamdani",
+    "Letitia James"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-905",
+   "record_type": "mcq",
+   "question": "The January 2026 Pakistan-China strategic dialogue agreed that the next round would be held where?",
+   "options": [
+    "Beijing",
+    "Karachi",
+    "Islamabad",
+    "Lahore"
+   ],
+   "answer_index": 2,
+   "explanation": "The joint communique said the next round would take place in Islamabad the following year on mutually convenient dates.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-China dialogue",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-04",
+   "publication_date": "2026-01-04",
+   "source_url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-906",
+   "record_type": "mcq",
+   "question": "CPEC 2.0, agreed in January 2026, is to focus on which three areas?",
+   "options": [
+    "Tourism, film and sport",
+    "Industry, agriculture and mining",
+    "Ports, airports and railways only",
+    "Defence, space and nuclear energy"
+   ],
+   "answer_index": 1,
+   "explanation": "Both sides named industry, agriculture and mining as the core areas for the upgraded corridor.",
+   "category": "foreign-policy",
+   "topic": "CPEC 2.0",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-04",
+   "publication_date": "2026-01-04",
+   "source_url": "https://tribune.com.pk/story/2585552/pakistan-china-agree-to-align-development-plans-launch-cpec-20",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-907",
+   "record_type": "mcq",
+   "question": "Who won best actress in a drama at the 2026 Golden Globes?",
+   "options": [
+    "Jessie Buckley",
+    "Teyana Taylor",
+    "Erin Doherty",
+    "Jean Smart"
+   ],
+   "answer_index": 0,
+   "explanation": "She won for playing Agnes Shakespeare in Hamnet, which also took best drama film.",
+   "category": "awards-and-honours",
+   "topic": "Golden Globes 2026",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-11",
+   "publication_date": "2026-01-11",
+   "source_url": "https://www.usatoday.com/story/entertainment/movies/2026/01/11/golden-globes-2026-winners-complete-list/88097085007/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jessie Buckley"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-908",
+   "record_type": "mcq",
+   "question": "Which film won best musical or comedy at the 2026 Golden Globes?",
+   "options": [
+    "Hamnet",
+    "Sinners",
+    "One Battle After Another",
+    "Marty Supreme"
+   ],
+   "answer_index": 2,
+   "explanation": "Paul Thomas Anderson's film won four Globes including best director and best screenplay.",
+   "category": "awards-and-honours",
+   "topic": "Golden Globes 2026",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-11",
+   "publication_date": "2026-01-11",
+   "source_url": "https://www.usatoday.com/story/entertainment/movies/2026/01/11/golden-globes-2026-winners-complete-list/88097085007/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-909",
+   "record_type": "mcq",
+   "question": "Mercosur's founding states that signed the EU trade deal in January 2026 are Argentina, Brazil, Paraguay and which other country?",
+   "options": [
+    "Chile",
+    "Uruguay",
+    "Peru",
+    "Bolivia"
+   ],
+   "answer_index": 1,
+   "explanation": "The four founding Mercosur states signed the partnership and interim trade agreements on 17 January 2026.",
+   "category": "international-economy",
+   "topic": "EU-Mercosur deal",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-17",
+   "publication_date": "2026-01-17",
+   "source_url": "https://www.sullcrom.com/insights/memo/2026/January/EU-Strikes-Major-Trade-Deals-Mercosur-India",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-910",
+   "record_type": "mcq",
+   "question": "Under the EU-India FTA concluded in January 2026, India's car tariff is to fall from 110 percent to as low as what?",
+   "options": [
+    "50 percent",
+    "25 percent",
+    "10 percent",
+    "0 percent at once"
+   ],
+   "answer_index": 2,
+   "explanation": "The cut is gradual and subject to a quota of 250,000 vehicles a year.",
+   "category": "international-economy",
+   "topic": "EU-India FTA",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-27",
+   "publication_date": "2026-01-27",
+   "source_url": "https://www.sullcrom.com/insights/memo/2026/January/EU-Strikes-Major-Trade-Deals-Mercosur-India",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-911",
+   "record_type": "mcq",
+   "question": "Elena Rybakina beat which player in the 2026 Australian Open women's final?",
+   "options": [
+    "Iga Swiatek",
+    "Aryna Sabalenka",
+    "Coco Gauff",
+    "Jessica Pegula"
+   ],
+   "answer_index": 1,
+   "explanation": "She reversed the 2023 final result, winning 6-4, 4-6, 6-4 on 31 January 2026.",
+   "category": "sports-current-affairs",
+   "topic": "Australian Open 2026",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-31",
+   "publication_date": "2026-01-31",
+   "source_url": "https://www.africasport.net/article/tennis/australian-open-2026-alcaraz-and-rybakina-claim-grand-slam-glory",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Elena Rybakina"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-912",
+   "record_type": "mcq",
+   "question": "SC Financial Technologies, Pakistan's January 2026 stablecoin partner, is affiliated with which firm?",
+   "options": [
+    "Binance",
+    "World Liberty Financial",
+    "Coinbase",
+    "Tether"
+   ],
+   "answer_index": 1,
+   "explanation": "World Liberty Financial is the crypto venture linked to US President Donald Trump's family.",
+   "category": "pakistan-economy",
+   "topic": "Stablecoin MoU",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-14",
+   "publication_date": "2026-01-14",
+   "source_url": "https://tribune.com.pk/story/2587236/pakistan-moves-to-test-dollar-pegged-digital-currency?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-913",
+   "record_type": "mcq",
+   "question": "Imaan Mazari and Hadi Ali Chattha were convicted in January 2026 under which law?",
+   "options": [
+    "Anti-Terrorism Act only",
+    "Prevention of Electronic Crimes Act",
+    "Pakistan Penal Code section 124-A",
+    "Official Secrets Act"
+   ],
+   "answer_index": 1,
+   "explanation": "The court convicted them under PECA sections 9, 10 and 26-A over social media posts.",
+   "category": "pakistan-current-affairs",
+   "topic": "Mazari-Chattha case",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-24",
+   "publication_date": "2026-01-24",
+   "source_url": "https://www.dawn.com/news/1968788",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Imaan Mazari"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-914",
+   "record_type": "mcq",
+   "question": "Sultan Mehmood Chaudhry had been president of Azad Kashmir since which year?",
+   "options": [
+    "2016",
+    "2019",
+    "2021",
+    "2024"
+   ],
+   "answer_index": 2,
+   "explanation": "He took office on 25 August 2021 and died in office on 31 January 2026.",
+   "category": "pakistan-current-affairs",
+   "topic": "AJK president death",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-31",
+   "publication_date": "2026-01-31",
+   "source_url": "https://www.dawn.com/news/1970121",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sultan Mehmood Chaudhry"
+   ],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-915",
+   "record_type": "mcq",
+   "question": "About how many battery-electric vehicles did BYD sell in 2025?",
+   "options": [
+    "1.64 million",
+    "2.26 million",
+    "4.6 million",
+    "620,000"
+   ],
+   "answer_index": 1,
+   "explanation": "Tesla delivered about 1.64 million, so BYD led by more than 600,000 vehicles.",
+   "category": "international-economy",
+   "topic": "BYD overtakes Tesla",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-02",
+   "publication_date": "2026-01-02",
+   "source_url": "https://tribune.com.pk/story/2585151/byd-overtakes-tesla-to-become-worlds-largest-ev-seller?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-01-916",
+   "record_type": "mcq",
+   "question": "The United States had been a WHO member since which year before leaving in January 2026?",
+   "options": [
+    "1919",
+    "1948",
+    "1960",
+    "2001"
+   ],
+   "answer_index": 1,
+   "explanation": "It was a founding member when the agency was created in 1948.",
+   "category": "international-organizations",
+   "topic": "US leaves WHO",
+   "month": 1,
+   "year": 2026,
+   "event_date": "2026-01-22",
+   "publication_date": "2026-01-22",
+   "source_url": "https://www.aljazeera.com/news/2026/1/23/us-officially-withdraws-from-the-world-health-organization",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against the source linked in source_url and corroborating reports."
   }
  ]
 }

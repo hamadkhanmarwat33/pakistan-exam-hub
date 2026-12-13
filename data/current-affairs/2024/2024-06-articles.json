@@ -113,6 +113,118 @@
     }
    ],
    "topic": "Cricket"
+  },
+  {
+   "id": "ca-2024-06-003",
+   "record_type": "article",
+   "headline": "Pakistan Elected to UN Security Council for 2025-26 Term",
+   "explanation": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
+   "summary": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
+   "category": "international-organizations",
+   "subcategory": "UN Security Council",
+   "event_date": "2024-06-06",
+   "publication_date": "2024-06-06",
+   "month": 6,
+   "year": 2024,
+   "key_facts": [
+    "Elected on 6 June 2024 with 182 votes; 124 were needed",
+    "Term runs 1 January 2025 to 31 December 2026",
+    "Pakistan's eighth term on the Security Council",
+    "Took the Asia-Pacific Group seat held by Japan",
+    "Denmark, Panama, Greece and Somalia were also elected"
+   ],
+   "exam_relevance": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat.",
+   "source_links": [
+    {
+     "title": "Dawn: Pakistan elected to UN Security Council",
+     "url": "https://www.dawn.com/news/1838300"
+    },
+    {
+     "title": "Arab News: Five new members elected to Security Council",
+     "url": "https://www.arabnews.com/world/5-new-members-elected-to-un-security-council-for-2025-2026-term-2525331"
+    },
+    {
+     "title": "UN Denmark: Pakistan, Somalia, Panama, Denmark and Greece elected",
+     "url": "https://un.dk/pakistan-somalia-panama-denmark-and-greece-elected-to-un-security-council/"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1838300",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-un-security-council-2025-26",
+   "topic": "Pakistan UN Security Council election 2024",
+   "original_or_authorized": "original",
+   "source_note": "Checked against Dawn, Arab News and UN Denmark reports.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Elected on 6 June 2024 with 182 votes; 124 were needed\n• Term runs 1 January 2025 to 31 December 2026\n• Pakistan's eighth term on the Security Council\n• Took the Asia-Pacific Group seat held by Japan\n• Denmark, Panama, Greece and Somalia were also elected"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-06-004",
+   "record_type": "article",
+   "headline": "UN Security Council Resolution 2735 Backs Gaza Ceasefire Proposal",
+   "explanation": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
+   "summary": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "event_date": "2024-06-10",
+   "publication_date": "2024-06-10",
+   "month": 6,
+   "year": 2024,
+   "key_facts": [
+    "Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining",
+    "Endorsed the three-phase proposal announced on 31 May 2024",
+    "Called on Hamas to accept the proposal",
+    "Rejected demographic or territorial change in Gaza",
+    "Reaffirmed support for a two-state solution"
+   ],
+   "exam_relevance": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal.",
+   "source_links": [
+    {
+     "title": "United Nations: Resolution 2735 document page",
+     "url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/"
+    },
+    {
+     "title": "Al Jazeera: Security Council votes for Gaza ceasefire resolution",
+     "url": "https://www.aljazeera.com/news/2024/6/10/un-security-council-votes-for-us-sponsored-gaza-ceasefire-resolution"
+    }
+   ],
+   "source_url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "unsc-resolution-2735",
+   "topic": "UN Security Council Resolution 2735",
+   "original_or_authorized": "original",
+   "source_note": "United Nations document page, cross-checked with Al Jazeera report.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining\n• Endorsed the three-phase proposal announced on 31 May 2024\n• Called on Hamas to accept the proposal\n• Rejected demographic or territorial change in Gaza\n• Reaffirmed support for a two-state solution"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal."
+    }
+   ]
   }
  ]
 }

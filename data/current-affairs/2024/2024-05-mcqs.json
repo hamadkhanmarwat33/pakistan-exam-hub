@@ -305,6 +305,386 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-05-904",
+   "record_type": "mcq",
+   "question": "Turnout in Panama's May 2024 presidential election was approximately:",
+   "options": [
+    "More than 77 percent",
+    "About 55 percent",
+    "Nearly 95 percent",
+    "Below 40 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "More than 77 percent of Panama's voters cast ballots in the 5 May 2024 election won by Jose Raul Mulino, a former security minister.",
+   "category": "international-current-affairs",
+   "topic": "Panama election",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-05",
+   "publication_date": "2024-05-05",
+   "source_url": "https://www.aljazeera.com/news/2024/5/6/mulino-wins-panama-presidential-race?traffic_source=rss",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jose Raul Mulino"
+   ],
+   "source_note": "Checked against Al Jazeera report and CRS note."
+  },
+  {
+   "id": "ca-mcq-2024-05-905",
+   "record_type": "mcq",
+   "question": "Before halting all trade with Israel on 2 May 2024, Turkey had in April 2024 restricted exports of how many product types?",
+   "options": [
+    "300",
+    "54",
+    "12",
+    "120"
+   ],
+   "answer_index": 1,
+   "explanation": "In April 2024 Turkey restricted exports of 54 product types to Israel, then widened the measure to a complete trade halt on 2 May.",
+   "category": "international-relations",
+   "topic": "Turkey-Israel trade",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-02",
+   "publication_date": "2024-05-02",
+   "source_url": "https://www.nprillinois.org/2024-05-03/turkey-halts-all-trade-with-israel-over-military-actions-in-gaza",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against NPR Illinois and Gulf News reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-906",
+   "record_type": "mcq",
+   "question": "Which group of countries boycotted Vladimir Putin's fifth-term inauguration on 7 May 2024?",
+   "options": [
+    "China and India",
+    "Brazil and South Africa",
+    "The United States, Britain and many EU states",
+    "Turkey and Iran"
+   ],
+   "answer_index": 2,
+   "explanation": "The United States, Britain and many European Union countries stayed away from the Grand Kremlin Palace ceremony over Russia's war in Ukraine.",
+   "category": "international-current-affairs",
+   "topic": "Russia",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-07",
+   "publication_date": "2024-05-07",
+   "source_url": "https://www.aljazeera.com/news/2024/5/7/together-we-will-win-putin-sworn-in-as-russias-president",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Vladimir Putin"
+   ],
+   "source_note": "Checked against Al Jazeera and other inauguration reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-907",
+   "record_type": "mcq",
+   "question": "Lawrence Wong is Singapore's which-numbered prime minister, and which portfolio did he keep?",
+   "options": [
+    "Fifth; foreign minister",
+    "Fourth; home affairs minister",
+    "Third; defence minister",
+    "Fourth; finance minister"
+   ],
+   "answer_index": 3,
+   "explanation": "Wong became Singapore's fourth prime minister on 15 May 2024 while retaining the finance portfolio.",
+   "category": "important-appointments",
+   "topic": "Singapore",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-15",
+   "publication_date": "2024-05-15",
+   "source_url": "https://www.channelnewsasia.com/singapore/lawrence-wong-swearing-prime-minister-istana-pictures-4338411",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Lawrence Wong"
+   ],
+   "source_note": "Checked against Channel NewsAsia and other reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-908",
+   "record_type": "mcq",
+   "question": "The European Parliament had approved the EU AI Act earlier in 2024 on:",
+   "options": [
+    "13 March 2024",
+    "15 April 2024",
+    "1 January 2024",
+    "9 June 2024"
+   ],
+   "answer_index": 0,
+   "explanation": "Parliament endorsed the AI Act on 13 March 2024; the Council's approval on 21 May was the final step, with a new AI Office to oversee implementation.",
+   "category": "science-and-technology",
+   "topic": "Artificial intelligence regulation",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-21",
+   "publication_date": "2024-05-21",
+   "source_url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against TechCrunch report quoting the EU Council."
+  },
+  {
+   "id": "ca-mcq-2024-05-909",
+   "record_type": "mcq",
+   "question": "GPT-4o, announced in May 2024, was offered through the API with a context window of about:",
+   "options": [
+    "8K tokens",
+    "128K tokens",
+    "32K tokens",
+    "2 million tokens"
+   ],
+   "answer_index": 1,
+   "explanation": "OpenAI's announcement listed a 128K-token context window for GPT-4o in the API.",
+   "category": "science-and-technology",
+   "topic": "Artificial intelligence",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-13",
+   "publication_date": "2024-05-13",
+   "source_url": "https://community.openai.com/t/announcing-gpt-4o-in-the-api/744700",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "OpenAI's own GPT-4o announcement."
+  },
+  {
+   "id": "ca-mcq-2024-05-910",
+   "record_type": "mcq",
+   "question": "The G5 geomagnetic storm of 10 May 2024 was triggered mainly by:",
+   "options": [
+    "A meteor shower",
+    "Volcanic ash in the upper atmosphere",
+    "Multiple coronal mass ejections from solar flares",
+    "A lunar eclipse"
+   ],
+   "answer_index": 2,
+   "explanation": "Several coronal mass ejections hurled from the Sun during flares between 7 and 11 May combined to produce the storm and widespread auroras.",
+   "category": "science-and-technology",
+   "topic": "Space weather",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-10",
+   "publication_date": "2024-05-10",
+   "source_url": "https://science.nasa.gov/svs/the-ionosphere-and-thermosphere-respond-to-may-2024-solar-storm/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "NASA page on the May 2024 solar storm."
+  },
+  {
+   "id": "ca-mcq-2024-05-911",
+   "record_type": "mcq",
+   "question": "Atalanta's 2024 Europa League triumph in Dublin was significant because it was:",
+   "options": [
+    "The first final played in Ireland",
+    "Their third European trophy",
+    "Won on penalties",
+    "Their first European trophy"
+   ],
+   "answer_index": 3,
+   "explanation": "The 3-0 win over Bayer Leverkusen gave Atalanta the first European trophy in the club's history.",
+   "category": "sports-current-affairs",
+   "topic": "Football",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-22",
+   "publication_date": "2024-05-22",
+   "source_url": "https://www.uefa.com/uefaeuropaleague/news/028d-1af3bf5e7e68-7d9202792002-1000/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "UEFA's official final report."
+  },
+  {
+   "id": "ca-mcq-2024-05-912",
+   "record_type": "mcq",
+   "question": "Which club finished runners-up to Manchester City in the 2023-24 Premier League, with 89 points?",
+   "options": [
+    "Arsenal",
+    "Liverpool",
+    "Chelsea",
+    "Tottenham Hotspur"
+   ],
+   "answer_index": 0,
+   "explanation": "Arsenal finished second on 89 points, two behind champions Manchester City.",
+   "category": "sports-current-affairs",
+   "topic": "Football",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-19",
+   "publication_date": "2024-05-19",
+   "source_url": "https://www.onmanorama.com/sports/football/2024/05/19/manchester-city-win-historic-fourth-successive-premier-league-title.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against OnManorama and Shillong Times reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-913",
+   "record_type": "mcq",
+   "question": "Who scored Manchester United's goals in their 2-1 FA Cup final win over Manchester City on 25 May 2024?",
+   "options": [
+    "Hojlund and Antony",
+    "Garnacho and Mainoo",
+    "McTominay and Dalot",
+    "Rashford and Fernandes"
+   ],
+   "answer_index": 1,
+   "explanation": "Alejandro Garnacho and Kobbie Mainoo scored for United; Jeremy Doku replied late for City at Wembley.",
+   "category": "sports-current-affairs",
+   "topic": "Football",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-25",
+   "publication_date": "2024-05-25",
+   "source_url": "https://onefootball.com/es/noticias/manchester-city-202324-season-review-this-means-four-39542519",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Alejandro Garnacho",
+    "Kobbie Mainoo"
+   ],
+   "source_note": "Checked against OneFootball and Premier League fixtures reviews."
+  },
+  {
+   "id": "ca-mcq-2024-05-914",
+   "record_type": "mcq",
+   "question": "The second phase of the three-phase Gaza proposal outlined on 31 May 2024 envisaged:",
+   "options": [
+    "Reconstruction without a ceasefire",
+    "Elections in Gaza",
+    "A permanent end to hostilities and full Israeli withdrawal",
+    "An international peacekeeping force only"
+   ],
+   "answer_index": 2,
+   "explanation": "Phase two envisaged a permanent cessation of hostilities and a full Israeli withdrawal from Gaza; phase three covered reconstruction.",
+   "category": "international-current-affairs",
+   "topic": "Gaza ceasefire proposal",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-31",
+   "publication_date": "2024-05-31",
+   "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Joe Biden"
+   ],
+   "source_note": "US Congressional Research Service report."
+  },
+  {
+   "id": "ca-mcq-2024-05-915",
+   "record_type": "mcq",
+   "question": "The Philadelphi Corridor, seized by Israeli forces on 29 May 2024, is a buffer strip of about 14 km along Gaza's border with:",
+   "options": [
+    "Israel",
+    "Lebanon",
+    "Jordan",
+    "Egypt"
+   ],
+   "answer_index": 3,
+   "explanation": "The Philadelphi Corridor runs along the Gaza-Egypt border; Israeli forces took control of it on 29 May 2024.",
+   "category": "international-current-affairs",
+   "topic": "Gaza war",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-29",
+   "publication_date": "2024-05-29",
+   "source_url": "https://pakistan.shafaqna.com/EN/274911",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Checked against Shafaqna Pakistan and GlobalSecurity/VOA reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-916",
+   "record_type": "mcq",
+   "question": "Xi Jinping's European tour of 5-10 May 2024, his first to the continent in five years, took him to:",
+   "options": [
+    "France, Serbia and Hungary",
+    "Italy, Greece and Portugal",
+    "Britain, Ireland and Belgium",
+    "Germany, Poland and Spain"
+   ],
+   "answer_index": 0,
+   "explanation": "Xi visited France, Serbia and Hungary between 5 and 10 May 2024, his first trip to Europe in five years.",
+   "category": "international-relations",
+   "topic": "China-Europe relations",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-10",
+   "publication_date": "2024-05-10",
+   "source_url": "https://www.aljazeera.com/news/2024/5/10/key-takeaways-from-xi-jinpings-european-tour-to-france-serbia-and-hungary",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Xi Jinping"
+   ],
+   "source_note": "Checked against Al Jazeera tour summary and other reports."
+  },
+  {
+   "id": "ca-mcq-2024-05-917",
+   "record_type": "mcq",
+   "question": "Vladimir Putin's state visit to Beijing on 16-17 May 2024 produced:",
+   "options": [
+    "A border demarcation deal",
+    "A joint statement deepening the comprehensive strategic partnership",
+    "A free-trade agreement",
+    "A military alliance treaty"
+   ],
+   "answer_index": 1,
+   "explanation": "Putin and Xi Jinping issued a joint statement on deepening the China-Russia comprehensive strategic partnership during the Beijing visit.",
+   "category": "international-relations",
+   "topic": "China-Russia relations",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-17",
+   "publication_date": "2024-05-17",
+   "source_url": "https://ceias.eu/ceeasia-briefing-53/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Vladimir Putin",
+    "Xi Jinping"
+   ],
+   "source_note": "Checked against CEIAS briefing and other reports of the visit."
+  },
+  {
+   "id": "ca-mcq-2024-05-918",
+   "record_type": "mcq",
+   "question": "Who captained Pakistan's 15-man squad announced on 24 May 2024 for the T20 World Cup?",
+   "options": [
+    "Shaheen Shah Afridi",
+    "Mohammad Rizwan",
+    "Babar Azam",
+    "Shadab Khan"
+   ],
+   "answer_index": 2,
+   "explanation": "Babar Azam captained the squad; Pakistan was the last of the 20 teams to announce, with Mohammad Amir and Imad Wasim returning from retirement and no reserves named.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 5,
+   "year": 2024,
+   "event_date": "2024-05-24",
+   "publication_date": "2024-05-24",
+   "source_url": "https://www.aljazeera.com/sports/2024/5/24/pakistans-icc-t20-world-cup-2024-squad-babar-to-captain-pace-packed-side?traffic_source=rss",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Babar Azam",
+    "Mohammad Amir",
+    "Imad Wasim"
+   ],
+   "source_note": "Checked against Al Jazeera squad report and other coverage."
   }
  ]
 }

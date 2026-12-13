@@ -111,6 +111,98 @@
     }
    ],
    "topic": "UN Security Council"
+  },
+  {
+   "id": "ca-2025-01-003",
+   "headline": "DeepSeek-R1 and the January 2025 artificial intelligence market shock",
+   "explanation": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
+   "summary": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
+   "category": "science-and-technology",
+   "topic": "Artificial intelligence",
+   "event_date": "2025-01-27",
+   "publication_date": "2025-01-27",
+   "key_facts": [
+    "R1 was released on 20 January 2025 with weights under the MIT licence.",
+    "DeepSeek is based in Hangzhou, China.",
+    "Nvidia fell about 17 percent on 27 January 2025.",
+    "The one-day market value loss was roughly $593 billion."
+   ],
+   "exam_relevance": "Artificial intelligence competition, open-source models and technology markets are increasingly asked in CSS and one-paper current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "DeepSeek presented R1 as a reasoning model comparable with leading American systems, while releasing its weights openly with smaller distilled versions. Investors questioned whether frontier artificial intelligence would need ever-larger spending on premium chips."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The episode showed how an open, lower-cost model from China could unsettle assumptions behind the valuation of American technology firms and intensify competition in artificial intelligence."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "DeepSeek-R1 release",
+     "url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025"
+    },
+    {
+     "title": "Nvidia fall after DeepSeek",
+     "url": "https://www.itechguides.com/nvidia-stock-plunged-17-on-january-27-as-deepseek-triggered-a-record-589-billion-market-cap-loss/"
+    }
+   ],
+   "source_url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-01-004",
+   "headline": "Lebanon elects a president and designates a prime minister in January 2025",
+   "explanation": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
+   "summary": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
+   "category": "international-current-affairs",
+   "topic": "Lebanon government",
+   "event_date": "2025-01-13",
+   "publication_date": "2025-01-13",
+   "key_facts": [
+    "Joseph Aoun was elected on 9 January 2025 with 99 of 128 votes in the second round.",
+    "The presidency had been vacant since October 2022.",
+    "Nawaf Salam was designated prime minister on 13 January 2025.",
+    "Salam had the backing of 84 lawmakers; caretaker premier Najib Mikati had nine."
+   ],
+   "exam_relevance": "Lebanon's power-sharing system and Middle East politics are relevant to CSS international relations and current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Aoun, a Maronite Christian, won the presidency in a second ballot. Consultations with parliamentary blocs then gave Salam, a Sunni jurist and former ambassador to the United Nations, a clear majority to form a cabinet."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The twin appointments revived Lebanon's stalled institutions after war with Israel and signalled a shift in the country's sectarian power balance."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Lebanon in 2025",
+     "url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon"
+    },
+    {
+     "title": "Nawaf Salam designated prime minister",
+     "url": "https://www.aljazeera.com/news/2025/1/13/nawaf-salam-wins-enough-backing-to-become-lebanons-prime-minister"
+    }
+   ],
+   "source_url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   }
  ]
 }

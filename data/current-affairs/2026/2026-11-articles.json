@@ -5,54 +5,107 @@
  "month": 11,
  "items": [
   {
-   "id": "ca-2026-11-002",
-   "headline": "Pakistan's first astronaut reaches orbit aboard China's Shenzhou-24",
-   "explanation": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, becoming the first foreign astronaut to visit Tiangong. He had been selected in April 2026 alongside back-up astronaut Khurram Dawood after medical, psychological and technical assessments, followed by about seven months of training in China. During a stay of about a week he was to carry out four Pakistani science experiments chosen from more than 300 proposals from Pakistani universities, covering life sciences and materials science, including microalgae for food and oxygen, quinoa seeds, a self-healing carbon-fibre sample and a graphene-based radiation shield, before returning aboard Shenzhou-23.",
-   "category": "science-and-technology",
-   "subcategory": "Space",
-   "event_date": "2026-11-25",
-   "publication_date": "2026-11-25",
-   "key_facts": [
-    "Launch: 25 November 2026, 5:18 am PKT, Jiuquan Satellite Launch Center, aboard Shenzhou-24",
-    "Muhammad Zeeshan Ali: first Pakistani in orbit; payload specialist; first foreign astronaut aboard Tiangong",
-    "Selected April 2026 with back-up astronaut Khurram Dawood; about seven months of training in China",
-    "Stay of about one week on Tiangong; return aboard Shenzhou-23",
-    "Four Pakistani experiments from more than 300 university proposals, in life sciences and materials science"
-   ],
-   "exam_relevance": "A landmark science-and-technology fact: name, mission, station, role and experiments are all standard exam material.",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://mcqsdrive.com/blog/pakistan-current-affairs-mcqs-november-2026/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://mcqsdrive.com/blog/pakistan-current-affairs-mcqs-november-2026/",
-   "review_date": "2026-12-11",
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "space",
+   "id": "ca-2026-11-901",
+   "record_type": "article",
+   "headline": "Pakistan flight-tests Fa'az, its first home-built air-to-air missile",
+   "explanation": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile.",
+   "summary": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "event_date": "2026-11-03",
+   "publication_date": "2026-11-03",
    "month": 11,
    "year": 2026,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, be",
+   "key_facts": [
+    "Tested 3 November 2026, launched from a JF-17",
+    "First indigenously developed Pakistani air-to-air missile",
+    "Advanced terminal guidance; range not disclosed",
+    "Followed October Fatah-4 ER and Fatah-2 ER tests"
+   ],
+   "exam_relevance": "First-of-its-kind defence tests are frequent exam questions: name, type, platform and date.",
+   "source_links": [
+    {
+     "title": "Dawn",
+     "url": "https://www.dawn.com/news/2041885"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/2041885",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "faaz-missile",
+   "topic": "faaz-missile",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, becoming the first foreign astronaut to visit Tiangong. He had been selected in April 2026 alongside back-up astronaut Khurram Dawood after medical, psychological and technical assessments, followed by about seven months of training in China. During a stay of about a week he was to carry out four Pakistani science experiments chosen from more than 300 proposals from Pakistani universities, covering life sciences and materials science, including microalgae for food and oxygen, quinoa seeds, a self-healing carbon-fibre sample and a graphene-based radiation shield, before returning aboard Shenzhou-23."
+     "body": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile."
     },
     {
-     "heading": "Key facts",
-     "body": "• Launch: 25 November 2026, 5:18 am PKT, Jiuquan Satellite Launch Center, aboard Shenzhou-24\n• Muhammad Zeeshan Ali: first Pakistani in orbit; payload specialist; first foreign astronaut aboard Tiangong\n• Selected April 2026 with back-up astronaut Khurram Dawood; about seven months of training in China\n• Stay of about one week on Tiangong; return aboard Shenzhou-23\n• Four Pakistani experiments from more than 300 university proposals, in life sciences and materials science"
+     "heading": "Why it matters",
+     "body": "First-of-its-kind defence tests are frequent exam questions: name, type, platform and date."
     },
     {
-     "heading": "Why it matters for exams",
-     "body": "A landmark science-and-technology fact: name, mission, station, role and experiments are all standard exam material."
+     "heading": "Exam angle",
+     "body": "Tested 3 November 2026, launched from a JF-17; First indigenously developed Pakistani air-to-air missile; Advanced terminal guidance; range not disclosed; Followed October Fatah-4 ER and Fatah-2 ER tests"
     }
    ],
-   "topic": "Space"
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-11-501",
+   "record_type": "article",
+   "headline": "ASEAN summit closes in Manila as Singapore takes the 2027 chair",
+   "summary": "The 49th ASEAN Summit ended in Manila on 17 November 2026 with the Philippines handing the chairship to Singapore for 2027. Leaders adopted declarations on artificial intelligence, small businesses, creative industries and fair recruitment, and signed a digital economy framework agreement.",
+   "explanation": "The summit ran from 15 to 17 November under the Philippine theme 'Navigating Our Future, Together'. Timor-Leste's admission as ASEAN's 11th member was formally reflected after the Cebu Protocol entered into force on 11 November.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "President Ferdinand Marcos Jr. chaired the summit and handed the gavel to Singapore Prime Minister Lawrence Wong. The ASEAN Digital Economy Framework Agreement was signed on the sidelines, aiming to double the regional digital economy to $2 trillion by 2030."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Singapore leads the bloc in its 60th anniversary year, with maritime security, energy connectivity and digital trade high on the agenda. For Pakistan, the summit week also framed closer ASEAN engagement, including Secretary-General Kao Kim Hourn's visit to Islamabad days later."
+    }
+   ],
+   "key_facts": [
+    "49th ASEAN Summit held in Manila, 15-17 November 2026",
+    "Theme: Navigating Our Future, Together",
+    "Singapore chairs ASEAN in 2027",
+    "DEFA aims for a $2 trillion regional digital economy by 2030",
+    "Timor-Leste formally reflected as the 11th member state"
+   ],
+   "exam_relevance": "ASEAN membership, chairship rotation and summit themes are recurring current-affairs questions.",
+   "category": "summits-and-conferences",
+   "subcategory": "Regional Summits",
+   "topic": "49th ASEAN Summit",
+   "event_date": "2026-11-17",
+   "publication_date": "2026-11-18",
+   "month": 11,
+   "year": 2026,
+   "source_url": "https://www.pna.gov.ph/article/asean-summit-concludes-with-call-for-unity-collective-action",
+   "source_links": [
+    {
+     "title": "ASEAN summit concludes with call for unity",
+     "url": "https://www.pna.gov.ph/article/asean-summit-concludes-with-call-for-unity-collective-action"
+    },
+    {
+     "title": "Chair's Statement of the 49th ASEAN Summit",
+     "url": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Ferdinand Marcos Jr.",
+    "Lawrence Wong"
+   ]
   },
   {
    "id": "ca-2026-11-001",
@@ -105,56 +158,53 @@
    "topic": "Defence"
   },
   {
-   "id": "ca-2026-11-901",
-   "record_type": "article",
-   "headline": "Pakistan flight-tests Fa'az, its first home-built air-to-air missile",
-   "explanation": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile.",
-   "summary": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Defence and Security",
-   "event_date": "2026-11-03",
-   "publication_date": "2026-11-03",
-   "month": 11,
-   "year": 2026,
+   "category": "summits-and-conferences",
+   "event_date": "2026-11-19",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
+   "headline": "APEC leaders meet in Shenzhen for the 33rd summit",
+   "id": "ca-2026-11-903",
    "key_facts": [
-    "Tested 3 November 2026, launched from a JF-17",
-    "First indigenously developed Pakistani air-to-air missile",
-    "Advanced terminal guidance; range not disclosed",
-    "Followed October Fatah-4 ER and Fatah-2 ER tests"
+    "Meeting: 18-19 November 2026, Shenzhen",
+    "33rd APEC Economic Leaders' Meeting",
+    "Host: China"
    ],
-   "exam_relevance": "First-of-its-kind defence tests are frequent exam questions: name, type, platform and date.",
-   "source_links": [
-    {
-     "title": "Dawn",
-     "url": "https://www.dawn.com/news/2041885"
-    }
-   ],
-   "source_url": "https://www.dawn.com/news/2041885",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "faaz-missile",
-   "topic": "faaz-missile",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 3 November 2026 the Pakistan Air Force successfully flight-tested Fa'az, described by ISPR as the country's first indigenously developed air-to-air missile. The missile, shown in released footage being launched from a JF-17 fighter, carries a state-of-the-art terminal guidance system and can engage aerial targets at longer ranges, though the military disclosed no range or specifications. ISPR said Fa'az would significantly enhance the PAF's operational flexibility and reflected the maturity and self-reliance of Pakistan's defence industry. The test followed October launches of the extended-range Fatah-4 cruise missile and Fatah-2 ER ballistic missile."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "First-of-its-kind defence tests are frequent exam questions: name, type, platform and date."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Tested 3 November 2026, launched from a JF-17; First indigenously developed Pakistani air-to-air missile; Advanced terminal guidance; range not disclosed; Followed October Fatah-4 ER and Fatah-2 ER tests"
-    }
-   ],
+   "month": 11,
    "original_or_authorized": "original",
    "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Meeting: 18-19 November 2026, Shenzhen\n• 33rd APEC Economic Leaders' Meeting\n• Host: China",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247",
+   "subcategory": "International Summits",
+   "subject_slug": "current-affairs",
+   "summary": "China hosted the 33rd APEC Economic Leaders' Meeting on 18-19 November 2026.",
+   "topic": "APEC Leaders Meeting 2026",
+   "topic_slug": "apec-leaders-meeting-2026",
+   "updated_date": "2026-12-13",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2026
   },
   {
    "id": "ca-2026-11-902",
@@ -210,53 +260,106 @@
    "source_note": ""
   },
   {
-   "category": "summits-and-conferences",
-   "event_date": "2026-11-19",
-   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
-   "explanation": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
-   "headline": "APEC leaders meet in Shenzhen for the 33rd summit",
-   "id": "ca-2026-11-903",
+   "id": "ca-2026-11-002",
+   "headline": "Pakistan's first astronaut reaches orbit aboard China's Shenzhou-24",
+   "explanation": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, becoming the first foreign astronaut to visit Tiangong. He had been selected in April 2026 alongside back-up astronaut Khurram Dawood after medical, psychological and technical assessments, followed by about seven months of training in China. During a stay of about a week he was to carry out four Pakistani science experiments chosen from more than 300 proposals from Pakistani universities, covering life sciences and materials science, including microalgae for food and oxygen, quinoa seeds, a self-healing carbon-fibre sample and a graphene-based radiation shield, before returning aboard Shenzhou-23.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "event_date": "2026-11-25",
+   "publication_date": "2026-11-25",
    "key_facts": [
-    "Meeting: 18-19 November 2026, Shenzhen",
-    "33rd APEC Economic Leaders' Meeting",
-    "Host: China"
+    "Launch: 25 November 2026, 5:18 am PKT, Jiuquan Satellite Launch Center, aboard Shenzhou-24",
+    "Muhammad Zeeshan Ali: first Pakistani in orbit; payload specialist; first foreign astronaut aboard Tiangong",
+    "Selected April 2026 with back-up astronaut Khurram Dawood; about seven months of training in China",
+    "Stay of about one week on Tiangong; return aboard Shenzhou-23",
+    "Four Pakistani experiments from more than 300 university proposals, in life sciences and materials science"
    ],
-   "month": 11,
-   "original_or_authorized": "original",
-   "personalities": [],
-   "publication_date": "2026-12-13",
-   "record_type": "article",
-   "review_date": "2026-12-13",
-   "sections": [
-    {
-     "body": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
-     "heading": "What happened"
-    },
-    {
-     "body": "• Meeting: 18-19 November 2026, Shenzhen\n• 33rd APEC Economic Leaders' Meeting\n• Host: China",
-     "heading": "Key facts"
-    },
-    {
-     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
-     "heading": "Why it matters for exams"
-    }
-   ],
+   "exam_relevance": "A landmark science-and-technology fact: name, mission, station, role and experiments are all standard exam material.",
    "source_links": [
     {
      "title": "Source",
-     "url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247"
+     "url": "https://mcqsdrive.com/blog/pakistan-current-affairs-mcqs-november-2026/"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247",
-   "subcategory": "International Summits",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://mcqsdrive.com/blog/pakistan-current-affairs-mcqs-november-2026/",
+   "review_date": "2026-12-11",
+   "updated_date": null,
    "subject_slug": "current-affairs",
-   "summary": "China hosted the 33rd APEC Economic Leaders' Meeting on 18-19 November 2026.",
-   "topic": "APEC Leaders Meeting 2026",
-   "topic_slug": "apec-leaders-meeting-2026",
-   "updated_date": "2026-12-13",
+   "topic_slug": "space",
+   "month": 11,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, be",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 25 November 2026 Wing Commander Muhammad Zeeshan Ali became the first Pakistani to reach orbit, flying aboard China's Shenzhou-24 spacecraft, which lifted off from the Jiuquan Satellite Launch Center at 5:18 am Pakistan time. As payload specialist he docked with China's Tiangong space station, becoming the first foreign astronaut to visit Tiangong. He had been selected in April 2026 alongside back-up astronaut Khurram Dawood after medical, psychological and technical assessments, followed by about seven months of training in China. During a stay of about a week he was to carry out four Pakistani science experiments chosen from more than 300 proposals from Pakistani universities, covering life sciences and materials science, including microalgae for food and oxygen, quinoa seeds, a self-healing carbon-fibre sample and a graphene-based radiation shield, before returning aboard Shenzhou-23."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Launch: 25 November 2026, 5:18 am PKT, Jiuquan Satellite Launch Center, aboard Shenzhou-24\n• Muhammad Zeeshan Ali: first Pakistani in orbit; payload specialist; first foreign astronaut aboard Tiangong\n• Selected April 2026 with back-up astronaut Khurram Dawood; about seven months of training in China\n• Stay of about one week on Tiangong; return aboard Shenzhou-23\n• Four Pakistani experiments from more than 300 university proposals, in life sciences and materials science"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A landmark science-and-technology fact: name, mission, station, role and experiments are all standard exam material."
+    }
+   ],
+   "topic": "Space"
+  },
+  {
+   "id": "ca-2026-11-905",
+   "record_type": "article",
+   "headline": "Japan-Pakistan programme to take eight startups to Tokyo",
+   "summary": "A Japan-Pakistan Startup Expansion Programme launched in November 2026 will take eight Pakistani fintech and blockchain startups to Japan Fintech Week in Tokyo in February 2027.",
+   "explanation": "A Japan-Pakistan Startup Expansion Programme launched in November 2026 will take eight Pakistani fintech and blockchain startups to Japan Fintech Week in Tokyo in February 2027.\n\nThe programme is run by AWAJ with Pakistan's Ignite. Eight fintech and blockchain startups were selected for the Tokyo visit. The startups will attend Japan Fintech Week in February 2027. The initiative links Pakistan's startup ecosystem with Japanese investors and regulators.\n\nFor competitive examinations, the development is useful for questions on dates, institutions, places and the main figures or outcomes named above. Candidates should distinguish the announced decision or result from later implementation, which may change after the event date.",
+   "key_facts": [
+    "The programme is run by AWAJ with Pakistan's Ignite.",
+    "Eight fintech and blockchain startups were selected for the Tokyo visit.",
+    "The startups will attend Japan Fintech Week in February 2027.",
+    "The initiative links Pakistan's startup ecosystem with Japanese investors and regulators."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A Japan-Pakistan Startup Expansion Programme launched in November 2026 will take eight Pakistani fintech and blockchain startups to Japan Fintech Week in Tokyo in February 2027."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• The programme is run by AWAJ with Pakistan's Ignite.\n• Eight fintech and blockchain startups were selected for the Tokyo visit.\n• The startups will attend Japan Fintech Week in February 2027.\n• The initiative links Pakistan's startup ecosystem with Japanese investors and regulators."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests recall of the date, place, institutions and main outcome of this development, a common pattern in CSS, PMS and other current-affairs papers."
+    }
+   ],
+   "category": "pakistan-economy",
+   "subcategory": "Digital Economy and Ratings",
+   "topic": "Japan-Pakistan Startup Expansion Programme",
+   "topic_slug": "japan-pakistan-startup-expansion-programme",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, place, institutions and main outcome of this development.",
+   "event_date": "2026-11-25",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 11,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2046822",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dawn.com/news/2046822"
+    }
+   ],
    "verification_status": "L3_NEEDS_REVIEW",
-   "year": 2026
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
   },
   {
    "category": "pakistan-current-affairs",
@@ -309,57 +412,6 @@
    "year": 2026
   },
   {
-   "id": "ca-2026-11-501",
-   "record_type": "article",
-   "headline": "ASEAN summit closes in Manila as Singapore takes the 2027 chair",
-   "summary": "The 49th ASEAN Summit ended in Manila on 17 November 2026 with the Philippines handing the chairship to Singapore for 2027. Leaders adopted declarations on artificial intelligence, small businesses, creative industries and fair recruitment, and signed a digital economy framework agreement.",
-   "explanation": "The summit ran from 15 to 17 November under the Philippine theme 'Navigating Our Future, Together'. Timor-Leste's admission as ASEAN's 11th member was formally reflected after the Cebu Protocol entered into force on 11 November.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "President Ferdinand Marcos Jr. chaired the summit and handed the gavel to Singapore Prime Minister Lawrence Wong. The ASEAN Digital Economy Framework Agreement was signed on the sidelines, aiming to double the regional digital economy to $2 trillion by 2030."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Singapore leads the bloc in its 60th anniversary year, with maritime security, energy connectivity and digital trade high on the agenda. For Pakistan, the summit week also framed closer ASEAN engagement, including Secretary-General Kao Kim Hourn's visit to Islamabad days later."
-    }
-   ],
-   "key_facts": [
-    "49th ASEAN Summit held in Manila, 15-17 November 2026",
-    "Theme: Navigating Our Future, Together",
-    "Singapore chairs ASEAN in 2027",
-    "DEFA aims for a $2 trillion regional digital economy by 2030",
-    "Timor-Leste formally reflected as the 11th member state"
-   ],
-   "exam_relevance": "ASEAN membership, chairship rotation and summit themes are recurring current-affairs questions.",
-   "category": "summits-and-conferences",
-   "subcategory": "Regional Summits",
-   "topic": "49th ASEAN Summit",
-   "event_date": "2026-11-17",
-   "publication_date": "2026-11-18",
-   "month": 11,
-   "year": 2026,
-   "source_url": "https://www.pna.gov.ph/article/asean-summit-concludes-with-call-for-unity-collective-action",
-   "source_links": [
-    {
-     "title": "ASEAN summit concludes with call for unity",
-     "url": "https://www.pna.gov.ph/article/asean-summit-concludes-with-call-for-unity-collective-action"
-    },
-    {
-     "title": "Chair's Statement of the 49th ASEAN Summit",
-     "url": "https://asean.org/wp-content/uploads/2026/11/Final-Chairs-Statement-of-the-49th-ASEAN-Summit-15-November-2026.pdf"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Ferdinand Marcos Jr.",
-    "Lawrence Wong"
-   ]
-  },
-  {
    "id": "ca-2026-11-502",
    "record_type": "article",
    "headline": "Spain's right wins a majority as Sanchez quits as Socialist leader",
@@ -409,6 +461,60 @@
     "Pedro Sanchez",
     "Alberto Nunez Feijoo"
    ]
+  },
+  {
+   "id": "ca-2026-11-906",
+   "record_type": "article",
+   "headline": "First Pakistani astronaut returns safely from Tiangong",
+   "summary": "Pakistani payload specialist Zeeshan Ali returned to Earth on 30 November 2026 aboard the Shenzhou-23 capsule, landing at the Dongfeng site after his mission aboard China's Tiangong space station.",
+   "explanation": "Pakistani payload specialist Zeeshan Ali returned to Earth on 30 November 2026 aboard the Shenzhou-23 capsule, landing at the Dongfeng site after his mission aboard China's Tiangong space station.\n\nAli flew to Tiangong aboard Shenzhou-24, docking with the Tianhe module on 25 November. The Shenzhou-23 capsule landed at Dongfeng at 05:21 Beijing time on 30 November. He returned with Chinese astronauts Zhang Zhiyuan and Li Jiaying. His experiments included quinoa seeds and microgravity radiation studies.\n\nFor competitive examinations, the development is useful for questions on dates, institutions, places and the main figures or outcomes named above. Candidates should distinguish the announced decision or result from later implementation, which may change after the event date.",
+   "key_facts": [
+    "Ali flew to Tiangong aboard Shenzhou-24, docking with the Tianhe module on 25 November.",
+    "The Shenzhou-23 capsule landed at Dongfeng at 05:21 Beijing time on 30 November.",
+    "He returned with Chinese astronauts Zhang Zhiyuan and Li Jiaying.",
+    "His experiments included quinoa seeds and microgravity radiation studies."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistani payload specialist Zeeshan Ali returned to Earth on 30 November 2026 aboard the Shenzhou-23 capsule, landing at the Dongfeng site after his mission aboard China's Tiangong space station."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Ali flew to Tiangong aboard Shenzhou-24, docking with the Tianhe module on 25 November.\n• The Shenzhou-23 capsule landed at Dongfeng at 05:21 Beijing time on 30 November.\n• He returned with Chinese astronauts Zhang Zhiyuan and Li Jiaying.\n• His experiments included quinoa seeds and microgravity radiation studies."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests recall of the date, place, institutions and main outcome of this development, a common pattern in CSS, PMS and other current-affairs papers."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Space programme",
+   "topic": "Shenzhou-23 return with Zeeshan Ali",
+   "topic_slug": "shenzhou-23-return-with-zeeshan-ali",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, place, institutions and main outcome of this development.",
+   "event_date": "2026-11-30",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 11,
+   "year": 2026,
+   "source_url": "https://mocksutra.com/current-affairs/space/november-2026",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://mocksutra.com/current-affairs/space/november-2026"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Zeeshan Ali"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
   }
  ]
 }

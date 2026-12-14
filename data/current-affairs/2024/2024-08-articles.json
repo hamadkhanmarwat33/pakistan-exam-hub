@@ -5,6 +5,181 @@
  "month": 8,
  "items": [
   {
+   "id": "ca-2024-08-003",
+   "record_type": "article",
+   "headline": "Largest East-West Prisoner Swap Since Cold War Held in Ankara",
+   "explanation": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany. The complex multi-country deal eased the plight of several high-profile detainees while underlining how strained relations between Russia and the West remained.",
+   "summary": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany. The complex multi-country deal eased the plight of several high-profile detainees while underlining how strained relations between Russia and the West remained.",
+   "category": "international-relations",
+   "subcategory": "Diplomacy",
+   "event_date": "2024-08-01",
+   "publication_date": "2024-08-01",
+   "month": 8,
+   "year": 2024,
+   "key_facts": [
+    "Exchange held at Ankara Esenboga Airport on 1 August 2024, coordinated by Turkey",
+    "24 prisoners freed, the largest East-West swap since the Cold War",
+    "Russia released 16 people, including Evan Gershkovich and Paul Whelan",
+    "Western states released eight people, including Vadim Krasikov"
+   ],
+   "exam_relevance": "Notable diplomacy topic: know the date, venue, Turkey's coordinating role and the headline names on each side.",
+   "source_links": [
+    {
+     "title": "Reuters via Japan News: Ankara prisoner exchange",
+     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240802-202290/"
+    },
+    {
+     "title": "AP via WVLT: Russia agrees prisoner swap freeing Gershkovich and Whelan",
+     "url": "https://www.wvlt.tv/app/2024/08/01/reports-russia-agrees-prisoner-swap-free-evan-gershkovich-paul-whelan/"
+    }
+   ],
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240802-202290/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "ankara-prisoner-exchange-2024",
+   "topic": "Ankara prisoner exchange 2024",
+   "original_or_authorized": "original",
+   "source_note": "Checked against Reuters and AP reports.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Exchange held at Ankara Esenboga Airport on 1 August 2024, coordinated by Turkey\n• 24 prisoners freed, the largest East-West swap since the Cold War\n• Russia released 16 people, including Evan Gershkovich and Paul Whelan\n• Western states released eight people, including Vadim Krasikov"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Notable diplomacy topic: know the date, venue, Turkey's coordinating role and the headline names on each side."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-08-504",
+   "record_type": "article",
+   "headline": "Famine confirmed in Sudan's Zamzam camp as war grinds on",
+   "summary": "On 1 August 2024 hunger monitors confirmed famine in Zamzam displacement camp in North Darfur, the first such determination worldwide in seven years.",
+   "explanation": "The Integrated Food Security Phase Classification's Famine Review Committee confirmed on 1 August 2024 that famine conditions, IPC Phase 5, prevailed in Zamzam camp near El Fasher in North Darfur, home to hundreds of thousands of displaced people. It was the first global famine determination in seven years, and conditions were expected to persist through the lean season.\n\nAcross Sudan, 25.6 million people faced acute hunger and 8.5 million were at emergency levels, with 14 areas at risk of famine, as fighting between the army and the Rapid Support Forces since April 2023 destroyed livelihoods and blocked aid. The UN said Sudan's $2.7 billion humanitarian appeal was only about a third funded, and aid agencies demanded unfettered access to hunger hotspots.",
+   "key_facts": [
+    "Famine (IPC Phase 5) confirmed in Zamzam camp on 1 August 2024",
+    "First global famine determination in seven years, since 2017",
+    "25.6 million Sudanese in acute hunger; 8.5 million at emergency level",
+    "14 areas at risk of famine",
+    "Humanitarian appeal of $2.7 billion only about 32 percent funded"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 1 August 2024 the IPC Famine Review Committee confirmed famine in Zamzam camp near El Fasher, North Darfur, the first such determination anywhere in seven years."
+    },
+    {
+     "heading": "Scale of the crisis",
+     "body": "Some 25.6 million people across Sudan faced acute hunger, 8.5 million at emergency level, with 14 areas at risk of famine as war blocked farming and aid deliveries."
+    },
+    {
+     "heading": "Response",
+     "body": "The UN and World Food Programme demanded unfettered humanitarian access, noting the $2.7 billion Sudan appeal was only about a third funded."
+    }
+   ],
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "topic": "Sudan famine declaration 2024",
+   "topic_slug": "sudan-famine-declaration-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant to humanitarian and UN questions: IPC Phase 5, Zamzam and El Fasher, first famine since 2017, and the 25.6 million figure.",
+   "event_date": "2024-08-01",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://news.un.org/en/story/2024/08/1152736",
+   "source_links": [
+    {
+     "title": "UN News: Famine confirmed in Sudan",
+     "url": "https://news.un.org/en/story/2024/08/1152736"
+    },
+    {
+     "title": "Al Jazeera: Famine declared in North Darfur camp",
+     "url": "https://www.aljazeera.com/news/2024/8/1/global-hunger-monitor-declares-famine-in-camp-in-sudans-north-darfur"
+    },
+    {
+     "title": "ReliefWeb/WFP: Unfettered access needed",
+     "url": "https://reliefweb.int/report/sudan/famine-sudan-wfp-calls-unfettered-access-hunger-hotspots-save-lives"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Official UN News report; corroborated by Al Jazeera and WFP via ReliefWeb."
+  },
+  {
+   "id": "ca-2024-08-503",
+   "record_type": "article",
+   "headline": "US judge rules Google illegally monopolised online search",
+   "summary": "On 5 August 2024 Judge Amit Mehta ruled Google violated US antitrust law by paying billions for default search placement, in the biggest American monopoly verdict since Microsoft.",
+   "explanation": "A US federal judge ruled on 5 August 2024 that Google had illegally maintained a monopoly in online search, violating Section 2 of the Sherman Act. Judge Amit Mehta found that Google's exclusive agreements, under which it paid $26.3 billion in 2021 alone to be the default search engine on phones and browsers, foreclosed rivals and protected a market share of about 89 percent, rising to roughly 95 percent on mobile.\n\nThe case, filed by the Justice Department and state attorneys general in 2020 and tried over ten weeks in 2023, was the most significant US antitrust verdict since the Microsoft case a generation earlier. The court found monopoly power in general search and search text advertising but not in general search advertising overall. A separate remedy phase would decide penalties, which could include ending the default deals or breaking up parts of Google; the company said it would appeal.",
+   "key_facts": [
+    "Ruling delivered 5 August 2024 by Judge Amit Mehta in Washington",
+    "Google found in violation of Section 2 of the Sherman Act",
+    "Paid $26.3 billion in 2021 for default search placement",
+    "Search share about 89 percent, about 95 percent on mobile",
+    "Remedy phase separate; Google announced an appeal"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 5 August 2024 Judge Amit Mehta ruled that Google maintained its search monopoly illegally through exclusive default-placement deals worth $26.3 billion in 2021, breaching the Sherman Act."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "It was the biggest US monopoly ruling since Microsoft and opened the door to remedies ranging from banning default deals to a break-up, with implications for Apple, browsers and AI search rivals."
+    },
+    {
+     "heading": "What next",
+     "body": "A separate remedies process would decide the penalty while Google appealed, meaning the practical effects on users would take years to settle."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "topic": "Google antitrust ruling 2024",
+   "topic_slug": "google-antitrust-ruling-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Important for technology and economy papers: judge's name, Sherman Act section, $26.3 billion figure and market shares.",
+   "event_date": "2024-08-05",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.business-standard.com/world-news/google-illegally-monopolised-search-through-exclusive-deals-rules-us-judge-124080600058_1.html",
+   "source_links": [
+    {
+     "title": "Business Standard: Google illegally monopolised search",
+     "url": "https://www.business-standard.com/world-news/google-illegally-monopolised-search-through-exclusive-deals-rules-us-judge-124080600058_1.html"
+    },
+    {
+     "title": "The Straits Times: Google has an illegal monopoly on search",
+     "url": "https://www.straitstimes.com/tech/tech-news/google-has-an-illegal-monopoly-on-search-us-judge-finds"
+    },
+    {
+     "title": "White & Case: Landmark Google monopoly decision",
+     "url": "https://whitecase.com/insight-our-thinking/landmark-decision-dc-federal-court-holds-google-maintained-illegal-monopoly"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Reported by Business Standard and The Straits Times; White & Case analysis."
+  },
+  {
    "id": "ca-2024-08-001",
    "record_type": "article",
    "headline": "Arshad Nadeem wins Pakistan's first individual Olympic gold at Paris 2024",
@@ -106,117 +281,6 @@
    ]
   },
   {
-   "id": "ca-2024-08-003",
-   "record_type": "article",
-   "headline": "Largest East-West Prisoner Swap Since Cold War Held in Ankara",
-   "explanation": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany. The complex multi-country deal eased the plight of several high-profile detainees while underlining how strained relations between Russia and the West remained.",
-   "summary": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany. The complex multi-country deal eased the plight of several high-profile detainees while underlining how strained relations between Russia and the West remained.",
-   "category": "international-relations",
-   "subcategory": "Diplomacy",
-   "event_date": "2024-08-01",
-   "publication_date": "2024-08-01",
-   "month": 8,
-   "year": 2024,
-   "key_facts": [
-    "Exchange held at Ankara Esenboga Airport on 1 August 2024, coordinated by Turkey",
-    "24 prisoners freed, the largest East-West swap since the Cold War",
-    "Russia released 16 people, including Evan Gershkovich and Paul Whelan",
-    "Western states released eight people, including Vadim Krasikov"
-   ],
-   "exam_relevance": "Notable diplomacy topic: know the date, venue, Turkey's coordinating role and the headline names on each side.",
-   "source_links": [
-    {
-     "title": "Reuters via Japan News: Ankara prisoner exchange",
-     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240802-202290/"
-    },
-    {
-     "title": "AP via WVLT: Russia agrees prisoner swap freeing Gershkovich and Whelan",
-     "url": "https://www.wvlt.tv/app/2024/08/01/reports-russia-agrees-prisoner-swap-free-evan-gershkovich-paul-whelan/"
-    }
-   ],
-   "source_url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240802-202290/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "ankara-prisoner-exchange-2024",
-   "topic": "Ankara prisoner exchange 2024",
-   "original_or_authorized": "original",
-   "source_note": "Checked against Reuters and AP reports.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 1 August 2024 Russia and Western states carried out their largest prisoner exchange since the Cold War, coordinated by Turkey at Ankara's Esenboga Airport. Twenty-four prisoners were freed in total. Russia released 16 people, including Wall Street Journal reporter Evan Gershkovich, former US Marine Paul Whelan, journalist Alsu Kurmasheva and dissident Vladimir Kara-Murza. Western states released eight people, among them Vadim Krasikov, a Russian operative who had been serving a life sentence in Germany."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Exchange held at Ankara Esenboga Airport on 1 August 2024, coordinated by Turkey\n• 24 prisoners freed, the largest East-West swap since the Cold War\n• Russia released 16 people, including Evan Gershkovich and Paul Whelan\n• Western states released eight people, including Vadim Krasikov"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Notable diplomacy topic: know the date, venue, Turkey's coordinating role and the headline names on each side."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-08-004",
-   "record_type": "article",
-   "headline": "Coordinated Militant Attacks Kill Dozens Across Balochistan",
-   "explanation": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility. The military said 14 soldiers and police were killed and 21 militants died in clearance operations.",
-   "summary": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility. The military said 14 soldiers and police were killed and 21 militants died in clearance operations.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Defence and Security",
-   "event_date": "2024-08-26",
-   "publication_date": "2024-08-26",
-   "month": 8,
-   "year": 2024,
-   "key_facts": [
-    "Coordinated attacks across Balochistan on 26 August 2024",
-    "At least 73 people killed, officials said",
-    "23 passengers shot after identity checks in Musakhail district",
-    "Balochistan Liberation Army claimed responsibility",
-    "ISPR: 14 security personnel killed, 21 militants killed in clearance operations"
-   ],
-   "exam_relevance": "Important Pakistan security topic: remember the date, the Musakhail killings, the claiming group and the official casualty figures.",
-   "source_links": [
-    {
-     "title": "Dawn: Balochistan rocked by violence, multiple attacks",
-     "url": "https://www.dawn.com/news/1854838"
-    },
-    {
-     "title": "Reuters via Japan News: More than 70 dead after militant attacks in Balochistan",
-     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240827-207605/"
-    },
-    {
-     "title": "Daily Star: Over 70 killed in militant attacks in southwest Pakistan",
-     "url": "https://www.thedailystar.net/news/asia/south-asia/news/southwest-pakistan-over-70-killed-militant-attacks-3687276"
-    }
-   ],
-   "source_url": "https://www.dawn.com/news/1854838",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "balochistan-attacks-august-2024",
-   "topic": "Balochistan attacks August 2024",
-   "original_or_authorized": "original",
-   "source_note": "Checked against Dawn, Reuters and Daily Star reports.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Coordinated attacks across Balochistan on 26 August 2024\n• At least 73 people killed, officials said\n• 23 passengers shot after identity checks in Musakhail district\n• Balochistan Liberation Army claimed responsibility\n• ISPR: 14 security personnel killed, 21 militants killed in clearance operations"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Important Pakistan security topic: remember the date, the Musakhail killings, the claiming group and the official casualty figures."
-    }
-   ]
-  },
-  {
    "id": "ca-2024-08-501",
    "record_type": "article",
    "headline": "Former ISI chief Faiz Hameed taken into military custody for court martial",
@@ -314,6 +378,64 @@
    "source_note": "Researched via web search; facts checked against the linked sources.",
    "personalities": [
     "Tedros Adhanom Ghebreyesus"
+   ]
+  },
+  {
+   "id": "ca-2024-08-004",
+   "record_type": "article",
+   "headline": "Coordinated Militant Attacks Kill Dozens Across Balochistan",
+   "explanation": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility. The military said 14 soldiers and police were killed and 21 militants died in clearance operations.",
+   "summary": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility. The military said 14 soldiers and police were killed and 21 militants died in clearance operations.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "event_date": "2024-08-26",
+   "publication_date": "2024-08-26",
+   "month": 8,
+   "year": 2024,
+   "key_facts": [
+    "Coordinated attacks across Balochistan on 26 August 2024",
+    "At least 73 people killed, officials said",
+    "23 passengers shot after identity checks in Musakhail district",
+    "Balochistan Liberation Army claimed responsibility",
+    "ISPR: 14 security personnel killed, 21 militants killed in clearance operations"
+   ],
+   "exam_relevance": "Important Pakistan security topic: remember the date, the Musakhail killings, the claiming group and the official casualty figures.",
+   "source_links": [
+    {
+     "title": "Dawn: Balochistan rocked by violence, multiple attacks",
+     "url": "https://www.dawn.com/news/1854838"
+    },
+    {
+     "title": "Reuters via Japan News: More than 70 dead after militant attacks in Balochistan",
+     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20240827-207605/"
+    },
+    {
+     "title": "Daily Star: Over 70 killed in militant attacks in southwest Pakistan",
+     "url": "https://www.thedailystar.net/news/asia/south-asia/news/southwest-pakistan-over-70-killed-militant-attacks-3687276"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1854838",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "balochistan-attacks-august-2024",
+   "topic": "Balochistan attacks August 2024",
+   "original_or_authorized": "original",
+   "source_note": "Checked against Dawn, Reuters and Daily Star reports.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 26 August 2024 separatist militants launched coordinated attacks across Balochistan, hitting police stations, railway lines and highways in one of the deadliest days of violence in the province in years. Officials said at least 73 people were killed. In Musakhail district gunmen stopped buses and trucks, checked passengers' identity cards and shot 23 people, torching vehicles. A railway bridge in Bolan was damaged, suspending rail traffic with Quetta, and Balochistan's chief minister said 38 civilians were killed in all. The banned Balochistan Liberation Army claimed responsibility."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Coordinated attacks across Balochistan on 26 August 2024\n• At least 73 people killed, officials said\n• 23 passengers shot after identity checks in Musakhail district\n• Balochistan Liberation Army claimed responsibility\n• ISPR: 14 security personnel killed, 21 militants killed in clearance operations"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Important Pakistan security topic: remember the date, the Musakhail killings, the claiming group and the official casualty figures."
+    }
    ]
   }
  ]

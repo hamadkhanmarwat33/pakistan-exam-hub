@@ -51,6 +51,50 @@
    "source_note": ""
   },
   {
+   "id": "ca-2025-10-901",
+   "record_type": "article",
+   "headline": "Gaza ceasefire takes effect under US-backed plan",
+   "explanation": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
+   "summary": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "event_date": "2025-10-10",
+   "publication_date": "2025-10-10",
+   "month": 10,
+   "year": 2025,
+   "key_facts": [
+    "The ceasefire took effect on 10 October 2025.",
+    "Hamas released 20 living hostages on 13 October 2025.",
+    "Israel released about 1,968 Palestinian prisoners and detainees."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released"
+    }
+   ],
+   "source_url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-12",
+   "updated_date": "2026-12-12",
+   "subject_slug": "current-affairs",
+   "topic_slug": "gaza-ceasefire-october-2025",
+   "topic": "Gaza ceasefire October 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": ""
+  },
+  {
    "id": "ca-2025-10-002",
    "record_type": "article",
    "headline": "Nobel Prizes 2025: winners across six categories",
@@ -99,50 +143,6 @@
    "source_note": ""
   },
   {
-   "id": "ca-2025-10-901",
-   "record_type": "article",
-   "headline": "Gaza ceasefire takes effect under US-backed plan",
-   "explanation": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
-   "summary": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza.",
-   "category": "international-current-affairs",
-   "subcategory": "Middle East",
-   "event_date": "2025-10-10",
-   "publication_date": "2025-10-10",
-   "month": 10,
-   "year": 2025,
-   "key_facts": [
-    "The ceasefire took effect on 10 October 2025.",
-    "Hamas released 20 living hostages on 13 October 2025.",
-    "Israel released about 1,968 Palestinian prisoners and detainees."
-   ],
-   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released"
-    }
-   ],
-   "source_url": "https://www.dtnpf.com/agriculture/web/ag/news/world-policy/article/2025/10/13/living-hostages-palestinian-released",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-12",
-   "updated_date": "2026-12-12",
-   "subject_slug": "current-affairs",
-   "topic_slug": "gaza-ceasefire-october-2025",
-   "topic": "Gaza ceasefire October 2025",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "A ceasefire in Gaza took effect on 10 October 2025 under the first phase of a US-backed plan, pausing two years of war. Three days later Hamas released the 20 remaining living Israeli hostages while Israel freed about 1,968 Palestinian prisoners and detainees. The agreement also envisaged expanded aid, a phased Israeli withdrawal and new governance arrangements for Gaza."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
-    }
-   ],
-   "original_or_authorized": "original",
-   "source_note": ""
-  },
-  {
    "id": "ca-2025-10-902",
    "record_type": "article",
    "headline": "Pakistan reaches IMF staff-level agreement for $1.2 billion",
@@ -185,6 +185,112 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "id": "ca-2025-10-904",
+   "record_type": "article",
+   "headline": "Pakistan launches HS-1, its first hyperspectral satellite, from China",
+   "summary": "Pakistan's first hyperspectral satellite HS-1 was launched from Jiuquan in China on 19 October 2025 to support agriculture, disaster management and environmental monitoring.",
+   "explanation": "Pakistan launched HS-1, its first hyperspectral satellite, from the Jiuquan Satellite Launch Centre in China on 19 October 2025 aboard a Kinetica-1 rocket. SUPARCO, Pakistan's space agency, says the satellite operates in a 500 kilometre sun-synchronous orbit with an expected life of five years. It was the third Pakistani satellite launched during 2025, after EO-1 and KS-1.\n\nHyperspectral imaging records hundreds of narrow spectral bands, allowing detailed analysis of land, vegetation and water. SUPARCO says HS-1 data will support precision agriculture, disaster management, urban planning and environmental monitoring, with in-orbit testing expected to take about two months before regular operations. The launch extends Pakistan's remote-sensing capability and its space cooperation with China.",
+   "key_facts": [
+    "Launched on 19 October 2025 from Jiuquan, China",
+    "Pakistan's first hyperspectral satellite",
+    "Carried by a Kinetica-1 launch vehicle",
+    "500 km sun-synchronous orbit, five-year expected life",
+    "Third Pakistani satellite launched in 2025"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "SUPARCO's HS-1 satellite lifted off from Jiuquan on 19 October 2025, giving Pakistan its first hyperspectral imaging capability."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Hyperspectral data can improve crop monitoring, flood and disaster assessment and environmental planning across Pakistan."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Space - Satellites",
+   "topic": "Pakistan HS-1 hyperspectral satellite",
+   "topic_slug": "pakistan-hs-1-hyperspectral-satellite",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Important for Pakistan space programme and science and technology questions.",
+   "event_date": "2025-10-19",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 10,
+   "year": 2025,
+   "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/hs1.html",
+   "source_links": [
+    {
+     "title": "SUPARCO: HS-1 programme page",
+     "url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/hs1.html"
+    },
+    {
+     "title": "Geo News: HS-1 launch",
+     "url": "https://www.geo.tv/amp/629318-pakistan-launches-first-hyperspectral-satellite-hs-1-from-china"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Official SUPARCO programme page."
+  },
+  {
+   "id": "ca-2025-10-905",
+   "record_type": "article",
+   "headline": "UN Convention against Cybercrime opens for signature in Hanoi",
+   "summary": "The first global treaty against cybercrime opened for signature in Hanoi on 25 October 2025, with dozens of states signing during the opening weekend.",
+   "explanation": "The United Nations Convention against Cybercrime opened for signature in Hanoi, Vietnam, on 25 and 26 October 2025. UNODC reported that 72 states signed during the opening weekend, while the UN Office of Legal Affairs recorded 71 states and the European Union signing at the ceremony. The convention had been adopted by the UN General Assembly in December 2024 after years of negotiation.\n\nIt is the first global treaty dedicated to fighting cybercrime, covering offences such as online fraud and the sharing of electronic evidence across borders. The convention will enter into force ninety days after the fortieth ratification, and it remains open for signature at UN headquarters in New York until 31 December 2026. Its progress will test whether states can cooperate against crime that ignores national borders.",
+   "key_facts": [
+    "Opened for signature in Hanoi on 25-26 October 2025",
+    "Adopted by the UN General Assembly in December 2024",
+    "First global convention against cybercrime",
+    "Enters into force 90 days after the 40th ratification",
+    "Signature open at UN headquarters until 31 December 2026"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "States began signing the UN Convention against Cybercrime in Hanoi on 25 October 2025, the first global treaty of its kind."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The convention creates a common legal framework for cross-border cybercrime investigations and electronic evidence sharing."
+    }
+   ],
+   "category": "agreements-and-treaties",
+   "subcategory": "Multilateral Treaties",
+   "topic": "UN Convention against Cybercrime",
+   "topic_slug": "un-convention-against-cybercrime",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant to international law, UN treaties and cyber security topics.",
+   "event_date": "2025-10-25",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 10,
+   "year": 2025,
+   "source_url": "https://www.unodc.org/unodc/en/press/releases/2025/October/un-convention-against-cybercrime-opens-for-signature-in-hanoi--viet-nam.html",
+   "source_links": [
+    {
+     "title": "UNODC: Convention opens for signature",
+     "url": "https://www.unodc.org/unodc/en/press/releases/2025/October/un-convention-against-cybercrime-opens-for-signature-in-hanoi--viet-nam.html"
+    },
+    {
+     "title": "UN Office of Legal Affairs: Hanoi signing",
+     "url": "https://www.un.org/ola/en/news/united-nations-convention-against-cybercrime-opens-signature-hanoi"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Official UNODC and UN Office of Legal Affairs reports."
   },
   {
    "id": "ca-2025-10-903",

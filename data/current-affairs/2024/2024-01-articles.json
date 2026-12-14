@@ -5,111 +5,160 @@
  "month": 1,
  "items": [
   {
-   "id": "ca-2024-01-002",
-   "headline": "Iran-Pakistan Missile Strikes of January 2024",
-   "explanation": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January.",
-   "category": "foreign-policy",
-   "subcategory": "Pakistan-Iran Relations",
-   "event_date": "2024-01-16",
-   "publication_date": "2024-01-18",
+   "id": "ca-2024-01-504",
+   "record_type": "article",
+   "headline": "Ethiopia's Somaliland Port Deal Reopens Horn of Africa Rivalries",
+   "summary": "Landlocked Ethiopia's agreement to use Somaliland's Berbera port promised sea access but angered Somalia, which claims Somaliland as its territory.",
+   "explanation": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory.\n\nThe deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa.",
    "key_facts": [
-    "Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases",
-    "Pakistan recalled its ambassador to Iran on 17 January 2024",
-    "Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province",
-    "Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
+    "Agreement announced on 1 January 2024",
+    "Ethiopia to use about 20 km of Somaliland coastline including Berbera port",
+    "Somaliland said Ethiopia would eventually recognise its independence",
+    "Somalia rejected the deal as a sovereignty violation"
    ],
-   "exam_relevance": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January.",
-   "source_links": [
+   "sections": [
     {
-     "title": "2024 in Pakistan (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+     "heading": "What happened",
+     "body": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory."
     },
     {
-     "title": "Dunya News flashback 2024 timeline",
-     "url": "https://dunyanews.tv/amp/english/859739.php"
+     "heading": "Why it matters",
+     "body": "The deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Agreement announced on 1 January 2024\n• Ethiopia to use about 20 km of Somaliland coastline including Berbera port\n• Somaliland said Ethiopia would eventually recognise its independence\n• Somalia rejected the deal as a sovereignty violation"
+    }
+   ],
+   "category": "agreements-and-treaties",
+   "subcategory": "Bilateral Agreements",
+   "topic": "Ethiopia-Somaliland port agreement",
+   "topic_slug": "ethiopia-somaliland-port-deal",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-01-01",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 1,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port",
+   "source_links": [
+    {
+     "title": "Al Jazeera report on the agreement",
+     "url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port"
+    },
+    {
+     "title": "Current events portal, January 2024",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
     }
    ],
    "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-foreign-policy",
-   "year": 2024,
-   "month": 1,
-   "record_type": "article",
    "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases\n• Pakistan recalled its ambassador to Iran on 17 January 2024\n• Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province\n• Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January."
-    }
-   ],
-   "topic": "Pakistan-Iran Relations"
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary written from the cited sources; no copied text."
   },
   {
-   "id": "ca-2024-01-001",
-   "headline": "IMF Completes First Review of Pakistan's Stand-By Arrangement; Second Tranche of $705.6 Million Released",
-   "explanation": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF Programme",
-   "event_date": "2024-01-11",
-   "publication_date": "2024-01-17",
-   "key_facts": [
-    "IMF Executive Board completed the first SBA review on 11 January 2024",
-    "Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024",
-    "Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme",
-    "The SBA was a nine-month arrangement approved on 12 July 2023",
-    "The UAE rolled over two $1 billion deposits with the SBP in January 2024"
-   ],
-   "exam_relevance": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total.",
-   "source_links": [
-    {
-     "title": "IMF press release, 11 Jan 2024",
-     "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
-    },
-    {
-     "title": "The News: Pakistan gets $705.6m IMF tranche",
-     "url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-economy",
-   "year": 2024,
-   "month": 1,
+   "id": "ca-2024-01-503",
    "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of P",
+   "headline": "Two Aviation Incidents in Five Days Put Airline Safety in Focus",
+   "summary": "A runway collision in Tokyo and a door-plug blowout in the United States opened 2024 with hard questions for airlines, manufacturers and regulators.",
+   "explanation": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive.\n\nBoth events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight.",
+   "key_facts": [
+    "Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated",
+    "Five of six Japan Coast Guard occupants died at Haneda",
+    "Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland",
+    "The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
+   ],
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up."
+     "body": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Both events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight."
     },
     {
      "heading": "Key facts",
-     "body": "• IMF Executive Board completed the first SBA review on 11 January 2024\n• Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024\n• Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme\n• The SBA was a nine-month arrangement approved on 12 July 2023\n• The UAE rolled over two $1 billion deposits with the SBP in January 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total."
+     "body": "• Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated\n• Five of six Japan Coast Guard occupants died at Haneda\n• Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland\n• The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
     }
    ],
-   "topic": "IMF Programme"
+   "category": "important-events",
+   "subcategory": "International Events",
+   "topic": "Aviation safety incidents January 2024",
+   "topic_slug": "aviation-safety-january-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-01-02",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 1,
+   "year": 2024,
+   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024",
+   "source_links": [
+    {
+     "title": "Current events portal, January 2024",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary written from the cited sources; no copied text."
+  },
+  {
+   "id": "ca-2024-01-501",
+   "record_type": "article",
+   "headline": "Kerman Bombings Kill Scores at Soleimani Commemoration in Iran",
+   "summary": "Two explosions struck a commemoration for Qassem Soleimani in the Iranian city of Kerman on 3 January 2024, killing more than 80 people and injuring over 200. Islamic State claimed responsibility for the attack, described as Iran's deadliest in decades.",
+   "explanation": "On 3 January 2024, dual bombings hit crowds gathered in Kerman for the fourth anniversary of the killing of Islamic Revolutionary Guards Corps Quds Force commander Qassem Soleimani. More than 80 people were killed and more than 200 injured. Islamic State claimed the attack, which came amid rising regional tensions linked to the Gaza war.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Suicide bombers detonated explosives in the crowd at the commemoration ceremony in Kerman, in south-eastern Iran. Reports put the toll at over 80 dead and more than 200 wounded, and Islamic State later claimed responsibility."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The attack showed Islamic State's continued ability to strike inside Iran despite years of pressure on the group. It also added to a volatile month in which Iran later struck targets in Iraq, Syria and Pakistan."
+    }
+   ],
+   "key_facts": [
+    "Date: 3 January 2024",
+    "Place: Kerman, Iran",
+    "Occasion: commemoration for Qassem Soleimani",
+    "Toll: more than 80 killed and over 200 injured",
+    "Islamic State claimed responsibility"
+   ],
+   "exam_relevance": "Useful for questions on Islamic State activity, Iran's internal security and Middle East escalation in early 2024.",
+   "category": "international-current-affairs",
+   "subcategory": "Conflicts",
+   "topic": "Kerman bombings",
+   "event_date": "2024-01-03",
+   "publication_date": "2024-01-05",
+   "month": 1,
+   "year": 2024,
+   "source_url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31",
+   "source_links": [
+    {
+     "title": "International Crisis Group CrisisWatch",
+     "url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31"
+    },
+    {
+     "title": "JINSA January 2024 Iran summary",
+     "url": "https://jinsa.org/wp-content/uploads/2024/02/Iran-Summary-%E2%80%93-January-2024-V2.pdf"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   },
   {
    "id": "ca-2024-01-003",
@@ -210,52 +259,111 @@
    "topic": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs"
   },
   {
-   "id": "ca-2024-01-501",
+   "id": "ca-2024-01-001",
+   "headline": "IMF Completes First Review of Pakistan's Stand-By Arrangement; Second Tranche of $705.6 Million Released",
+   "explanation": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2024-01-11",
+   "publication_date": "2024-01-17",
+   "key_facts": [
+    "IMF Executive Board completed the first SBA review on 11 January 2024",
+    "Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024",
+    "Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme",
+    "The SBA was a nine-month arrangement approved on 12 July 2023",
+    "The UAE rolled over two $1 billion deposits with the SBP in January 2024"
+   ],
+   "exam_relevance": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total.",
+   "source_links": [
+    {
+     "title": "IMF press release, 11 Jan 2024",
+     "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
+    },
+    {
+     "title": "The News: Pakistan gets $705.6m IMF tranche",
+     "url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-economy",
+   "year": 2024,
+   "month": 1,
    "record_type": "article",
-   "headline": "Kerman Bombings Kill Scores at Soleimani Commemoration in Iran",
-   "summary": "Two explosions struck a commemoration for Qassem Soleimani in the Iranian city of Kerman on 3 January 2024, killing more than 80 people and injuring over 200. Islamic State claimed responsibility for the attack, described as Iran's deadliest in decades.",
-   "explanation": "On 3 January 2024, dual bombings hit crowds gathered in Kerman for the fourth anniversary of the killing of Islamic Revolutionary Guards Corps Quds Force commander Qassem Soleimani. More than 80 people were killed and more than 200 injured. Islamic State claimed the attack, which came amid rising regional tensions linked to the Gaza war.",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of P",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Suicide bombers detonated explosives in the crowd at the commemoration ceremony in Kerman, in south-eastern Iran. Reports put the toll at over 80 dead and more than 200 wounded, and Islamic State later claimed responsibility."
+     "body": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up."
     },
     {
-     "heading": "Why it matters",
-     "body": "The attack showed Islamic State's continued ability to strike inside Iran despite years of pressure on the group. It also added to a volatile month in which Iran later struck targets in Iraq, Syria and Pakistan."
+     "heading": "Key facts",
+     "body": "• IMF Executive Board completed the first SBA review on 11 January 2024\n• Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024\n• Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme\n• The SBA was a nine-month arrangement approved on 12 July 2023\n• The UAE rolled over two $1 billion deposits with the SBP in January 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total."
     }
    ],
+   "topic": "IMF Programme"
+  },
+  {
+   "id": "ca-2024-01-002",
+   "headline": "Iran-Pakistan Missile Strikes of January 2024",
+   "explanation": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-Iran Relations",
+   "event_date": "2024-01-16",
+   "publication_date": "2024-01-18",
    "key_facts": [
-    "Date: 3 January 2024",
-    "Place: Kerman, Iran",
-    "Occasion: commemoration for Qassem Soleimani",
-    "Toll: more than 80 killed and over 200 injured",
-    "Islamic State claimed responsibility"
+    "Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases",
+    "Pakistan recalled its ambassador to Iran on 17 January 2024",
+    "Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province",
+    "Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
    ],
-   "exam_relevance": "Useful for questions on Islamic State activity, Iran's internal security and Middle East escalation in early 2024.",
-   "category": "international-current-affairs",
-   "subcategory": "Conflicts",
-   "topic": "Kerman bombings",
-   "event_date": "2024-01-03",
-   "publication_date": "2024-01-05",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31",
+   "exam_relevance": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January.",
    "source_links": [
     {
-     "title": "International Crisis Group CrisisWatch",
-     "url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31"
+     "title": "2024 in Pakistan (Wikipedia)",
+     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
     },
     {
-     "title": "JINSA January 2024 Iran summary",
-     "url": "https://jinsa.org/wp-content/uploads/2024/02/Iran-Summary-%E2%80%93-January-2024-V2.pdf"
+     "title": "Dunya News flashback 2024 timeline",
+     "url": "https://dunyanews.tv/amp/english/859739.php"
     }
    ],
    "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
    "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-foreign-policy",
+   "year": 2024,
+   "month": 1,
+   "record_type": "article",
    "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
+   "source_note": "",
+   "summary": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases\n• Pakistan recalled its ambassador to Iran on 17 January 2024\n• Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province\n• Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January."
+    }
+   ],
+   "topic": "Pakistan-Iran Relations"
   },
   {
    "id": "ca-2024-01-502",

@@ -5,6 +5,56 @@
  "month": 11,
  "items": [
   {
+   "id": "ca-2024-11-501",
+   "record_type": "article",
+   "headline": "Lahore smog emergency closes schools as pollution hits record levels",
+   "summary": "In early November 2024 Lahore recorded its highest-ever air pollution reading, with the air quality index touching about 1,900 in some areas. Punjab authorities closed primary schools, ordered many employees to work from home and later set up a smog war room as hospitals reported more patients.",
+   "explanation": "The episode showed how winter smog in Punjab had become a public-health and governance emergency, not only an environmental problem.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "IQAir and Punjab government data put Lahore's air quality index above 1,000 over the weekend of 2-3 November, far beyond the 300 level classed as dangerous, with a peak reading of about 1,900 near the border. The Punjab government closed all classes up to grade five in Lahore from 4 to 9 November, restricted polluting vehicles and eateries in hot spots, and told government and private offices to have half their staff work from home. On 6 November the province extended school closures in several areas until 17 November, moved teaching online and created a smog war room bringing together eight departments."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Smog from diesel fumes, farm-residue burning and winter cooling repeatedly pushes Lahore to the top of world pollution rankings, and fine particles were reported at many times the level the World Health Organization deems acceptable. For exam purposes the case links provincial governance, environmental law, public health and Pakistan-India airshed politics in one current-affairs story."
+    }
+   ],
+   "key_facts": [
+    "Lahore's AQI exceeded 1,000 and peaked at about 1,900 in early November 2024",
+    "Primary schools in Lahore were closed from 4 to 9 November 2024",
+    "Half of government and private office staff were told to work from home",
+    "Punjab set up a smog war room of eight departments on 6 November 2024",
+    "School closures in several Punjab areas were extended to 17 November 2024"
+   ],
+   "exam_relevance": "Useful for questions on environment, provincial governance and public-health responses to air pollution in Pakistan.",
+   "category": "climate-and-environment",
+   "subcategory": "Pollution",
+   "topic": "Lahore smog emergency November 2024",
+   "event_date": "2024-11-03",
+   "publication_date": "2024-11-06",
+   "month": 11,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1869574",
+   "source_links": [
+    {
+     "title": "Govt shuts primary schools in Lahore over record pollution",
+     "url": "https://www.dawn.com/news/1869574"
+    },
+    {
+     "title": "Pakistan's Punjab shuts schools, sets up 'smog war room' over air pollution",
+     "url": "https://www.aljazeera.com/news/2024/11/6/pakistans-punjab-shuts-schools-sets-up-smog-war-room-over-air-pollution"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Marriyum Aurangzeb"
+   ]
+  },
+  {
    "id": "ca-2024-11-001",
    "record_type": "article",
    "headline": "Donald Trump wins the 2024 US presidential election",
@@ -52,6 +102,58 @@
     {
      "heading": "Why it matters for exams",
      "body": "Major international CA question for 2024."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-11-004",
+   "record_type": "article",
+   "headline": "Trump's first cabinet picks",
+   "explanation": "Within a week of winning the 2024 election, Donald Trump began naming his team. Susie Wiles was chosen as White House chief of staff, Pete Hegseth was nominated for defence secretary, Marco Rubio was named secretary of state, and Elon Musk with Vivek Ramaswamy were tapped to lead a new Department of Government Efficiency.",
+   "summary": "Within a week of winning the 2024 election, Donald Trump began naming his team.",
+   "category": "important-appointments",
+   "subcategory": "International Appointments",
+   "event_date": "2024-11-12",
+   "publication_date": "2024-11-12",
+   "month": 11,
+   "year": 2024,
+   "key_facts": [
+    "Susie Wiles: chief of staff, first woman in the role",
+    "Marco Rubio: secretary of state pick",
+    "Elon Musk and Vivek Ramaswamy: DOGE leads"
+   ],
+   "exam_relevance": "Appointment questions test each name against the post; Wiles and Rubio carry firsts.",
+   "source_links": [
+    {
+     "title": "Al Jazeera tracker",
+     "url": "https://www.aljazeera.com/news/2024/11/11/trump-two-point-o-who-has-us-president-elect-picked-for-his-new-administration"
+    },
+    {
+     "title": "Indian Express list",
+     "url": "https://indianexpress.com/article/world/donald-trump-cabinet-picks-covid-vaccine-fox-news-9671487/"
+    }
+   ],
+   "source_url": "https://www.aljazeera.com/news/2024/11/11/trump-two-point-o-who-has-us-president-elect-picked-for-his-new-administration",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "trump-cabinet-picks-2024",
+   "topic": "Trump cabinet picks",
+   "original_or_authorized": "original",
+   "source_note": "Researched and written in own words from the linked sources.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Within a week of winning the 2024 election, Donald Trump began naming his team. Susie Wiles was chosen as White House chief of staff, Pete Hegseth was nominated for defence secretary, Marco Rubio was named secretary of state, and Elon Musk with Vivek Ramaswamy were tapped to lead a new Department of Government Efficiency."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Susie Wiles: chief of staff, first woman in the role\n• Marco Rubio: secretary of state pick\n• Elon Musk and Vivek Ramaswamy: DOGE leads"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Appointment questions test each name against the post; Wiles and Rubio carry firsts."
     }
    ]
   },
@@ -159,106 +261,108 @@
    ]
   },
   {
-   "id": "ca-2024-11-004",
+   "id": "ca-2024-11-503",
    "record_type": "article",
-   "headline": "Trump's first cabinet picks",
-   "explanation": "Within a week of winning the 2024 election, Donald Trump began naming his team. Susie Wiles was chosen as White House chief of staff, Pete Hegseth was nominated for defence secretary, Marco Rubio was named secretary of state, and Elon Musk with Vivek Ramaswamy were tapped to lead a new Department of Government Efficiency.",
-   "summary": "Within a week of winning the 2024 election, Donald Trump began naming his team.",
-   "category": "important-appointments",
-   "subcategory": "International Appointments",
-   "event_date": "2024-11-12",
-   "publication_date": "2024-11-12",
-   "month": 11,
-   "year": 2024,
+   "headline": "Australia passes world-first social media ban for under-16s",
+   "summary": "Australia's parliament passed a world-first law in November 2024 banning children under 16 from holding social media accounts, with heavy fines for platforms that fail to enforce it.",
+   "explanation": "Australia's Senate passed the under-16 social media ban on 28 November 2024 by 34 votes to 19, after the House of Representatives had approved it 102 votes to 13. The law makes platforms such as TikTok, Facebook, Snapchat, Reddit, X and Instagram liable for fines of up to A$50 million for systemic failures to prevent children younger than 16 from holding accounts.\n\nThe ban was described as a world first and was due to take effect after regulators worked out enforcement details over at least twelve months. Platforms argued the law would be unworkable, while the government said it was sending companies a message to clean up their act and protect children's mental health.",
    "key_facts": [
-    "Susie Wiles: chief of staff, first woman in the role",
-    "Marco Rubio: secretary of state pick",
-    "Elon Musk and Vivek Ramaswamy: DOGE leads"
+    "Senate passed it 34-19 on 28 November 2024",
+    "House approved it 102-13",
+    "Fines of up to A$50 million for platforms"
    ],
-   "exam_relevance": "Appointment questions test each name against the post; Wiles and Rubio carry firsts.",
-   "source_links": [
-    {
-     "title": "Al Jazeera tracker",
-     "url": "https://www.aljazeera.com/news/2024/11/11/trump-two-point-o-who-has-us-president-elect-picked-for-his-new-administration"
-    },
-    {
-     "title": "Indian Express list",
-     "url": "https://indianexpress.com/article/world/donald-trump-cabinet-picks-covid-vaccine-fox-news-9671487/"
-    }
-   ],
-   "source_url": "https://www.aljazeera.com/news/2024/11/11/trump-two-point-o-who-has-us-president-elect-picked-for-his-new-administration",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "trump-cabinet-picks-2024",
-   "topic": "Trump cabinet picks",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words from the linked sources.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Within a week of winning the 2024 election, Donald Trump began naming his team. Susie Wiles was chosen as White House chief of staff, Pete Hegseth was nominated for defence secretary, Marco Rubio was named secretary of state, and Elon Musk with Vivek Ramaswamy were tapped to lead a new Department of Government Efficiency."
+     "body": "Australia's Senate passed the under-16 social media ban on 28 November 2024 by 34 votes to 19, after the House of Representatives had approved it 102 votes to 13. The law makes platforms such as TikTok, Facebook, Snapchat, Reddit, X and Instagram liable for fines of up to A$50 million for systemic failures to prevent children younger than 16 from holding accounts.\n\nThe ban was described as a world first and was due to take effect after regulators worked out enforcement details over at least twelve months. Platforms argued the law would be unworkable, while the government said it was sending companies a message to clean up their act and protect children's mental health."
     },
     {
      "heading": "Key facts",
-     "body": "• Susie Wiles: chief of staff, first woman in the role\n• Marco Rubio: secretary of state pick\n• Elon Musk and Vivek Ramaswamy: DOGE leads"
+     "body": "• Senate passed it 34-19 on 28 November 2024\n• House approved it 102-13\n• Fines of up to A$50 million for platforms"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Appointment questions test each name against the post; Wiles and Rubio carry firsts."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-11-501",
-   "record_type": "article",
-   "headline": "Lahore smog emergency closes schools as pollution hits record levels",
-   "summary": "In early November 2024 Lahore recorded its highest-ever air pollution reading, with the air quality index touching about 1,900 in some areas. Punjab authorities closed primary schools, ordered many employees to work from home and later set up a smog war room as hospitals reported more patients.",
-   "explanation": "The episode showed how winter smog in Punjab had become a public-health and governance emergency, not only an environmental problem.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "IQAir and Punjab government data put Lahore's air quality index above 1,000 over the weekend of 2-3 November, far beyond the 300 level classed as dangerous, with a peak reading of about 1,900 near the border. The Punjab government closed all classes up to grade five in Lahore from 4 to 9 November, restricted polluting vehicles and eateries in hot spots, and told government and private offices to have half their staff work from home. On 6 November the province extended school closures in several areas until 17 November, moved teaching online and created a smog war room bringing together eight departments."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Smog from diesel fumes, farm-residue burning and winter cooling repeatedly pushes Lahore to the top of world pollution rankings, and fine particles were reported at many times the level the World Health Organization deems acceptable. For exam purposes the case links provincial governance, environmental law, public health and Pakistan-India airshed politics in one current-affairs story."
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
     }
    ],
-   "key_facts": [
-    "Lahore's AQI exceeded 1,000 and peaked at about 1,900 in early November 2024",
-    "Primary schools in Lahore were closed from 4 to 9 November 2024",
-    "Half of government and private office staff were told to work from home",
-    "Punjab set up a smog war room of eight departments on 6 November 2024",
-    "School closures in several Punjab areas were extended to 17 November 2024"
-   ],
-   "exam_relevance": "Useful for questions on environment, provincial governance and public-health responses to air pollution in Pakistan.",
-   "category": "climate-and-environment",
-   "subcategory": "Pollution",
-   "topic": "Lahore smog emergency November 2024",
-   "event_date": "2024-11-03",
-   "publication_date": "2024-11-06",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "australia-social-media-ban-2024",
+   "topic_slug": "australia-social-media-ban-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-11-28",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
    "month": 11,
    "year": 2024,
-   "source_url": "https://www.dawn.com/news/1869574",
+   "source_url": "https://www.asahi.com/ajw/articles/15528984",
    "source_links": [
     {
-     "title": "Govt shuts primary schools in Lahore over record pollution",
-     "url": "https://www.dawn.com/news/1869574"
-    },
-    {
-     "title": "Pakistan's Punjab shuts schools, sets up 'smog war room' over air pollution",
-     "url": "https://www.aljazeera.com/news/2024/11/6/pakistans-punjab-shuts-schools-sets-up-smog-war-room-over-air-pollution"
+     "title": "Source report",
+     "url": "https://www.asahi.com/ajw/articles/15528984"
     }
    ],
    "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
    "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2024-11-504",
+   "record_type": "article",
+   "headline": "British MPs back assisted dying bill in historic first vote",
+   "summary": "MPs voted 330 to 275 on 29 November 2024 to back a bill that would legalise assisted dying for terminally ill adults in England and Wales, sending it to further scrutiny.",
+   "explanation": "On 29 November 2024 the House of Commons voted 330 to 275 in support of the Terminally Ill Adults (End of Life) Bill, introduced by backbench Labour MP Kim Leadbeater. The free vote was the first time MPs had backed legalising assisted dying in England and Wales.\n\nThe bill proposed allowing terminally ill adults, expected to die within six months, to seek help to end their lives subject to safeguards. Supporters argued it would give dying people choice and dignity, while opponents warned about pressure on vulnerable patients and the state of palliative care. The vote only cleared the bill's second reading, with committee scrutiny and further votes still ahead.",
+   "key_facts": [
+    "MPs backed the bill 330-275 on 29 November 2024",
+    "Introduced by Kim Leadbeater",
+    "Applies to England and Wales"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 29 November 2024 the House of Commons voted 330 to 275 in support of the Terminally Ill Adults (End of Life) Bill, introduced by backbench Labour MP Kim Leadbeater. The free vote was the first time MPs had backed legalising assisted dying in England and Wales.\n\nThe bill proposed allowing terminally ill adults, expected to die within six months, to seek help to end their lives subject to safeguards. Supporters argued it would give dying people choice and dignity, while opponents warned about pressure on vulnerable patients and the state of palliative care. The vote only cleared the bill's second reading, with committee scrutiny and further votes still ahead."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• MPs backed the bill 330-275 on 29 November 2024\n• Introduced by Kim Leadbeater\n• Applies to England and Wales"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "uk-assisted-dying-vote-2024",
+   "topic_slug": "uk-assisted-dying-vote-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-11-29",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 11,
+   "year": 2024,
+   "source_url": "https://medexperts.pro/?p=25623",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://medexperts.pro/?p=25623"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
    "personalities": [
-    "Marriyum Aurangzeb"
-   ]
+    "Kim Leadbeater"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
   },
   {
    "id": "ca-2024-11-502",

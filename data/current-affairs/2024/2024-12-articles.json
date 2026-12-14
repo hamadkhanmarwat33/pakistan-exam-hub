@@ -5,6 +5,108 @@
  "month": 12,
  "items": [
   {
+   "id": "ca-2024-12-001",
+   "record_type": "article",
+   "headline": "South Korea's president declares martial law — and lifts it within hours",
+   "explanation": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024.",
+   "summary": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024.",
+   "category": "international-current-affairs",
+   "subcategory": "East Asia",
+   "event_date": "2024-12-03",
+   "publication_date": "2024-12-03",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Martial law declared 3 December 2024, 22:27 local time",
+    "National Assembly voted 190-0 to lift it",
+    "Lifted 4 December 2024, 04:30, after about six hours",
+    "First martial law in South Korea in 44 years",
+    "Yoon impeached by the National Assembly on 14 December 2024"
+   ],
+   "exam_relevance": "Key democracy and East Asia question for 2024.",
+   "source_links": [
+    {
+     "title": "2024 South Korean martial law crisis",
+     "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "korea-martial-law-2024",
+   "topic": "korea-martial-law-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Martial law declared 3 December 2024, 22:27 local time\n• National Assembly voted 190-0 to lift it\n• Lifted 4 December 2024, 04:30, after about six hours\n• First martial law in South Korea in 44 years\n• Yoon impeached by the National Assembly on 14 December 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Key democracy and East Asia question for 2024."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-12-903",
+   "record_type": "article",
+   "headline": "Notre Dame Cathedral reopens",
+   "explanation": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration.",
+   "summary": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof.",
+   "category": "important-events",
+   "subcategory": "International Events",
+   "event_date": "2024-12-07",
+   "publication_date": "2024-12-07",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Reopened 7 December 2024",
+    "The fire was in 2019",
+    "First service since the blaze"
+   ],
+   "exam_relevance": "Pair the 2019 fire with the December 2024 reopening.",
+   "source_links": [
+    {
+     "title": "Reopening ceremony report",
+     "url": "https://mospat.ru/en/news/92604/pdf/"
+    },
+    {
+     "title": "December 2024 chronology",
+     "url": "http://gopherpedia.com/gopherpedia.com//2024"
+    }
+   ],
+   "source_url": "https://mospat.ru/en/news/92604/pdf/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "notre-dame-reopening-2024",
+   "topic": "Notre Dame reopening",
+   "original_or_authorized": "original",
+   "source_note": "Researched and written in own words from the linked sources.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Reopened 7 December 2024\n• The fire was in 2019\n• First service since the blaze"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Pair the 2019 fire with the December 2024 reopening."
+    }
+   ]
+  },
+  {
    "id": "ca-2024-12-002",
    "record_type": "article",
    "headline": "The fall of Bashar al-Assad ends five decades of Assad family rule in Syria",
@@ -56,103 +158,153 @@
    ]
   },
   {
-   "id": "ca-2024-12-001",
+   "id": "ca-2024-12-905",
    "record_type": "article",
-   "headline": "South Korea's president declares martial law — and lifts it within hours",
-   "explanation": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024.",
-   "summary": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024.",
-   "category": "international-current-affairs",
-   "subcategory": "East Asia",
-   "event_date": "2024-12-03",
-   "publication_date": "2024-12-03",
-   "month": 12,
-   "year": 2024,
+   "headline": "Google unveils Willow quantum chip with 105 qubits",
+   "summary": "Google announced its Willow quantum computing chip on 9 December 2024, reporting a benchmark solved in under five minutes and error rates that fall as qubits are added.",
+   "explanation": "On 9 December 2024 Google introduced Willow, a quantum computing chip with 105 qubits, the building blocks of quantum computers. In a paper in the journal Nature, researchers reported a way of linking qubits so that error rates go down as the number of qubits goes up, addressing a challenge pursued since the 1990s.\n\nIn benchmark tests Willow solved a standard computation in under five minutes that Google estimated would take a classical supercomputer 10 septillion years, far longer than the age of the universe. The company presented the result as a step towards practical quantum computing, while noting the benchmark task itself had no direct real-world application.",
    "key_facts": [
-    "Martial law declared 3 December 2024, 22:27 local time",
-    "National Assembly voted 190-0 to lift it",
-    "Lifted 4 December 2024, 04:30, after about six hours",
-    "First martial law in South Korea in 44 years",
-    "Yoon impeached by the National Assembly on 14 December 2024"
+    "Announced 9 December 2024",
+    "105 qubits",
+    "Benchmark solved in under five minutes"
    ],
-   "exam_relevance": "Key democracy and East Asia question for 2024.",
-   "source_links": [
-    {
-     "title": "2024 South Korean martial law crisis",
-     "url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law"
-    }
-   ],
-   "source_url": "https://en.wikipedia.org/wiki/2024_South_Korean_martial_law",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "korea-martial-law-2024",
-   "topic": "korea-martial-law-2024",
-   "original_or_authorized": "original",
-   "source_note": "",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Late on 3 December 2024 South Korean President Yoon Suk Yeol declared emergency martial law, the first such declaration in 44 years, accusing the opposition of anti-state activity. Troops surrounded the National Assembly, but 190 lawmakers who reached the chamber voted unanimously at about 1 am on 4 December to lift it. Yoon's cabinet formally lifted martial law at 4:30 am, about six hours after it was imposed. The National Assembly impeached Yoon on 14 December 2024."
+     "body": "On 9 December 2024 Google introduced Willow, a quantum computing chip with 105 qubits, the building blocks of quantum computers. In a paper in the journal Nature, researchers reported a way of linking qubits so that error rates go down as the number of qubits goes up, addressing a challenge pursued since the 1990s.\n\nIn benchmark tests Willow solved a standard computation in under five minutes that Google estimated would take a classical supercomputer 10 septillion years, far longer than the age of the universe. The company presented the result as a step towards practical quantum computing, while noting the benchmark task itself had no direct real-world application."
     },
     {
      "heading": "Key facts",
-     "body": "• Martial law declared 3 December 2024, 22:27 local time\n• National Assembly voted 190-0 to lift it\n• Lifted 4 December 2024, 04:30, after about six hours\n• First martial law in South Korea in 44 years\n• Yoon impeached by the National Assembly on 14 December 2024"
+     "body": "• Announced 9 December 2024\n• 105 qubits\n• Benchmark solved in under five minutes"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Key democracy and East Asia question for 2024."
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "topic": "google-willow-chip-2024",
+   "topic_slug": "google-willow-chip-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-12-09",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://indianexpress.com/article/technology/tech-news-technology/google-willow-quantum-computer-chip-9716092/",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/google-willow-quantum-computer-chip-9716092/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2024-12-904",
+   "record_type": "article",
+   "headline": "Gukesh becomes youngest world chess champion",
+   "explanation": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985.",
+   "summary": "India's D.",
+   "category": "sports-current-affairs",
+   "event_date": "2024-12-12",
+   "publication_date": "2024-12-12",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Gukesh won at age 18",
+    "Final score 7.5-6.5 against Ding Liren",
+    "Match played in Singapore, decided 12 December 2024"
+   ],
+   "exam_relevance": "Record questions ask the age, the opponent and whose record fell.",
+   "source_links": [
+    {
+     "title": "DD News report",
+     "url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/"
+    },
+    {
+     "title": "India Today report",
+     "url": "https://www.indiatodayne.in:443/sport/story/indias-d-gukesh-becomes-youngest-world-chess-champion-at-18-dethrones-ding-liren-1136791-2024-12-12"
+    }
+   ],
+   "source_url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
+   "subject_slug": "current-affairs",
+   "topic_slug": "gukesh-world-chess-champion-2024",
+   "topic": "World Chess Championship",
+   "original_or_authorized": "original",
+   "source_note": "Researched and written in own words from the linked sources.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Gukesh won at age 18\n• Final score 7.5-6.5 against Ding Liren\n• Match played in Singapore, decided 12 December 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Record questions ask the age, the opponent and whose record fell."
     }
    ]
   },
   {
-   "id": "ca-2024-12-901",
-   "headline": "Jeju Air Crash at Muan Airport",
-   "explanation": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea. The aircraft, carrying 175 passengers and six crew, veered off the runway and burst into flames. A total of 179 people were killed and two crew members were rescued, making it one of the deadliest aviation disasters in South Korean history. Early reporting pointed to a possible bird strike and landing-gear problems, pending a full investigation.",
-   "category": "important-events",
-   "subcategory": "International Events",
-   "event_date": "2024-12-29",
-   "publication_date": "2024-12-29",
-   "key_facts": [
-    "The crash occurred at Muan International Airport on 29 December 2024",
-    "The flight from Bangkok carried 175 passengers and six crew",
-    "179 people were killed and two crew members survived",
-    "A bird strike and landing-gear malfunction were cited in early reporting"
-   ],
-   "exam_relevance": "Major international event of December 2024: remember the airline, airport, date and the 179 death toll.",
-   "source_links": [
-    {
-     "title": "Al Jazeera report",
-     "url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes"
-    }
-   ],
-   "verification_status": "L3_NEEDS_REVIEW",
-   "source_url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes",
-   "review_date": "2026-12-12",
-   "updated_date": "2026-12-12",
-   "subject_slug": "current-affairs",
-   "topic_slug": "jeju-air-crash-2024",
-   "year": 2024,
-   "month": 12,
+   "id": "ca-2024-12-502",
    "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea.",
+   "headline": "Military courts sentence all 85 May 9 civilians held in custody",
+   "summary": "After the Supreme Court conditionally allowed reserved verdicts to be announced, military courts sentenced 25 civilians on 21 December and the remaining 60 on 27 December. Terms ranged from two to 10 years of rigorous imprisonment.",
+   "explanation": "The December announcements closed the military-custody phase of the May 9 cases while leaving the constitutional question of trying civilians in military courts before the Supreme Court.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea. The aircraft, carrying 175 passengers and six crew, veered off the runway and burst into flames. A total of 179 people were killed and two crew members were rescued, making it one of the deadliest aviation disasters in South Korean history. Early reporting pointed to a possible bird strike and landing-gear problems, pending a full investigation."
+     "body": "On 13 December, a constitutional bench of the Supreme Court conditionally permitted military courts to pronounce verdicts in cases involving 85 civilians accused over attacks on military properties during the May 9, 2023 unrest. The army announced sentences for 25 people on 21 December and for the remaining 60 on 27 December, saying all convicts retained rights of appeal and other legal remedies."
     },
     {
-     "heading": "Key facts",
-     "body": "• The crash occurred at Muan International Airport on 29 December 2024\n• The flight from Bangkok carried 175 passengers and six crew\n• 179 people were killed and two crew members survived\n• A bird strike and landing-gear malfunction were cited in early reporting"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Major international event of December 2024: remember the airline, airport, date and the 179 death toll."
+     "heading": "Why it matters",
+     "body": "Civilian trials by military courts sit at the centre of a debate over due process, judicial independence and accountability for attacks on state installations. Because the verdicts remain subject to the Supreme Court's final decision on the underlying appeals, the legal story did not end with the sentencing announcements."
     }
    ],
-   "topic": "Jeju Air crash 2024"
+   "key_facts": [
+    "The Supreme Court conditionally allowed verdicts to be announced on 13 December 2024.",
+    "25 civilians were sentenced on 21 December and 60 more on 27 December.",
+    "Sentences ranged from two to 10 years of rigorous imprisonment.",
+    "The verdicts remain subject to the Supreme Court's final ruling on military trials of civilians."
+   ],
+   "exam_relevance": "Important for judiciary, constitutional law and civil-military relations questions in Pakistan current affairs.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Judiciary",
+   "topic": "Military courts and May 9 cases",
+   "event_date": "2024-12-13",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1881338",
+   "source_links": [
+    {
+     "title": "Military convicts 60 more people over May 9 riots",
+     "url": "https://www.dawn.com/news/1881338"
+    },
+    {
+     "title": "Update on the Performance of Democratic Institutions, December 2024",
+     "url": "https://pildat.org/inter-institutional-relations/update-on-the-performance-of-democratic-institutions-december-2024"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   },
   {
    "id": "ca-2024-12-902",
@@ -208,107 +360,55 @@
    "topic": "Polio in Pakistan 2024"
   },
   {
-   "id": "ca-2024-12-903",
+   "id": "ca-2024-12-906",
    "record_type": "article",
-   "headline": "Notre Dame Cathedral reopens",
-   "explanation": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration.",
-   "summary": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof.",
-   "category": "important-events",
-   "subcategory": "International Events",
-   "event_date": "2024-12-07",
-   "publication_date": "2024-12-07",
-   "month": 12,
-   "year": 2024,
+   "headline": "United Kingdom joins CPTPP as first European member",
+   "summary": "The UK officially joined the CPTPP Indo-Pacific trade bloc on 15 December 2024, becoming its 12th member and the first from Europe.",
+   "explanation": "On 15 December 2024 the United Kingdom officially became a member of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, known as CPTPP. It was the bloc's 12th member and the first European nation to join, in what was described as Britain's biggest trade deal since Brexit.\n\nThe agreement initially entered into force between the UK and the eight members that had ratified its accession, including Japan, Singapore, Chile, New Zealand, Vietnam, Peru, Malaysia and Brunei, with Australia following on 24 December. The bloc's members together account for a combined GDP of about 12 trillion pounds.",
    "key_facts": [
-    "Reopened 7 December 2024",
-    "The fire was in 2019",
-    "First service since the blaze"
+    "UK joined on 15 December 2024",
+    "12th CPTPP member and first from Europe",
+    "Combined member GDP about 12 trillion pounds"
    ],
-   "exam_relevance": "Pair the 2019 fire with the December 2024 reopening.",
-   "source_links": [
-    {
-     "title": "Reopening ceremony report",
-     "url": "https://mospat.ru/en/news/92604/pdf/"
-    },
-    {
-     "title": "December 2024 chronology",
-     "url": "http://gopherpedia.com/gopherpedia.com//2024"
-    }
-   ],
-   "source_url": "https://mospat.ru/en/news/92604/pdf/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "notre-dame-reopening-2024",
-   "topic": "Notre Dame reopening",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words from the linked sources.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Notre Dame Cathedral in Paris reopened on 7 December 2024, holding its first service since the April 2019 fire that destroyed its spire and much of its roof. Heads of state and government gathered in Paris for the ceremony ending more than five years of restoration."
+     "body": "On 15 December 2024 the United Kingdom officially became a member of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership, known as CPTPP. It was the bloc's 12th member and the first European nation to join, in what was described as Britain's biggest trade deal since Brexit.\n\nThe agreement initially entered into force between the UK and the eight members that had ratified its accession, including Japan, Singapore, Chile, New Zealand, Vietnam, Peru, Malaysia and Brunei, with Australia following on 24 December. The bloc's members together account for a combined GDP of about 12 trillion pounds."
     },
     {
      "heading": "Key facts",
-     "body": "• Reopened 7 December 2024\n• The fire was in 2019\n• First service since the blaze"
+     "body": "• UK joined on 15 December 2024\n• 12th CPTPP member and first from Europe\n• Combined member GDP about 12 trillion pounds"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Pair the 2019 fire with the December 2024 reopening."
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
     }
-   ]
-  },
-  {
-   "id": "ca-2024-12-904",
-   "record_type": "article",
-   "headline": "Gukesh becomes youngest world chess champion",
-   "explanation": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985.",
-   "summary": "India's D.",
-   "category": "sports-current-affairs",
-   "event_date": "2024-12-12",
-   "publication_date": "2024-12-12",
+   ],
+   "category": "agreements-and-treaties",
+   "subcategory": "Trade Agreements",
+   "topic": "uk-cptpp-accession-2024",
+   "topic_slug": "uk-cptpp-accession-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-12-15",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
    "month": 12,
    "year": 2024,
-   "key_facts": [
-    "Gukesh won at age 18",
-    "Final score 7.5-6.5 against Ding Liren",
-    "Match played in Singapore, decided 12 December 2024"
-   ],
-   "exam_relevance": "Record questions ask the age, the opponent and whose record fell.",
+   "source_url": "https://www.thedailystar.net/business/news/uk-officially-joins-indo-pacific-trade-bloc-3776621",
    "source_links": [
     {
-     "title": "DD News report",
-     "url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/"
-    },
-    {
-     "title": "India Today report",
-     "url": "https://www.indiatodayne.in:443/sport/story/indias-d-gukesh-becomes-youngest-world-chess-champion-at-18-dethrones-ding-liren-1136791-2024-12-12"
+     "title": "Source report",
+     "url": "https://www.thedailystar.net/business/news/uk-officially-joins-indo-pacific-trade-bloc-3776621"
     }
    ],
-   "source_url": "https://ddnews.gov.in/en/gukesh-beats-chinas-ding-liren-to-become-youngest-ever-world-champion-in-chess-history/",
    "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "gukesh-world-chess-champion-2024",
-   "topic": "World Chess Championship",
    "original_or_authorized": "original",
-   "source_note": "Researched and written in own words from the linked sources.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "India's D. Gukesh, aged 18, beat defending champion Ding Liren of China 7.5-6.5 in Singapore on 12 December 2024 to become the youngest undisputed world chess champion in history, breaking the record Garry Kasparov had held since 1985."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Gukesh won at age 18\n• Final score 7.5-6.5 against Ding Liren\n• Match played in Singapore, decided 12 December 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Record questions ask the age, the opponent and whose record fell."
-    }
-   ]
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
   },
   {
    "id": "ca-2024-12-501",
@@ -360,51 +460,53 @@
    ]
   },
   {
-   "id": "ca-2024-12-502",
+   "id": "ca-2024-12-901",
+   "headline": "Jeju Air Crash at Muan Airport",
+   "explanation": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea. The aircraft, carrying 175 passengers and six crew, veered off the runway and burst into flames. A total of 179 people were killed and two crew members were rescued, making it one of the deadliest aviation disasters in South Korean history. Early reporting pointed to a possible bird strike and landing-gear problems, pending a full investigation.",
+   "category": "important-events",
+   "subcategory": "International Events",
+   "event_date": "2024-12-29",
+   "publication_date": "2024-12-29",
+   "key_facts": [
+    "The crash occurred at Muan International Airport on 29 December 2024",
+    "The flight from Bangkok carried 175 passengers and six crew",
+    "179 people were killed and two crew members survived",
+    "A bird strike and landing-gear malfunction were cited in early reporting"
+   ],
+   "exam_relevance": "Major international event of December 2024: remember the airline, airport, date and the 179 death toll.",
+   "source_links": [
+    {
+     "title": "Al Jazeera report",
+     "url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes",
+   "review_date": "2026-12-12",
+   "updated_date": "2026-12-12",
+   "subject_slug": "current-affairs",
+   "topic_slug": "jeju-air-crash-2024",
+   "year": 2024,
+   "month": 12,
    "record_type": "article",
-   "headline": "Military courts sentence all 85 May 9 civilians held in custody",
-   "summary": "After the Supreme Court conditionally allowed reserved verdicts to be announced, military courts sentenced 25 civilians on 21 December and the remaining 60 on 27 December. Terms ranged from two to 10 years of rigorous imprisonment.",
-   "explanation": "The December announcements closed the military-custody phase of the May 9 cases while leaving the constitutional question of trying civilians in military courts before the Supreme Court.",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 13 December, a constitutional bench of the Supreme Court conditionally permitted military courts to pronounce verdicts in cases involving 85 civilians accused over attacks on military properties during the May 9, 2023 unrest. The army announced sentences for 25 people on 21 December and for the remaining 60 on 27 December, saying all convicts retained rights of appeal and other legal remedies."
+     "body": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea. The aircraft, carrying 175 passengers and six crew, veered off the runway and burst into flames. A total of 179 people were killed and two crew members were rescued, making it one of the deadliest aviation disasters in South Korean history. Early reporting pointed to a possible bird strike and landing-gear problems, pending a full investigation."
     },
     {
-     "heading": "Why it matters",
-     "body": "Civilian trials by military courts sit at the centre of a debate over due process, judicial independence and accountability for attacks on state installations. Because the verdicts remain subject to the Supreme Court's final decision on the underlying appeals, the legal story did not end with the sentencing announcements."
-    }
-   ],
-   "key_facts": [
-    "The Supreme Court conditionally allowed verdicts to be announced on 13 December 2024.",
-    "25 civilians were sentenced on 21 December and 60 more on 27 December.",
-    "Sentences ranged from two to 10 years of rigorous imprisonment.",
-    "The verdicts remain subject to the Supreme Court's final ruling on military trials of civilians."
-   ],
-   "exam_relevance": "Important for judiciary, constitutional law and civil-military relations questions in Pakistan current affairs.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Judiciary",
-   "topic": "Military courts and May 9 cases",
-   "event_date": "2024-12-13",
-   "publication_date": "2024-12-27",
-   "month": 12,
-   "year": 2024,
-   "source_url": "https://www.dawn.com/news/1881338",
-   "source_links": [
-    {
-     "title": "Military convicts 60 more people over May 9 riots",
-     "url": "https://www.dawn.com/news/1881338"
+     "heading": "Key facts",
+     "body": "• The crash occurred at Muan International Airport on 29 December 2024\n• The flight from Bangkok carried 175 passengers and six crew\n• 179 people were killed and two crew members survived\n• A bird strike and landing-gear malfunction were cited in early reporting"
     },
     {
-     "title": "Update on the Performance of Democratic Institutions, December 2024",
-     "url": "https://pildat.org/inter-institutional-relations/update-on-the-performance-of-democratic-institutions-december-2024"
+     "heading": "Why it matters for exams",
+     "body": "Major international event of December 2024: remember the airline, airport, date and the 179 death toll."
     }
    ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
+   "topic": "Jeju Air crash 2024"
   }
  ]
 }

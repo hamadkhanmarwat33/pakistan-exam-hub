@@ -5,110 +5,6 @@
  "month": 3,
  "items": [
   {
-   "id": "ca-2025-03-001",
-   "headline": "Jaffar Express hijacking in Balochistan (March 2025)",
-   "explanation": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Security",
-   "event_date": "2025-03-11",
-   "publication_date": "2025-03-11",
-   "key_facts": [
-    "Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.",
-    "About 440 passengers on board; attackers used hostages as human shields, according to the military.",
-    "Balochistan Liberation Army claimed responsibility.",
-    "Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.",
-    "21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
-   ],
-   "exam_relevance": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant.",
-   "source_links": [
-    {
-     "title": "2025 Jaffar Express hijacking",
-     "url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking"
-    },
-    {
-     "title": "DG ISPR on Jaffar Express operation",
-     "url": "https://www.dawn.com/news/1897419/jaffar-express-hijacking-state-media-reports-190-rescued-2nd-day-of-operation-underway-in-balochistan"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "month": 3,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "topic_slug": "jaffar-express-hijacking-2025",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.\n• About 440 passengers on board; attackers used hostages as human shields, according to the military.\n• Balochistan Liberation Army claimed responsibility.\n• Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.\n• 21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant."
-    }
-   ],
-   "topic": "Security"
-  },
-  {
-   "id": "ca-2025-03-002",
-   "headline": "Pakistan and IMF reach staff-level agreement: $1 billion EFF tranche and $1.3 billion climate facility",
-   "explanation": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF programme",
-   "event_date": "2025-03-25",
-   "publication_date": "2025-03-25",
-   "key_facts": [
-    "Staff-level agreement announced 25 March 2025.",
-    "EFF: 37 months, $7 billion; first review unlocks about $1 billion.",
-    "RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.",
-    "Mission led by Nathan Porter, 24 February-14 March 2025.",
-    "Agreement subject to IMF Executive Board approval."
-   ],
-   "exam_relevance": "Core economy question: EFF and RSF amounts, dates and purposes.",
-   "source_links": [
-    {
-     "title": "IMF - Staff-Level Agreement, 25 March 2025",
-     "url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "month": 3,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "topic_slug": "imf-staff-level-agreement-march-2025",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in Sept",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Staff-level agreement announced 25 March 2025.\n• EFF: 37 months, $7 billion; first review unlocks about $1 billion.\n• RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.\n• Mission led by Nathan Porter, 24 February-14 March 2025.\n• Agreement subject to IMF Executive Board approval."
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Core economy question: EFF and RSF amounts, dates and purposes."
-    }
-   ],
-   "topic": "IMF programme"
-  },
-  {
    "id": "ca-2025-03-901",
    "headline": "FIFA lifts suspension on Pakistan Football Federation",
    "explanation": "FIFA lifted its suspension of the Pakistan Football Federation on 2 March 2025, less than a month after imposing it on 6 February. The decision by the Bureau of the FIFA Council followed the PFF Congress approving constitutional amendments proposed by FIFA and the Asian Football Confederation at an extraordinary congress in Lahore on 27 February. The lifting restored Pakistan's eligibility for international football and cleared the national team to play its 2027 AFC Asian Cup qualifying opener against Syria on 25 March.",
@@ -160,98 +56,6 @@
     }
    ],
    "topic": "Football"
-  },
-  {
-   "id": "ca-2025-03-902",
-   "headline": "Myanmar's 7.7 magnitude earthquake of 28 March 2025",
-   "explanation": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
-   "summary": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
-   "category": "climate-and-environment",
-   "topic": "Myanmar earthquake",
-   "event_date": "2025-03-28",
-   "publication_date": "2025-03-28",
-   "key_facts": [
-    "Magnitude 7.7, depth about 10 km, on 28 March 2025.",
-    "Epicentre about 19 km north-west of Mandalay.",
-    "A 6.4 magnitude aftershock followed minutes later.",
-    "Emergency declared in six areas including Sagaing and Mandalay."
-   ],
-   "exam_relevance": "Natural disasters, fault lines and disaster management are asked in geography and current affairs papers.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Buildings and bridges collapsed across central Myanmar, including the old Sagaing Bridge, while aftershocks and damaged roads hampered rescue work. Thailand also reported deaths and missing workers at Bangkok construction sites."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The disaster exposed seismic risk along the Sagaing Fault and the vulnerability of distant high-rise buildings on soft soil, a key disaster-management lesson for the region."
-    }
-   ],
-   "source_links": [
-    {
-     "title": "AHA Centre situation update",
-     "url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf"
-    },
-    {
-     "title": "Earthquake report",
-     "url": "https://www.dawn.com/news/1900847"
-    }
-   ],
-   "source_url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf",
-   "verification_status": "L2_MULTI_SOURCE",
-   "month": 3,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched via web search; facts checked against the linked sources."
-  },
-  {
-   "id": "ca-2025-03-903",
-   "headline": "Mark Carney becomes Canada's prime minister in March 2025",
-   "explanation": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
-   "summary": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
-   "category": "important-appointments",
-   "topic": "Canada government",
-   "event_date": "2025-03-14",
-   "publication_date": "2025-03-14",
-   "key_facts": [
-    "Carney won the Liberal leadership on 9 March 2025 with 85.9 percent.",
-    "He became the 24th prime minister on 14 March 2025.",
-    "He had headed the Bank of Canada and the Bank of England.",
-    "He called an election on 23 March for 28 April 2025."
-   ],
-   "exam_relevance": "Leadership changes in major democracies and Canada-United States relations are relevant international current affairs.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Governor General Mary Simon invited Carney to form the 30th Canadian Ministry. He had never held elected office before becoming prime minister, an unprecedented path in Canadian politics."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Carney took office amid a tariff dispute with the United States, making his central-banking experience central to Canada's economic response."
-    }
-   ],
-   "source_links": [
-    {
-     "title": "Premiership of Mark Carney",
-     "url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney"
-    },
-    {
-     "title": "Carney wins Liberal leadership",
-     "url": "https://canadaspotlight.com/2025/03/09/mark-carney-wins-liberal-leadership-2025/"
-    }
-   ],
-   "source_url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney",
-   "verification_status": "L2_MULTI_SOURCE",
-   "month": 3,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched via web search; facts checked against the linked sources."
   },
   {
    "id": "ca-2025-03-501",
@@ -306,6 +110,60 @@
    ]
   },
   {
+   "id": "ca-2025-03-001",
+   "headline": "Jaffar Express hijacking in Balochistan (March 2025)",
+   "explanation": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "event_date": "2025-03-11",
+   "publication_date": "2025-03-11",
+   "key_facts": [
+    "Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.",
+    "About 440 passengers on board; attackers used hostages as human shields, according to the military.",
+    "Balochistan Liberation Army claimed responsibility.",
+    "Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.",
+    "21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
+   ],
+   "exam_relevance": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant.",
+   "source_links": [
+    {
+     "title": "2025 Jaffar Express hijacking",
+     "url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking"
+    },
+    {
+     "title": "DG ISPR on Jaffar Express operation",
+     "url": "https://www.dawn.com/news/1897419/jaffar-express-hijacking-state-media-reports-190-rescued-2nd-day-of-operation-underway-in-balochistan"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://en.wikipedia.org/wiki/2025_Jaffar_Express_hijacking",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "jaffar-express-hijacking-2025",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 11 March 2025, armed men attacked the Jaffar Express, a passenger train travelling from Quetta to Peshawar, in the Bolan area of Balochistan. They blew up the railway track, stopped the train in a remote mountainous area and took its passengers hostage. Railway officials said about 440 passengers were on board. The Balochistan Liberation Army claimed the attack. Security forces, including the Army, Air Force, Frontier Corps and Special Services Group, launched a clearance operation codenamed Operation Green Bolan. The military said the operation ended on 12 March with all 33 attackers killed and the hostages freed, and that 21 passengers and four Frontier Corps personnel had been killed by the attackers before the rescue."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Attack on 11 March 2025 in Bolan, Balochistan; train was Quetta to Peshawar.\n• About 440 passengers on board; attackers used hostages as human shields, according to the military.\n• Balochistan Liberation Army claimed responsibility.\n• Operation Green Bolan, 11-12 March 2025; all 33 attackers killed.\n• 21 passengers and 4 Frontier Corps personnel killed before the clearance operation."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A major security event of 2025; dates, place, casualties and operation name are exam-relevant."
+    }
+   ],
+   "topic": "Security"
+  },
+  {
    "id": "ca-2025-03-502",
    "record_type": "article",
    "headline": "Sindh Assembly unanimously opposes six new Indus canals as protests spread",
@@ -354,6 +212,261 @@
    "personalities": [
     "Murad Ali Shah"
    ]
+  },
+  {
+   "id": "ca-2025-03-903",
+   "headline": "Mark Carney becomes Canada's prime minister in March 2025",
+   "explanation": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
+   "summary": "Mark Carney won the Liberal Party leadership on 9 March 2025 with 85.9 percent of the vote and was sworn in as Canada's 24th prime minister on 14 March, succeeding Justin Trudeau. On 23 March he dissolved Parliament and called a federal election for 28 April.",
+   "category": "important-appointments",
+   "topic": "Canada government",
+   "event_date": "2025-03-14",
+   "publication_date": "2025-03-14",
+   "key_facts": [
+    "Carney won the Liberal leadership on 9 March 2025 with 85.9 percent.",
+    "He became the 24th prime minister on 14 March 2025.",
+    "He had headed the Bank of Canada and the Bank of England.",
+    "He called an election on 23 March for 28 April 2025."
+   ],
+   "exam_relevance": "Leadership changes in major democracies and Canada-United States relations are relevant international current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Governor General Mary Simon invited Carney to form the 30th Canadian Ministry. He had never held elected office before becoming prime minister, an unprecedented path in Canadian politics."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Carney took office amid a tariff dispute with the United States, making his central-banking experience central to Canada's economic response."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Premiership of Mark Carney",
+     "url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney"
+    },
+    {
+     "title": "Carney wins Liberal leadership",
+     "url": "https://canadaspotlight.com/2025/03/09/mark-carney-wins-liberal-leadership-2025/"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Premiership_of_Mark_Carney",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-03-904",
+   "record_type": "article",
+   "headline": "Kirsty Coventry elected first woman president of the IOC",
+   "summary": "Zimbabwe's former swimming champion won the IOC presidency in a first-round vote in Greece.",
+   "explanation": "Kirsty Coventry was elected the International Olympic Committee's 10th president on 20 March 2025 at the 144th IOC Session in Costa Navarino, Greece, becoming the first woman and first African to hold the post.\n\nCoventry secured 49 of 97 votes in the first round, defeating six other candidates, and was set to succeed Thomas Bach, who had served 12 years.\n\nAt 41 she also became the youngest person elected to the role, making her election a landmark in sports governance questions.",
+   "key_facts": [
+    "Elected: 20 March 2025",
+    "Votes: 49 of 97",
+    "Venue: Costa Navarino, Greece",
+    "First woman and first African IOC president",
+    "Succeeds Thomas Bach"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Kirsty Coventry was elected the International Olympic Committee's 10th president on 20 March 2025 at the 144th IOC Session in Costa Navarino, Greece, becoming the first woman and first African to hold the post."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Elected: 20 March 2025\n• Votes: 49 of 97\n• Venue: Costa Navarino, Greece\n• First woman and first African IOC president\n• Succeeds Thomas Bach"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "At 41 she also became the youngest person elected to the role, making her election a landmark in sports governance questions."
+    }
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Olympics",
+   "topic": "Kirsty Coventry IOC election",
+   "topic_slug": "kirsty-coventry-ioc-president",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "event_date": "2025-03-20",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 3,
+   "year": 2025,
+   "source_url": "https://www.olympics.com/ioc/mrs-kirsty-coventry",
+   "source_links": [
+    {
+     "title": "IOC profile",
+     "url": "https://www.olympics.com/ioc/mrs-kirsty-coventry"
+    },
+    {
+     "title": "Al Jazeera report",
+     "url": "https://www.aljazeera.com/news/2025/3/20/kirsty-coventry-elected-as-first-woman-ioc-president"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited sources."
+  },
+  {
+   "id": "ca-2025-03-905",
+   "record_type": "article",
+   "headline": "Pakistan accepts WTO Agreement on Fisheries Subsidies",
+   "summary": "Pakistan became the 94th WTO member to accept the first WTO agreement centred on ocean sustainability.",
+   "explanation": "Pakistan deposited its instrument of acceptance of the WTO Agreement on Fisheries Subsidies on 20 March 2025, with Ambassador Ali Sarfraz Hussain presenting it to Director-General Ngozi Okonjo-Iweala.\n\nPakistan's acceptance took the total to 94 members, leaving 17 more acceptances needed for the agreement, adopted at MC12 in 2022, to enter into force upon acceptance by two-thirds of the membership.\n\nThe agreement prohibits subsidies for illegal, unreported and unregulated fishing, overfished stocks and unregulated high-seas fishing, linking trade rules with marine conservation.",
+   "key_facts": [
+    "Acceptance deposited: 20 March 2025",
+    "Pakistan was the 94th accepting member",
+    "17 more acceptances then needed",
+    "Adopted at MC12, Geneva, June 2022"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan deposited its instrument of acceptance of the WTO Agreement on Fisheries Subsidies on 20 March 2025, with Ambassador Ali Sarfraz Hussain presenting it to Director-General Ngozi Okonjo-Iweala."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Acceptance deposited: 20 March 2025\n• Pakistan was the 94th accepting member\n• 17 more acceptances then needed\n• Adopted at MC12, Geneva, June 2022"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "The agreement prohibits subsidies for illegal, unreported and unregulated fishing, overfished stocks and unregulated high-seas fishing, linking trade rules with marine conservation."
+    }
+   ],
+   "category": "agreements-and-treaties",
+   "subcategory": "Multilateral Treaties",
+   "topic": "WTO fisheries subsidies agreement",
+   "topic_slug": "pakistan-wto-fisheries-subsidies",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "event_date": "2025-03-20",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 3,
+   "year": 2025,
+   "source_url": "https://www.wto.org/english/news_e/news25_e/fish_20mar25_e.htm",
+   "source_links": [
+    {
+     "title": "WTO news item",
+     "url": "https://www.wto.org/english/news_e/news25_e/fish_20mar25_e.htm"
+    },
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1899289"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited sources."
+  },
+  {
+   "id": "ca-2025-03-002",
+   "headline": "Pakistan and IMF reach staff-level agreement: $1 billion EFF tranche and $1.3 billion climate facility",
+   "explanation": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF programme",
+   "event_date": "2025-03-25",
+   "publication_date": "2025-03-25",
+   "key_facts": [
+    "Staff-level agreement announced 25 March 2025.",
+    "EFF: 37 months, $7 billion; first review unlocks about $1 billion.",
+    "RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.",
+    "Mission led by Nathan Porter, 24 February-14 March 2025.",
+    "Agreement subject to IMF Executive Board approval."
+   ],
+   "exam_relevance": "Core economy question: EFF and RSF amounts, dates and purposes.",
+   "source_links": [
+    {
+     "title": "IMF - Staff-Level Agreement, 25 March 2025",
+     "url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.imf.org/en/news/articles/2025/03/25/pr-2576-pakistan-imf-reaches-agreement-1st-rev-37mo-ext-arrang-eff-new-28mo-arrang-rsf",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-staff-level-agreement-march-2025",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in Sept",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 25 March 2025, the IMF announced that its staff had reached a staff-level agreement with Pakistan on the first review of the 37-month Extended Fund Facility and on a new 28-month arrangement under the Resilience and Sustainability Facility. The EFF, worth $7 billion in total, was approved in September 2024. On Executive Board approval, Pakistan would receive about $1 billion under the EFF, bringing total disbursements under the programme to about $2 billion. The new RSF would provide about $1.3 billion over 28 months to support reforms that build resilience to climate shocks, including better public investment planning and more efficient use of water. The agreement was subject to Board approval."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Staff-level agreement announced 25 March 2025.\n• EFF: 37 months, $7 billion; first review unlocks about $1 billion.\n• RSF: 28 months, about $1.3 billion (SDR 1 billion) for climate resilience.\n• Mission led by Nathan Porter, 24 February-14 March 2025.\n• Agreement subject to IMF Executive Board approval."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Core economy question: EFF and RSF amounts, dates and purposes."
+    }
+   ],
+   "topic": "IMF programme"
+  },
+  {
+   "id": "ca-2025-03-902",
+   "headline": "Myanmar's 7.7 magnitude earthquake of 28 March 2025",
+   "explanation": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
+   "summary": "A shallow 7.7 magnitude earthquake struck central Myanmar on 28 March 2025 near Mandalay, rupturing the Sagaing Fault at a depth of about 10 km. Myanmar declared an emergency in six areas, and in Bangkok, about 1,000 km away, the under-construction State Audit Office building collapsed.",
+   "category": "climate-and-environment",
+   "topic": "Myanmar earthquake",
+   "event_date": "2025-03-28",
+   "publication_date": "2025-03-28",
+   "key_facts": [
+    "Magnitude 7.7, depth about 10 km, on 28 March 2025.",
+    "Epicentre about 19 km north-west of Mandalay.",
+    "A 6.4 magnitude aftershock followed minutes later.",
+    "Emergency declared in six areas including Sagaing and Mandalay."
+   ],
+   "exam_relevance": "Natural disasters, fault lines and disaster management are asked in geography and current affairs papers.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Buildings and bridges collapsed across central Myanmar, including the old Sagaing Bridge, while aftershocks and damaged roads hampered rescue work. Thailand also reported deaths and missing workers at Bangkok construction sites."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The disaster exposed seismic risk along the Sagaing Fault and the vulnerability of distant high-rise buildings on soft soil, a key disaster-management lesson for the region."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "AHA Centre situation update",
+     "url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf"
+    },
+    {
+     "title": "Earthquake report",
+     "url": "https://www.dawn.com/news/1900847"
+    }
+   ],
+   "source_url": "https://ahacentre.org/wp-content/uploads/2025/03/AHA-Situation_Update-no1-M7.7-EQ-in-Myanmar-and-Thailand.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 3,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   }
  ]
 }

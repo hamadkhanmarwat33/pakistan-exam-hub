@@ -5,60 +5,6 @@
  "month": 1,
  "items": [
   {
-   "id": "ca-2025-01-002",
-   "headline": "Pakistan launches its first indigenous electro-optical satellite, PRSC-EO1",
-   "explanation": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites.",
-   "category": "science-and-technology",
-   "subcategory": "Space programme",
-   "event_date": "2025-01-17",
-   "publication_date": "2025-01-17",
-   "key_facts": [
-    "PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.",
-    "Launch vehicle was the Long March 2D (LM-2D) rocket.",
-    "Pakistan's first indigenous electro-optical satellite, built by SUPARCO.",
-    "Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.",
-    "Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
-   ],
-   "exam_relevance": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams.",
-   "source_links": [
-    {
-     "title": "SUPARCO - PRSC-EO1 Satellite",
-     "url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html"
-    },
-    {
-     "title": "China launches Pakistani satellite - Xinhua",
-     "url": "https://english.www.gov.cn/english.www.gov.cn/news/202501/17/content_WS678a06ddc6d0868f4e8eee88.html"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "month": 1,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "topic_slug": "prsc-eo1-satellite",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. ",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.\n• Launch vehicle was the Long March 2D (LM-2D) rocket.\n• Pakistan's first indigenous electro-optical satellite, built by SUPARCO.\n• Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.\n• Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams."
-    }
-   ],
-   "topic": "Space programme"
-  },
-  {
    "id": "ca-2025-01-001",
    "headline": "Pakistan begins its eighth term on the UN Security Council (2025-26)",
    "explanation": "On 1 January 2025, Pakistan began a two-year term as a non-permanent member of the United Nations Security Council, its eighth term on the Council. Pakistan had been elected in June 2024 with 182 of the 193 votes cast in the UN General Assembly. The other new members joining at the same time were Denmark, Greece, Panama and Somalia. As a non-permanent member Pakistan has no veto, but it takes part in all Council decisions on peace and security and holds the rotating presidency in turn - its presidency fell in July 2025. Pakistan's earlier terms were in 1952-53, 1968-69, 1976-77, 1983-84, 1993-94, 2003-04 and 2012-13.",
@@ -113,96 +59,61 @@
    "topic": "UN Security Council"
   },
   {
-   "id": "ca-2025-01-003",
-   "headline": "DeepSeek-R1 and the January 2025 artificial intelligence market shock",
-   "explanation": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
-   "summary": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
-   "category": "science-and-technology",
-   "topic": "Artificial intelligence",
-   "event_date": "2025-01-27",
-   "publication_date": "2025-01-27",
+   "id": "ca-2025-01-503",
+   "record_type": "article",
+   "headline": "Uraan Pakistan: the National Economic Transformation Plan",
+   "summary": "Pakistan's Uraan framework sets long-term export and growth targets built around the 5Es.",
+   "explanation": "In early January 2025 the Planning Ministry briefed on Uraan Pakistan, the National Economic Transformation Plan 2024-29, presenting it as a roadmap for sustained growth rather than short-term stabilisation.\n\nThe plan targets a $1 trillion economy by 2035 and $3 trillion by 2047, with annual exports rising to $60 billion. Its organising idea is the 5Es: Exports, E-Pakistan, Environment, Energy and Infrastructure, and Equity, Ethics and Empowerment.\n\nFor examinations, the plan matters because its targets, timeframe and 5Es framework are precise, quotable facts linking economic policy with governance reform.",
    "key_facts": [
-    "R1 was released on 20 January 2025 with weights under the MIT licence.",
-    "DeepSeek is based in Hangzhou, China.",
-    "Nvidia fell about 17 percent on 27 January 2025.",
-    "The one-day market value loss was roughly $593 billion."
+    "Plan period: 2024-29",
+    "Target: $1 trillion economy by 2035",
+    "Target: $3 trillion economy by 2047",
+    "Export target: $60 billion a year",
+    "Framework: the 5Es"
    ],
-   "exam_relevance": "Artificial intelligence competition, open-source models and technology markets are increasingly asked in CSS and one-paper current affairs.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "DeepSeek presented R1 as a reasoning model comparable with leading American systems, while releasing its weights openly with smaller distilled versions. Investors questioned whether frontier artificial intelligence would need ever-larger spending on premium chips."
+     "body": "In early January 2025 the Planning Ministry briefed on Uraan Pakistan, the National Economic Transformation Plan 2024-29, presenting it as a roadmap for sustained growth rather than short-term stabilisation."
     },
     {
-     "heading": "Why it matters",
-     "body": "The episode showed how an open, lower-cost model from China could unsettle assumptions behind the valuation of American technology firms and intensify competition in artificial intelligence."
-    }
-   ],
-   "source_links": [
-    {
-     "title": "DeepSeek-R1 release",
-     "url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025"
+     "heading": "Key facts",
+     "body": "• Plan period: 2024-29\n• Target: $1 trillion economy by 2035\n• Target: $3 trillion economy by 2047\n• Export target: $60 billion a year\n• Framework: the 5Es"
     },
     {
-     "title": "Nvidia fall after DeepSeek",
-     "url": "https://www.itechguides.com/nvidia-stock-plunged-17-on-january-27-as-deepseek-triggered-a-record-589-billion-market-cap-loss/"
+     "heading": "Why it matters for exams",
+     "body": "For examinations, the plan matters because its targets, timeframe and 5Es framework are precise, quotable facts linking economic policy with governance reform."
     }
    ],
-   "source_url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025",
-   "verification_status": "L2_MULTI_SOURCE",
+   "category": "pakistan-economy",
+   "subcategory": "Fiscal and External Sector",
+   "topic": "Uraan Pakistan plan",
+   "topic_slug": "uraan-pakistan-plan",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "event_date": "2025-01-03",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
    "month": 1,
    "year": 2025,
-   "subject_slug": "current-affairs",
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched via web search; facts checked against the linked sources."
-  },
-  {
-   "id": "ca-2025-01-004",
-   "headline": "Lebanon elects a president and designates a prime minister in January 2025",
-   "explanation": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
-   "summary": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
-   "category": "international-current-affairs",
-   "topic": "Lebanon government",
-   "event_date": "2025-01-13",
-   "publication_date": "2025-01-13",
-   "key_facts": [
-    "Joseph Aoun was elected on 9 January 2025 with 99 of 128 votes in the second round.",
-    "The presidency had been vacant since October 2022.",
-    "Nawaf Salam was designated prime minister on 13 January 2025.",
-    "Salam had the backing of 84 lawmakers; caretaker premier Najib Mikati had nine."
-   ],
-   "exam_relevance": "Lebanon's power-sharing system and Middle East politics are relevant to CSS international relations and current affairs.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Aoun, a Maronite Christian, won the presidency in a second ballot. Consultations with parliamentary blocs then gave Salam, a Sunni jurist and former ambassador to the United Nations, a clear majority to form a cabinet."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The twin appointments revived Lebanon's stalled institutions after war with Israel and signalled a shift in the country's sectarian power balance."
-    }
-   ],
+   "source_url": "https://pc.gov.pk/web/press/get_press/1424",
    "source_links": [
     {
-     "title": "Lebanon in 2025",
-     "url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon"
+     "title": "Planning Commission press release",
+     "url": "https://pc.gov.pk/web/press/get_press/1424"
     },
     {
-     "title": "Nawaf Salam designated prime minister",
-     "url": "https://www.aljazeera.com/news/2025/1/13/nawaf-salam-wins-enough-backing-to-become-lebanons-prime-minister"
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1882317"
     }
    ],
-   "source_url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon",
-   "verification_status": "L2_MULTI_SOURCE",
-   "month": 1,
-   "year": 2025,
-   "subject_slug": "current-affairs",
-   "record_type": "article",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Researched via web search; facts checked against the linked sources."
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited sources."
   },
   {
    "category": "climate-and-environment",
@@ -255,6 +166,203 @@
    "topic": "Los Angeles wildfires",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2025
+  },
+  {
+   "id": "ca-2025-01-004",
+   "headline": "Lebanon elects a president and designates a prime minister in January 2025",
+   "explanation": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
+   "summary": "Lebanon's parliament elected army commander Joseph Aoun president on 9 January 2025, ending a vacancy of more than two years. Four days later Aoun designated Nawaf Salam, then head of the International Court of Justice, to form a government after 84 lawmakers backed him.",
+   "category": "international-current-affairs",
+   "topic": "Lebanon government",
+   "event_date": "2025-01-13",
+   "publication_date": "2025-01-13",
+   "key_facts": [
+    "Joseph Aoun was elected on 9 January 2025 with 99 of 128 votes in the second round.",
+    "The presidency had been vacant since October 2022.",
+    "Nawaf Salam was designated prime minister on 13 January 2025.",
+    "Salam had the backing of 84 lawmakers; caretaker premier Najib Mikati had nine."
+   ],
+   "exam_relevance": "Lebanon's power-sharing system and Middle East politics are relevant to CSS international relations and current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Aoun, a Maronite Christian, won the presidency in a second ballot. Consultations with parliamentary blocs then gave Salam, a Sunni jurist and former ambassador to the United Nations, a clear majority to form a cabinet."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The twin appointments revived Lebanon's stalled institutions after war with Israel and signalled a shift in the country's sectarian power balance."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Lebanon in 2025",
+     "url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon"
+    },
+    {
+     "title": "Nawaf Salam designated prime minister",
+     "url": "https://www.aljazeera.com/news/2025/1/13/nawaf-salam-wins-enough-backing-to-become-lebanons-prime-minister"
+    }
+   ],
+   "source_url": "https://en.m.wikipedia.org/wiki/2025_in_Lebanon",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-01-002",
+   "headline": "Pakistan launches its first indigenous electro-optical satellite, PRSC-EO1",
+   "explanation": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites.",
+   "category": "science-and-technology",
+   "subcategory": "Space programme",
+   "event_date": "2025-01-17",
+   "publication_date": "2025-01-17",
+   "key_facts": [
+    "PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.",
+    "Launch vehicle was the Long March 2D (LM-2D) rocket.",
+    "Pakistan's first indigenous electro-optical satellite, built by SUPARCO.",
+    "Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.",
+    "Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
+   ],
+   "exam_relevance": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams.",
+   "source_links": [
+    {
+     "title": "SUPARCO - PRSC-EO1 Satellite",
+     "url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html"
+    },
+    {
+     "title": "China launches Pakistani satellite - Xinhua",
+     "url": "https://english.www.gov.cn/english.www.gov.cn/news/202501/17/content_WS678a06ddc6d0868f4e8eee88.html"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://suparco.gov.pk/major-programmes-satellite-programs/eo-1.html",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "prsc-eo1-satellite",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. ",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 17 January 2025, Pakistan's space agency SUPARCO launched PRSC-EO1, the country's first home-built electro-optical remote-sensing satellite. The satellite was carried into orbit by a Chinese Long March 2D rocket from the Jiuquan Satellite Launch Centre and entered its planned orbit successfully. It is designed to collect high-resolution optical images of the Earth's surface for land mapping, agriculture, disaster management, urban planning and monitoring of natural resources. Two other small satellites flew on the same rocket. The launch marked a step forward for Pakistan's space programme, which already operates the PRSS-1 and PakTES-1A remote-sensing satellites."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• PRSC-EO1 launched on 17 January 2025 from Jiuquan Satellite Launch Centre, China.\n• Launch vehicle was the Long March 2D (LM-2D) rocket.\n• Pakistan's first indigenous electro-optical satellite, built by SUPARCO.\n• Uses: land mapping, agriculture, disaster management, urban planning, resource monitoring.\n• Two other satellites, Tianlu-1 and Lantan-1, flew on the same rocket."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests knowledge of Pakistan's space programme, SUPARCO, satellite types and launch details - a recurring topic in one-paper exams."
+    }
+   ],
+   "topic": "Space programme"
+  },
+  {
+   "id": "ca-2025-01-504",
+   "record_type": "article",
+   "headline": "Russia and Iran sign a 20-year strategic partnership treaty",
+   "summary": "Moscow and Tehran formalised closer ties through a 47-article treaty signed in January 2025.",
+   "explanation": "Russia and Iran signed a Comprehensive Strategic Partnership treaty in Moscow on 17 January 2025, deepening cooperation between two states facing Western sanctions.\n\nThe treaty contains 47 articles and runs for 20 years, covering political, economic and security cooperation without creating a mutual-defence alliance.\n\nCandidates should note the signing city, date, article count and duration, as these are the standard factual hooks for questions on the pact.",
+   "key_facts": [
+    "Signed: 17 January 2025 in Moscow",
+    "Articles: 47",
+    "Duration: 20 years"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Russia and Iran signed a Comprehensive Strategic Partnership treaty in Moscow on 17 January 2025, deepening cooperation between two states facing Western sanctions."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Signed: 17 January 2025 in Moscow\n• Articles: 47\n• Duration: 20 years"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should note the signing city, date, article count and duration, as these are the standard factual hooks for questions on the pact."
+    }
+   ],
+   "category": "agreements-and-treaties",
+   "subcategory": "Bilateral Agreements",
+   "topic": "Russia-Iran strategic partnership",
+   "topic_slug": "russia-iran-strategic-partnership",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "event_date": "2025-01-17",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 1,
+   "year": 2025,
+   "source_url": "https://www.military.com/daily-news/2025/01/17/russia-and-iran-sign-partnership-treaty-deepen-their-ties-face-of-western-sanctions.html",
+   "source_links": [
+    {
+     "title": "AP report",
+     "url": "https://www.military.com/daily-news/2025/01/17/russia-and-iran-sign-partnership-treaty-deepen-their-ties-face-of-western-sanctions.html"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited sources."
+  },
+  {
+   "id": "ca-2025-01-003",
+   "headline": "DeepSeek-R1 and the January 2025 artificial intelligence market shock",
+   "explanation": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
+   "summary": "China's DeepSeek released its R1 reasoning model on 20 January 2025, and within a week its assistant had overtaken ChatGPT as the top free app on Apple's United States store. On 27 January, Nvidia shares fell about 17 percent, erasing roughly $593 billion in market value in a single session.",
+   "category": "science-and-technology",
+   "topic": "Artificial intelligence",
+   "event_date": "2025-01-27",
+   "publication_date": "2025-01-27",
+   "key_facts": [
+    "R1 was released on 20 January 2025 with weights under the MIT licence.",
+    "DeepSeek is based in Hangzhou, China.",
+    "Nvidia fell about 17 percent on 27 January 2025.",
+    "The one-day market value loss was roughly $593 billion."
+   ],
+   "exam_relevance": "Artificial intelligence competition, open-source models and technology markets are increasingly asked in CSS and one-paper current affairs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "DeepSeek presented R1 as a reasoning model comparable with leading American systems, while releasing its weights openly with smaller distilled versions. Investors questioned whether frontier artificial intelligence would need ever-larger spending on premium chips."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The episode showed how an open, lower-cost model from China could unsettle assumptions behind the valuation of American technology firms and intensify competition in artificial intelligence."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "DeepSeek-R1 release",
+     "url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025"
+    },
+    {
+     "title": "Nvidia fall after DeepSeek",
+     "url": "https://www.itechguides.com/nvidia-stock-plunged-17-on-january-27-as-deepseek-triggered-a-record-589-billion-market-cap-loss/"
+    }
+   ],
+   "source_url": "https://www.cmcarchive.org/events/deepseek-r1-release-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 1,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched via web search; facts checked against the linked sources."
   },
   {
    "category": "international-current-affairs",

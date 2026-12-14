@@ -5,104 +5,110 @@
  "month": 9,
  "items": [
   {
-   "id": "ca-2024-09-002",
-   "record_type": "article",
-   "headline": "IMF Executive Board approves Pakistan's $7 billion Extended Fund Facility",
-   "explanation": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms.",
-   "summary": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF Programme",
-   "event_date": "2024-09-25",
-   "publication_date": "2024-09-25",
-   "month": 9,
-   "year": 2024,
+   "id": "ca-2024-09-902",
+   "headline": "Polaris Dawn and the First Commercial Spacewalk",
+   "explanation": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon. Two days later, mission commander Jared Isaacman and engineer Sarah Gillis stepped outside the capsule, completing the first spacewalk by a commercial crew. The spacecraft reached an apogee of about 1,400 kilometres, the highest Earth orbit flown by a crewed vehicle and the farthest humans had travelled from Earth since the Apollo era.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "event_date": "2024-09-12",
+   "publication_date": "2024-09-12",
    "key_facts": [
-    "Board approval: 25 September 2024",
-    "Amount: SDR 5,320 million, about US$7 billion (262% of quota)",
-    "Immediate disbursement: SDR 760 million, about US$1 billion",
-    "Staff-level agreement reached 12 July 2024",
-    "Staff report completed 11 September 2024"
+    "Polaris Dawn launched on 10 September 2024",
+    "Jared Isaacman and Sarah Gillis performed the first commercial spacewalk on 12 September 2024",
+    "The capsule reached about 1,400 kilometres in altitude",
+    "It was the farthest humans had travelled since the Apollo era"
    ],
-   "exam_relevance": "Central economy question: approval date, size, quota share and first tranche.",
+   "exam_relevance": "Key science and space first: link Polaris Dawn with the first private/commercial spacewalk and its record altitude.",
    "source_links": [
     {
-     "title": "IMF press release PR 24/343",
-     "url": "https://www.imf.org/en/news/articles/2024/09/27/pr-24343-pakistan-imf-concludes-2024-aiv-consultation-pakistan-approves-37-mo-extended-arr"
+     "title": "The News report",
+     "url": "https://www.thenews.com.pk/amp/1229681-spacex-carries-out-historic-spacewalk-with-private-crew"
+    },
+    {
+     "title": "The Hindu explainer",
+     "url": "https://www.thehindu.com/sci-tech/science/polaris-dawn-why-worlds-first-private-spacewalk-wasnt-just-a-vanity-project/article68651073.ece"
     }
    ],
-   "source_url": "https://www.imf.org/en/news/articles/2024/09/27/pr-24343-pakistan-imf-concludes-2024-aiv-consultation-pakistan-approves-37-mo-extended-arr",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.thenews.com.pk/amp/1229681-spacex-carries-out-historic-spacewalk-with-private-crew",
+   "review_date": "2026-12-12",
+   "updated_date": "2026-12-12",
    "subject_slug": "current-affairs",
-   "topic_slug": "imf-eff-approval-2024",
-   "topic": "imf-eff-approval-2024",
+   "topic_slug": "polaris-dawn-mission",
+   "year": 2024,
+   "month": 9,
+   "record_type": "article",
    "original_or_authorized": "original",
    "source_note": "",
+   "summary": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms."
+     "body": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon. Two days later, mission commander Jared Isaacman and engineer Sarah Gillis stepped outside the capsule, completing the first spacewalk by a commercial crew. The spacecraft reached an apogee of about 1,400 kilometres, the highest Earth orbit flown by a crewed vehicle and the farthest humans had travelled from Earth since the Apollo era."
     },
     {
      "heading": "Key facts",
-     "body": "• Board approval: 25 September 2024\n• Amount: SDR 5,320 million, about US$7 billion (262% of quota)\n• Immediate disbursement: SDR 760 million, about US$1 billion\n• Staff-level agreement reached 12 July 2024\n• Staff report completed 11 September 2024"
+     "body": "• Polaris Dawn launched on 10 September 2024\n• Jared Isaacman and Sarah Gillis performed the first commercial spacewalk on 12 September 2024\n• The capsule reached about 1,400 kilometres in altitude\n• It was the farthest humans had travelled since the Apollo era"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Central economy question: approval date, size, quota share and first tranche."
+     "body": "Key science and space first: link Polaris Dawn with the first private/commercial spacewalk and its record altitude."
     }
-   ]
+   ],
+   "topic": "Polaris Dawn mission"
   },
   {
-   "id": "ca-2024-09-001",
+   "id": "ca-2024-09-905",
    "record_type": "article",
-   "headline": "UN Summit of the Future adopts the Pact for the Future",
-   "explanation": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang.",
-   "summary": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang.",
-   "category": "international-organizations",
-   "subcategory": "United Nations",
-   "event_date": "2024-09-22",
-   "publication_date": "2024-09-22",
-   "month": 9,
-   "year": 2024,
+   "headline": "Mexico signs judicial reform letting voters elect federal judges",
+   "summary": "Mexico's outgoing president signed constitutional amendments in September 2024 that overhaul the federal judiciary and allow voters to elect federal judges.",
+   "explanation": "On 15 September 2024 President Andres Manuel Lopez Obrador signed a series of constitutional amendments reshaping Mexico's federal judiciary. The central change allows voters to elect federal judges, making Mexico a rare case of a country choosing judges by popular vote at federal level.\n\nSupporters presented the reform as a way to break the influence of political and economic elites over the courts. Critics warned that electing judges could expose the judiciary to campaign politics and weaken its independence. The signing came in the final weeks of Lopez Obrador's presidency, before Claudia Sheinbaum took office on 1 October 2024.",
    "key_facts": [
-    "Adopted 22 September 2024 at the Summit of the Future, New York",
-    "Resolution A/RES/79/1",
-    "Annexes: Global Digital Compact; Declaration on Future Generations",
-    "Five focus areas: development, peace and security, science and technology, youth, governance reform",
-    "79th UNGA president: Philemon Yang"
+    "Signed 15 September 2024",
+    "Voters to elect federal judges",
+    "Driven by outgoing President Lopez Obrador"
    ],
-   "exam_relevance": "Important for UN, international organisations and summit questions.",
-   "source_links": [
-    {
-     "title": "UN News",
-     "url": "https://news.un.org/en/story/2024/09/1154671"
-    }
-   ],
-   "source_url": "https://news.un.org/en/story/2024/09/1154671",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "summit-of-the-future-2024",
-   "topic": "summit-of-the-future-2024",
-   "original_or_authorized": "original",
-   "source_note": "",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang."
+     "body": "On 15 September 2024 President Andres Manuel Lopez Obrador signed a series of constitutional amendments reshaping Mexico's federal judiciary. The central change allows voters to elect federal judges, making Mexico a rare case of a country choosing judges by popular vote at federal level.\n\nSupporters presented the reform as a way to break the influence of political and economic elites over the courts. Critics warned that electing judges could expose the judiciary to campaign politics and weaken its independence. The signing came in the final weeks of Lopez Obrador's presidency, before Claudia Sheinbaum took office on 1 October 2024."
     },
     {
      "heading": "Key facts",
-     "body": "• Adopted 22 September 2024 at the Summit of the Future, New York\n• Resolution A/RES/79/1\n• Annexes: Global Digital Compact; Declaration on Future Generations\n• Five focus areas: development, peace and security, science and technology, youth, governance reform\n• 79th UNGA president: Philemon Yang"
+     "body": "• Signed 15 September 2024\n• Voters to elect federal judges\n• Driven by outgoing President Lopez Obrador"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Important for UN, international organisations and summit questions."
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
     }
-   ]
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "mexico-judicial-reform-2024",
+   "topic_slug": "mexico-judicial-reform-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-09-15",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/2024_September_15",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2024_September_15"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Andres Manuel Lopez Obrador"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
   },
   {
    "id": "ca-2024-09-901",
@@ -158,57 +164,105 @@
    "topic": "Lebanon pager explosions 2024"
   },
   {
-   "id": "ca-2024-09-902",
-   "headline": "Polaris Dawn and the First Commercial Spacewalk",
-   "explanation": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon. Two days later, mission commander Jared Isaacman and engineer Sarah Gillis stepped outside the capsule, completing the first spacewalk by a commercial crew. The spacecraft reached an apogee of about 1,400 kilometres, the highest Earth orbit flown by a crewed vehicle and the farthest humans had travelled from Earth since the Apollo era.",
-   "category": "science-and-technology",
-   "subcategory": "Space",
-   "event_date": "2024-09-12",
-   "publication_date": "2024-09-12",
-   "key_facts": [
-    "Polaris Dawn launched on 10 September 2024",
-    "Jared Isaacman and Sarah Gillis performed the first commercial spacewalk on 12 September 2024",
-    "The capsule reached about 1,400 kilometres in altitude",
-    "It was the farthest humans had travelled since the Apollo era"
-   ],
-   "exam_relevance": "Key science and space first: link Polaris Dawn with the first private/commercial spacewalk and its record altitude.",
-   "source_links": [
-    {
-     "title": "The News report",
-     "url": "https://www.thenews.com.pk/amp/1229681-spacex-carries-out-historic-spacewalk-with-private-crew"
-    },
-    {
-     "title": "The Hindu explainer",
-     "url": "https://www.thehindu.com/sci-tech/science/polaris-dawn-why-worlds-first-private-spacewalk-wasnt-just-a-vanity-project/article68651073.ece"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.thenews.com.pk/amp/1229681-spacex-carries-out-historic-spacewalk-with-private-crew",
-   "review_date": "2026-12-12",
-   "updated_date": "2026-12-12",
-   "subject_slug": "current-affairs",
-   "topic_slug": "polaris-dawn-mission",
-   "year": 2024,
-   "month": 9,
+   "id": "ca-2024-09-906",
    "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon.",
+   "headline": "Jordan becomes first country verified by WHO for eliminating leprosy",
+   "summary": "WHO verified Jordan in September 2024 as the first country in the world to eliminate leprosy, after more than two decades without locally acquired cases.",
+   "explanation": "On 19 September 2024 the World Health Organization congratulated Jordan on becoming the first country officially verified as having eliminated leprosy. WHO said Jordan had not reported any autochthonous, or locally acquired, cases for over two decades.\n\nAn independent team commissioned by WHO reviewed the situation at the health ministry's request and recommended that elimination be acknowledged. WHO and Jordan's ministry stressed that surveillance must continue so that any future cases, including imported ones, are detected and treated without discrimination.",
+   "key_facts": [
+    "WHO verification announced 19 September 2024",
+    "First country verified for eliminating leprosy",
+    "No locally acquired cases for over two decades"
+   ],
    "sections": [
     {
      "heading": "What happened",
-     "body": "The Polaris Dawn mission launched on 10 September 2024 aboard a SpaceX Crew Dragon. Two days later, mission commander Jared Isaacman and engineer Sarah Gillis stepped outside the capsule, completing the first spacewalk by a commercial crew. The spacecraft reached an apogee of about 1,400 kilometres, the highest Earth orbit flown by a crewed vehicle and the farthest humans had travelled from Earth since the Apollo era."
+     "body": "On 19 September 2024 the World Health Organization congratulated Jordan on becoming the first country officially verified as having eliminated leprosy. WHO said Jordan had not reported any autochthonous, or locally acquired, cases for over two decades.\n\nAn independent team commissioned by WHO reviewed the situation at the health ministry's request and recommended that elimination be acknowledged. WHO and Jordan's ministry stressed that surveillance must continue so that any future cases, including imported ones, are detected and treated without discrimination."
     },
     {
      "heading": "Key facts",
-     "body": "• Polaris Dawn launched on 10 September 2024\n• Jared Isaacman and Sarah Gillis performed the first commercial spacewalk on 12 September 2024\n• The capsule reached about 1,400 kilometres in altitude\n• It was the farthest humans had travelled since the Apollo era"
+     "body": "• WHO verification announced 19 September 2024\n• First country verified for eliminating leprosy\n• No locally acquired cases for over two decades"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Key science and space first: link Polaris Dawn with the first private/commercial spacewalk and its record altitude."
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
     }
    ],
-   "topic": "Polaris Dawn mission"
+   "category": "science-and-technology",
+   "subcategory": "Health and Medicine",
+   "topic": "jordan-leprosy-elimination-2024",
+   "topic_slug": "jordan-leprosy-elimination-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-09-19",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.who.int/southeastasia/news/detail/19-09-2024-jordan-becomes-first-country-to-receive-who-verification-for-eliminating-leprosy",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.who.int/southeastasia/news/detail/19-09-2024-jordan-becomes-first-country-to-receive-who-verification-for-eliminating-leprosy"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2024-09-001",
+   "record_type": "article",
+   "headline": "UN Summit of the Future adopts the Pact for the Future",
+   "explanation": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang.",
+   "summary": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang.",
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "event_date": "2024-09-22",
+   "publication_date": "2024-09-22",
+   "month": 9,
+   "year": 2024,
+   "key_facts": [
+    "Adopted 22 September 2024 at the Summit of the Future, New York",
+    "Resolution A/RES/79/1",
+    "Annexes: Global Digital Compact; Declaration on Future Generations",
+    "Five focus areas: development, peace and security, science and technology, youth, governance reform",
+    "79th UNGA president: Philemon Yang"
+   ],
+   "exam_relevance": "Important for UN, international organisations and summit questions.",
+   "source_links": [
+    {
+     "title": "UN News",
+     "url": "https://news.un.org/en/story/2024/09/1154671"
+    }
+   ],
+   "source_url": "https://news.un.org/en/story/2024/09/1154671",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "summit-of-the-future-2024",
+   "topic": "summit-of-the-future-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 22 September 2024 world leaders at the UN Summit of the Future in New York adopted the Pact for the Future, with two annexes: the Global Digital Compact and the Declaration on Future Generations. Issued as General Assembly resolution A/RES/79/1, the pact covers sustainable development, peace and security, science and technology, youth and future generations, and reform of global governance. The Global Digital Compact was the first comprehensive global framework for digital cooperation and AI governance. The summit was chaired in the General Assembly by its 79th-session president, Philemon Yang."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Adopted 22 September 2024 at the Summit of the Future, New York\n• Resolution A/RES/79/1\n• Annexes: Global Digital Compact; Declaration on Future Generations\n• Five focus areas: development, peace and security, science and technology, youth, governance reform\n• 79th UNGA president: Philemon Yang"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Important for UN, international organisations and summit questions."
+    }
+   ]
   },
   {
    "id": "ca-2024-09-903",
@@ -263,6 +317,106 @@
    ]
   },
   {
+   "id": "ca-2024-09-501",
+   "record_type": "article",
+   "headline": "China unveils a broad stimulus package to support growth",
+   "summary": "On 24 September 2024, China's central bank and financial regulators announced a package of monetary, property and capital-market measures. The steps included a cut in banks' reserve requirement ratio, lower policy and mortgage rates, and new liquidity support for the stock market.",
+   "explanation": "The announcement was an unusually broad, coordinated easing aimed at lifting growth towards the official target of around 5 percent for 2024 and stabilising a weak property sector.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "People's Bank of China governor Pan Gongsheng said the reserve requirement ratio would be cut by 0.5 percentage points, releasing about one trillion yuan of long-term liquidity, and the seven-day reverse repo rate would fall from 1.7 percent to 1.5 percent. Existing mortgage rates were to be lowered by about 0.5 percentage points on average, and the minimum down payment for second homes was cut from 25 percent to 15 percent. A swap facility was also announced to give securities firms, funds and insurers access to central bank liquidity against collateral."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "For exam purposes, the package is a clear example of monetary easing through several channels at once: reserve requirements, policy rates, housing credit and capital-market liquidity. It also shows how China used financial regulators jointly, rather than a single rate cut, to address weak demand and property-market stress."
+    }
+   ],
+   "key_facts": [
+    "Announced on 24 September 2024 in Beijing",
+    "Reserve requirement ratio cut by 0.5 percentage points, freeing about one trillion yuan",
+    "Seven-day reverse repo rate cut from 1.7 percent to 1.5 percent",
+    "Second-home minimum down payment reduced from 25 percent to 15 percent",
+    "China's 2024 growth target was around 5 percent"
+   ],
+   "exam_relevance": "Useful for questions on monetary policy tools, China's economy and central bank responses to slow growth.",
+   "category": "international-economy",
+   "subcategory": "Global Markets",
+   "topic": "China stimulus September 2024",
+   "event_date": "2024-09-24",
+   "publication_date": "2024-09-25",
+   "month": 9,
+   "year": 2024,
+   "source_url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html",
+   "source_links": [
+    {
+     "title": "China unveils fresh stimulus to boost high-quality economic development",
+     "url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html"
+    },
+    {
+     "title": "China's financial regulators announce raft of policy measures to support economy",
+     "url": "https://www.straitstimes.com/asia/china-s-financial-regulators-announce-raft-of-policy-measures-to-support-economy"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Pan Gongsheng"
+   ]
+  },
+  {
+   "id": "ca-2024-09-002",
+   "record_type": "article",
+   "headline": "IMF Executive Board approves Pakistan's $7 billion Extended Fund Facility",
+   "explanation": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms.",
+   "summary": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2024-09-25",
+   "publication_date": "2024-09-25",
+   "month": 9,
+   "year": 2024,
+   "key_facts": [
+    "Board approval: 25 September 2024",
+    "Amount: SDR 5,320 million, about US$7 billion (262% of quota)",
+    "Immediate disbursement: SDR 760 million, about US$1 billion",
+    "Staff-level agreement reached 12 July 2024",
+    "Staff report completed 11 September 2024"
+   ],
+   "exam_relevance": "Central economy question: approval date, size, quota share and first tranche.",
+   "source_links": [
+    {
+     "title": "IMF press release PR 24/343",
+     "url": "https://www.imf.org/en/news/articles/2024/09/27/pr-24343-pakistan-imf-concludes-2024-aiv-consultation-pakistan-approves-37-mo-extended-arr"
+    }
+   ],
+   "source_url": "https://www.imf.org/en/news/articles/2024/09/27/pr-24343-pakistan-imf-concludes-2024-aiv-consultation-pakistan-approves-37-mo-extended-arr",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-eff-approval-2024",
+   "topic": "imf-eff-approval-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 25 September 2024 the IMF Executive Board approved a 37-month Extended Fund Facility for Pakistan of SDR 5,320 million, about $7 billion or 262 percent of quota, and allowed an immediate disbursement of SDR 760 million, about $1 billion. The approval followed the staff-level agreement of 12 July and completed the 2024 Article IV consultation. The programme aimed to cement macroeconomic stability, strengthen public finances, rebuild external buffers and push structural reforms."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Board approval: 25 September 2024\n• Amount: SDR 5,320 million, about US$7 billion (262% of quota)\n• Immediate disbursement: SDR 760 million, about US$1 billion\n• Staff-level agreement reached 12 July 2024\n• Staff report completed 11 September 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Central economy question: approval date, size, quota share and first tranche."
+    }
+   ]
+  },
+  {
    "id": "ca-2024-09-904",
    "record_type": "article",
    "headline": "China's rare Pacific ICBM test",
@@ -312,56 +466,6 @@
      "heading": "Why it matters for exams",
      "body": "A classic first-since question: pair the 2024 test with the 1980 precedent."
     }
-   ]
-  },
-  {
-   "id": "ca-2024-09-501",
-   "record_type": "article",
-   "headline": "China unveils a broad stimulus package to support growth",
-   "summary": "On 24 September 2024, China's central bank and financial regulators announced a package of monetary, property and capital-market measures. The steps included a cut in banks' reserve requirement ratio, lower policy and mortgage rates, and new liquidity support for the stock market.",
-   "explanation": "The announcement was an unusually broad, coordinated easing aimed at lifting growth towards the official target of around 5 percent for 2024 and stabilising a weak property sector.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "People's Bank of China governor Pan Gongsheng said the reserve requirement ratio would be cut by 0.5 percentage points, releasing about one trillion yuan of long-term liquidity, and the seven-day reverse repo rate would fall from 1.7 percent to 1.5 percent. Existing mortgage rates were to be lowered by about 0.5 percentage points on average, and the minimum down payment for second homes was cut from 25 percent to 15 percent. A swap facility was also announced to give securities firms, funds and insurers access to central bank liquidity against collateral."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "For exam purposes, the package is a clear example of monetary easing through several channels at once: reserve requirements, policy rates, housing credit and capital-market liquidity. It also shows how China used financial regulators jointly, rather than a single rate cut, to address weak demand and property-market stress."
-    }
-   ],
-   "key_facts": [
-    "Announced on 24 September 2024 in Beijing",
-    "Reserve requirement ratio cut by 0.5 percentage points, freeing about one trillion yuan",
-    "Seven-day reverse repo rate cut from 1.7 percent to 1.5 percent",
-    "Second-home minimum down payment reduced from 25 percent to 15 percent",
-    "China's 2024 growth target was around 5 percent"
-   ],
-   "exam_relevance": "Useful for questions on monetary policy tools, China's economy and central bank responses to slow growth.",
-   "category": "international-economy",
-   "subcategory": "Global Markets",
-   "topic": "China stimulus September 2024",
-   "event_date": "2024-09-24",
-   "publication_date": "2024-09-25",
-   "month": 9,
-   "year": 2024,
-   "source_url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html",
-   "source_links": [
-    {
-     "title": "China unveils fresh stimulus to boost high-quality economic development",
-     "url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html"
-    },
-    {
-     "title": "China's financial regulators announce raft of policy measures to support economy",
-     "url": "https://www.straitstimes.com/asia/china-s-financial-regulators-announce-raft-of-policy-measures-to-support-economy"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Pan Gongsheng"
    ]
   },
   {

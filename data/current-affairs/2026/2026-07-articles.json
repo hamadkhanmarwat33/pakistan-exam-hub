@@ -55,53 +55,208 @@
    "topic": "Fiscal and External Sector"
   },
   {
-   "id": "ca-2026-07-002",
-   "headline": "Azad Kashmir holds phased assembly elections amid a violent July in the west",
-   "explanation": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Politics and Security",
-   "event_date": "2026-07-27",
-   "publication_date": "2026-07-27",
-   "key_facts": [
-    "First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August",
-    "JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan",
-    "PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023",
-    "24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
-   ],
-   "exam_relevance": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security.",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36",
-   "review_date": "2026-12-11",
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "politics-and-security",
-   "month": 7,
-   "year": 2026,
+   "id": "ca-2026-07-501",
    "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the",
+   "headline": "NATO allies pledge 70 billion euros for Ukraine at Ankara summit",
+   "summary": "NATO heads of state and government met in Ankara on 7-8 July 2026 and issued a declaration reaffirming collective defence under Article 5. Allies pledged 70 billion euros in military equipment, assistance and training for Ukraine in 2026 and announced over $50 billion in new procurements.",
+   "explanation": "The Ankara declaration tied higher defence spending to deterrence against Russia and terrorism, noted that European allies and Canada raised core defence investment by over $139 billion in 2025, and called on Iran to respect freedom of navigation in the Strait of Hormuz.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers."
+     "body": "Leaders gathered in Ankara on 8 July 2026 to issue the summit declaration. They announced more than $50 billion in new procurements, committed to expand collective manufacturing capacity, and pledged 70 billion euros of support for Ukraine in 2026 with at least equivalent levels in 2027."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The summit showed European allies and Canada taking a larger share of the alliance's defence burden while keeping the transatlantic bond and Article 5 commitment at the centre. Its Ukraine pledge and Hormuz language also link European security to the wider Middle East crisis."
+    }
+   ],
+   "key_facts": [
+    "Summit held in Ankara on 7-8 July 2026",
+    "70 billion euros pledged for Ukraine in 2026",
+    "Over $50 billion in new procurements announced",
+    "European allies and Canada raised core defence investment by over $139 billion in 2025",
+    "Article 5 collective defence reaffirmed"
+   ],
+   "exam_relevance": "Useful for questions on NATO, collective defence and Ukraine war support.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "NATO Ankara Summit 2026",
+   "event_date": "2026-07-08",
+   "publication_date": "2026-07-08",
+   "month": 7,
+   "year": 2026,
+   "source_url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration",
+   "source_links": [
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration"
+    },
+    {
+     "title": "2026 NATO Summit in Ankara overview",
+     "url": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2026-07-905",
+   "record_type": "article",
+   "headline": "Agricultural Census 2024 shows smaller, more fragmented farms",
+   "summary": "Pakistan's seventh Agricultural Census, released in July 2026, counted 11.10 million farms with an average size of 5.3 acres, showing continued fragmentation since the 2010 census.",
+   "explanation": "Pakistan's seventh Agricultural Census, released in July 2026, counted 11.10 million farms with an average size of 5.3 acres, showing continued fragmentation since the 2010 census.\n\nFarms rose from 8.26 million in 2010 to 11.10 million in 2024. Average farm size fell from 6.4 acres to 5.3 acres, and fragments per farm rose from three to seven. Punjab held 5.05 million farms, about 45 percent of the total, with cropping intensity of 168 percent against a national 157 percent. Cotton area fell 29 percent to 6.51 million acres, while tubewells numbered 1.83 million.\n\nFor competitive examinations, the development is useful for questions on dates, institutions, places and the main figures or outcomes named above. Candidates should distinguish the announced decision or result from later implementation, which may change after the event date.",
+   "key_facts": [
+    "Farms rose from 8.26 million in 2010 to 11.10 million in 2024.",
+    "Average farm size fell from 6.4 acres to 5.3 acres, and fragments per farm rose from three to seven.",
+    "Punjab held 5.05 million farms, about 45 percent of the total, with cropping intensity of 168 percent against a national 157 percent.",
+    "Cotton area fell 29 percent to 6.51 million acres, while tubewells numbered 1.83 million."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan's seventh Agricultural Census, released in July 2026, counted 11.10 million farms with an average size of 5.3 acres, showing continued fragmentation since the 2010 census."
     },
     {
      "heading": "Key facts",
-     "body": "• First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August\n• JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan\n• PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023\n• 24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
+     "body": "• Farms rose from 8.26 million in 2010 to 11.10 million in 2024.\n• Average farm size fell from 6.4 acres to 5.3 acres, and fragments per farm rose from three to seven.\n• Punjab held 5.05 million farms, about 45 percent of the total, with cropping intensity of 168 percent against a national 157 percent.\n• Cotton area fell 29 percent to 6.51 million acres, while tubewells numbered 1.83 million."
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security."
+     "body": "Tests recall of the date, place, institutions and main outcome of this development, a common pattern in CSS, PMS and other current-affairs papers."
     }
    ],
-   "topic": "Politics and Security"
+   "category": "pakistan-economy",
+   "subcategory": "Agriculture",
+   "topic": "Agricultural Census 2024",
+   "topic_slug": "agricultural-census-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, place, institutions and main outcome of this development.",
+   "event_date": "2026-07-10",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 7,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2015615",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dawn.com/news/2015615"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "id": "ca-2026-07-904",
+   "record_type": "article",
+   "headline": "Islamabad hosts 9th OIC Ministerial Conference on Women",
+   "summary": "Pakistan hosted the 9th OIC Ministerial Conference on Women in Islamabad on 12-13 July 2026 under the theme of socio-economic and political empowerment of women in OIC countries, and assumed the conference chair from Egypt for two years.",
+   "explanation": "Pakistan hosted the 9th OIC Ministerial Conference on Women in Islamabad on 12-13 July 2026 under the theme of socio-economic and political empowerment of women in OIC countries, and assumed the conference chair from Egypt for two years.\n\nThe conference met at Jinnah Convention Centre, Islamabad, on 12-13 July 2026. About 190 delegates represented the OIC's 57 member states. Federal minister Azam Nazeer Tarar chaired the meeting, which adopted the Islamabad Declaration. SESRIC presented its OIC Women and Development Report 2026 at the conference.\n\nFor competitive examinations, the development is useful for questions on dates, institutions, places and the main figures or outcomes named above. Candidates should distinguish the announced decision or result from later implementation, which may change after the event date.",
+   "key_facts": [
+    "The conference met at Jinnah Convention Centre, Islamabad, on 12-13 July 2026.",
+    "About 190 delegates represented the OIC's 57 member states.",
+    "Federal minister Azam Nazeer Tarar chaired the meeting, which adopted the Islamabad Declaration.",
+    "SESRIC presented its OIC Women and Development Report 2026 at the conference."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan hosted the 9th OIC Ministerial Conference on Women in Islamabad on 12-13 July 2026 under the theme of socio-economic and political empowerment of women in OIC countries, and assumed the conference chair from Egypt for two years."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• The conference met at Jinnah Convention Centre, Islamabad, on 12-13 July 2026.\n• About 190 delegates represented the OIC's 57 member states.\n• Federal minister Azam Nazeer Tarar chaired the meeting, which adopted the Islamabad Declaration.\n• SESRIC presented its OIC Women and Development Report 2026 at the conference."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Tests recall of the date, place, institutions and main outcome of this development, a common pattern in CSS, PMS and other current-affairs papers."
+    }
+   ],
+   "category": "international-organizations",
+   "subcategory": "OIC",
+   "topic": "OIC Ministerial Conference on Women",
+   "topic_slug": "oic-ministerial-conference-on-women",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, place, institutions and main outcome of this development.",
+   "event_date": "2026-07-12",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 7,
+   "year": 2026,
+   "source_url": "https://www.thenews.pk/print/1425331",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.thenews.pk/print/1425331"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Azam Nazeer Tarar"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2026-07-16",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
+   "headline": "Pakistan joins WAICO as a founding member in Shanghai",
+   "id": "ca-2026-07-902",
+   "key_facts": [
+    "Signing: 16 July 2026, Shanghai",
+    "Pakistan is a founding member of WAICO",
+    "Ishaq Dar signed for Pakistan",
+    "World AI Conference theme: Intelligent Partners, Co-create the Future"
+   ],
+   "month": 7,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-13",
+   "record_type": "article",
+   "review_date": "2026-12-13",
+   "sections": [
+    {
+     "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
+     "heading": "What happened"
+    },
+    {
+     "body": "• Signing: 16 July 2026, Shanghai\n• Pakistan is a founding member of WAICO\n• Ishaq Dar signed for Pakistan\n• World AI Conference theme: Intelligent Partners, Co-create the Future",
+     "heading": "Key facts"
+    },
+    {
+     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
+     "heading": "Why it matters for exams"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/"
+    }
+   ],
+   "source_note": "Checked against the source listed in source_url.",
+   "source_url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/",
+   "subcategory": "Other Bodies",
+   "subject_slug": "current-affairs",
+   "summary": "Pakistan signed the founding agreement of the World Artificial Intelligence Cooperation Organization on 16 July 2026.",
+   "topic": "WAICO founding membership",
+   "topic_slug": "waico-founding-membership",
+   "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   },
   {
    "id": "ca-2026-07-901",
@@ -157,56 +312,6 @@
    "source_note": ""
   },
   {
-   "category": "international-organizations",
-   "event_date": "2026-07-16",
-   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
-   "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
-   "headline": "Pakistan joins WAICO as a founding member in Shanghai",
-   "id": "ca-2026-07-902",
-   "key_facts": [
-    "Signing: 16 July 2026, Shanghai",
-    "Pakistan is a founding member of WAICO",
-    "Ishaq Dar signed for Pakistan",
-    "World AI Conference theme: Intelligent Partners, Co-create the Future"
-   ],
-   "month": 7,
-   "original_or_authorized": "original",
-   "personalities": [],
-   "publication_date": "2026-12-13",
-   "record_type": "article",
-   "review_date": "2026-12-13",
-   "sections": [
-    {
-     "body": "Deputy Prime Minister and Foreign Minister Ishaq Dar signed the agreement establishing the World Artificial Intelligence Cooperation Organization in Shanghai, making Pakistan a founding member of the new intergovernmental body. Dar also attended the opening of the 2026 World AI Conference and met Chinese Foreign Minister Wang Yi, with both sides calling for a US-Iran ceasefire and reaffirming CPEC 2.0 cooperation.",
-     "heading": "What happened"
-    },
-    {
-     "body": "• Signing: 16 July 2026, Shanghai\n• Pakistan is a founding member of WAICO\n• Ishaq Dar signed for Pakistan\n• World AI Conference theme: Intelligent Partners, Co-create the Future",
-     "heading": "Key facts"
-    },
-    {
-     "body": "Candidates should remember the date, the institutions involved and the headline figures, and be able to place the event in its wider policy context.",
-     "heading": "Why it matters for exams"
-    }
-   ],
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/"
-    }
-   ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://humenglish.com/latest/pakistan-china-call-for-us-iran-ceasefire-as-islamabad-joins-global-ai-body/",
-   "subcategory": "Other Bodies",
-   "subject_slug": "current-affairs",
-   "summary": "Pakistan signed the founding agreement of the World Artificial Intelligence Cooperation Organization on 16 July 2026.",
-   "topic": "WAICO founding membership",
-   "topic_slug": "waico-founding-membership",
-   "updated_date": "2026-12-13",
-   "verification_status": "L2_MULTI_SOURCE",
-   "year": 2026
-  },
-  {
    "category": "international-current-affairs",
    "event_date": "2026-07-20",
    "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
@@ -255,54 +360,6 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
-  },
-  {
-   "id": "ca-2026-07-501",
-   "record_type": "article",
-   "headline": "NATO allies pledge 70 billion euros for Ukraine at Ankara summit",
-   "summary": "NATO heads of state and government met in Ankara on 7-8 July 2026 and issued a declaration reaffirming collective defence under Article 5. Allies pledged 70 billion euros in military equipment, assistance and training for Ukraine in 2026 and announced over $50 billion in new procurements.",
-   "explanation": "The Ankara declaration tied higher defence spending to deterrence against Russia and terrorism, noted that European allies and Canada raised core defence investment by over $139 billion in 2025, and called on Iran to respect freedom of navigation in the Strait of Hormuz.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Leaders gathered in Ankara on 8 July 2026 to issue the summit declaration. They announced more than $50 billion in new procurements, committed to expand collective manufacturing capacity, and pledged 70 billion euros of support for Ukraine in 2026 with at least equivalent levels in 2027."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The summit showed European allies and Canada taking a larger share of the alliance's defence burden while keeping the transatlantic bond and Article 5 commitment at the centre. Its Ukraine pledge and Hormuz language also link European security to the wider Middle East crisis."
-    }
-   ],
-   "key_facts": [
-    "Summit held in Ankara on 7-8 July 2026",
-    "70 billion euros pledged for Ukraine in 2026",
-    "Over $50 billion in new procurements announced",
-    "European allies and Canada raised core defence investment by over $139 billion in 2025",
-    "Article 5 collective defence reaffirmed"
-   ],
-   "exam_relevance": "Useful for questions on NATO, collective defence and Ukraine war support.",
-   "category": "summits-and-conferences",
-   "subcategory": "International Summits",
-   "topic": "NATO Ankara Summit 2026",
-   "event_date": "2026-07-08",
-   "publication_date": "2026-07-08",
-   "month": 7,
-   "year": 2026,
-   "source_url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration",
-   "source_links": [
-    {
-     "title": "The Ankara Summit Declaration",
-     "url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration"
-    },
-    {
-     "title": "2026 NATO Summit in Ankara overview",
-     "url": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
   },
   {
    "id": "ca-2026-07-502",
@@ -354,6 +411,55 @@
     "Syed Aamer Raza",
     "Shehbaz Sharif"
    ]
+  },
+  {
+   "id": "ca-2026-07-002",
+   "headline": "Azad Kashmir holds phased assembly elections amid a violent July in the west",
+   "explanation": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Politics and Security",
+   "event_date": "2026-07-27",
+   "publication_date": "2026-07-27",
+   "key_facts": [
+    "First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August",
+    "JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan",
+    "PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023",
+    "24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
+   ],
+   "exam_relevance": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.crisisgroup.org/ps/crisiswatch/database?page=36",
+   "review_date": "2026-12-11",
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "politics-and-security",
+   "month": 7,
+   "year": 2026,
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Azad Jammu and Kashmir held the first phase of its Legislative Assembly elections on 27 July 2026 in Mirpur division, with further phases due on 2 August for Muzaffarabad and refugee constituencies and on 10 August for Poonch division. The vote took place against a difficult security background: the Joint Awami Action Committee was pressing for the abolition of 12 seats reserved for Kashmiri refugees living in Pakistan, and protests in Rawalkot on 14 July turned deadly. July was also the deadliest month for security personnel since January 2023. The Pakistan Institute for Conflict and Security Studies reported 112 security personnel killed in July, with 74 civilians also killed. Major incidents included a 24 July attack on a checkpoint in Tank that killed 14 security personnel and an 8 July attack in Lasbela, Balochistan, that killed 11 soldiers."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• First phase of AJK Legislative Assembly elections: 27 July 2026, Mirpur division; phases due 2 August and 10 August\n• JAAC demand: abolition of 12 seats reserved for Kashmiri refugees in Pakistan\n• PICSS July 2026: 112 security personnel and 74 civilians killed; deadliest month for security forces since January 2023\n• 24 July: attack on a checkpoint in Tank killed 14 security personnel; 8 July: attack in Lasbela killed 11 soldiers"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Links elections, protest politics and the security picture in one month; useful for Pakistan Affairs questions on AJK and internal security."
+    }
+   ],
+   "topic": "Politics and Security"
   }
  ]
 }

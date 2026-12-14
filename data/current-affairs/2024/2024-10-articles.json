@@ -5,103 +5,54 @@
  "month": 10,
  "items": [
   {
-   "id": "ca-2024-10-002",
+   "id": "ca-2024-10-004",
    "record_type": "article",
-   "headline": "Pakistan passes the 26th Constitutional Amendment",
-   "explanation": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches.",
-   "summary": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Constitution",
-   "event_date": "2024-10-21",
-   "publication_date": "2024-10-21",
+   "headline": "Iran and Israel exchange direct strikes",
+   "explanation": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders. Most were intercepted. Israel answered on 26 October with air strikes on missile and drone sites inside Iran, a further direct exchange between the two states.",
+   "summary": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "event_date": "2024-10-01",
+   "publication_date": "2024-10-01",
    "month": 10,
    "year": 2024,
    "key_facts": [
-    "Senate passed 20 October 2024, 65 votes to 4",
-    "National Assembly passed 21 October 2024, 225 votes to 12",
-    "Presidential assent: 21 October 2024",
-    "Final Act: 27 clauses",
-    "Chief Justice term fixed at three years",
-    "CJP chosen by parliamentary committee from three senior-most judges"
+    "Iran fired about 180-200 ballistic missiles on 1 October 2024",
+    "Iran cited the killings of allied leaders as the reason",
+    "Israel struck targets inside Iran on 26 October 2024"
    ],
-   "exam_relevance": "Core constitutional question for CSS/PMS Pakistan affairs.",
+   "exam_relevance": "Sequence questions pair the 1 October barrage with Israel's 26 October response.",
    "source_links": [
     {
-     "title": "Dawn report",
-     "url": "https://www.dawn.com/news/1866652"
+     "title": "House of Commons Library briefing",
+     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10113"
+    },
+    {
+     "title": "Business Times report",
+     "url": "https://www.businesstimes.com.sg/international/iran-missile-attack-israel-spurs-swift-promise-retaliate"
     }
    ],
-   "source_url": "https://www.dawn.com/news/1866652",
+   "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10113",
    "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
+   "review_date": "2026-12-13",
+   "updated_date": "2026-12-13",
    "subject_slug": "current-affairs",
-   "topic_slug": "26th-amendment-2024",
-   "topic": "26th-amendment-2024",
+   "topic_slug": "iran-israel-strikes-october-2024",
+   "topic": "Iran-Israel strikes",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Researched and written in own words from the linked sources.",
    "sections": [
     {
      "heading": "What happened",
-     "body": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches."
+     "body": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders. Most were intercepted. Israel answered on 26 October with air strikes on missile and drone sites inside Iran, a further direct exchange between the two states."
     },
     {
      "heading": "Key facts",
-     "body": "• Senate passed 20 October 2024, 65 votes to 4\n• National Assembly passed 21 October 2024, 225 votes to 12\n• Presidential assent: 21 October 2024\n• Final Act: 27 clauses\n• Chief Justice term fixed at three years\n• CJP chosen by parliamentary committee from three senior-most judges"
+     "body": "• Iran fired about 180-200 ballistic missiles on 1 October 2024\n• Iran cited the killings of allied leaders as the reason\n• Israel struck targets inside Iran on 26 October 2024"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Core constitutional question for CSS/PMS Pakistan affairs."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-10-001",
-   "record_type": "article",
-   "headline": "Pakistan hosts the SCO Council of Heads of Government summit in Islamabad",
-   "explanation": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation.",
-   "summary": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation.",
-   "category": "foreign-policy",
-   "subcategory": "SCO",
-   "event_date": "2024-10-16",
-   "publication_date": "2024-10-16",
-   "month": 10,
-   "year": 2024,
-   "key_facts": [
-    "23rd SCO Council of Heads of Government meeting",
-    "Dates: 15-16 October 2024, Islamabad",
-    "Chair: Prime Minister Shehbaz Sharif",
-    "Theme: Strengthening Multilateral Dialogue - Striving Towards Sustainable Peace and Prosperity",
-    "Indian External Affairs Minister S. Jaishankar attended"
-   ],
-   "exam_relevance": "Key foreign-policy and summit question.",
-   "source_links": [
-    {
-     "title": "SCO summit page",
-     "url": "https://en.wikipedia.org/wiki/2024_Islamabad_SCO_summit"
-    }
-   ],
-   "source_url": "https://en.wikipedia.org/wiki/2024_Islamabad_SCO_summit",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "sco-islamabad-2024",
-   "topic": "sco-islamabad-2024",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• 23rd SCO Council of Heads of Government meeting\n• Dates: 15-16 October 2024, Islamabad\n• Chair: Prime Minister Shehbaz Sharif\n• Theme: Strengthening Multilateral Dialogue - Striving Towards Sustainable Peace and Prosperity\n• Indian External Affairs Minister S. Jaishankar attended"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Key foreign-policy and summit question."
+     "body": "Sequence questions pair the 1 October barrage with Israel's 26 October response."
     }
    ]
   },
@@ -158,106 +109,158 @@
    ]
   },
   {
-   "id": "ca-2024-10-004",
+   "id": "ca-2024-10-001",
    "record_type": "article",
-   "headline": "Iran and Israel exchange direct strikes",
-   "explanation": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders. Most were intercepted. Israel answered on 26 October with air strikes on missile and drone sites inside Iran, a further direct exchange between the two states.",
-   "summary": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders.",
-   "category": "international-current-affairs",
-   "subcategory": "Middle East",
-   "event_date": "2024-10-01",
-   "publication_date": "2024-10-01",
+   "headline": "Pakistan hosts the SCO Council of Heads of Government summit in Islamabad",
+   "explanation": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation.",
+   "summary": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation.",
+   "category": "foreign-policy",
+   "subcategory": "SCO",
+   "event_date": "2024-10-16",
+   "publication_date": "2024-10-16",
    "month": 10,
    "year": 2024,
    "key_facts": [
-    "Iran fired about 180-200 ballistic missiles on 1 October 2024",
-    "Iran cited the killings of allied leaders as the reason",
-    "Israel struck targets inside Iran on 26 October 2024"
+    "23rd SCO Council of Heads of Government meeting",
+    "Dates: 15-16 October 2024, Islamabad",
+    "Chair: Prime Minister Shehbaz Sharif",
+    "Theme: Strengthening Multilateral Dialogue - Striving Towards Sustainable Peace and Prosperity",
+    "Indian External Affairs Minister S. Jaishankar attended"
    ],
-   "exam_relevance": "Sequence questions pair the 1 October barrage with Israel's 26 October response.",
+   "exam_relevance": "Key foreign-policy and summit question.",
    "source_links": [
     {
-     "title": "House of Commons Library briefing",
-     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10113"
-    },
-    {
-     "title": "Business Times report",
-     "url": "https://www.businesstimes.com.sg/international/iran-missile-attack-israel-spurs-swift-promise-retaliate"
+     "title": "SCO summit page",
+     "url": "https://en.wikipedia.org/wiki/2024_Islamabad_SCO_summit"
     }
    ],
-   "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10113",
+   "source_url": "https://en.wikipedia.org/wiki/2024_Islamabad_SCO_summit",
    "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
+   "review_date": null,
+   "updated_date": null,
    "subject_slug": "current-affairs",
-   "topic_slug": "iran-israel-strikes-october-2024",
-   "topic": "Iran-Israel strikes",
+   "topic_slug": "sco-islamabad-2024",
+   "topic": "sco-islamabad-2024",
    "original_or_authorized": "original",
-   "source_note": "Researched and written in own words from the linked sources.",
+   "source_note": "",
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 1 October 2024 Iran fired about 180 to 200 ballistic missiles at Israel, saying it was retaliating for the killings of Hamas and Hezbollah leaders. Most were intercepted. Israel answered on 26 October with air strikes on missile and drone sites inside Iran, a further direct exchange between the two states."
+     "body": "On 15-16 October 2024 Pakistan hosted the 23rd meeting of the Shanghai Cooperation Organisation's Council of Heads of Government in Islamabad, chaired by Prime Minister Shehbaz Sharif. Leaders and senior officials from China, Russia, India, Iran, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan took part. India's External Affairs Minister S. Jaishankar attended, the first visit by an Indian foreign minister to Pakistan in nearly a decade. The joint communique stressed trade, connectivity, green development, the digital economy and poverty alleviation."
     },
     {
      "heading": "Key facts",
-     "body": "• Iran fired about 180-200 ballistic missiles on 1 October 2024\n• Iran cited the killings of allied leaders as the reason\n• Israel struck targets inside Iran on 26 October 2024"
+     "body": "• 23rd SCO Council of Heads of Government meeting\n• Dates: 15-16 October 2024, Islamabad\n• Chair: Prime Minister Shehbaz Sharif\n• Theme: Strengthening Multilateral Dialogue - Striving Towards Sustainable Peace and Prosperity\n• Indian External Affairs Minister S. Jaishankar attended"
     },
     {
      "heading": "Why it matters for exams",
-     "body": "Sequence questions pair the 1 October barrage with Israel's 26 October response."
+     "body": "Key foreign-policy and summit question."
     }
    ]
   },
   {
-   "id": "ca-2024-10-501",
+   "id": "ca-2024-10-002",
    "record_type": "article",
-   "headline": "Saudi investment pledges for Pakistan rise to $2.8 billion",
-   "summary": "Saudi Arabia expanded its October 2024 investment understandings with Pakistan from 27 MoUs worth $2.2 billion to 34 worth $2.8 billion. The increase was announced in Riyadh on 30 October during Prime Minister Shehbaz Sharif's visit for the Future Investment Initiative.",
-   "explanation": "The package illustrates Pakistan's effort to convert Gulf pledges into financed projects after securing an IMF programme, though MoUs still require implementation to become actual investment.",
+   "headline": "Pakistan passes the 26th Constitutional Amendment",
+   "explanation": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches.",
+   "summary": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Constitution",
+   "event_date": "2024-10-21",
+   "publication_date": "2024-10-21",
+   "month": 10,
+   "year": 2024,
+   "key_facts": [
+    "Senate passed 20 October 2024, 65 votes to 4",
+    "National Assembly passed 21 October 2024, 225 votes to 12",
+    "Presidential assent: 21 October 2024",
+    "Final Act: 27 clauses",
+    "Chief Justice term fixed at three years",
+    "CJP chosen by parliamentary committee from three senior-most judges"
+   ],
+   "exam_relevance": "Core constitutional question for CSS/PMS Pakistan affairs.",
+   "source_links": [
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1866652"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1866652",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "26th-amendment-2024",
+   "topic": "26th-amendment-2024",
+   "original_or_authorized": "original",
+   "source_note": "",
    "sections": [
     {
      "heading": "What happened",
-     "body": "A Saudi delegation led by Investment Minister Khalid bin Abdulaziz Al Falih signed 27 MoUs in Islamabad on 10 October. In Riyadh on 30 October, Al Falih announced seven more, adding about $600 million and taking the total to 34 MoUs valued at $2.8 billion."
+     "body": "Between 20 and 21 October 2024 Pakistan's parliament passed the Constitution (Twenty-sixth Amendment) Act, 2024. The Senate approved it 65-4 on 20 October and the National Assembly 225-12 in the early hours of 21 October, and President Asif Ali Zardari gave assent the same day. The amendment, with 27 clauses in its final form, fixed the Chief Justice's term at three years and provided for the top judge to be chosen by a parliamentary committee from among the three most senior Supreme Court judges. It also reshaped judicial appointments and created constitutional benches."
     },
     {
-     "heading": "Why it matters",
-     "body": "The announcements covered sectors including energy, agriculture, technology and skilled manpower. Their value for Pakistan depends on how many understandings move into funded projects, a distinction examiners often test against headline pledge figures."
+     "heading": "Key facts",
+     "body": "• Senate passed 20 October 2024, 65 votes to 4\n• National Assembly passed 21 October 2024, 225 votes to 12\n• Presidential assent: 21 October 2024\n• Final Act: 27 clauses\n• Chief Justice term fixed at three years\n• CJP chosen by parliamentary committee from three senior-most judges"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Core constitutional question for CSS/PMS Pakistan affairs."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-10-503",
+   "record_type": "article",
+   "headline": "India and China agree patrolling arrangement along the LAC",
+   "summary": "India announced on 21 October 2024 an agreement with China on patrolling arrangements along the Line of Actual Control, covering the Depsang and Demchok friction points.",
+   "explanation": "On 21 October 2024 India's foreign secretary Vikram Misri said an agreement had been reached with China on patrolling arrangements along the Line of Actual Control in the border areas. The arrangement concerned the remaining friction points of Depsang Plains and Demchok in eastern Ladakh, where disengagement had not been completed since the 2020 standoff.\n\nChina confirmed the next day that the two sides had reached a resolution on the relevant issues. The announcement came just before Prime Minister Narendra Modi and President Xi Jinping met formally at the BRICS summit in Kazan, their first formal bilateral meeting in five years. Analysts noted the deal managed the standoff at two points rather than settling the wider boundary dispute.",
+   "key_facts": [
+    "Announced by India on 21 October 2024",
+    "Covers Depsang Plains and Demchok",
+    "Confirmed by China on 22 October 2024"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 21 October 2024 India's foreign secretary Vikram Misri said an agreement had been reached with China on patrolling arrangements along the Line of Actual Control in the border areas. The arrangement concerned the remaining friction points of Depsang Plains and Demchok in eastern Ladakh, where disengagement had not been completed since the 2020 standoff.\n\nChina confirmed the next day that the two sides had reached a resolution on the relevant issues. The announcement came just before Prime Minister Narendra Modi and President Xi Jinping met formally at the BRICS summit in Kazan, their first formal bilateral meeting in five years. Analysts noted the deal managed the standoff at two points rather than settling the wider boundary dispute."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Announced by India on 21 October 2024\n• Covers Depsang Plains and Demchok\n• Confirmed by China on 22 October 2024"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
     }
    ],
-   "key_facts": [
-    "27 MoUs worth $2.2 billion were signed in Islamabad on 10 October 2024",
-    "Seven more MoUs raised the total to 34 on 30 October 2024",
-    "The announced value rose by about $600 million to $2.8 billion",
-    "Shehbaz Sharif was in Riyadh for the eighth Future Investment Initiative"
-   ],
-   "exam_relevance": "Tests Pakistan-Gulf economic diplomacy and the difference between investment pledges and realised investment.",
-   "category": "pakistan-economy",
-   "subcategory": "Trade",
-   "topic": "Pakistan Saudi investment MoUs",
-   "event_date": "2024-10-30",
-   "publication_date": "2024-10-30",
+   "category": "agreements-and-treaties",
+   "subcategory": "Bilateral Agreements",
+   "topic": "india-china-patrol-agreement-2024",
+   "topic_slug": "india-china-patrol-agreement-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-10-21",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
    "month": 10,
    "year": 2024,
-   "source_url": "https://www.arabnews.com/node/2577434",
+   "source_url": "https://www.business-standard.com/external-affairs-defence-security/news/india-china-lac-agreement-beijing-confirms-eastern-ladakh-patrolling-pact-124102200648_1.html",
    "source_links": [
     {
-     "title": "Saudi-Pakistan business deals enhanced to $2.8bn",
-     "url": "https://www.arabnews.com/node/2577434"
-    },
-    {
-     "title": "Saudis add $600m to $2.2bn investment pledge",
-     "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=31_10_2024_001_010"
+     "title": "Source report",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-china-lac-agreement-beijing-confirms-eastern-ladakh-patrolling-pact-124102200648_1.html"
     }
    ],
    "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
    "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
    "personalities": [
-    "Shehbaz Sharif",
-    "Khalid bin Abdulaziz Al Falih"
-   ]
+    "Vikram Misri"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
   },
   {
    "id": "ca-2024-10-502",
@@ -307,6 +310,107 @@
    "personalities": [
     "Lloyd Austin",
     "Mark Rutte"
+   ]
+  },
+  {
+   "id": "ca-2024-10-504",
+   "record_type": "article",
+   "headline": "Israel's Knesset passes laws banning UNRWA operations",
+   "summary": "Israel's parliament passed two laws on 28 October 2024 banning UNRWA from operating in Israel and severing official ties with the UN agency for Palestinian refugees.",
+   "explanation": "On 28 October 2024 the Knesset passed two bills aimed at the UN Relief and Works Agency for Palestine Refugees in the Near East, known as UNRWA. The first, passed 92 votes to 10, prohibits the agency from operating any institution, providing any service or conducting any activity in Israel. The second, passed 87 to 9, terminates the 1967 arrangement between Israel and UNRWA and bars contact between Israeli officials and the agency.\n\nThe laws were set to take effect after a delay of about ninety days. Several of Israel's allies expressed grave concern about the impact on aid to Palestinians in Gaza, where UNRWA is a main provider, while supporters of the bills accused the agency of links to Hamas, which UNRWA denies.",
+   "key_facts": [
+    "Passed 28 October 2024",
+    "First bill approved 92-10, second 87-9",
+    "Ends the 1967 Israel-UNRWA arrangement"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 28 October 2024 the Knesset passed two bills aimed at the UN Relief and Works Agency for Palestine Refugees in the Near East, known as UNRWA. The first, passed 92 votes to 10, prohibits the agency from operating any institution, providing any service or conducting any activity in Israel. The second, passed 87 to 9, terminates the 1967 arrangement between Israel and UNRWA and bars contact between Israeli officials and the agency.\n\nThe laws were set to take effect after a delay of about ninety days. Several of Israel's allies expressed grave concern about the impact on aid to Palestinians in Gaza, where UNRWA is a main provider, while supporters of the bills accused the agency of links to Hamas, which UNRWA denies."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Passed 28 October 2024\n• First bill approved 92-10, second 87-9\n• Ends the 1967 Israel-UNRWA arrangement"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "A frequently tested current-affairs development of late 2024; remember the date, the main actors and the headline figures."
+    }
+   ],
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "topic": "israel-unrwa-laws-2024",
+   "topic_slug": "israel-unrwa-laws-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
+   "event_date": "2024-10-28",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 10,
+   "year": 2024,
+   "source_url": "https://www.idea.int:443/democracytracker/report/israel/october-2024",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.idea.int:443/democracytracker/report/israel/october-2024"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2024-10-501",
+   "record_type": "article",
+   "headline": "Saudi investment pledges for Pakistan rise to $2.8 billion",
+   "summary": "Saudi Arabia expanded its October 2024 investment understandings with Pakistan from 27 MoUs worth $2.2 billion to 34 worth $2.8 billion. The increase was announced in Riyadh on 30 October during Prime Minister Shehbaz Sharif's visit for the Future Investment Initiative.",
+   "explanation": "The package illustrates Pakistan's effort to convert Gulf pledges into financed projects after securing an IMF programme, though MoUs still require implementation to become actual investment.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A Saudi delegation led by Investment Minister Khalid bin Abdulaziz Al Falih signed 27 MoUs in Islamabad on 10 October. In Riyadh on 30 October, Al Falih announced seven more, adding about $600 million and taking the total to 34 MoUs valued at $2.8 billion."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The announcements covered sectors including energy, agriculture, technology and skilled manpower. Their value for Pakistan depends on how many understandings move into funded projects, a distinction examiners often test against headline pledge figures."
+    }
+   ],
+   "key_facts": [
+    "27 MoUs worth $2.2 billion were signed in Islamabad on 10 October 2024",
+    "Seven more MoUs raised the total to 34 on 30 October 2024",
+    "The announced value rose by about $600 million to $2.8 billion",
+    "Shehbaz Sharif was in Riyadh for the eighth Future Investment Initiative"
+   ],
+   "exam_relevance": "Tests Pakistan-Gulf economic diplomacy and the difference between investment pledges and realised investment.",
+   "category": "pakistan-economy",
+   "subcategory": "Trade",
+   "topic": "Pakistan Saudi investment MoUs",
+   "event_date": "2024-10-30",
+   "publication_date": "2024-10-30",
+   "month": 10,
+   "year": 2024,
+   "source_url": "https://www.arabnews.com/node/2577434",
+   "source_links": [
+    {
+     "title": "Saudi-Pakistan business deals enhanced to $2.8bn",
+     "url": "https://www.arabnews.com/node/2577434"
+    },
+    {
+     "title": "Saudis add $600m to $2.2bn investment pledge",
+     "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=31_10_2024_001_010"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Khalid bin Abdulaziz Al Falih"
    ]
   }
  ]

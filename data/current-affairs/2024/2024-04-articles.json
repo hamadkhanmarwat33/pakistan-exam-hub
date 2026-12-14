@@ -5,58 +5,60 @@
  "month": 4,
  "items": [
   {
-   "id": "ca-2024-04-002",
-   "headline": "IMF Approves Final $1.1 Billion Tranche as Pakistan Completes the Stand-By Arrangement",
-   "explanation": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closing a programme that had helped Pakistan avoid a sovereign default in 2023. The same month, Finance Minister Muhammad Aurangzeb met the IMF and World Bank leadership during the Fund-Bank Spring Meetings and said Pakistan was seeking a new, larger, longer-term Extended Fund Facility; an IMF mission arrived in Islamabad in May to begin talks. Prime Minister Shehbaz Sharif also attended the World Economic Forum special meeting in Riyadh on 28-29 April, meeting Crown Prince Mohammed bin Salman and IMF Managing Director Kristalina Georgieva as Saudi Arabia moved to fast-track investment in Pakistan.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF Programme",
-   "event_date": "2024-04-29",
-   "publication_date": "2024-04-29",
-   "key_facts": [
-    "IMF Executive Board approved the final SBA tranche of about $1.1 billion on 29 April 2024",
-    "Total disbursements under the $3 billion SBA reached the full amount with this tranche",
-    "Pakistan began seeking a new, longer Extended Fund Facility; an IMF mission arrived in May 2024",
-    "PM Shehbaz Sharif attended the WEF special meeting in Riyadh on 28-29 April 2024",
-    "Saudi Arabia agreed to fast-track the first tranche of a $5 billion investment package"
-   ],
-   "exam_relevance": "Completes the SBA story begun in July 2023: know the three tranches ($1.2bn, $705.6m, $1.1bn), the April 2024 completion date, and that Pakistan then sought a new EFF programme.",
-   "source_links": [
-    {
-     "title": "Dawn: PM secures more investment assurances from Riyadh",
-     "url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh"
-    },
-    {
-     "title": "IMF press release, 11 Jan 2024 (SBA background)",
-     "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-economy",
-   "year": 2024,
-   "month": 4,
+   "id": "ca-2024-04-503",
    "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closi",
+   "headline": "Tajir Dost Scheme: Pakistan Tries to Register Its Traders",
+   "summary": "The FBR's April 2024 drive aimed to bring over a million retailers into the tax net, a long-standing IMF demand.",
+   "explanation": "On 1 April 2024 the Federal Board of Revenue began registration under the Tajir Dost Scheme in six cities: Islamabad, Rawalpindi, Karachi, Lahore, Quetta and Peshawar. Traders, shopkeepers, wholesalers and retailers were required to register by 30 April through the Tax Asaan app, the FBR portal or facilitation centres, with advance tax payments due from 1 July 2024 and a minimum annual advance tax of Rs1,200.\n\nWidening the tax net to largely undocumented retail trade has been a recurring IMF condition and a stated goal of successive governments, with earlier simplified schemes raising little revenue. The scheme's design, linking advance tax to shop rental value and offering a 25 percent discount for lump-sum payment, tried to balance simplicity against trader resistance. Its success would be judged by registrations converted into actual filers, not announcements.",
+   "key_facts": [
+    "Registration began on 1 April 2024 in six cities",
+    "Deadline for registration: 30 April 2024",
+    "Advance tax payable from 1 July 2024; minimum Rs1,200 a year",
+    "25 percent discount for lump-sum advance tax payment"
+   ],
    "sections": [
     {
      "heading": "What happened",
-     "body": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closing a programme that had helped Pakistan avoid a sovereign default in 2023. The same month, Finance Minister Muhammad Aurangzeb met the IMF and World Bank leadership during the Fund-Bank Spring Meetings and said Pakistan was seeking a new, larger, longer-term Extended Fund Facility; an IMF mission arrived in Islamabad in May to begin talks. Prime Minister Shehbaz Sharif also attended the World Economic Forum special meeting in Riyadh on 28-29 April, meeting Crown Prince Mohammed bin Salman and IMF Managing Director Kristalina Georgieva as Saudi Arabia moved to fast-track investment in Pakistan."
+     "body": "On 1 April 2024 the Federal Board of Revenue began registration under the Tajir Dost Scheme in six cities: Islamabad, Rawalpindi, Karachi, Lahore, Quetta and Peshawar. Traders, shopkeepers, wholesalers and retailers were required to register by 30 April through the Tax Asaan app, the FBR portal or facilitation centres, with advance tax payments due from 1 July 2024 and a minimum annual advance tax of Rs1,200."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Widening the tax net to largely undocumented retail trade has been a recurring IMF condition and a stated goal of successive governments, with earlier simplified schemes raising little revenue. The scheme's design, linking advance tax to shop rental value and offering a 25 percent discount for lump-sum payment, tried to balance simplicity against trader resistance. Its success would be judged by registrations converted into actual filers, not announcements."
     },
     {
      "heading": "Key facts",
-     "body": "• IMF Executive Board approved the final SBA tranche of about $1.1 billion on 29 April 2024\n• Total disbursements under the $3 billion SBA reached the full amount with this tranche\n• Pakistan began seeking a new, longer Extended Fund Facility; an IMF mission arrived in May 2024\n• PM Shehbaz Sharif attended the WEF special meeting in Riyadh on 28-29 April 2024\n• Saudi Arabia agreed to fast-track the first tranche of a $5 billion investment package"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Completes the SBA story begun in July 2023: know the three tranches ($1.2bn, $705.6m, $1.1bn), the April 2024 completion date, and that Pakistan then sought a new EFF programme."
+     "body": "• Registration began on 1 April 2024 in six cities\n• Deadline for registration: 30 April 2024\n• Advance tax payable from 1 July 2024; minimum Rs1,200 a year\n• 25 percent discount for lump-sum advance tax payment"
     }
    ],
-   "topic": "IMF Programme"
+   "category": "pakistan-economy",
+   "subcategory": "Budget and Fiscal Policy",
+   "topic": "Tajir Dost Scheme 2024",
+   "topic_slug": "tajir-dost-scheme-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-04-01",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 4,
+   "year": 2024,
+   "source_url": "https://arynews.tv/tajir-dost-scheme-fbr-kicks-off-registration-today",
+   "source_links": [
+    {
+     "title": "ARY News report",
+     "url": "https://arynews.tv/tajir-dost-scheme-fbr-kicks-off-registration-today"
+    },
+    {
+     "title": "EY tax alert",
+     "url": "https://www.ey.com/en_gl/technical/tax-alerts/pakistan-introduces-special-procedure-for-tax-payments-by-trader"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary written from the cited sources; no copied text."
   },
   {
    "id": "ca-2024-04-001",
@@ -111,6 +113,155 @@
     }
    ],
    "topic": "Parliament"
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2024-04-05",
+   "exam_relevance": "Tests knowledge of the Vienna Convention, diplomatic immunity and the role of the International Court of Justice.",
+   "explanation": "The raid on a diplomatic mission, and Mexico's decision to sever ties and seek an ICJ ruling, made the episode a major test of the Vienna Convention rules protecting embassies.",
+   "headline": "Ecuador Raids Mexican Embassy in Quito, Mexico Severs Ties",
+   "id": "ca-2024-04-501",
+   "key_facts": [
+    "Ecuadorian forces entered Mexico's Quito embassy on 5 April 2024",
+    "Former vice president Jorge Glas was arrested inside the mission",
+    "Mexico severed diplomatic relations with Ecuador",
+    "Mexico sought International Court of Justice proceedings on 11 April 2024"
+   ],
+   "month": 4,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jorge Glas"
+   ],
+   "publication_date": "2024-04-07",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "On 5 April 2024, Ecuadorian police and security forces entered the Mexican embassy in Quito and arrested former Ecuadorian vice president Jorge Glas, who had been living in the mission after seeking asylum. Mexico responded by severing diplomatic relations with Ecuador and withdrawing its diplomats.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Mexico said the raid violated the Vienna Convention on Diplomatic Relations, which makes embassy premises inviolable, and on 11 April 2024 it asked the International Court of Justice to take up the case. The dispute raised wider questions about asylum in embassies and the protection of diplomatic missions.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Mexico withdraws diplomats from its embassy in Ecuador after raid",
+     "url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid"
+    },
+    {
+     "title": "Mexico statement on protection of diplomats (UN)",
+     "url": "https://www.un.org/en/ga/sixth/79/protection_of_diplomats/mexico_e.pdf"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid",
+   "subcategory": "Bilateral Relations",
+   "subject_slug": "current-affairs",
+   "summary": "Ecuadorian security forces entered Mexico's embassy in Quito on 5 April 2024 and arrested former vice president Jorge Glas, who had been sheltering there. Mexico broke diplomatic relations and later took the dispute to the International Court of Justice.",
+   "topic": "Ecuador-Mexico embassy raid",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "id": "ca-2024-04-504",
+   "record_type": "article",
+   "headline": "Olympic Flame Lit at Olympia for Paris 2024",
+   "summary": "The Paris Games' torch relay began in Greece in April 2024, a century after Paris last hosted the Summer Olympics.",
+   "explanation": "The Olympic flame for the Paris 2024 Games was lit at Ancient Olympia in Greece on 16 April 2024. After a relay through Greece, the flame was to sail aboard the three-masted Belem to Marseille, arriving on 8 May, before travelling across France to Paris for the opening ceremony on 26 July 2024.\n\nParis 2024 was the first Summer Olympics held in the French capital for exactly 100 years, since 1924, and its opening ceremony was planned not in a stadium but along the River Seine. The flame-lighting is a standard current-affairs marker: remember the date, the venue at Olympia, and the Belem's role in carrying the flame to France.",
+   "key_facts": [
+    "Flame lit on 16 April 2024 at Ancient Olympia",
+    "Flame to sail to Marseille aboard the Belem",
+    "Paris opening ceremony scheduled for 26 July 2024",
+    "First Paris Summer Olympics since 1924"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Olympic flame for the Paris 2024 Games was lit at Ancient Olympia in Greece on 16 April 2024. After a relay through Greece, the flame was to sail aboard the three-masted Belem to Marseille, arriving on 8 May, before travelling across France to Paris for the opening ceremony on 26 July 2024."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Paris 2024 was the first Summer Olympics held in the French capital for exactly 100 years, since 1924, and its opening ceremony was planned not in a stadium but along the River Seine. The flame-lighting is a standard current-affairs marker: remember the date, the venue at Olympia, and the Belem's role in carrying the flame to France."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Flame lit on 16 April 2024 at Ancient Olympia\n• Flame to sail to Marseille aboard the Belem\n• Paris opening ceremony scheduled for 26 July 2024\n• First Paris Summer Olympics since 1924"
+    }
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Olympics",
+   "topic": "Paris 2024 Olympic flame",
+   "topic_slug": "paris-2024-olympic-flame",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-04-16",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 4,
+   "year": 2024,
+   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
+   "source_links": [
+    {
+     "title": "April 2024 current affairs summary",
+     "url": "https://examshortcut.in/current-affairs/2024/04/"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary written from the cited sources; no copied text."
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2024-04-18",
+   "exam_relevance": "Tests understanding of UN membership procedure and the Security Council veto.",
+   "explanation": "The vote left Palestine as a non-member observer state and highlighted the Security Council veto power in UN membership decisions.",
+   "headline": "United States Vetoes Palestine's Bid for Full UN Membership",
+   "id": "ca-2024-04-502",
+   "key_facts": [
+    "Vote held on 18 April 2024 on an Algerian-proposed draft resolution",
+    "Result was 12 in favour, 1 against and 2 abstentions",
+    "The United States cast the veto",
+    "The United Kingdom and Switzerland abstained",
+    "Palestine remained a non-member observer state"
+   ],
+   "month": 4,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-18",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Algeria proposed a draft resolution recommending that the General Assembly admit the State of Palestine to membership of the United Nations. In the Security Council vote on 18 April 2024, 12 members supported it, the United States voted against, and the United Kingdom and Switzerland abstained, so the veto prevented adoption.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Palestine remained a non-member observer state rather than a full member. The United States argued that Palestinian statehood should come through direct negotiations, while supporters of the bid said full membership was overdue.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "UN Security Council special report letter",
+     "url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf"
+    },
+    {
+     "title": "Palestinian bid for UN membership set for Security Council vote",
+     "url": "https://www.aljazeera.com/news/2024/4/18/palestinian-bid-for-un-membership-set-for-security-council-vote"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf",
+   "subcategory": "UN Security Council",
+   "subject_slug": "current-affairs",
+   "summary": "The UN Security Council voted on 18 April 2024 on a draft resolution recommending admission of the State of Palestine to UN membership. Twelve members voted in favour, but a United States veto blocked the bid, with the United Kingdom and Switzerland abstaining.",
+   "topic": "Palestine UN membership vote",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
   },
   {
    "id": "ca-2024-04-003",
@@ -211,101 +362,58 @@
    "topic": "United States Signs $95 Billion Aid Package for Ukraine, Israel and Taiwan"
   },
   {
-   "category": "international-relations",
-   "event_date": "2024-04-05",
-   "exam_relevance": "Tests knowledge of the Vienna Convention, diplomatic immunity and the role of the International Court of Justice.",
-   "explanation": "The raid on a diplomatic mission, and Mexico's decision to sever ties and seek an ICJ ruling, made the episode a major test of the Vienna Convention rules protecting embassies.",
-   "headline": "Ecuador Raids Mexican Embassy in Quito, Mexico Severs Ties",
-   "id": "ca-2024-04-501",
+   "id": "ca-2024-04-002",
+   "headline": "IMF Approves Final $1.1 Billion Tranche as Pakistan Completes the Stand-By Arrangement",
+   "explanation": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closing a programme that had helped Pakistan avoid a sovereign default in 2023. The same month, Finance Minister Muhammad Aurangzeb met the IMF and World Bank leadership during the Fund-Bank Spring Meetings and said Pakistan was seeking a new, larger, longer-term Extended Fund Facility; an IMF mission arrived in Islamabad in May to begin talks. Prime Minister Shehbaz Sharif also attended the World Economic Forum special meeting in Riyadh on 28-29 April, meeting Crown Prince Mohammed bin Salman and IMF Managing Director Kristalina Georgieva as Saudi Arabia moved to fast-track investment in Pakistan.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2024-04-29",
+   "publication_date": "2024-04-29",
    "key_facts": [
-    "Ecuadorian forces entered Mexico's Quito embassy on 5 April 2024",
-    "Former vice president Jorge Glas was arrested inside the mission",
-    "Mexico severed diplomatic relations with Ecuador",
-    "Mexico sought International Court of Justice proceedings on 11 April 2024"
+    "IMF Executive Board approved the final SBA tranche of about $1.1 billion on 29 April 2024",
+    "Total disbursements under the $3 billion SBA reached the full amount with this tranche",
+    "Pakistan began seeking a new, longer Extended Fund Facility; an IMF mission arrived in May 2024",
+    "PM Shehbaz Sharif attended the WEF special meeting in Riyadh on 28-29 April 2024",
+    "Saudi Arabia agreed to fast-track the first tranche of a $5 billion investment package"
    ],
-   "month": 4,
-   "original_or_authorized": "original",
-   "personalities": [
-    "Jorge Glas"
-   ],
-   "publication_date": "2024-04-07",
-   "record_type": "article",
-   "sections": [
-    {
-     "body": "On 5 April 2024, Ecuadorian police and security forces entered the Mexican embassy in Quito and arrested former Ecuadorian vice president Jorge Glas, who had been living in the mission after seeking asylum. Mexico responded by severing diplomatic relations with Ecuador and withdrawing its diplomats.",
-     "heading": "What happened"
-    },
-    {
-     "body": "Mexico said the raid violated the Vienna Convention on Diplomatic Relations, which makes embassy premises inviolable, and on 11 April 2024 it asked the International Court of Justice to take up the case. The dispute raised wider questions about asylum in embassies and the protection of diplomatic missions.",
-     "heading": "Why it matters"
-    }
-   ],
+   "exam_relevance": "Completes the SBA story begun in July 2023: know the three tranches ($1.2bn, $705.6m, $1.1bn), the April 2024 completion date, and that Pakistan then sought a new EFF programme.",
    "source_links": [
     {
-     "title": "Mexico withdraws diplomats from its embassy in Ecuador after raid",
-     "url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid"
+     "title": "Dawn: PM secures more investment assurances from Riyadh",
+     "url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh"
     },
     {
-     "title": "Mexico statement on protection of diplomats (UN)",
-     "url": "https://www.un.org/en/ga/sixth/79/protection_of_diplomats/mexico_e.pdf"
+     "title": "IMF press release, 11 Jan 2024 (SBA background)",
+     "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
     }
    ],
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "source_url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid",
-   "subcategory": "Bilateral Relations",
-   "subject_slug": "current-affairs",
-   "summary": "Ecuadorian security forces entered Mexico's embassy in Quito on 5 April 2024 and arrested former vice president Jorge Glas, who had been sheltering there. Mexico broke diplomatic relations and later took the dispute to the International Court of Justice.",
-   "topic": "Ecuador-Mexico embassy raid",
    "verification_status": "L2_MULTI_SOURCE",
-   "year": 2024
-  },
-  {
-   "category": "international-organizations",
-   "event_date": "2024-04-18",
-   "exam_relevance": "Tests understanding of UN membership procedure and the Security Council veto.",
-   "explanation": "The vote left Palestine as a non-member observer state and highlighted the Security Council veto power in UN membership decisions.",
-   "headline": "United States Vetoes Palestine's Bid for Full UN Membership",
-   "id": "ca-2024-04-502",
-   "key_facts": [
-    "Vote held on 18 April 2024 on an Algerian-proposed draft resolution",
-    "Result was 12 in favour, 1 against and 2 abstentions",
-    "The United States cast the veto",
-    "The United Kingdom and Switzerland abstained",
-    "Palestine remained a non-member observer state"
-   ],
+   "source_url": "https://www.dawn.com/news/1830291/pm-secures-more-investment-assurances-from-riyadh",
+   "review_date": "2026-12-11",
+   "updated_date": "2026-12-11",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-economy",
+   "year": 2024,
    "month": 4,
-   "original_or_authorized": "original",
-   "personalities": [],
-   "publication_date": "2024-04-18",
    "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "summary": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closi",
    "sections": [
     {
-     "body": "Algeria proposed a draft resolution recommending that the General Assembly admit the State of Palestine to membership of the United Nations. In the Security Council vote on 18 April 2024, 12 members supported it, the United States voted against, and the United Kingdom and Switzerland abstained, so the veto prevented adoption.",
-     "heading": "What happened"
+     "heading": "What happened",
+     "body": "On 29 April 2024, the IMF Executive Board completed the second review of Pakistan's Stand-By Arrangement and approved the immediate release of the third and final tranche of about $1.1 billion. With that payment, total disbursements under the nine-month, $3 billion SBA reached the full amount, closing a programme that had helped Pakistan avoid a sovereign default in 2023. The same month, Finance Minister Muhammad Aurangzeb met the IMF and World Bank leadership during the Fund-Bank Spring Meetings and said Pakistan was seeking a new, larger, longer-term Extended Fund Facility; an IMF mission arrived in Islamabad in May to begin talks. Prime Minister Shehbaz Sharif also attended the World Economic Forum special meeting in Riyadh on 28-29 April, meeting Crown Prince Mohammed bin Salman and IMF Managing Director Kristalina Georgieva as Saudi Arabia moved to fast-track investment in Pakistan."
     },
     {
-     "body": "Palestine remained a non-member observer state rather than a full member. The United States argued that Palestinian statehood should come through direct negotiations, while supporters of the bid said full membership was overdue.",
-     "heading": "Why it matters"
-    }
-   ],
-   "source_links": [
-    {
-     "title": "UN Security Council special report letter",
-     "url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf"
+     "heading": "Key facts",
+     "body": "• IMF Executive Board approved the final SBA tranche of about $1.1 billion on 29 April 2024\n• Total disbursements under the $3 billion SBA reached the full amount with this tranche\n• Pakistan began seeking a new, longer Extended Fund Facility; an IMF mission arrived in May 2024\n• PM Shehbaz Sharif attended the WEF special meeting in Riyadh on 28-29 April 2024\n• Saudi Arabia agreed to fast-track the first tranche of a $5 billion investment package"
     },
     {
-     "title": "Palestinian bid for UN membership set for Security Council vote",
-     "url": "https://www.aljazeera.com/news/2024/4/18/palestinian-bid-for-un-membership-set-for-security-council-vote"
+     "heading": "Why it matters for exams",
+     "body": "Completes the SBA story begun in July 2023: know the three tranches ($1.2bn, $705.6m, $1.1bn), the April 2024 completion date, and that Pakistan then sought a new EFF programme."
     }
    ],
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "source_url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf",
-   "subcategory": "UN Security Council",
-   "subject_slug": "current-affairs",
-   "summary": "The UN Security Council voted on 18 April 2024 on a draft resolution recommending admission of the State of Palestine to UN membership. Twelve members voted in favour, but a United States veto blocked the bid, with the United Kingdom and Switzerland abstaining.",
-   "topic": "Palestine UN membership vote",
-   "verification_status": "L1_OFFICIAL",
-   "year": 2024
+   "topic": "IMF Programme"
   }
  ]
 }

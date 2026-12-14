@@ -5,282 +5,31 @@
  "month": 7,
  "items": [
   {
-   "id": "ca-mcq-2024-07-002",
+   "id": "ca-mcq-2024-07-501",
    "record_type": "mcq",
-   "question": "What was the amount of the IMF Extended Fund Facility agreed with Pakistan at staff level in July 2024?",
+   "question": "Dick Schoof succeeded which long-serving Dutch prime minister in July 2024?",
    "options": [
-    "US$3 billion",
-    "US$5 billion",
-    "US$7 billion",
-    "US$9 billion"
+    "Mark Rutte",
+    "Geert Wilders",
+    "Wopke Hoekstra",
+    "Pieter Omtzigt"
    ],
-   "explanation": "The July 2024 staff-level agreement was for about $7 billion (SDR 5,320 million) over 37 months.",
-   "category": "pakistan-economy",
-   "topic": "IMF EFF 2024",
+   "answer_index": 0,
+   "explanation": "Schoof took over from Mark Rutte, who had led the Netherlands for 14 years.",
+   "category": "important-appointments",
+   "topic": "Netherlands government",
+   "event_date": "2024-07-02",
+   "publication_date": "2024-07-02",
    "month": 7,
    "year": 2024,
-   "event_date": "2024-07-12",
-   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-12",
-   "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2024-07-003",
-   "record_type": "mcq",
-   "question": "What was the duration of Pakistan's IMF Extended Fund Facility agreed in July 2024?",
-   "options": [
-    "24 months",
-    "30 months",
-    "37 months",
-    "48 months"
-   ],
-   "explanation": "The EFF agreed in July 2024 was a 37-month arrangement.",
-   "category": "pakistan-economy",
-   "topic": "IMF EFF 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-12",
-   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-12",
-   "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2024-07-010",
-   "record_type": "mcq",
-   "question": "What policy rate did the State Bank of Pakistan set on 29 July 2024?",
-   "options": [
-    "17.5%",
-    "19.5%",
-    "20.5%",
-    "22%"
-   ],
-   "explanation": "The SBP cut the rate by 100 basis points, from 20.5% to 19.5%, on 29 July 2024.",
-   "category": "pakistan-economy",
-   "topic": "SBP monetary policy",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-29",
-   "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___July_2___2024__English_42_monetary-policy-statement.pdf",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-29",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2024-07-004",
-   "record_type": "mcq",
-   "question": "By what majority did the Supreme Court declare the PTI eligible for reserved seats in July 2024?",
-   "options": [
-    "6-5",
-    "7-6",
-    "8-5",
-    "9-4"
-   ],
-   "explanation": "The 13-member bench ruled 8-5 that the PTI was eligible for reserved seats.",
-   "category": "pakistan-current-affairs",
-   "topic": "Reserved seats case",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-12",
-   "source_url": "https://www.geo.tv/latest/553852-live-sc-announces-crucial-verdict-on-sic-reserved-seats-plea",
+   "source_url": "https://www.thehindu.com/news/international/pm-elect-dick-schoof-dutch-government-sworn-in-7-months-after-far-right-party-won-elections/article68358945.ece",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "publication_date": "2024-07-12",
    "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2024-07-001",
-   "record_type": "mcq",
-   "question": "Who became the Prime Minister of the United Kingdom in July 2024?",
-   "options": [
-    "Rishi Sunak",
-    "Keir Starmer",
-    "Boris Johnson",
-    "Jeremy Corbyn"
-   ],
-   "explanation": "Labour leader Keir Starmer became prime minister on 5 July 2024 after Labour's landslide win.",
-   "category": "international-current-affairs",
-   "topic": "UK election 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-05",
-   "source_url": "https://www.aljazeera.com/news/liveblog/2024/7/4/uk-general-election-2024-results-live-coverage?update=3026167",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-05",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2024-07-006",
-   "record_type": "mcq",
-   "question": "Which team won UEFA Euro 2024?",
-   "options": [
-    "England",
-    "France",
-    "Spain",
-    "Germany"
-   ],
-   "explanation": "Spain beat England 2-1 in the Berlin final on 14 July 2024.",
-   "category": "sports-current-affairs",
-   "topic": "Euro 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-14",
-   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-14",
-   "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2024-07-007",
-   "record_type": "mcq",
-   "question": "Which team won the Copa America 2024?",
-   "options": [
-    "Brazil",
-    "Colombia",
-    "Uruguay",
-    "Argentina"
-   ],
-   "explanation": "Argentina beat Colombia 1-0 after extra time, winning a record 16th title.",
-   "category": "sports-current-affairs",
-   "topic": "Copa America 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-14",
-   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-14",
-   "source_note": "",
-   "answer_index": 3
-  },
-  {
-   "id": "ca-mcq-2024-07-009",
-   "record_type": "mcq",
-   "question": "On what date did Joe Biden withdraw from the 2024 US presidential race?",
-   "options": [
-    "13 July 2024",
-    "21 July 2024",
-    "4 July 2024",
-    "19 August 2024"
-   ],
-   "explanation": "Biden withdrew on 21 July 2024 and endorsed Kamala Harris.",
-   "category": "international-current-affairs",
-   "topic": "US election 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-21",
-   "source_url": "https://www.brookings.edu/articles/as-joe-biden-exits-the-presidential-race-whats-next-for-kamala-harris/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-21",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2024-07-005",
-   "record_type": "mcq",
-   "question": "Who was the IMF's mission chief to Pakistan for the July 2024 EFF agreement?",
-   "options": [
-    "Kristalina Georgieva",
-    "Nathan Porter",
-    "Jameel Ahmad",
-    "Julie Kozack"
-   ],
-   "explanation": "Nathan Porter led the IMF team that reached the staff-level agreement with Pakistan.",
-   "category": "pakistan-economy",
-   "topic": "IMF EFF 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-12",
-   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-12",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2024-07-008",
-   "record_type": "mcq",
-   "question": "What was the score in the Euro 2024 final?",
-   "options": [
-    "Spain 2-1 England",
-    "Spain 1-0 England",
-    "England 2-1 Spain",
-    "Spain 3-1 England"
-   ],
-   "explanation": "Spain won 2-1 in Berlin, with goals from Nico Williams and Mikel Oyarzabal.",
-   "category": "sports-current-affairs",
-   "topic": "Euro 2024",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-14",
-   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "publication_date": "2024-07-14",
-   "source_note": "",
-   "answer_index": 0
-  },
-  {
-   "id": "ca-mcq-2024-07-901",
-   "record_type": "mcq",
-   "question": "Bangladesh's Supreme Court ruled in July 2024 that what share of government jobs should be filled on merit?",
-   "options": [
-    "56 percent",
-    "70 percent",
-    "85 percent",
-    "93 percent"
-   ],
-   "answer_index": 3,
-   "explanation": "Amid violent quota-reform protests, the court cut quotas to 7 percent in total, leaving 93 percent of public-sector recruitment to merit.",
-   "category": "international-current-affairs",
-   "topic": "Bangladesh quota protests",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-21",
-   "publication_date": "2024-07-21",
-   "source_url": "https://www.thedailystar.net/news/bangladesh/news/sc-verdict-govt-jobs-93pc-merit-7pc-quota-3660211",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-mcq-2024-07-902",
-   "record_type": "mcq",
-   "question": "Workers' remittances to Pakistan in July 2024 were closest to which figure?",
-   "options": [
-    "$2.03 billion",
-    "$2.5 billion",
-    "$3.0 billion",
-    "$3.6 billion"
-   ],
-   "answer_index": 2,
-   "explanation": "Remittances reached about $3 billion in July 2024, up from roughly $2.03 billion in July 2023.",
-   "category": "pakistan-economy",
-   "topic": "Workers' remittances",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-31",
-   "publication_date": "2024-07-31",
-   "source_url": "https://epaper.brecorder.com/2024/08/20/1-page/1003892-news.html",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
+   "personalities": [
+    "Dick Schoof",
+    "Mark Rutte"
+   ]
   },
   {
    "id": "ca-mcq-2024-07-903",
@@ -305,6 +54,77 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Chinese government portal summit report."
+  },
+  {
+   "id": "ca-mcq-2024-07-918",
+   "record_type": "mcq",
+   "question": "How many seats did the Liberal Democrats win in the UK's July 2024 general election?",
+   "options": [
+    "48",
+    "61",
+    "72",
+    "84"
+   ],
+   "answer_index": 2,
+   "explanation": "The Liberal Democrats won 72 seats on 4 July 2024, their best result, while the Scottish National Party collapsed to nine seats and Labour took 412 on about 33.8 percent of the vote.",
+   "category": "international-current-affairs",
+   "topic": "UK general election 2024",
+   "event_date": "2024-07-04",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://pism.pl/webroot/upload/files/Komentarz/PISM Spotlight no 47-2024.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "PISM analysis; corroborated by RNZ/AP reporting."
+  },
+  {
+   "id": "ca-mcq-2024-07-919",
+   "record_type": "mcq",
+   "question": "Nigel Farage's Reform UK won how many seats in the July 2024 UK election despite taking 14.3 percent of the vote?",
+   "options": [
+    "28",
+    "None",
+    "5",
+    "14"
+   ],
+   "answer_index": 2,
+   "explanation": "Reform UK won five seats including Farage's Clacton constituency, despite polling 14.3 percent nationally, a result that renewed debate about Britain's first-past-the-post system.",
+   "category": "international-current-affairs",
+   "topic": "UK general election 2024",
+   "event_date": "2024-07-04",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.rnz.co.nz/news/world/521453/uk-election-starmer-names-first-cabinet-after-landslide-win",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by RNZ/AP and PISM analysis."
+  },
+  {
+   "id": "ca-mcq-2024-07-001",
+   "record_type": "mcq",
+   "question": "Who became the Prime Minister of the United Kingdom in July 2024?",
+   "options": [
+    "Rishi Sunak",
+    "Keir Starmer",
+    "Boris Johnson",
+    "Jeremy Corbyn"
+   ],
+   "explanation": "Labour leader Keir Starmer became prime minister on 5 July 2024 after Labour's landslide win.",
+   "category": "international-current-affairs",
+   "topic": "UK election 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-05",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2024/7/4/uk-general-election-2024-results-live-coverage?update=3026167",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-05",
+   "source_note": "",
+   "answer_index": 1
   },
   {
    "id": "ca-mcq-2024-07-904",
@@ -357,338 +177,28 @@
    "source_note": "Checked against PISM analysis and NBG roundup."
   },
   {
-   "id": "ca-mcq-2024-07-906",
+   "id": "ca-mcq-2024-07-920",
    "record_type": "mcq",
-   "question": "The NATO Washington summit declaration of 10 July 2024 described China as a:",
+   "question": "Turnout in France's July 2024 legislative election second round was about 66.6 percent, the highest since which year?",
    "options": [
-    "Future ally",
-    "Decisive enabler of Russia's war effort",
-    "Minor trading partner",
-    "Neutral mediator"
+    "1981",
+    "1997",
+    "2007",
+    "2017"
    ],
    "answer_index": 1,
-   "explanation": "The declaration called China a decisive enabler of Russia's war against Ukraine and spoke of a bridge to Ukraine's NATO membership.",
-   "category": "summits-and-conferences",
-   "topic": "NATO summit",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-10",
-   "publication_date": "2024-07-10",
-   "source_url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "NATO Washington Summit Declaration, official text."
-  },
-  {
-   "id": "ca-mcq-2024-07-907",
-   "record_type": "mcq",
-   "question": "NATO's July 2024 declaration called which country the most significant and direct threat to allies?",
-   "options": [
-    "North Korea",
-    "China",
-    "Russia",
-    "Iran"
-   ],
-   "answer_index": 2,
-   "explanation": "The declaration identified Russia as the most significant and direct threat to allied security.",
-   "category": "summits-and-conferences",
-   "topic": "NATO summit",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-10",
-   "publication_date": "2024-07-10",
-   "source_url": "https://commonslibrary.parliament.uk/natos-washington-summit/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "UK House of Commons Library briefing, cross-checked with NATO declaration."
-  },
-  {
-   "id": "ca-mcq-2024-07-908",
-   "record_type": "mcq",
-   "question": "Barbora Krejcikova, Wimbledon champion in July 2024, was seeded:",
-   "options": [
-    "First",
-    "Fifth",
-    "Unseeded",
-    "31st"
-   ],
-   "answer_index": 3,
-   "explanation": "The 31st seed won her second Grand Slam singles title, beating Jasmine Paolini in three sets.",
-   "category": "sports-current-affairs",
-   "topic": "Tennis",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-13",
-   "publication_date": "2024-07-13",
-   "source_url": "https://www.sportsnet.ca/atp/wimbledon-takeaways-alcaraz-delivers-krejcikova-endears/sn-amp/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Barbora Krejcikova"
-   ],
-   "source_note": "Checked against Sportsnet and BNP Paribas Open reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-909",
-   "record_type": "mcq",
-   "question": "Carlos Alcaraz's July 2024 Wimbledon title completed the 'Channel Slam', meaning he won in the same year:",
-   "options": [
-    "Roland Garros and Wimbledon",
-    "Wimbledon and the US Open",
-    "The Olympics and Wimbledon",
-    "The Australian Open and Wimbledon"
-   ],
-   "answer_index": 0,
-   "explanation": "Alcaraz won the French Open in June and Wimbledon in July 2024, the Channel Slam across the English Channel.",
-   "category": "sports-current-affairs",
-   "topic": "Tennis",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-14",
-   "publication_date": "2024-07-14",
-   "source_url": "https://bnpparibasopen.com/news/carlos-alcaraz-and-barbora-krejcikova-shine-2024-wimbledon-champions",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Carlos Alcaraz"
-   ],
-   "source_note": "Checked against BNP Paribas Open and Sportsnet reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-910",
-   "record_type": "mcq",
-   "question": "The ICJ advisory opinion of 19 July 2024 was requested by which body, and is it binding?",
-   "options": [
-    "The Arab League; non-binding",
-    "The UN General Assembly; non-binding",
-    "The Security Council; binding",
-    "The ICC; binding"
-   ],
-   "answer_index": 1,
-   "explanation": "The General Assembly requested the opinion; advisory opinions are not legally binding, though they carry legal weight.",
-   "category": "international-organizations",
-   "topic": "International Court of Justice",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-19",
-   "publication_date": "2024-07-19",
-   "source_url": "https://www.un.org/unispal/document/advisory-opinion-icj-19jul24/?utm_source=chatgpt.com",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "United Nations page on the advisory opinion."
-  },
-  {
-   "id": "ca-mcq-2024-07-911",
-   "record_type": "mcq",
-   "question": "The ICJ's July 2024 opinion said other states must:",
-   "options": [
-    "Impose sanctions on Israel",
-    "Send peacekeepers",
-    "Not recognise the situation as legal or render aid maintaining it",
-    "Cut diplomatic ties with Palestine"
-   ],
-   "answer_index": 2,
-   "explanation": "The Court said states must not recognise as legal the situation arising from Israel's unlawful presence, nor aid in maintaining it, and that reparations are due.",
-   "category": "international-organizations",
-   "topic": "International Court of Justice",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-19",
-   "publication_date": "2024-07-19",
-   "source_url": "https://www.un.org/unispal/document/israels-continued-occupation-unlawful-19jul24",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "United Nations summary of the opinion."
-  },
-  {
-   "id": "ca-mcq-2024-07-912",
-   "record_type": "mcq",
-   "question": "After Ismail Haniyeh was killed in Tehran on 31 July 2024, which statement reflects reporting at the time?",
-   "options": [
-    "Iran blamed the United States",
-    "Hamas said it was an accident",
-    "Israel immediately claimed responsibility",
-    "Hamas blamed Israel; Israel made no claim or comment at the time"
-   ],
-   "answer_index": 3,
-   "explanation": "Hamas blamed Israel for the killing, in which a bodyguard also died; Israel did not claim responsibility or comment at the time.",
+   "explanation": "Turnout of roughly 66.6 percent on 7 July 2024 was France's highest in a legislative election since 1997, as voters mobilised to block the far-right National Rally, which finished third with 143 seats including allies.",
    "category": "international-current-affairs",
-   "topic": "Middle East",
+   "topic": "France legislative election 2024",
+   "event_date": "2024-07-07",
+   "publication_date": "2026-12-14",
    "month": 7,
    "year": 2024,
-   "event_date": "2024-07-31",
-   "publication_date": "2024-07-31",
-   "source_url": "https://www.aljazeera.com/news/2024/7/31/hamass-political-chief-ismail-haniyeh-assassinated-in-iran-state-media",
+   "source_url": "https://www.timesofisrael.com/french-jews-wary-of-far-lefts-election-gains-amid-surging-antisemitism/",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "personalities": [
-    "Ismail Haniyeh"
-   ],
-   "source_note": "Checked against Al Jazeera and Dawn reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-913",
-   "record_type": "mcq",
-   "question": "Edmundo Gonzalez stood in Venezuela's July 2024 election as a substitute for:",
-   "options": [
-    "Maria Corina Machado",
-    "Leopoldo Lopez",
-    "Henrique Capriles",
-    "Juan Guaido"
-   ],
-   "answer_index": 0,
-   "explanation": "Gonzalez replaced opposition leader Maria Corina Machado after she was barred from running; officials credited him with 44.2 percent.",
-   "category": "international-current-affairs",
-   "topic": "Venezuela election",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-28",
-   "publication_date": "2024-07-28",
-   "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12354/IN12354.3.pdf",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Edmundo Gonzalez",
-    "Maria Corina Machado"
-   ],
-   "source_note": "US Congressional Research Service insight."
-  },
-  {
-   "id": "ca-mcq-2024-07-914",
-   "record_type": "mcq",
-   "question": "Days after the July 2024 PTI ban announcement, Defence Minister Khawaja Asif admitted that the announcement had been:",
-   "options": [
-    "Secretly approved by courts",
-    "Premature",
-    "A translation error",
-    "Demanded by the IMF"
-   ],
-   "answer_index": 1,
-   "explanation": "Asif said on 18 July that the announcement was premature; the government also planned a review petition against the reserved-seats ruling.",
-   "category": "pakistan-current-affairs",
-   "topic": "Politics",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-18",
-   "publication_date": "2024-07-18",
-   "source_url": "https://www.thenews.com.pk/latest/1209982-govt-to-file-review-plea-against-supreme-courts-reserved-seats-ruling",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Khawaja Asif",
-    "Attaullah Tarar"
-   ],
-   "source_note": "Checked against The News, Tribune and Business Recorder reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-915",
-   "record_type": "mcq",
-   "question": "Donald Trump announced JD Vance as his running mate during the Republican National Convention in which city?",
-   "options": [
-    "Houston",
-    "Las Vegas",
-    "Milwaukee",
-    "Chicago"
-   ],
-   "answer_index": 2,
-   "explanation": "The announcement came on 15 July 2024 during the convention in Milwaukee, Wisconsin.",
-   "category": "international-current-affairs",
-   "topic": "US election",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-15",
-   "publication_date": "2024-07-15",
-   "source_url": "https://www.aljazeera.com/news/2024/7/15/trump-picks-senator-jd-vance-of-ohio-as-his-republican-running-mate",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Donald Trump",
-    "JD Vance"
-   ],
-   "source_note": "Checked against Al Jazeera and other reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-916",
-   "record_type": "mcq",
-   "question": "The 2024 Tour de France finished outside Paris for the first time, ending instead in Nice, because:",
-   "options": [
-    "A strike closed the Champs-Elysees",
-    "Paris roads were flooded",
-    "The riders voted to move it",
-    "Paris was preparing to host the Olympic Games"
-   ],
-   "answer_index": 3,
-   "explanation": "The final time trial ran from Monaco to Nice as Paris prepared for the Olympics; Pogacar won six stages in all.",
-   "category": "sports-current-affairs",
-   "topic": "Cycling",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-21",
-   "publication_date": "2024-07-21",
-   "source_url": "https://www.nbcsports.com/news/tadej-pogacar-tour-de-france-2024",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Tadej Pogacar"
-   ],
-   "source_note": "Checked against NBC Sports and Rappler reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-917",
-   "record_type": "mcq",
-   "question": "Jamaat-e-Islami's July 2024 sit-in, led by Hafiz Naeemur Rehman, included a demand to renegotiate agreements with:",
-   "options": [
-    "Independent power producers (IPPs)",
-    "Mobile phone companies",
-    "Oil marketing companies",
-    "Private universities"
-   ],
-   "answer_index": 0,
-   "explanation": "Among the party's ten demands was renegotiating IPP contracts blamed for high electricity prices; talks with the government began on 28 July.",
-   "category": "pakistan-current-affairs",
-   "topic": "Protests",
-   "month": 7,
-   "year": 2024,
-   "event_date": "2024-07-28",
-   "publication_date": "2024-07-28",
-   "source_url": "https://www.thenews.com.pk/amp/1214326-govt-ji-hold-first-round-of-talks-as-anti-inflation-sit-in-enters-3rd-day",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Hafiz Naeemur Rehman"
-   ],
-   "source_note": "Checked against The News reports."
-  },
-  {
-   "id": "ca-mcq-2024-07-501",
-   "record_type": "mcq",
-   "question": "Dick Schoof succeeded which long-serving Dutch prime minister in July 2024?",
-   "options": [
-    "Mark Rutte",
-    "Geert Wilders",
-    "Wopke Hoekstra",
-    "Pieter Omtzigt"
-   ],
-   "answer_index": 0,
-   "explanation": "Schoof took over from Mark Rutte, who had led the Netherlands for 14 years.",
-   "category": "important-appointments",
-   "topic": "Netherlands government",
-   "event_date": "2024-07-02",
-   "publication_date": "2024-07-02",
-   "month": 7,
-   "year": 2024,
-   "source_url": "https://www.thehindu.com/news/international/pm-elect-dick-schoof-dutch-government-sworn-in-7-months-after-far-right-party-won-elections/article68358945.ece",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": [
-    "Dick Schoof",
-    "Mark Rutte"
-   ]
+   "personalities": [],
+   "source_note": "Reported by Times of Israel and The Hindu."
   },
   {
    "id": "ca-mcq-2024-07-502",
@@ -739,6 +249,54 @@
    "personalities": []
   },
   {
+   "id": "ca-mcq-2024-07-906",
+   "record_type": "mcq",
+   "question": "The NATO Washington summit declaration of 10 July 2024 described China as a:",
+   "options": [
+    "Future ally",
+    "Decisive enabler of Russia's war effort",
+    "Minor trading partner",
+    "Neutral mediator"
+   ],
+   "answer_index": 1,
+   "explanation": "The declaration called China a decisive enabler of Russia's war against Ukraine and spoke of a bridge to Ukraine's NATO membership.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-10",
+   "publication_date": "2024-07-10",
+   "source_url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2024/07/10/washington-summit-declaration",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "NATO Washington Summit Declaration, official text."
+  },
+  {
+   "id": "ca-mcq-2024-07-907",
+   "record_type": "mcq",
+   "question": "NATO's July 2024 declaration called which country the most significant and direct threat to allies?",
+   "options": [
+    "North Korea",
+    "China",
+    "Russia",
+    "Iran"
+   ],
+   "answer_index": 2,
+   "explanation": "The declaration identified Russia as the most significant and direct threat to allied security.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-10",
+   "publication_date": "2024-07-10",
+   "source_url": "https://commonslibrary.parliament.uk/natos-washington-summit/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "UK House of Commons Library briefing, cross-checked with NATO declaration."
+  },
+  {
    "id": "ca-mcq-2024-07-504",
    "record_type": "mcq",
    "question": "The Falcon 9 failure of 11 July 2024 was SpaceX's first in-flight failure of the rocket since which year?",
@@ -761,6 +319,122 @@
    "original_or_authorized": "original",
    "source_note": "",
    "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-07-924",
+   "record_type": "mcq",
+   "question": "Pakistan-Azerbaijan bilateral trade was described during President Aliyev's July 2024 visit as only about what value?",
+   "options": [
+    "$10 million",
+    "$100 million",
+    "$500 million",
+    "$2 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Trade between Pakistan and Azerbaijan was only around $100 million, described by both leaders as minuscule, prompting the pledge to raise investment to $2 billion and sign a preferential trade arrangement initially covering nine goods.",
+   "category": "international-relations",
+   "topic": "Aliyev visit to Pakistan",
+   "event_date": "2024-07-11",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.arabnews.com/node/2547996/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Arab News, Dawn and The News."
+  },
+  {
+   "id": "ca-mcq-2024-07-002",
+   "record_type": "mcq",
+   "question": "What was the amount of the IMF Extended Fund Facility agreed with Pakistan at staff level in July 2024?",
+   "options": [
+    "US$3 billion",
+    "US$5 billion",
+    "US$7 billion",
+    "US$9 billion"
+   ],
+   "explanation": "The July 2024 staff-level agreement was for about $7 billion (SDR 5,320 million) over 37 months.",
+   "category": "pakistan-economy",
+   "topic": "IMF EFF 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-12",
+   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-12",
+   "source_note": "",
+   "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-07-003",
+   "record_type": "mcq",
+   "question": "What was the duration of Pakistan's IMF Extended Fund Facility agreed in July 2024?",
+   "options": [
+    "24 months",
+    "30 months",
+    "37 months",
+    "48 months"
+   ],
+   "explanation": "The EFF agreed in July 2024 was a 37-month arrangement.",
+   "category": "pakistan-economy",
+   "topic": "IMF EFF 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-12",
+   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-12",
+   "source_note": "",
+   "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-07-004",
+   "record_type": "mcq",
+   "question": "By what majority did the Supreme Court declare the PTI eligible for reserved seats in July 2024?",
+   "options": [
+    "6-5",
+    "7-6",
+    "8-5",
+    "9-4"
+   ],
+   "explanation": "The 13-member bench ruled 8-5 that the PTI was eligible for reserved seats.",
+   "category": "pakistan-current-affairs",
+   "topic": "Reserved seats case",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-12",
+   "source_url": "https://www.geo.tv/latest/553852-live-sc-announces-crucial-verdict-on-sic-reserved-seats-plea",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-12",
+   "source_note": "",
+   "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-07-005",
+   "record_type": "mcq",
+   "question": "Who was the IMF's mission chief to Pakistan for the July 2024 EFF agreement?",
+   "options": [
+    "Kristalina Georgieva",
+    "Nathan Porter",
+    "Jameel Ahmad",
+    "Julie Kozack"
+   ],
+   "explanation": "Nathan Porter led the IMF team that reached the staff-level agreement with Pakistan.",
+   "category": "pakistan-economy",
+   "topic": "IMF EFF 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-12",
+   "source_url": "https://www.imf.org/en/news/articles/2024/07/12/pr-24273-pakistan-imf-reaches-agreement-on-economic-policies-for-37-month-eff",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-12",
+   "source_note": "",
+   "answer_index": 1
   },
   {
    "id": "ca-mcq-2024-07-505",
@@ -790,6 +464,199 @@
    ]
   },
   {
+   "id": "ca-mcq-2024-07-908",
+   "record_type": "mcq",
+   "question": "Barbora Krejcikova, Wimbledon champion in July 2024, was seeded:",
+   "options": [
+    "First",
+    "Fifth",
+    "Unseeded",
+    "31st"
+   ],
+   "answer_index": 3,
+   "explanation": "The 31st seed won her second Grand Slam singles title, beating Jasmine Paolini in three sets.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-13",
+   "publication_date": "2024-07-13",
+   "source_url": "https://www.sportsnet.ca/atp/wimbledon-takeaways-alcaraz-delivers-krejcikova-endears/sn-amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Barbora Krejcikova"
+   ],
+   "source_note": "Checked against Sportsnet and BNP Paribas Open reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-006",
+   "record_type": "mcq",
+   "question": "Which team won UEFA Euro 2024?",
+   "options": [
+    "England",
+    "France",
+    "Spain",
+    "Germany"
+   ],
+   "explanation": "Spain beat England 2-1 in the Berlin final on 14 July 2024.",
+   "category": "sports-current-affairs",
+   "topic": "Euro 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-14",
+   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-14",
+   "source_note": "",
+   "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2024-07-007",
+   "record_type": "mcq",
+   "question": "Which team won the Copa America 2024?",
+   "options": [
+    "Brazil",
+    "Colombia",
+    "Uruguay",
+    "Argentina"
+   ],
+   "explanation": "Argentina beat Colombia 1-0 after extra time, winning a record 16th title.",
+   "category": "sports-current-affairs",
+   "topic": "Copa America 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-14",
+   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-14",
+   "source_note": "",
+   "answer_index": 3
+  },
+  {
+   "id": "ca-mcq-2024-07-008",
+   "record_type": "mcq",
+   "question": "What was the score in the Euro 2024 final?",
+   "options": [
+    "Spain 2-1 England",
+    "Spain 1-0 England",
+    "England 2-1 Spain",
+    "Spain 3-1 England"
+   ],
+   "explanation": "Spain won 2-1 in Berlin, with goals from Nico Williams and Mikel Oyarzabal.",
+   "category": "sports-current-affairs",
+   "topic": "Euro 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-14",
+   "source_url": "https://sportstar.thehindu.com/football/football-in-2024-messi-copa-america-sunil-chhetri-retirement-afc-asian-cup-ronaldo-in-euro-2024-olympics/article69023894.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-14",
+   "source_note": "",
+   "answer_index": 0
+  },
+  {
+   "id": "ca-mcq-2024-07-909",
+   "record_type": "mcq",
+   "question": "Carlos Alcaraz's July 2024 Wimbledon title completed the 'Channel Slam', meaning he won in the same year:",
+   "options": [
+    "Roland Garros and Wimbledon",
+    "Wimbledon and the US Open",
+    "The Olympics and Wimbledon",
+    "The Australian Open and Wimbledon"
+   ],
+   "answer_index": 0,
+   "explanation": "Alcaraz won the French Open in June and Wimbledon in July 2024, the Channel Slam across the English Channel.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-14",
+   "publication_date": "2024-07-14",
+   "source_url": "https://bnpparibasopen.com/news/carlos-alcaraz-and-barbora-krejcikova-shine-2024-wimbledon-champions",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz"
+   ],
+   "source_note": "Checked against BNP Paribas Open and Sportsnet reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-923",
+   "record_type": "mcq",
+   "question": "K. P. Sharma Oli's July 2024 coalition in Nepal combined his CPN-UML with which party?",
+   "options": [
+    "Rastriya Swatantra Party",
+    "Janata Samajbadi Party",
+    "Nepali Congress",
+    "Maoist Centre"
+   ],
+   "answer_index": 2,
+   "explanation": "Oli was backed by the CPN-UML and Nepali Congress, whose lawmakers supplied 165 signatures, 77 from the UML and 88 from Congress, under a rotational deal to share the premiership until the 2027 elections.",
+   "category": "international-current-affairs",
+   "topic": "Nepal government change 2024",
+   "event_date": "2024-07-14",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.moneycontrol.com/news/business/k-p-sharma-oli-appointed-nepals-new-prime-minister-12768809.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Moneycontrol and The Hindu."
+  },
+  {
+   "id": "ca-mcq-2024-07-927",
+   "record_type": "mcq",
+   "question": "Who scored Spain's winning goal in the Euro 2024 final against England, in the 86th minute?",
+   "options": [
+    "Alvaro Morata",
+    "Nico Williams",
+    "Mikel Oyarzabal",
+    "Dani Olmo"
+   ],
+   "answer_index": 2,
+   "explanation": "Substitute Mikel Oyarzabal turned in Marc Cucurella's cross in the 86th minute in Berlin on 14 July 2024, after Nico Williams opened the scoring and Cole Palmer equalised, giving Spain a record fourth European title.",
+   "category": "sports-current-affairs",
+   "topic": "Euro 2024 final",
+   "event_date": "2024-07-14",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.skysports.com/football/news/13176920/oyarzabal-breaks-englands-hearts-as-spain-win-euro-2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Sky Sports and Gulf News."
+  },
+  {
+   "id": "ca-mcq-2024-07-928",
+   "record_type": "mcq",
+   "question": "Lamine Yamal's assist for Nico Williams in the Euro 2024 final was his how-many-th assist of the tournament?",
+   "options": [
+    "Third",
+    "Fourth",
+    "Fifth",
+    "Second"
+   ],
+   "answer_index": 1,
+   "explanation": "Yamal provided his fourth assist of Euro 2024 in the final, a tournament record, a day after turning 17. He became the youngest player to start a European Championship or World Cup final, surpassing Pele.",
+   "category": "sports-current-affairs",
+   "topic": "Euro 2024 final",
+   "event_date": "2024-07-14",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://gulfnews.com/sport/football/spain-beat-england-to-win-euro-2024-final-with-late-goal-from-super-sub-oyarzabal-1.103503602",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Gulf News and Sky Sports."
+  },
+  {
    "id": "ca-mcq-2024-07-506",
    "record_type": "mcq",
    "question": "Which group did ISPR blame for the Bannu Cantonment attack of 15 July 2024?",
@@ -814,6 +681,277 @@
    "personalities": []
   },
   {
+   "id": "ca-mcq-2024-07-915",
+   "record_type": "mcq",
+   "question": "Donald Trump announced JD Vance as his running mate during the Republican National Convention in which city?",
+   "options": [
+    "Houston",
+    "Las Vegas",
+    "Milwaukee",
+    "Chicago"
+   ],
+   "answer_index": 2,
+   "explanation": "The announcement came on 15 July 2024 during the convention in Milwaukee, Wisconsin.",
+   "category": "international-current-affairs",
+   "topic": "US election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-15",
+   "publication_date": "2024-07-15",
+   "source_url": "https://www.aljazeera.com/news/2024/7/15/trump-picks-senator-jd-vance-of-ohio-as-his-republican-running-mate",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "JD Vance"
+   ],
+   "source_note": "Checked against Al Jazeera and other reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-921",
+   "record_type": "mcq",
+   "question": "Bangladesh's 2024 quota protests erupted after a court reinstated a 30 percent job quota for descendants of whom?",
+   "options": [
+    "Freedom fighters of the 1971 liberation war",
+    "Ethnic minorities",
+    "Women",
+    "Civil servants"
+   ],
+   "answer_index": 0,
+   "explanation": "The High Court reinstated a 30 percent quota in government jobs for descendants of 1971 freedom fighters, reversing a 2018 abolition. Students demanded merit-based recruitment, and the Supreme Court later cut the quota sharply on 21 July 2024.",
+   "category": "international-current-affairs",
+   "topic": "Bangladesh quota protests 2024",
+   "event_date": "2024-07-16",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.crisisgroup.org/sites/default/files/2024-07/bangladesh-q%26a.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Crisis Group Q&A and Amnesty International explainer."
+  },
+  {
+   "id": "ca-mcq-2024-07-914",
+   "record_type": "mcq",
+   "question": "Days after the July 2024 PTI ban announcement, Defence Minister Khawaja Asif admitted that the announcement had been:",
+   "options": [
+    "Secretly approved by courts",
+    "Premature",
+    "A translation error",
+    "Demanded by the IMF"
+   ],
+   "answer_index": 1,
+   "explanation": "Asif said on 18 July that the announcement was premature; the government also planned a review petition against the reserved-seats ruling.",
+   "category": "pakistan-current-affairs",
+   "topic": "Politics",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-18",
+   "publication_date": "2024-07-18",
+   "source_url": "https://www.thenews.com.pk/latest/1209982-govt-to-file-review-plea-against-supreme-courts-reserved-seats-ruling",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Khawaja Asif",
+    "Attaullah Tarar"
+   ],
+   "source_note": "Checked against The News, Tribune and Business Recorder reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-922",
+   "record_type": "mcq",
+   "question": "Bangladesh imposed a nationwide internet blackout during the quota protests on which date in July 2024?",
+   "options": [
+    "14 July",
+    "16 July",
+    "18 July",
+    "21 July"
+   ],
+   "answer_index": 2,
+   "explanation": "Authorities cut internet access across Bangladesh on 18 July 2024 as clashes spread, imposed a curfew with army deployment from 19 July, and only partially restored connectivity on 23 July.",
+   "category": "international-current-affairs",
+   "topic": "Bangladesh quota protests 2024",
+   "event_date": "2024-07-18",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.amnesty.org/en/latest/news/2024/07/what-is-happening-at-the-quota-reform-protests-in-bangladesh/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Documented by Amnesty International and Crisis Group."
+  },
+  {
+   "id": "ca-mcq-2024-07-910",
+   "record_type": "mcq",
+   "question": "The ICJ advisory opinion of 19 July 2024 was requested by which body, and is it binding?",
+   "options": [
+    "The Arab League; non-binding",
+    "The UN General Assembly; non-binding",
+    "The Security Council; binding",
+    "The ICC; binding"
+   ],
+   "answer_index": 1,
+   "explanation": "The General Assembly requested the opinion; advisory opinions are not legally binding, though they carry legal weight.",
+   "category": "international-organizations",
+   "topic": "International Court of Justice",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-19",
+   "publication_date": "2024-07-19",
+   "source_url": "https://www.un.org/unispal/document/advisory-opinion-icj-19jul24/?utm_source=chatgpt.com",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "United Nations page on the advisory opinion."
+  },
+  {
+   "id": "ca-mcq-2024-07-911",
+   "record_type": "mcq",
+   "question": "The ICJ's July 2024 opinion said other states must:",
+   "options": [
+    "Impose sanctions on Israel",
+    "Send peacekeepers",
+    "Not recognise the situation as legal or render aid maintaining it",
+    "Cut diplomatic ties with Palestine"
+   ],
+   "answer_index": 2,
+   "explanation": "The Court said states must not recognise as legal the situation arising from Israel's unlawful presence, nor aid in maintaining it, and that reparations are due.",
+   "category": "international-organizations",
+   "topic": "International Court of Justice",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-19",
+   "publication_date": "2024-07-19",
+   "source_url": "https://www.un.org/unispal/document/israels-continued-occupation-unlawful-19jul24",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "United Nations summary of the opinion."
+  },
+  {
+   "id": "ca-mcq-2024-07-929",
+   "record_type": "mcq",
+   "question": "The July 2024 CrowdStrike outage was triggered by a faulty update to which component?",
+   "options": [
+    "Falcon Sensor channel file 291",
+    "Windows Defender definitions",
+    "Azure firewall rules",
+    "Office 365 authentication"
+   ],
+   "answer_index": 0,
+   "explanation": "A defective Falcon Sensor content update, channel file 291, pushed at 04:09 UTC on 19 July 2024 crashed Windows machines worldwide; it was reverted about 78 minutes later but affected devices needed manual recovery.",
+   "category": "science-and-technology",
+   "topic": "CrowdStrike outage July 2024",
+   "event_date": "2024-07-19",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://en.wikipedia.org/wiki/2024_CrowdStrike_incident",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Technical details summarised with citations; Microsoft device estimate widely reported."
+  },
+  {
+   "id": "ca-mcq-2024-07-009",
+   "record_type": "mcq",
+   "question": "On what date did Joe Biden withdraw from the 2024 US presidential race?",
+   "options": [
+    "13 July 2024",
+    "21 July 2024",
+    "4 July 2024",
+    "19 August 2024"
+   ],
+   "explanation": "Biden withdrew on 21 July 2024 and endorsed Kamala Harris.",
+   "category": "international-current-affairs",
+   "topic": "US election 2024",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-21",
+   "source_url": "https://www.brookings.edu/articles/as-joe-biden-exits-the-presidential-race-whats-next-for-kamala-harris/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-21",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2024-07-901",
+   "record_type": "mcq",
+   "question": "Bangladesh's Supreme Court ruled in July 2024 that what share of government jobs should be filled on merit?",
+   "options": [
+    "56 percent",
+    "70 percent",
+    "85 percent",
+    "93 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "Amid violent quota-reform protests, the court cut quotas to 7 percent in total, leaving 93 percent of public-sector recruitment to merit.",
+   "category": "international-current-affairs",
+   "topic": "Bangladesh quota protests",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-21",
+   "publication_date": "2024-07-21",
+   "source_url": "https://www.thedailystar.net/news/bangladesh/news/sc-verdict-govt-jobs-93pc-merit-7pc-quota-3660211",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-07-916",
+   "record_type": "mcq",
+   "question": "The 2024 Tour de France finished outside Paris for the first time, ending instead in Nice, because:",
+   "options": [
+    "A strike closed the Champs-Elysees",
+    "Paris roads were flooded",
+    "The riders voted to move it",
+    "Paris was preparing to host the Olympic Games"
+   ],
+   "answer_index": 3,
+   "explanation": "The final time trial ran from Monaco to Nice as Paris prepared for the Olympics; Pogacar won six stages in all.",
+   "category": "sports-current-affairs",
+   "topic": "Cycling",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-21",
+   "publication_date": "2024-07-21",
+   "source_url": "https://www.nbcsports.com/news/tadej-pogacar-tour-de-france-2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Tadej Pogacar"
+   ],
+   "source_note": "Checked against NBC Sports and Rappler reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-925",
+   "record_type": "mcq",
+   "question": "The record broken by 22 July 2024 as the hottest day had been set only a day earlier at what temperature?",
+   "options": [
+    "16.80 degrees Celsius",
+    "17.09 degrees Celsius",
+    "17.15 degrees Celsius",
+    "17.40 degrees Celsius"
+   ],
+   "answer_index": 1,
+   "explanation": "Copernicus recorded 17.09 degrees Celsius on 21 July 2024 and about 17.15 degrees the next day, successive records in a dataset beginning in 1940; before 2023 the highest was 16.8 degrees in August 2016.",
+   "category": "climate-and-environment",
+   "topic": "Hottest day on record July 2024",
+   "event_date": "2024-07-22",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.smithsonianmag.com/smart-news/earth-reached-its-hottest-day-on-record-twice-in-a-row-this-week-180984770/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Copernicus data reported by Smithsonian Magazine and Al Jazeera."
+  },
+  {
    "id": "ca-mcq-2024-07-507",
    "record_type": "mcq",
    "question": "The Beijing Declaration of July 2024 envisaged forming what kind of Palestinian government?",
@@ -836,6 +974,30 @@
    "original_or_authorized": "original",
    "source_note": "",
    "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-07-931",
+   "record_type": "mcq",
+   "question": "Meta's Llama 3.1, released on 23 July 2024, included a flagship open-weight model of how many parameters?",
+   "options": [
+    "70 billion",
+    "175 billion",
+    "405 billion",
+    "1 trillion"
+   ],
+   "answer_index": 2,
+   "explanation": "Meta released Llama 3.1 in 8B, 70B and 405B sizes on 23 July 2024, calling the 405-billion-parameter version the first frontier-level openly available model, trained on over 15 trillion tokens with a 128,000-token context window.",
+   "category": "science-and-technology",
+   "topic": "Meta Llama 3.1 release",
+   "event_date": "2024-07-23",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.ibm.com/blog/meta-releases-llama-3-1-models-405b-parameter-variant/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by IBM and Engadget."
   },
   {
    "id": "ca-mcq-2024-07-508",
@@ -912,6 +1074,82 @@
    "personalities": []
   },
   {
+   "id": "ca-mcq-2024-07-913",
+   "record_type": "mcq",
+   "question": "Edmundo Gonzalez stood in Venezuela's July 2024 election as a substitute for:",
+   "options": [
+    "Maria Corina Machado",
+    "Leopoldo Lopez",
+    "Henrique Capriles",
+    "Juan Guaido"
+   ],
+   "answer_index": 0,
+   "explanation": "Gonzalez replaced opposition leader Maria Corina Machado after she was barred from running; officials credited him with 44.2 percent.",
+   "category": "international-current-affairs",
+   "topic": "Venezuela election",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-28",
+   "publication_date": "2024-07-28",
+   "source_url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12354/IN12354.3.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Edmundo Gonzalez",
+    "Maria Corina Machado"
+   ],
+   "source_note": "US Congressional Research Service insight."
+  },
+  {
+   "id": "ca-mcq-2024-07-917",
+   "record_type": "mcq",
+   "question": "Jamaat-e-Islami's July 2024 sit-in, led by Hafiz Naeemur Rehman, included a demand to renegotiate agreements with:",
+   "options": [
+    "Independent power producers (IPPs)",
+    "Mobile phone companies",
+    "Oil marketing companies",
+    "Private universities"
+   ],
+   "answer_index": 0,
+   "explanation": "Among the party's ten demands was renegotiating IPP contracts blamed for high electricity prices; talks with the government began on 28 July.",
+   "category": "pakistan-current-affairs",
+   "topic": "Protests",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-28",
+   "publication_date": "2024-07-28",
+   "source_url": "https://www.thenews.com.pk/amp/1214326-govt-ji-hold-first-round-of-talks-as-anti-inflation-sit-in-enters-3rd-day",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Hafiz Naeemur Rehman"
+   ],
+   "source_note": "Checked against The News reports."
+  },
+  {
+   "id": "ca-mcq-2024-07-010",
+   "record_type": "mcq",
+   "question": "What policy rate did the State Bank of Pakistan set on 29 July 2024?",
+   "options": [
+    "17.5%",
+    "19.5%",
+    "20.5%",
+    "22%"
+   ],
+   "explanation": "The SBP cut the rate by 100 basis points, from 20.5% to 19.5%, on 29 July 2024.",
+   "category": "pakistan-economy",
+   "topic": "SBP monetary policy",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-29",
+   "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___July_2___2024__English_42_monetary-policy-statement.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "publication_date": "2024-07-29",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
    "id": "ca-mcq-2024-07-511",
    "record_type": "mcq",
    "question": "Fitch upgraded Pakistan's rating to CCC+ in July 2024 from which previous level?",
@@ -934,6 +1172,54 @@
    "original_or_authorized": "original",
    "source_note": "",
    "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-07-926",
+   "record_type": "mcq",
+   "question": "How much rain was reported in 48 hours before the Wayanad landslides of 30 July 2024?",
+   "options": [
+    "272 mm",
+    "372 mm",
+    "472 mm",
+    "572 mm"
+   ],
+   "answer_index": 3,
+   "explanation": "Reports put rainfall at 572 mm in the 48 hours before the landslides that struck Mundakkai and Chooralmala in the early hours of 30 July 2024, collapsing a bridge and stranding hundreds of families.",
+   "category": "climate-and-environment",
+   "topic": "Wayanad landslides 2024",
+   "event_date": "2024-07-30",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.onmanorama.com/news/kerala/2024/07/30/wayand-landslide-kerala-rain-live.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Onmanorama and The Hindu."
+  },
+  {
+   "id": "ca-mcq-2024-07-930",
+   "record_type": "mcq",
+   "question": "Manu Bhaker's two Paris 2024 shooting bronzes made her the first athlete from independent India to do what?",
+   "options": [
+    "Compete at three Olympics",
+    "Win a medal in two sports",
+    "Win an Olympic shooting gold",
+    "Win two medals at a single Olympics"
+   ],
+   "answer_index": 3,
+   "explanation": "Bhaker won bronze in the women's 10m air pistol on 28 July 2024, India's first medal of the Games and its first by a woman shooter, then added mixed team bronze with Sarabjot Singh on 30 July, the first double medal at one Games by an athlete from independent India.",
+   "category": "sports-current-affairs",
+   "topic": "Paris Olympics shooting",
+   "event_date": "2024-07-30",
+   "publication_date": "2026-12-14",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://www.tribuneindia.com/news/parisolympics2024/olympics-2024-2nd-medal-for-india-manu-bhaker-and-sarabjot-singh-win-shooting-bronze/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Reported by Tribune India, Indian Express and The Hindu."
   },
   {
    "id": "ca-mcq-2024-07-512",
@@ -1006,6 +1292,56 @@
    "original_or_authorized": "original",
    "source_note": "",
    "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-07-902",
+   "record_type": "mcq",
+   "question": "Workers' remittances to Pakistan in July 2024 were closest to which figure?",
+   "options": [
+    "$2.03 billion",
+    "$2.5 billion",
+    "$3.0 billion",
+    "$3.6 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Remittances reached about $3 billion in July 2024, up from roughly $2.03 billion in July 2023.",
+   "category": "pakistan-economy",
+   "topic": "Workers' remittances",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-31",
+   "publication_date": "2024-07-31",
+   "source_url": "https://epaper.brecorder.com/2024/08/20/1-page/1003892-news.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2024-07-912",
+   "record_type": "mcq",
+   "question": "After Ismail Haniyeh was killed in Tehran on 31 July 2024, which statement reflects reporting at the time?",
+   "options": [
+    "Iran blamed the United States",
+    "Hamas said it was an accident",
+    "Israel immediately claimed responsibility",
+    "Hamas blamed Israel; Israel made no claim or comment at the time"
+   ],
+   "answer_index": 3,
+   "explanation": "Hamas blamed Israel for the killing, in which a bodyguard also died; Israel did not claim responsibility or comment at the time.",
+   "category": "international-current-affairs",
+   "topic": "Middle East",
+   "month": 7,
+   "year": 2024,
+   "event_date": "2024-07-31",
+   "publication_date": "2024-07-31",
+   "source_url": "https://www.aljazeera.com/news/2024/7/31/hamass-political-chief-ismail-haniyeh-assassinated-in-iran-state-media",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ismail Haniyeh"
+   ],
+   "source_note": "Checked against Al Jazeera and Dawn reports."
   }
  ]
 }

@@ -5,6 +5,483 @@
  "month": 6,
  "items": [
   {
+   "id": "ca-mcq-2025-06-905",
+   "record_type": "mcq",
+   "question": "Karol Nawrocki defeated which candidate in Poland's 2025 presidential runoff?",
+   "options": [
+    "Donald Tusk",
+    "Rafal Trzaskowski",
+    "Andrzej Duda",
+    "Slawomir Mentzen"
+   ],
+   "answer_index": 1,
+   "explanation": "Nawrocki won narrowly with about 50.89 percent.",
+   "category": "international-current-affairs",
+   "topic": "Poland election",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-01",
+   "publication_date": "2025-06-01",
+   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Karol Nawrocki"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-919",
+   "record_type": "mcq",
+   "question": "Pakistan beat Bangladesh in the third T20I on 1 June 2025 by how many wickets?",
+   "options": [
+    "3 wickets",
+    "5 wickets",
+    "7 wickets",
+    "9 wickets"
+   ],
+   "answer_index": 2,
+   "explanation": "Mohammad Haris's century powered the chase of 197.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-01",
+   "publication_date": "2025-06-01",
+   "source_url": "https://www.dawn.com/news/1914787",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mohammad Haris"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-920",
+   "record_type": "mcq",
+   "question": "How many Russian aircraft did Ukraine say were hit in Operation Spider's Web?",
+   "options": [
+    "41",
+    "51",
+    "21",
+    "31"
+   ],
+   "answer_index": 0,
+   "explanation": "The correct option is 41. The other options do not match the reported record for Operation Spider's Web.",
+   "category": "international-current-affairs",
+   "topic": "Operation Spider's Web",
+   "event_date": "2025-06-01",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.koha.net/en/bote/ukraina-shkaterron-40-aeroplane-luftarake-thelle-brenda-rusise-ne-prag-te-bisedimeve-per-paqe",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-923",
+   "record_type": "mcq",
+   "question": "Who finished second in the 2025 Giro d'Italia?",
+   "options": [
+    "Derek Gee",
+    "Isaac del Toro",
+    "Mads Pedersen",
+    "Richard Carapaz"
+   ],
+   "answer_index": 1,
+   "explanation": "The correct option is Isaac del Toro. The other options do not match the reported record for Giro d'Italia 2025.",
+   "category": "sports-current-affairs",
+   "topic": "Giro d'Italia 2025",
+   "event_date": "2025-06-01",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1914889",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-924",
+   "record_type": "mcq",
+   "question": "What penalty did Max Verstappen receive for colliding with George Russell in the 2025 Spanish Grand Prix?",
+   "options": [
+    "15 seconds",
+    "Drive-through penalty",
+    "5 seconds",
+    "10 seconds"
+   ],
+   "answer_index": 3,
+   "explanation": "The correct option is 10 seconds. The other options do not match the reported record for Formula One Spanish Grand Prix.",
+   "category": "sports-current-affairs",
+   "topic": "Formula One Spanish Grand Prix",
+   "event_date": "2025-06-01",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.outlookindia.com/sports/world-june-2-2025-live-blog-scores-updates-results",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Max Verstappen",
+    "George Russell"
+   ],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-907",
+   "record_type": "mcq",
+   "question": "How many votes did Annalena Baerbock receive in the UN General Assembly presidential election?",
+   "options": [
+    "88",
+    "120",
+    "167",
+    "193"
+   ],
+   "answer_index": 2,
+   "explanation": "She won the secret ballot demanded by Russia.",
+   "category": "international-organizations",
+   "topic": "UN General Assembly",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-02",
+   "publication_date": "2025-06-02",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Annalena Baerbock"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-908",
+   "record_type": "mcq",
+   "question": "Annalena Baerbock succeeded which president of the UN General Assembly?",
+   "options": [
+    "Philemon Yang of Cameroon",
+    "Csaba Korosi of Hungary",
+    "Abdulla Shahid of Maldives",
+    "Dennis Francis of Trinidad and Tobago"
+   ],
+   "answer_index": 0,
+   "explanation": "She took over at the start of the 80th session in September 2025.",
+   "category": "international-organizations",
+   "topic": "UN General Assembly",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-02",
+   "publication_date": "2025-06-02",
+   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Annalena Baerbock",
+    "Philemon Yang"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-001",
+   "question": "Whom did Royal Challengers Bengaluru beat in the IPL 2025 final?",
+   "options": [
+    "Mumbai Indians",
+    "Chennai Super Kings",
+    "Punjab Kings",
+    "Delhi Capitals"
+   ],
+   "explanation": "Royal Challengers Bengaluru won their first IPL title on 3 June 2025 by beating Punjab Kings in the final.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-03",
+   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-03",
+   "source_note": "",
+   "answer_index": 2
+  },
+  {
+   "id": "ca-mcq-2025-06-501",
+   "record_type": "mcq",
+   "question": "How many votes did Bahrain receive in the UN Security Council election of 3 June 2025?",
+   "options": [
+    "178",
+    "180",
+    "186",
+    "181"
+   ],
+   "answer_index": 2,
+   "explanation": "Bahrain received 186 votes, ahead of the DR Congo with 183, Liberia with 181, Colombia with 180 and Latvia with 178.",
+   "category": "international-organizations",
+   "topic": "UN Security Council election 2025",
+   "event_date": "2025-06-03",
+   "publication_date": "2025-06-03",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://news.un.org/en/story/2025/06/1163971",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-906",
+   "record_type": "mcq",
+   "question": "Lee Jae-myung won South Korea's June 2025 election with about what share of the vote?",
+   "options": [
+    "41.2 percent",
+    "49.4 percent",
+    "58.0 percent",
+    "65.6 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Kim Moon-soo finished second with about 41.15 percent.",
+   "category": "international-current-affairs",
+   "topic": "South Korea election",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-03",
+   "publication_date": "2025-06-03",
+   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Lee Jae-myung"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-933",
+   "record_type": "mcq",
+   "question": "How many escaped Malir jail inmates had been recaptured in the first operation reported on 3 June 2025?",
+   "options": [
+    "88",
+    "58",
+    "68",
+    "78"
+   ],
+   "answer_index": 3,
+   "explanation": "The correct option is 78. The other options do not match the reported record for Malir jailbreak.",
+   "category": "pakistan-current-affairs",
+   "topic": "Malir jailbreak",
+   "event_date": "2025-06-03",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1915165",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-502",
+   "record_type": "mcq",
+   "question": "Under President Trump's proclamation of 4 June 2025, nationals of how many countries faced a full suspension of entry to the United States?",
+   "options": [
+    "7",
+    "12",
+    "19",
+    "9"
+   ],
+   "answer_index": 1,
+   "explanation": "The proclamation fully suspended entry for nationals of 12 countries and partially restricted entry for seven others, effective 9 June 2025.",
+   "category": "international-current-affairs",
+   "topic": "US travel ban proclamation June 2025",
+   "event_date": "2025-06-04",
+   "publication_date": "2025-06-04",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.americanimmigrationcouncil.org/fact-sheet/analysis-trump-travel-ban/?form=FUNBNHXTFVD&recurring=monthly",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-904",
+   "record_type": "mcq",
+   "question": "Which country chairs the UN Security Council's 1373 Counter-Terrorism Committee in 2025, with Pakistan as a vice-chair?",
+   "options": [
+    "France",
+    "Russia",
+    "Algeria",
+    "Denmark"
+   ],
+   "answer_index": 2,
+   "explanation": "Algeria leads the 1373 committee, while France, Pakistan and Russia serve as vice-chairs.",
+   "category": "international-organizations",
+   "topic": "UN Security Council",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-04",
+   "publication_date": "2025-06-04",
+   "source_url": "https://tribune.com.pk/story/2549484/pakistan-becomes-co-chair-of-unsc-counter-terrorism-committee?amp=1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-06-002",
+   "question": "Eid-ul-Azha commemorates the sacrifice of which prophet?",
+   "options": [
+    "Prophet Muhammad (PBUH)",
+    "Prophet Ibrahim (AS)",
+    "Prophet Musa (AS)",
+    "Prophet Isa (AS)"
+   ],
+   "explanation": "Eid-ul-Azha commemorates the willingness of Prophet Ibrahim (AS) to sacrifice his son in obedience to God.",
+   "category": "important-events",
+   "topic": "Religious days",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-07",
+   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-07",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-06-912",
+   "record_type": "mcq",
+   "question": "Coco Gauff's 2025 French Open title was which Grand Slam singles title of her career?",
+   "options": [
+    "First",
+    "Second",
+    "Third",
+    "Fourth"
+   ],
+   "answer_index": 1,
+   "explanation": "Her first major was the 2023 US Open.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-07",
+   "publication_date": "2025-06-07",
+   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Coco Gauff"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-922",
+   "record_type": "mcq",
+   "question": "How old was the suspect arrested after Miguel Uribe Turbay was shot in Bogota?",
+   "options": [
+    "14",
+    "15",
+    "16",
+    "17"
+   ],
+   "answer_index": 1,
+   "explanation": "The correct option is 15. The other options do not match the reported record for Miguel Uribe shooting.",
+   "category": "international-current-affairs",
+   "topic": "Miguel Uribe shooting",
+   "event_date": "2025-06-07",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/news/2025/6/10/several-people-killed-in-school-shooting-in-austria",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Miguel Uribe Turbay"
+   ],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-911",
+   "record_type": "mcq",
+   "question": "Carlos Alcaraz beat which player in the 2025 French Open men's final?",
+   "options": [
+    "Novak Djokovic",
+    "Lorenzo Musetti",
+    "Jannik Sinner",
+    "Alexander Zverev"
+   ],
+   "answer_index": 2,
+   "explanation": "Alcaraz came back from two sets down against the world number one.",
+   "category": "sports-current-affairs",
+   "topic": "Tennis",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-08",
+   "publication_date": "2025-06-08",
+   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz",
+    "Jannik Sinner"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-901",
+   "record_type": "mcq",
+   "question": "Which sector held the largest share of Pakistan's GDP in FY25, at about 58.4%, per the Economic Survey?",
+   "options": [
+    "Agriculture",
+    "Industry",
+    "Services",
+    "Mining"
+   ],
+   "answer_index": 2,
+   "explanation": "Services grew 2.91% and retained the largest GDP share at 58.4%.",
+   "category": "pakistan-economy",
+   "topic": "Economic Survey",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-09",
+   "publication_date": "2025-06-09",
+   "source_url": "https://www.geo.tv/latest/608375-whats-up-whats-not-key-takeaways-from-economic-survey-fy25",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-06-902",
+   "record_type": "mcq",
+   "question": "Per capita income in Pakistan rose to what level in FY25, per the Economic Survey 2024-25?",
+   "options": [
+    "$1,568",
+    "$1,680",
+    "$1,824",
+    "$2,010"
+   ],
+   "answer_index": 2,
+   "explanation": "Per capita income increased 9.7% to $1,824 in FY25. This is a frequently tested current-affairs fact for competitive examinations in Pakistan.",
+   "category": "pakistan-economy",
+   "topic": "Economic Survey",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-09",
+   "publication_date": "2025-06-09",
+   "source_url": "https://www.geo.tv/latest/608375-whats-up-whats-not-key-takeaways-from-economic-survey-fy25",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
    "id": "ca-mcq-2025-06-003",
    "question": "The total outlay of the federal budget 2025-26 was about how much lower than the previous year's budget?",
    "options": [
@@ -74,392 +551,76 @@
    "answer_index": 2
   },
   {
-   "id": "ca-mcq-2025-06-006",
-   "question": "How long did the Israel-Iran war of June 2025 last?",
-   "options": [
-    "6 days",
-    "9 days",
-    "12 days",
-    "15 days"
-   ],
-   "explanation": "The war began with Israeli strikes on 13 June 2025 and ended with a ceasefire on 24 June 2025 - twelve days later.",
-   "category": "international-current-affairs",
-   "topic": "Middle East",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-13",
-   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
-   "verification_status": "L2_MULTI_SOURCE",
+   "id": "ca-mcq-2025-06-503",
    "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-13",
-   "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2025-06-010",
-   "question": "Which three Iranian nuclear sites were hit in the US strikes of June 2025?",
+   "question": "What rate of Digital Presence Proceeds Tax did Pakistan's Finance Bill 2025 propose on foreign vendors with a significant digital presence?",
    "options": [
-    "Tehran, Qom and Mashhad",
-    "Fordow, Natanz and Isfahan",
-    "Bushehr, Arak and Karaj",
-    "Shiraz, Tabriz and Yazd"
+    "2 percent",
+    "10 percent",
+    "18 percent",
+    "5 percent"
    ],
-   "explanation": "The US strikes of 21 June 2025 targeted the Fordow, Natanz and Isfahan nuclear sites in Iran.",
-   "category": "international-current-affairs",
-   "topic": "Middle East",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-21",
-   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-21",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2025-06-009",
-   "question": "The White House lunch of 18 June 2025 was notable because it was the first time a US president had done what?",
-   "options": [
-    "Visited Pakistan",
-    "Privately received a Pakistani military chief without the civilian leadership present",
-    "Met a Pakistani prime minister",
-    "Hosted a South Asian army chief"
-   ],
-   "explanation": "President Trump hosted Field Marshal Asim Munir for lunch on 18 June 2025, the first such private meeting with a Pakistani military chief alone.",
-   "category": "foreign-policy",
-   "topic": "Pakistan-US relations",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-18",
-   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-18",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2025-06-002",
-   "question": "Eid-ul-Azha commemorates the sacrifice of which prophet?",
-   "options": [
-    "Prophet Muhammad (PBUH)",
-    "Prophet Ibrahim (AS)",
-    "Prophet Musa (AS)",
-    "Prophet Isa (AS)"
-   ],
-   "explanation": "Eid-ul-Azha commemorates the willingness of Prophet Ibrahim (AS) to sacrifice his son in obedience to God.",
-   "category": "important-events",
-   "topic": "Religious days",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-07",
-   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-07",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2025-06-001",
-   "question": "Whom did Royal Challengers Bengaluru beat in the IPL 2025 final?",
-   "options": [
-    "Mumbai Indians",
-    "Chennai Super Kings",
-    "Punjab Kings",
-    "Delhi Capitals"
-   ],
-   "explanation": "Royal Challengers Bengaluru won their first IPL title on 3 June 2025 by beating Punjab Kings in the final.",
-   "category": "sports-current-affairs",
-   "topic": "Cricket",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-03",
-   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-03",
-   "source_note": "",
-   "answer_index": 2
-  },
-  {
-   "id": "ca-mcq-2025-06-007",
-   "question": "At which venue was the World Test Championship final of June 2025 played?",
-   "options": [
-    "The Oval",
-    "Lord's",
-    "Edgbaston",
-    "Old Trafford"
-   ],
-   "explanation": "South Africa beat Australia in the World Test Championship final at Lord's in London in June 2025.",
-   "category": "sports-current-affairs",
-   "topic": "Cricket",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-14",
-   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-14",
-   "source_note": "",
-   "answer_index": 1
-  },
-  {
-   "id": "ca-mcq-2025-06-008",
-   "question": "The G7 summit of June 2025 in Kananaskis was hosted by which country's prime minister?",
-   "options": [
-    "Mark Carney of Canada",
-    "Keir Starmer of the UK",
-    "Emmanuel Macron of France",
-    "Friedrich Merz of Germany"
-   ],
-   "explanation": "The G7 summit was held in Kananaskis, Canada, in June 2025, hosted by Canadian Prime Minister Mark Carney.",
-   "category": "summits-and-conferences",
-   "topic": "G7",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-15",
-   "source_url": "https://pakexammcqs.pk/topics/international-current-affairs-2025.html",
-   "verification_status": "L2_MULTI_SOURCE",
-   "record_type": "mcq",
-   "original_or_authorized": "original",
-   "publication_date": "2025-06-15",
-   "source_note": " Re-verified 2026-12-12: https://tribune.com.pk/story/2550962/canada-hosts-g7-summit-as-tensions-with-us-grow-over-trade-foreign-policy",
-   "answer_index": 0
-  },
-  {
-   "id": "ca-mcq-2025-06-901",
-   "record_type": "mcq",
-   "question": "Which sector held the largest share of Pakistan's GDP in FY25, at about 58.4%, per the Economic Survey?",
-   "options": [
-    "Agriculture",
-    "Industry",
-    "Services",
-    "Mining"
-   ],
-   "answer_index": 2,
-   "explanation": "Services grew 2.91% and retained the largest GDP share at 58.4%.",
+   "answer_index": 3,
+   "explanation": "The proposed levy charged 5 percent on proceeds of digitally ordered goods and services supplied from outside Pakistan by foreign vendors.",
    "category": "pakistan-economy",
-   "topic": "Economic Survey",
+   "topic": "Digital Presence Proceeds Tax",
+   "event_date": "2025-06-10",
+   "publication_date": "2025-06-10",
    "month": 6,
    "year": 2025,
-   "event_date": "2025-06-09",
-   "publication_date": "2025-06-09",
-   "source_url": "https://www.geo.tv/latest/608375-whats-up-whats-not-key-takeaways-from-economic-survey-fy25",
+   "source_url": "https://www.pwc.com.pk/en/tax-memorandum/AFFs%20Tax%20Memorandum%20on%20Finance%20Bill%202025.pdf",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
+   "source_note": "",
+   "personalities": []
   },
   {
-   "id": "ca-mcq-2025-06-902",
+   "id": "ca-mcq-2025-06-921",
    "record_type": "mcq",
-   "question": "Per capita income in Pakistan rose to what level in FY25, per the Economic Survey 2024-25?",
+   "question": "How old was the Graz school shooter of June 2025?",
    "options": [
-    "$1,568",
-    "$1,680",
-    "$1,824",
-    "$2,010"
+    "22",
+    "19",
+    "20",
+    "21"
    ],
-   "answer_index": 2,
-   "explanation": "Per capita income increased 9.7% to $1,824 in FY25. This is a frequently tested current-affairs fact for competitive examinations in Pakistan.",
-   "category": "pakistan-economy",
-   "topic": "Economic Survey",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-09",
-   "publication_date": "2025-06-09",
-   "source_url": "https://www.geo.tv/latest/608375-whats-up-whats-not-key-takeaways-from-economic-survey-fy25",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-mcq-2025-06-903",
-   "record_type": "mcq",
-   "question": "Pakistan's current account surplus for July-May FY25, reported in June 2025, was about what?",
-   "options": [
-    "$0.7 billion",
-    "$1.81 billion",
-    "$2.5 billion",
-    "$3.4 billion"
-   ],
-   "answer_index": 1,
-   "explanation": "The eleven-month surplus was $1.812 billion, against a $1.572 billion deficit a year earlier.",
-   "category": "pakistan-economy",
-   "topic": "Current account",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-17",
-   "publication_date": "2025-06-17",
-   "source_url": "https://english.news.cn/20250617/0328c68c0bec490db81da1609469d981/c.html",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-mcq-2025-06-904",
-   "record_type": "mcq",
-   "question": "Which country chairs the UN Security Council's 1373 Counter-Terrorism Committee in 2025, with Pakistan as a vice-chair?",
-   "options": [
-    "France",
-    "Russia",
-    "Algeria",
-    "Denmark"
-   ],
-   "answer_index": 2,
-   "explanation": "Algeria leads the 1373 committee, while France, Pakistan and Russia serve as vice-chairs.",
-   "category": "international-organizations",
-   "topic": "UN Security Council",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-04",
-   "publication_date": "2025-06-04",
-   "source_url": "https://tribune.com.pk/story/2549484/pakistan-becomes-co-chair-of-unsc-counter-terrorism-committee?amp=1",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-mcq-2025-06-905",
-   "record_type": "mcq",
-   "question": "Karol Nawrocki defeated which candidate in Poland's 2025 presidential runoff?",
-   "options": [
-    "Donald Tusk",
-    "Rafal Trzaskowski",
-    "Andrzej Duda",
-    "Slawomir Mentzen"
-   ],
-   "answer_index": 1,
-   "explanation": "Nawrocki won narrowly with about 50.89 percent.",
+   "answer_index": 3,
+   "explanation": "The correct option is 21. The other options do not match the reported record for Graz school shooting.",
    "category": "international-current-affairs",
-   "topic": "Poland election",
+   "topic": "Graz school shooting",
+   "event_date": "2025-06-10",
+   "publication_date": "2026-12-14",
    "month": 6,
    "year": 2025,
-   "event_date": "2025-06-01",
-   "publication_date": "2025-06-01",
-   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
+   "source_url": "https://www.aljazeera.com/news/2025/6/10/several-people-killed-in-school-shooting-in-austria",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "personalities": [
-    "Karol Nawrocki"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
   },
   {
-   "id": "ca-mcq-2025-06-906",
+   "id": "ca-mcq-2025-06-930",
    "record_type": "mcq",
-   "question": "Lee Jae-myung won South Korea's June 2025 election with about what share of the vote?",
+   "question": "How much was Punjab projected to receive under the NFC Award in FY2025-26?",
    "options": [
-    "41.2 percent",
-    "49.4 percent",
-    "58.0 percent",
-    "65.6 percent"
-   ],
-   "answer_index": 1,
-   "explanation": "Kim Moon-soo finished second with about 41.15 percent.",
-   "category": "international-current-affairs",
-   "topic": "South Korea election",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-03",
-   "publication_date": "2025-06-03",
-   "source_url": "https://www.stearthinktank.com/post/what-is-happening-in-europe-and-asia-in-june-2025",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Lee Jae-myung"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-907",
-   "record_type": "mcq",
-   "question": "How many votes did Annalena Baerbock receive in the UN General Assembly presidential election?",
-   "options": [
-    "88",
-    "120",
-    "167",
-    "193"
+    "Rs2.04 trillion",
+    "Rs3.07 trillion",
+    "Rs4.07 trillion",
+    "Rs5.07 trillion"
    ],
    "answer_index": 2,
-   "explanation": "She won the secret ballot demanded by Russia.",
-   "category": "international-organizations",
-   "topic": "UN General Assembly",
+   "explanation": "The correct option is Rs4.07 trillion. The other options do not match the reported record for NFC Award FY26.",
+   "category": "pakistan-economy",
+   "topic": "NFC Award FY26",
+   "event_date": "2025-06-10",
+   "publication_date": "2026-12-14",
    "month": 6,
    "year": 2025,
-   "event_date": "2025-06-02",
-   "publication_date": "2025-06-02",
-   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
+   "source_url": "https://epaper.dawn.com/news/print/11_06_2025_008_002",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "personalities": [
-    "Annalena Baerbock"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-908",
-   "record_type": "mcq",
-   "question": "Annalena Baerbock succeeded which president of the UN General Assembly?",
-   "options": [
-    "Philemon Yang of Cameroon",
-    "Csaba Korosi of Hungary",
-    "Abdulla Shahid of Maldives",
-    "Dennis Francis of Trinidad and Tobago"
-   ],
-   "answer_index": 0,
-   "explanation": "She took over at the start of the 80th session in September 2025.",
-   "category": "international-organizations",
-   "topic": "UN General Assembly",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-02",
-   "publication_date": "2025-06-02",
-   "source_url": "https://japannews.yomiuri.co.jp/news-services/ap/20250603-258603/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Annalena Baerbock",
-    "Philemon Yang"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-909",
-   "record_type": "mcq",
-   "question": "The Hague NATO summit of June 2025 was the first summit for which secretary general?",
-   "options": [
-    "Jens Stoltenberg",
-    "Mark Rutte",
-    "Anders Fogh Rasmussen",
-    "Jaap de Hoop Scheffer"
-   ],
-   "answer_index": 1,
-   "explanation": "Rutte, a former Dutch prime minister, hosted in his home city.",
-   "category": "summits-and-conferences",
-   "topic": "NATO summit",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-24",
-   "publication_date": "2025-06-24",
-   "source_url": "https://en.wikipedia.org/wiki/2025_The_Hague_NATO_summit",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Mark Rutte"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
   },
   {
    "id": "ca-mcq-2025-06-910",
@@ -486,305 +647,27 @@
    "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
   },
   {
-   "id": "ca-mcq-2025-06-911",
-   "record_type": "mcq",
-   "question": "Carlos Alcaraz beat which player in the 2025 French Open men's final?",
+   "id": "ca-mcq-2025-06-006",
+   "question": "How long did the Israel-Iran war of June 2025 last?",
    "options": [
-    "Novak Djokovic",
-    "Lorenzo Musetti",
-    "Jannik Sinner",
-    "Alexander Zverev"
+    "6 days",
+    "9 days",
+    "12 days",
+    "15 days"
    ],
-   "answer_index": 2,
-   "explanation": "Alcaraz came back from two sets down against the world number one.",
-   "category": "sports-current-affairs",
-   "topic": "Tennis",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-08",
-   "publication_date": "2025-06-08",
-   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Carlos Alcaraz",
-    "Jannik Sinner"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-912",
-   "record_type": "mcq",
-   "question": "Coco Gauff's 2025 French Open title was which Grand Slam singles title of her career?",
-   "options": [
-    "First",
-    "Second",
-    "Third",
-    "Fourth"
-   ],
-   "answer_index": 1,
-   "explanation": "Her first major was the 2023 US Open.",
-   "category": "sports-current-affairs",
-   "topic": "Tennis",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-07",
-   "publication_date": "2025-06-07",
-   "source_url": "https://wikipedia.org/wiki/2025_French_Open",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Coco Gauff"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-913",
-   "record_type": "mcq",
-   "question": "Who chaired the National Assembly session that passed the Finance Bill 2025 on 26 June?",
-   "options": [
-    "Yousaf Raza Gilani",
-    "Ayaz Sadiq",
-    "Asad Qaiser",
-    "Raja Pervaiz Ashraf"
-   ],
-   "answer_index": 1,
-   "explanation": "Speaker Ayaz Sadiq presided over the clause-by-clause vote.",
-   "category": "pakistan-current-affairs",
-   "topic": "Parliament and legislation",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-26",
-   "publication_date": "2025-06-26",
-   "source_url": "https://tribune.com.pk/story/2552813/budget-2025-26-sails-through-na-with-sweeping-tax-reforms",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Ayaz Sadiq"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-914",
-   "record_type": "mcq",
-   "question": "The three judges whose transfer to the Islamabad High Court was upheld came from the high courts of Lahore, Sindh and where?",
-   "options": [
-    "Peshawar",
-    "Balochistan",
-    "Azad Kashmir",
-    "Gilgit-Baltistan"
-   ],
-   "answer_index": 1,
-   "explanation": "Justice Muhammad Asif was transferred from the Balochistan High Court.",
-   "category": "pakistan-current-affairs",
-   "topic": "Judiciary",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-19",
-   "publication_date": "2025-06-19",
-   "source_url": "https://www.dawn.com/news/1918332",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-915",
-   "record_type": "mcq",
-   "question": "Who co-chaired the Pakistan-UAE Joint Ministerial Commission for the UAE in June 2025?",
-   "options": [
-    "Sheikh Abdullah bin Zayed Al Nahyan",
-    "Mohamed bin Zayed Al Nahyan",
-    "Khaled bin Mohamed Al Nahyan",
-    "Anwar Gargash"
-   ],
-   "answer_index": 0,
-   "explanation": "Ishaq Dar co-chaired for Pakistan.",
-   "category": "foreign-policy",
-   "topic": "Pakistan-UAE relations",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-24",
-   "publication_date": "2025-06-24",
-   "source_url": "https://www.pakistantoday.com.pk/2025/06/25/pakistan-uae-sign-mou-on-mutual-exemption-of-entry-visa-requirements",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Ishaq Dar"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-916",
-   "record_type": "mcq",
-   "question": "Pakistan's goods exports in June 2025 were about what?",
-   "options": [
-    "$2.43 billion",
-    "$2.60 billion",
-    "$4.99 billion",
-    "$5.48 billion"
-   ],
-   "answer_index": 1,
-   "explanation": "Exports rose about 7 percent year-on-year in June.",
-   "category": "pakistan-economy",
-   "topic": "Trade",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-30",
-   "publication_date": "2025-06-30",
-   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-917",
-   "record_type": "mcq",
-   "question": "Pakistan's goods imports in June 2025 were about what?",
-   "options": [
-    "$2.60 billion",
-    "$3.41 billion",
-    "$4.99 billion",
-    "$5.48 billion"
-   ],
-   "answer_index": 2,
-   "explanation": "Imports fell month-on-month but were higher than a year earlier.",
-   "category": "pakistan-economy",
-   "topic": "Trade",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-30",
-   "publication_date": "2025-06-30",
-   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-918",
-   "record_type": "mcq",
-   "question": "Pakistan's primary surplus in July-April FY25 reached what share of GDP?",
-   "options": [
-    "1.5 percent",
-    "3.2 percent",
-    "4.5 percent",
-    "5.0 percent"
-   ],
-   "answer_index": 1,
-   "explanation": "The fiscal deficit narrowed to 3.2 percent of GDP in the same period.",
-   "category": "pakistan-economy",
-   "topic": "Fiscal policy",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-30",
-   "publication_date": "2025-06-30",
-   "source_url": "https://www.finance.gov.pk/economic/economic_outlook_june2025.pdf",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-919",
-   "record_type": "mcq",
-   "question": "Pakistan beat Bangladesh in the third T20I on 1 June 2025 by how many wickets?",
-   "options": [
-    "3 wickets",
-    "5 wickets",
-    "7 wickets",
-    "9 wickets"
-   ],
-   "answer_index": 2,
-   "explanation": "Mohammad Haris's century powered the chase of 197.",
-   "category": "sports-current-affairs",
-   "topic": "Cricket",
-   "month": 6,
-   "year": 2025,
-   "event_date": "2025-06-01",
-   "publication_date": "2025-06-01",
-   "source_url": "https://www.dawn.com/news/1914787",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Mohammad Haris"
-   ],
-   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
-  },
-  {
-   "id": "ca-mcq-2025-06-501",
-   "record_type": "mcq",
-   "question": "How many votes did Bahrain receive in the UN Security Council election of 3 June 2025?",
-   "options": [
-    "178",
-    "180",
-    "186",
-    "181"
-   ],
-   "answer_index": 2,
-   "explanation": "Bahrain received 186 votes, ahead of the DR Congo with 183, Liberia with 181, Colombia with 180 and Latvia with 178.",
-   "category": "international-organizations",
-   "topic": "UN Security Council election 2025",
-   "event_date": "2025-06-03",
-   "publication_date": "2025-06-03",
-   "month": 6,
-   "year": 2025,
-   "source_url": "https://news.un.org/en/story/2025/06/1163971",
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": []
-  },
-  {
-   "id": "ca-mcq-2025-06-502",
-   "record_type": "mcq",
-   "question": "Under President Trump's proclamation of 4 June 2025, nationals of how many countries faced a full suspension of entry to the United States?",
-   "options": [
-    "7",
-    "12",
-    "19",
-    "9"
-   ],
-   "answer_index": 1,
-   "explanation": "The proclamation fully suspended entry for nationals of 12 countries and partially restricted entry for seven others, effective 9 June 2025.",
+   "explanation": "The war began with Israeli strikes on 13 June 2025 and ended with a ceasefire on 24 June 2025 - twelve days later.",
    "category": "international-current-affairs",
-   "topic": "US travel ban proclamation June 2025",
-   "event_date": "2025-06-04",
-   "publication_date": "2025-06-04",
+   "topic": "Middle East",
    "month": 6,
    "year": 2025,
-   "source_url": "https://www.americanimmigrationcouncil.org/fact-sheet/analysis-trump-travel-ban/?form=FUNBNHXTFVD&recurring=monthly",
+   "event_date": "2025-06-13",
+   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
    "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": [
-    "Donald Trump"
-   ]
-  },
-  {
-   "id": "ca-mcq-2025-06-503",
    "record_type": "mcq",
-   "question": "What rate of Digital Presence Proceeds Tax did Pakistan's Finance Bill 2025 propose on foreign vendors with a significant digital presence?",
-   "options": [
-    "2 percent",
-    "10 percent",
-    "18 percent",
-    "5 percent"
-   ],
-   "answer_index": 3,
-   "explanation": "The proposed levy charged 5 percent on proceeds of digitally ordered goods and services supplied from outside Pakistan by foreign vendors.",
-   "category": "pakistan-economy",
-   "topic": "Digital Presence Proceeds Tax",
-   "event_date": "2025-06-10",
-   "publication_date": "2025-06-10",
-   "month": 6,
-   "year": 2025,
-   "source_url": "https://www.pwc.com.pk/en/tax-memorandum/AFFs%20Tax%20Memorandum%20on%20Finance%20Bill%202025.pdf",
-   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
+   "publication_date": "2025-06-13",
    "source_note": "",
-   "personalities": []
+   "answer_index": 2
   },
   {
    "id": "ca-mcq-2025-06-504",
@@ -839,6 +722,270 @@
    ]
   },
   {
+   "id": "ca-mcq-2025-06-514",
+   "record_type": "mcq",
+   "question": "Which two governments co-hosted the UN Ocean Conference held in Nice from 9 to 13 June 2025?",
+   "options": [
+    "France and Costa Rica",
+    "France and Brazil",
+    "Costa Rica and Portugal",
+    "Spain and France"
+   ],
+   "answer_index": 0,
+   "explanation": "The conference was co-hosted by France and Costa Rica and drew 55 heads of state and government and about 15,000 participants.",
+   "category": "summits-and-conferences",
+   "topic": "UN Ocean Conference Nice 2025",
+   "event_date": "2025-06-13",
+   "publication_date": "2025-06-13",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.un.org/en/desa-en/UNOC3-delivers-unified-call-to-action",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-932",
+   "record_type": "mcq",
+   "question": "What salary increase did Sindh announce for BS-1 to BS-16 employees in its FY26 budget?",
+   "options": [
+    "12 percent",
+    "15 percent",
+    "8 percent",
+    "10 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "The correct option is 12 percent. The other options do not match the reported record for Sindh budget FY26.",
+   "category": "pakistan-economy",
+   "topic": "Sindh budget FY26",
+   "event_date": "2025-06-13",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/trends/budget-2025-26/5",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-007",
+   "question": "At which venue was the World Test Championship final of June 2025 played?",
+   "options": [
+    "The Oval",
+    "Lord's",
+    "Edgbaston",
+    "Old Trafford"
+   ],
+   "explanation": "South Africa beat Australia in the World Test Championship final at Lord's in London in June 2025.",
+   "category": "sports-current-affairs",
+   "topic": "Cricket",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-14",
+   "source_url": "https://en.wikipedia.org/wiki/2025_in_Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-14",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-06-008",
+   "question": "The G7 summit of June 2025 in Kananaskis was hosted by which country's prime minister?",
+   "options": [
+    "Mark Carney of Canada",
+    "Keir Starmer of the UK",
+    "Emmanuel Macron of France",
+    "Friedrich Merz of Germany"
+   ],
+   "explanation": "The G7 summit was held in Kananaskis, Canada, in June 2025, hosted by Canadian Prime Minister Mark Carney.",
+   "category": "summits-and-conferences",
+   "topic": "G7",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-15",
+   "source_url": "https://pakexammcqs.pk/topics/international-current-affairs-2025.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-15",
+   "source_note": " Re-verified 2026-12-12: https://tribune.com.pk/story/2550962/canada-hosts-g7-summit-as-tensions-with-us-grow-over-trade-foreign-policy",
+   "answer_index": 0
+  },
+  {
+   "id": "ca-mcq-2025-06-928",
+   "record_type": "mcq",
+   "question": "By how much per litre was petrol raised in Pakistan on 16 June 2025?",
+   "options": [
+    "Rs5.80",
+    "Rs7.95",
+    "Rs3.80",
+    "Rs4.80"
+   ],
+   "answer_index": 3,
+   "explanation": "The correct option is Rs4.80. The other options do not match the reported record for Pakistan petrol price June 2025.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan petrol price June 2025",
+   "event_date": "2025-06-16",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://propakistani.pk/2025/06/16/govt-announces-massive-increase-in-petrol-diesel-prices/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-903",
+   "record_type": "mcq",
+   "question": "Pakistan's current account surplus for July-May FY25, reported in June 2025, was about what?",
+   "options": [
+    "$0.7 billion",
+    "$1.81 billion",
+    "$2.5 billion",
+    "$3.4 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "The eleven-month surplus was $1.812 billion, against a $1.572 billion deficit a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "Current account",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-17",
+   "publication_date": "2025-06-17",
+   "source_url": "https://english.news.cn/20250617/0328c68c0bec490db81da1609469d981/c.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-mcq-2025-06-009",
+   "question": "The White House lunch of 18 June 2025 was notable because it was the first time a US president had done what?",
+   "options": [
+    "Visited Pakistan",
+    "Privately received a Pakistani military chief without the civilian leadership present",
+    "Met a Pakistani prime minister",
+    "Hosted a South Asian army chief"
+   ],
+   "explanation": "President Trump hosted Field Marshal Asim Munir for lunch on 18 June 2025, the first such private meeting with a Pakistani military chief alone.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-US relations",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-18",
+   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-18",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-06-914",
+   "record_type": "mcq",
+   "question": "The three judges whose transfer to the Islamabad High Court was upheld came from the high courts of Lahore, Sindh and where?",
+   "options": [
+    "Peshawar",
+    "Balochistan",
+    "Azad Kashmir",
+    "Gilgit-Baltistan"
+   ],
+   "answer_index": 1,
+   "explanation": "Justice Muhammad Asif was transferred from the Balochistan High Court.",
+   "category": "pakistan-current-affairs",
+   "topic": "Judiciary",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-19",
+   "publication_date": "2025-06-19",
+   "source_url": "https://www.dawn.com/news/1918332",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-010",
+   "question": "Which three Iranian nuclear sites were hit in the US strikes of June 2025?",
+   "options": [
+    "Tehran, Qom and Mashhad",
+    "Fordow, Natanz and Isfahan",
+    "Bushehr, Arak and Karaj",
+    "Shiraz, Tabriz and Yazd"
+   ],
+   "explanation": "The US strikes of 21 June 2025 targeted the Fordow, Natanz and Isfahan nuclear sites in Iran.",
+   "category": "international-current-affairs",
+   "topic": "Middle East",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-21",
+   "source_url": "https://www.aljazeera.com/features/2026/4/23/india-to-iran-how-two-wars-shaped-the-rise-of-pakistans-asim-munir",
+   "verification_status": "L2_MULTI_SOURCE",
+   "record_type": "mcq",
+   "original_or_authorized": "original",
+   "publication_date": "2025-06-21",
+   "source_note": "",
+   "answer_index": 1
+  },
+  {
+   "id": "ca-mcq-2025-06-512",
+   "record_type": "mcq",
+   "question": "Which Pakistan player was named Young Player of the Tournament at the 2025 FIH Hockey Nations Cup?",
+   "options": [
+    "Zikriya Hayat",
+    "Abdul Hannan Shahid",
+    "Sufyan Khan",
+    "Afraz"
+   ],
+   "answer_index": 2,
+   "explanation": "Sufyan Khan scored a late consolation goal in the final and earned the young player award, while New Zealand's Nick Woods was player of the tournament.",
+   "category": "sports-current-affairs",
+   "topic": "FIH Hockey Nations Cup 2025",
+   "event_date": "2025-06-21",
+   "publication_date": "2025-06-22",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.nation.com.pk/22-Jun-2025/dominant-new-zealand-down-pakistan-to-clinch-fih-nations-hockey-cup",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Sufyan Khan"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-513",
+   "record_type": "mcq",
+   "question": "Who was named NBA Finals Most Valuable Player after Game 7 on 22 June 2025?",
+   "options": [
+    "Tyrese Haliburton",
+    "Shai Gilgeous-Alexander",
+    "Jalen Williams",
+    "Pascal Siakam"
+   ],
+   "answer_index": 1,
+   "explanation": "Gilgeous-Alexander scored 29 points with 12 assists in the deciding game to cap his league MVP season with the Finals MVP award.",
+   "category": "sports-current-affairs",
+   "topic": "NBA Finals 2025",
+   "event_date": "2025-06-22",
+   "publication_date": "2025-06-23",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.skysports.com/basketball/news/36244/13387294/nba-finals-oklahoma-city-thunder-cap-incredible-season-by-beating-indiana-pacers-in-game-7-to-win-title",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shai Gilgeous-Alexander"
+   ]
+  },
+  {
    "id": "ca-mcq-2025-06-506",
    "record_type": "mcq",
    "question": "Iran's missile attack of 23 June 2025 targeted the Al Udeid air base in which country?",
@@ -887,6 +1034,106 @@
    "personalities": []
   },
   {
+   "id": "ca-mcq-2025-06-931",
+   "record_type": "mcq",
+   "question": "What budget surplus did Khyber Pakhtunkhwa project for FY2025-26?",
+   "options": [
+    "Rs107 billion",
+    "Rs157 billion",
+    "Rs207 billion",
+    "Rs57 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "The correct option is Rs157 billion. The other options do not match the reported record for KP budget FY26.",
+   "category": "pakistan-economy",
+   "topic": "KP budget FY26",
+   "event_date": "2025-06-23",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/trends/budget-2025-26/5",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-909",
+   "record_type": "mcq",
+   "question": "The Hague NATO summit of June 2025 was the first summit for which secretary general?",
+   "options": [
+    "Jens Stoltenberg",
+    "Mark Rutte",
+    "Anders Fogh Rasmussen",
+    "Jaap de Hoop Scheffer"
+   ],
+   "answer_index": 1,
+   "explanation": "Rutte, a former Dutch prime minister, hosted in his home city.",
+   "category": "summits-and-conferences",
+   "topic": "NATO summit",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-24",
+   "publication_date": "2025-06-24",
+   "source_url": "https://en.wikipedia.org/wiki/2025_The_Hague_NATO_summit",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mark Rutte"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-915",
+   "record_type": "mcq",
+   "question": "Who co-chaired the Pakistan-UAE Joint Ministerial Commission for the UAE in June 2025?",
+   "options": [
+    "Sheikh Abdullah bin Zayed Al Nahyan",
+    "Mohamed bin Zayed Al Nahyan",
+    "Khaled bin Mohamed Al Nahyan",
+    "Anwar Gargash"
+   ],
+   "answer_index": 0,
+   "explanation": "Ishaq Dar co-chaired for Pakistan.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-UAE relations",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-24",
+   "publication_date": "2025-06-24",
+   "source_url": "https://www.pakistantoday.com.pk/2025/06/25/pakistan-uae-sign-mou-on-mutual-exemption-of-entry-visa-requirements",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ishaq Dar"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-925",
+   "record_type": "mcq",
+   "question": "By how many wickets did England beat India at Headingley in June 2025?",
+   "options": [
+    "6 wickets",
+    "3 wickets",
+    "4 wickets",
+    "5 wickets"
+   ],
+   "answer_index": 3,
+   "explanation": "The correct option is 5 wickets. The other options do not match the reported record for England-India Headingley Test.",
+   "category": "sports-current-affairs",
+   "topic": "England-India Headingley Test",
+   "event_date": "2025-06-24",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.cricinfo.com/series/india-in-england-2025-1445348/england-vs-india-1st-test-1448349/match-report",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
    "id": "ca-mcq-2025-06-508",
    "record_type": "mcq",
    "question": "Shubhanshu Shukla, launched on Axiom Mission 4 on 25 June 2025, became the first Indian astronaut to do what?",
@@ -912,6 +1159,80 @@
     "Shubhanshu Shukla",
     "Peggy Whitson"
    ]
+  },
+  {
+   "id": "ca-mcq-2025-06-913",
+   "record_type": "mcq",
+   "question": "Who chaired the National Assembly session that passed the Finance Bill 2025 on 26 June?",
+   "options": [
+    "Yousaf Raza Gilani",
+    "Ayaz Sadiq",
+    "Asad Qaiser",
+    "Raja Pervaiz Ashraf"
+   ],
+   "answer_index": 1,
+   "explanation": "Speaker Ayaz Sadiq presided over the clause-by-clause vote.",
+   "category": "pakistan-current-affairs",
+   "topic": "Parliament and legislation",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-26",
+   "publication_date": "2025-06-26",
+   "source_url": "https://tribune.com.pk/story/2552813/budget-2025-26-sails-through-na-with-sweeping-tax-reforms",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ayaz Sadiq"
+   ],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-926",
+   "record_type": "mcq",
+   "question": "Which two countries mediated the DR Congo-Rwanda peace agreement signed in June 2025?",
+   "options": [
+    "France and Belgium",
+    "The United States and Qatar",
+    "China and Russia",
+    "The United Kingdom and Canada"
+   ],
+   "answer_index": 1,
+   "explanation": "The correct option is The United States and Qatar. The other options do not match the reported record for DR Congo-Rwanda peace agreement.",
+   "category": "international-relations",
+   "topic": "DR Congo-Rwanda peace agreement",
+   "event_date": "2025-06-27",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/news/2025/6/27/dr-congo-and-rwanda-sign-peace-deal-in-turning-point-after-years-of-war",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
+  },
+  {
+   "id": "ca-mcq-2025-06-927",
+   "record_type": "mcq",
+   "question": "By what majority did the US Supreme Court decide the universal-injunctions case in June 2025?",
+   "options": [
+    "6-3",
+    "7-2",
+    "8-1",
+    "5-4"
+   ],
+   "answer_index": 0,
+   "explanation": "The correct option is 6-3. The other options do not match the reported record for US Supreme Court universal injunctions.",
+   "category": "international-current-affairs",
+   "topic": "US Supreme Court universal injunctions",
+   "event_date": "2025-06-27",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://archive.org/details/BBCNEWS_20250628_030000_BBC_News",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
   },
   {
    "id": "ca-mcq-2025-06-509",
@@ -986,80 +1307,100 @@
    "personalities": []
   },
   {
-   "id": "ca-mcq-2025-06-512",
+   "id": "ca-mcq-2025-06-916",
    "record_type": "mcq",
-   "question": "Which Pakistan player was named Young Player of the Tournament at the 2025 FIH Hockey Nations Cup?",
+   "question": "Pakistan's goods exports in June 2025 were about what?",
    "options": [
-    "Zikriya Hayat",
-    "Abdul Hannan Shahid",
-    "Sufyan Khan",
-    "Afraz"
-   ],
-   "answer_index": 2,
-   "explanation": "Sufyan Khan scored a late consolation goal in the final and earned the young player award, while New Zealand's Nick Woods was player of the tournament.",
-   "category": "sports-current-affairs",
-   "topic": "FIH Hockey Nations Cup 2025",
-   "event_date": "2025-06-21",
-   "publication_date": "2025-06-22",
-   "month": 6,
-   "year": 2025,
-   "source_url": "https://www.nation.com.pk/22-Jun-2025/dominant-new-zealand-down-pakistan-to-clinch-fih-nations-hockey-cup",
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": [
-    "Sufyan Khan"
-   ]
-  },
-  {
-   "id": "ca-mcq-2025-06-513",
-   "record_type": "mcq",
-   "question": "Who was named NBA Finals Most Valuable Player after Game 7 on 22 June 2025?",
-   "options": [
-    "Tyrese Haliburton",
-    "Shai Gilgeous-Alexander",
-    "Jalen Williams",
-    "Pascal Siakam"
+    "$2.43 billion",
+    "$2.60 billion",
+    "$4.99 billion",
+    "$5.48 billion"
    ],
    "answer_index": 1,
-   "explanation": "Gilgeous-Alexander scored 29 points with 12 assists in the deciding game to cap his league MVP season with the Finals MVP award.",
-   "category": "sports-current-affairs",
-   "topic": "NBA Finals 2025",
-   "event_date": "2025-06-22",
-   "publication_date": "2025-06-23",
+   "explanation": "Exports rose about 7 percent year-on-year in June.",
+   "category": "pakistan-economy",
+   "topic": "Trade",
    "month": 6,
    "year": 2025,
-   "source_url": "https://www.skysports.com/basketball/news/36244/13387294/nba-finals-oklahoma-city-thunder-cap-incredible-season-by-beating-indiana-pacers-in-game-7-to-win-title",
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
    "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": [
-    "Shai Gilgeous-Alexander"
-   ]
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
   },
   {
-   "id": "ca-mcq-2025-06-514",
+   "id": "ca-mcq-2025-06-917",
    "record_type": "mcq",
-   "question": "Which two governments co-hosted the UN Ocean Conference held in Nice from 9 to 13 June 2025?",
+   "question": "Pakistan's goods imports in June 2025 were about what?",
    "options": [
-    "France and Costa Rica",
-    "France and Brazil",
-    "Costa Rica and Portugal",
-    "Spain and France"
+    "$2.60 billion",
+    "$3.41 billion",
+    "$4.99 billion",
+    "$5.48 billion"
    ],
-   "answer_index": 0,
-   "explanation": "The conference was co-hosted by France and Costa Rica and drew 55 heads of state and government and about 15,000 participants.",
-   "category": "summits-and-conferences",
-   "topic": "UN Ocean Conference Nice 2025",
-   "event_date": "2025-06-13",
-   "publication_date": "2025-06-13",
+   "answer_index": 2,
+   "explanation": "Imports fell month-on-month but were higher than a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "Trade",
    "month": 6,
    "year": 2025,
-   "source_url": "https://www.un.org/en/desa-en/UNOC3-delivers-unified-call-to-action",
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakJun25.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-918",
+   "record_type": "mcq",
+   "question": "Pakistan's primary surplus in July-April FY25 reached what share of GDP?",
+   "options": [
+    "1.5 percent",
+    "3.2 percent",
+    "4.5 percent",
+    "5.0 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "The fiscal deficit narrowed to 3.2 percent of GDP in the same period.",
+   "category": "pakistan-economy",
+   "topic": "Fiscal policy",
+   "month": 6,
+   "year": 2025,
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "source_url": "https://www.finance.gov.pk/economic/economic_outlook_june2025.pdf",
    "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
-   "source_note": "",
-   "personalities": []
+   "personalities": [],
+   "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-929",
+   "record_type": "mcq",
+   "question": "By how much did Pakistan's large-scale manufacturing output change cumulatively in July-May FY25?",
+   "options": [
+    "It fell 3.2 percent",
+    "It fell 1.2 percent",
+    "It rose 0.9 percent",
+    "It rose 2.3 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "The correct option is It fell 1.2 percent. The other options do not match the reported record for Pakistan LSM FY25.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan LSM FY25",
+   "event_date": "2025-06-30",
+   "publication_date": "2026-12-14",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.finance.gov.pk/economic/economic_outlook_july2025.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; fact checked against cited source."
   }
  ]
 }

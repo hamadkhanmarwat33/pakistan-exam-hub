@@ -283,6 +283,104 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-05-501",
+   "record_type": "article",
+   "headline": "Arbitration court backs limits on Indian pondage under Indus Waters Treaty",
+   "summary": "The Permanent Court of Arbitration issued a supplemental award on 15 May 2026 on maximum pondage for Indian run-of-river projects on the western rivers. Pakistan welcomed the ruling as affirming substantive limits on India's water-control capability, while India rejected the tribunal.",
+   "explanation": "The award arose from design disputes over the Ratle and Kishenganga hydroelectric projects and builds on the court's August 2025 award on general interpretation of the 1960 treaty.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The supplemental award held that pondage for a run-of-river plant must be justified by real project needs, expected operation, site hydrology, hydraulic conditions and power-system requirements. Pakistan said India cannot justify increased pondage through imagined capacity or artificial load curves, and must supply enough information for treaty compliance to be assessed. India rejected the decision, calling the tribunal illegally constituted."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The western rivers - the Indus, Jhelum and Chenab - are allocated primarily to Pakistan under the Indus Waters Treaty and are vital for its agriculture and economy. The ruling strengthens Pakistan's legal position in the long-running dispute, even as India disputes the process."
+    }
+   ],
+   "key_facts": [
+    "Supplemental award issued on 15 May 2026",
+    "Disputes concern Ratle and Kishenganga projects",
+    "Pondage must be justified by real project needs and hydrology",
+    "Pakistan welcomed the award; India rejected the tribunal",
+    "Builds on the 8 August 2025 general interpretation award"
+   ],
+   "exam_relevance": "Indus Waters Treaty developments are a recurring Pakistan-India topic in competitive examinations.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-India",
+   "topic": "Indus Waters Treaty arbitration",
+   "event_date": "2026-05-15",
+   "publication_date": "2026-05-17",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://tribune.com.pk/story/2608740/pakistan-wins-hague-ruling-in-iwt-row",
+   "source_links": [
+    {
+     "title": "Pakistan wins Hague ruling in IWT row",
+     "url": "https://tribune.com.pk/story/2608740/pakistan-wins-hague-ruling-in-iwt-row"
+    },
+    {
+     "title": "Pakistan Hails Arbitration Decision in IWT Proceedings",
+     "url": "https://thestandard.com.pk/pakistan-hails-arbitration-decision-in-iwt-proceedings/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2026-05-502",
+   "record_type": "article",
+   "headline": "India's May 2026 state elections redraw the political map",
+   "summary": "Results counted on 4 May 2026 for four Indian states and Puducherry saw the BJP win West Bengal, Vijay's TVK emerge largest in Tamil Nadu, and the Congress-led UDF return to power in Kerala. The BJP-led NDA retained Assam and Puducherry.",
+   "explanation": "Three opposition-ruled states changed hands in a single counting day, reshaping India's state-level politics ahead of future national contests.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "In West Bengal the BJP won 207 of 294 seats, ending 15 years of Trinamool Congress rule. In Tamil Nadu, Tamilaga Vettri Kazhagam won 108 of 234 seats on its debut, short of the 118 majority mark. Kerala's Congress-led United Democratic Front won 102 of 140 seats, while Assam's NDA won 102 of 126 seats for a third straight term."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The results ended the Left's last state government in Kerala, broke the DMK-AIADMK pattern in Tamil Nadu and gave the BJP its first West Bengal government, with consequences for centre-state relations and national party strategy."
+    }
+   ],
+   "key_facts": [
+    "Counting held on 4 May 2026",
+    "BJP won 207 seats in West Bengal",
+    "TVK won 108 seats in Tamil Nadu",
+    "UDF won 102 seats in Kerala",
+    "NDA won 102 seats in Assam"
+   ],
+   "exam_relevance": "Indian state election outcomes are frequently tested in South Asia current affairs.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "topic": "India state elections 2026",
+   "event_date": "2026-05-04",
+   "publication_date": "2026-05-05",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://scroll.in/latest/1092607/assembly-poll-results-change-of-guard-in-three-opposition-ruled-states-bjp-retains-assam",
+   "source_links": [
+    {
+     "title": "Assembly election results: change of guard in three states",
+     "url": "https://scroll.in/latest/1092607/assembly-poll-results-change-of-guard-in-three-opposition-ruled-states-bjp-retains-assam"
+    },
+    {
+     "title": "Assembly Results 2026: BJP Storms Bengal, Vijay Shocks Tamil Nadu",
+     "url": "https://frontline.thehindu.com/the-nation/assembly-results-bjp-vijay-udf-surge/article70937836.ece"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "C. Joseph Vijay"
+   ]
   }
  ]
 }

@@ -220,6 +220,103 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-02-501",
+   "record_type": "article",
+   "headline": "Board of Peace holds inaugural meeting in Washington as Pakistan urges end to Gaza ceasefire violations",
+   "summary": "The US-led Board of Peace met for the first time in Washington on 19 February 2026, with participating countries pledging $7 billion for Gaza reconstruction and the United States announcing a further $10 billion contribution. Prime Minister Shehbaz Sharif called for ceasefire violations to end and for a credible path to Palestinian self-determination.",
+   "explanation": "Pakistan attended as a member of the new body while stressing Palestinian control over their land and future, in line with UN Security Council resolutions.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "President Donald Trump chaired the inaugural session at the Donald J. Trump Institute of Peace. He announced $7 billion in initial pledges from participating countries, a $10 billion US contribution, $2 billion from the United Nations for humanitarian assistance and a FIFA effort to raise $75 million for football projects in Gaza. Prime Minister Shehbaz Sharif told the meeting that ending ceasefire violations was essential to preserve life and advance reconstruction."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The meeting tested whether the Board of Peace could move from pledges to reconstruction and a stabilisation force in Gaza. For Pakistan, participation placed it inside a US-led diplomatic initiative while it continued to call publicly for an independent, sovereign and contiguous Palestinian state."
+    }
+   ],
+   "key_facts": [
+    "The inaugural Board of Peace meeting was held in Washington on 19 February 2026.",
+    "Participating countries pledged $7 billion towards Gaza reconstruction.",
+    "The United States announced a $10 billion contribution to the board.",
+    "Shehbaz Sharif called for an end to Gaza ceasefire violations and a credible pathway to Palestinian self-determination."
+   ],
+   "exam_relevance": "The meeting is important for questions on Pakistan's foreign policy, Gaza diplomacy and new multilateral peace mechanisms.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "Board of Peace inaugural meeting",
+   "event_date": "2026-02-19",
+   "publication_date": "2026-02-19",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/",
+   "source_links": [
+    {
+     "title": "At Board of Peace meeting, Pakistan PM urges end to Gaza ceasefire violations",
+     "url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/"
+    },
+    {
+     "title": "PM Shehbaz arrives in Washington for inaugural Gaza Board of Peace Summit",
+     "url": "https://minutemirror.com.pk/pm-shehbaz-arrives-in-washington-for-inaugural-gaza-board-of-peace-summit-508095/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "ca-2026-02-502",
+   "record_type": "article",
+   "headline": "Pakistan strikes targets in Afghanistan as UNAMA reports civilian casualties",
+   "summary": "Pakistan carried out overnight airstrikes inside Afghanistan late on 21 February 2026, saying it had hit seven militant camps and hideouts in response to suicide bombings in Pakistan. The UN Assistance Mission in Afghanistan reported credible accounts of at least 13 civilians killed and seven injured in Nangarhar, while Afghan officials gave a higher civilian toll and Pakistan said more than 80 militants were killed.",
+   "explanation": "The disputed casualty figures and competing accounts of the targets marked a sharp escalation in Pakistan-Afghanistan tensions days before wider fighting later in February.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan said intelligence-based strikes targeted camps linked to the Tehreek-i-Taliban Pakistan and an Islamic State affiliate along the border region. UNAMA said strikes in Behsud and Khogyani districts of Nangarhar killed at least 13 civilians and injured seven, and that strikes in Barmal and Urgun districts of Paktika damaged a madrassa, a mosque and a vacant house. Taliban officials said homes were hit and at least 18 people were killed."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The strikes showed how attacks inside Pakistan, including in Islamabad, Bajaur and Bannu, were driving cross-border military action. The differing casualty claims also underlined the difficulty of verifying events in border districts and the risk of further escalation between Islamabad and Kabul."
+    }
+   ],
+   "key_facts": [
+    "Pakistani airstrikes took place late on 21 February and into 22 February 2026.",
+    "Islamabad said seven militant camps and hideouts were targeted.",
+    "UNAMA reported at least 13 civilians killed and seven injured in Nangarhar.",
+    "Afghan officials reported at least 18 deaths, while a Pakistani security source claimed more than 80 militants were killed."
+   ],
+   "exam_relevance": "The episode is central to Pakistan-Afghanistan relations, counterterrorism policy and civilian-protection questions in current affairs.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "topic": "Pakistan airstrikes in Afghanistan February 2026",
+   "event_date": "2026-02-21",
+   "publication_date": "2026-02-23",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf",
+   "source_links": [
+    {
+     "title": "UNAMA statement on civilian casualties",
+     "url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf"
+    },
+    {
+     "title": "Pakistan air strikes kill 18 in Afghanistan",
+     "url": "https://www.thedailystar.net/news/asia/news/militant-targets-pakistan-air-strikes-kill-18-afghanistan-4112621"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

@@ -209,6 +209,103 @@
     }
    ],
    "topic": "United States Signs $95 Billion Aid Package for Ukraine, Israel and Taiwan"
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2024-04-05",
+   "exam_relevance": "Tests knowledge of the Vienna Convention, diplomatic immunity and the role of the International Court of Justice.",
+   "explanation": "The raid on a diplomatic mission, and Mexico's decision to sever ties and seek an ICJ ruling, made the episode a major test of the Vienna Convention rules protecting embassies.",
+   "headline": "Ecuador Raids Mexican Embassy in Quito, Mexico Severs Ties",
+   "id": "ca-2024-04-501",
+   "key_facts": [
+    "Ecuadorian forces entered Mexico's Quito embassy on 5 April 2024",
+    "Former vice president Jorge Glas was arrested inside the mission",
+    "Mexico severed diplomatic relations with Ecuador",
+    "Mexico sought International Court of Justice proceedings on 11 April 2024"
+   ],
+   "month": 4,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jorge Glas"
+   ],
+   "publication_date": "2024-04-07",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "On 5 April 2024, Ecuadorian police and security forces entered the Mexican embassy in Quito and arrested former Ecuadorian vice president Jorge Glas, who had been living in the mission after seeking asylum. Mexico responded by severing diplomatic relations with Ecuador and withdrawing its diplomats.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Mexico said the raid violated the Vienna Convention on Diplomatic Relations, which makes embassy premises inviolable, and on 11 April 2024 it asked the International Court of Justice to take up the case. The dispute raised wider questions about asylum in embassies and the protection of diplomatic missions.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Mexico withdraws diplomats from its embassy in Ecuador after raid",
+     "url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid"
+    },
+    {
+     "title": "Mexico statement on protection of diplomats (UN)",
+     "url": "https://www.un.org/en/ga/sixth/79/protection_of_diplomats/mexico_e.pdf"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.aljazeera.com/news/2024/4/7/mexico-withdraws-diplomats-from-its-embassy-in-ecuador-after-raid",
+   "subcategory": "Bilateral Relations",
+   "subject_slug": "current-affairs",
+   "summary": "Ecuadorian security forces entered Mexico's embassy in Quito on 5 April 2024 and arrested former vice president Jorge Glas, who had been sheltering there. Mexico broke diplomatic relations and later took the dispute to the International Court of Justice.",
+   "topic": "Ecuador-Mexico embassy raid",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2024-04-18",
+   "exam_relevance": "Tests understanding of UN membership procedure and the Security Council veto.",
+   "explanation": "The vote left Palestine as a non-member observer state and highlighted the Security Council veto power in UN membership decisions.",
+   "headline": "United States Vetoes Palestine's Bid for Full UN Membership",
+   "id": "ca-2024-04-502",
+   "key_facts": [
+    "Vote held on 18 April 2024 on an Algerian-proposed draft resolution",
+    "Result was 12 in favour, 1 against and 2 abstentions",
+    "The United States cast the veto",
+    "The United Kingdom and Switzerland abstained",
+    "Palestine remained a non-member observer state"
+   ],
+   "month": 4,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-18",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Algeria proposed a draft resolution recommending that the General Assembly admit the State of Palestine to membership of the United Nations. In the Security Council vote on 18 April 2024, 12 members supported it, the United States voted against, and the United Kingdom and Switzerland abstained, so the veto prevented adoption.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Palestine remained a non-member observer state rather than a full member. The United States argued that Palestinian statehood should come through direct negotiations, while supporters of the bid said full membership was overdue.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "UN Security Council special report letter",
+     "url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf"
+    },
+    {
+     "title": "Palestinian bid for UN membership set for Security Council vote",
+     "url": "https://www.aljazeera.com/news/2024/4/18/palestinian-bid-for-un-membership-set-for-security-council-vote"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.un.org/pga/wp-content/uploads/sites/108/2024/04/240423-PSC-letter-to-PGA-Special-Report-UNSC-9609th-mtg.pdf",
+   "subcategory": "UN Security Council",
+   "subject_slug": "current-affairs",
+   "summary": "The UN Security Council voted on 18 April 2024 on a draft resolution recommending admission of the State of Palestine to UN membership. Twelve members voted in favour, but a United States veto blocked the bid, with the United Kingdom and Switzerland abstaining.",
+   "topic": "Palestine UN membership vote",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
   }
  ]
 }

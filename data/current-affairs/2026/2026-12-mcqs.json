@@ -766,6 +766,356 @@
    "topic": "Honhaar programme province 2026",
    "verification_status": "L3_NEEDS_REVIEW",
    "year": 2026
+  },
+  {
+   "id": "ca-mcq-2026-12-501",
+   "record_type": "mcq",
+   "question": "Who was named CAF Women's Player of the Year at the 2026 awards in Lagos on 2 December?",
+   "options": [
+    "Barbra Banda",
+    "Temwa Chawinga",
+    "Tabitha Chawinga",
+    "Hanane Ait El Haj"
+   ],
+   "answer_index": 1,
+   "explanation": "Malawi forward Temwa Chawinga won after finishing as top scorer at the Women's Africa Cup of Nations with five goals.",
+   "category": "awards-and-honours",
+   "topic": "CAF Awards 2026",
+   "event_date": "2026-12-02",
+   "publication_date": "2026-12-02",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://aa.com.tr/en/sports/morocco-dominate-2026-caf-awards-as-hakimi-named-african-player-of-the-year/4146041",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Temwa Chawinga"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-12-502",
+   "record_type": "mcq",
+   "question": "Who finished second in The Gambia's December 2026 presidential election?",
+   "options": [
+    "Talib Ahmed Bensouda",
+    "Almameh Gibba",
+    "Ousainou Darboe",
+    "Lamin J. Dabo"
+   ],
+   "answer_index": 2,
+   "explanation": "Ousainou Darboe of the United Democratic Party received 272,222 votes, about 34 percent, behind Adama Barrow.",
+   "category": "international-current-affairs",
+   "topic": "Gambia presidential election",
+   "event_date": "2026-12-06",
+   "publication_date": "2026-12-06",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.trtworld.com/article/b13142b29704",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Ousainou Darboe",
+    "Adama Barrow"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-12-503",
+   "record_type": "mcq",
+   "question": "How many banks and digital wallets were named as supporting Apple Pay at its Pakistan launch on 8 December 2026?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Eight"
+   ],
+   "answer_index": 2,
+   "explanation": "The first providers were UBL, Allied Bank, Meezan Bank, Faysal Bank, JazzCash and Easypaisa.",
+   "category": "science-and-technology",
+   "topic": "Apple Pay Pakistan launch",
+   "event_date": "2026-12-08",
+   "publication_date": "2026-12-08",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2049858",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-504",
+   "record_type": "mcq",
+   "question": "By what vote did the US Federal Open Market Committee approve its 9 December 2026 rate increase?",
+   "options": [
+    "9-3",
+    "10-2",
+    "11-1",
+    "12-0"
+   ],
+   "answer_index": 3,
+   "explanation": "The committee voted unanimously to raise the target range by a quarter percentage point.",
+   "category": "international-economy",
+   "topic": "Federal Reserve rate decision",
+   "event_date": "2026-12-09",
+   "publication_date": "2026-12-09",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-505",
+   "record_type": "mcq",
+   "question": "In which city was the 2026 Nobel Peace Prize presented on 10 December?",
+   "options": [
+    "Stockholm",
+    "Oslo",
+    "Copenhagen",
+    "Helsinki"
+   ],
+   "answer_index": 1,
+   "explanation": "Navi Pillay received the Peace Prize at Oslo City Hall, while the other Nobel Prizes were presented in Stockholm.",
+   "category": "awards-and-honours",
+   "topic": "Nobel Prize ceremonies 2026",
+   "event_date": "2026-12-10",
+   "publication_date": "2026-12-10",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.nobelprize.org/nobel-prize-award-ceremonies/?gallery_style=page",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Navi Pillay"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-12-506",
+   "record_type": "mcq",
+   "question": "Where did the 21st G20 Leaders' Summit open on 14 December 2026?",
+   "options": [
+    "Trump National Doral Miami",
+    "Mar-a-Lago, Palm Beach",
+    "Miami Beach Convention Center",
+    "Orlando"
+   ],
+   "answer_index": 0,
+   "explanation": "Leaders gathered at Trump National Doral Miami for the two-day summit hosted by the United States.",
+   "category": "summits-and-conferences",
+   "topic": "G20 Miami summit",
+   "event_date": "2026-12-14",
+   "publication_date": "2026-12-14",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://strictlyfactual.com/news/eu-leaders-meet-xi-jinping-as-21st-g20-summit-opens-in-miami/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-507",
+   "record_type": "mcq",
+   "question": "Belgium's collapsed coalition had been trying to agree savings of about how much by 2029?",
+   "options": [
+    "2 billion euros",
+    "5 billion euros",
+    "10 billion euros",
+    "20 billion euros"
+   ],
+   "answer_index": 2,
+   "explanation": "The five parties disagreed over measures to reduce the deficit by about 10 billion euros by 2029, prompting the government's resignation on 12 December.",
+   "category": "international-current-affairs",
+   "topic": "Belgian government resignation",
+   "event_date": "2026-12-12",
+   "publication_date": "2026-12-12",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.moneycontrol.com/world/belgian-king-accepts-pm-bart-de-wever-s-resignation-after-budget-deadlock-article-14102430.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-508",
+   "record_type": "mcq",
+   "question": "Through what date did the US stopgap bill signed on 12 December 2026 fund most federal agencies?",
+   "options": [
+    "31 January 2027",
+    "19 March 2027",
+    "30 June 2027",
+    "30 September 2027"
+   ],
+   "answer_index": 1,
+   "explanation": "The continuing resolution largely maintained existing funding levels until 19 March 2027, with full-year funding for a few areas.",
+   "category": "international-current-affairs",
+   "topic": "US stopgap funding",
+   "event_date": "2026-12-12",
+   "publication_date": "2026-12-12",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-509",
+   "record_type": "mcq",
+   "question": "Who scored an unbeaten 86 for India Under-19 women against Pakistan in the Asia Cup match in Dubai on 13 December 2026?",
+   "options": [
+    "Achsah Parmar",
+    "Bhavika Ahire",
+    "Uma Kashvi",
+    "Ravail Farhan"
+   ],
+   "answer_index": 1,
+   "explanation": "Captain Bhavika Ahire's unbeaten 86 helped India post 188 for four and win by 99 runs.",
+   "category": "sports-current-affairs",
+   "topic": "Women's U19 Asia Cup",
+   "event_date": "2026-12-13",
+   "publication_date": "2026-12-13",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://sportstar.thehindu.com/cricket/womens-cricket/india-vs-pakistan-live-score-highlights-womens-u19-asia-cup-2026-match-today/article71810267.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Bhavika Ahire"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-12-510",
+   "record_type": "mcq",
+   "question": "How many medals did Pakistan win at the Asian MMA Championships in Dushanbe in December 2026?",
+   "options": [
+    "Five",
+    "Six",
+    "Seven",
+    "Nine"
+   ],
+   "answer_index": 2,
+   "explanation": "Pakistan won three gold, three silver and one bronze medal. Twin sisters Maliha Ali and Manisha Ali were among the gold medallists.",
+   "category": "sports-current-affairs",
+   "topic": "Asian MMA Championships",
+   "event_date": "2026-12-10",
+   "publication_date": "2026-12-12",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.pakistantoday.com.pk/2026/12/12/pakistan-fighters-strike-gold-with-seven-medal-haul-at-asian-mma-championships",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-511",
+   "record_type": "mcq",
+   "question": "How many passenger cars were sold in Pakistan in November 2026, according to PAMA data reported on 13 December?",
+   "options": [
+    "9,926",
+    "11,709",
+    "12,408",
+    "21,635"
+   ],
+   "answer_index": 1,
+   "explanation": "Sales fell 5.6 percent year on year and sharply from October, which PAMA linked partly to uncertainty over the delayed auto policy.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan car sales",
+   "event_date": "2026-12-12",
+   "publication_date": "2026-12-13",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2050879",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-512",
+   "record_type": "mcq",
+   "question": "Under Punjab's December 2026 rubber-dam plan, how many of the 20 proposed dams were planned for the Jhelum River?",
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "answer_index": 2,
+   "explanation": "The plan proposed six dams on the Jhelum, four on the Chenab and five each on the Ravi and Sutlej.",
+   "category": "climate-and-environment",
+   "topic": "Punjab rubber dams",
+   "event_date": "2026-12-13",
+   "publication_date": "2026-12-13",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.urdupoint.com/en/pakistan/decision-taken-to-construct-20-modern-rubber-2310681.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-12-513",
+   "record_type": "mcq",
+   "question": "Former Canadian prime minister Paul Martin, who died on 13 December 2026, helped launch the G20 in which year?",
+   "options": [
+    "1997",
+    "1999",
+    "2001",
+    "2008"
+   ],
+   "answer_index": 1,
+   "explanation": "Martin helped establish the G20 finance forum in 1999 and served as its first chair. He died aged 88.",
+   "category": "international-current-affairs",
+   "topic": "Paul Martin death",
+   "event_date": "2026-12-13",
+   "publication_date": "2026-12-13",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.cnn.com/2026/12/13/americas/paul-martin-canada-obit-intl-hnk?cid=external-feeds_iluminar_meta",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Paul Martin"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-12-514",
+   "record_type": "mcq",
+   "question": "Pakistan announced urgent humanitarian aid on 13 December 2026 for the Maldives after which cyclone?",
+   "options": [
+    "Cyclone Kaani",
+    "Cyclone Remal",
+    "Cyclone Mocha",
+    "Cyclone Tej"
+   ],
+   "answer_index": 0,
+   "explanation": "Prime Minister Shehbaz Sharif said Pakistan was urgently dispatching assistance after Cyclone Kaani devastated parts of the Maldives.",
+   "category": "foreign-policy",
+   "topic": "Pakistan aid to Maldives",
+   "event_date": "2026-12-13",
+   "publication_date": "2026-12-13",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.urdupoint.com/en/world/pm-extends-sympathies-to-president-of-maldive-2311046.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Mohamed Muizzu"
+   ]
   }
  ]
 }

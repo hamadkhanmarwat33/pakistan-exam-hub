@@ -208,6 +208,102 @@
     }
    ],
    "topic": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs"
+  },
+  {
+   "id": "ca-2024-01-501",
+   "record_type": "article",
+   "headline": "Kerman Bombings Kill Scores at Soleimani Commemoration in Iran",
+   "summary": "Two explosions struck a commemoration for Qassem Soleimani in the Iranian city of Kerman on 3 January 2024, killing more than 80 people and injuring over 200. Islamic State claimed responsibility for the attack, described as Iran's deadliest in decades.",
+   "explanation": "On 3 January 2024, dual bombings hit crowds gathered in Kerman for the fourth anniversary of the killing of Islamic Revolutionary Guards Corps Quds Force commander Qassem Soleimani. More than 80 people were killed and more than 200 injured. Islamic State claimed the attack, which came amid rising regional tensions linked to the Gaza war.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Suicide bombers detonated explosives in the crowd at the commemoration ceremony in Kerman, in south-eastern Iran. Reports put the toll at over 80 dead and more than 200 wounded, and Islamic State later claimed responsibility."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The attack showed Islamic State's continued ability to strike inside Iran despite years of pressure on the group. It also added to a volatile month in which Iran later struck targets in Iraq, Syria and Pakistan."
+    }
+   ],
+   "key_facts": [
+    "Date: 3 January 2024",
+    "Place: Kerman, Iran",
+    "Occasion: commemoration for Qassem Soleimani",
+    "Toll: more than 80 killed and over 200 injured",
+    "Islamic State claimed responsibility"
+   ],
+   "exam_relevance": "Useful for questions on Islamic State activity, Iran's internal security and Middle East escalation in early 2024.",
+   "category": "international-current-affairs",
+   "subcategory": "Conflicts",
+   "topic": "Kerman bombings",
+   "event_date": "2024-01-03",
+   "publication_date": "2024-01-05",
+   "month": 1,
+   "year": 2024,
+   "source_url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31",
+   "source_links": [
+    {
+     "title": "International Crisis Group CrisisWatch",
+     "url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31"
+    },
+    {
+     "title": "JINSA January 2024 Iran summary",
+     "url": "https://jinsa.org/wp-content/uploads/2024/02/Iran-Summary-%E2%80%93-January-2024-V2.pdf"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2024-01-502",
+   "record_type": "article",
+   "headline": "Western Donors Pause UNRWA Funding After Allegations Against Staff",
+   "summary": "Several Western donor countries paused funding to UNRWA in late January 2024 after Israel alleged that some agency employees took part in the 7 October 2023 attacks. UNRWA dismissed several staff and opened an investigation, while UN leaders warned that aid to Palestinians in Gaza was at risk.",
+   "explanation": "UNRWA said on 26 January 2024 that it had terminated the contracts of several employees and launched an investigation after receiving information from Israel about alleged involvement in the 7 October attacks. The United States paused additional funding the same day, and other donors including Canada, Australia, the United Kingdom, Germany and Italy followed over the next day. UNRWA's commissioner-general warned that suspending funds threatened humanitarian work, especially in Gaza.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The United States said 12 employees may have been involved, according to the allegations it cited. By 27 January, at least nine countries had suspended or paused funding, while Ireland and Norway expressed continued support for the agency."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "UNRWA is the main UN agency assisting Palestinian refugees and a central aid channel in Gaza, so a funding pause had immediate humanitarian and diplomatic consequences. The episode also raised questions about donor oversight, staff vetting and the agency's future role."
+    }
+   ],
+   "key_facts": [
+    "UNRWA announced dismissals and an investigation on 26 January 2024",
+    "The US cited allegations involving 12 employees",
+    "At least nine countries paused funding by 27 January 2024",
+    "UN leaders warned Gaza aid could be scaled back",
+    "Ireland and Norway continued to support UNRWA"
+   ],
+   "exam_relevance": "Relevant to questions on the United Nations, humanitarian aid in Gaza and donor politics during the Israel-Hamas war.",
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "topic": "UNRWA funding pause",
+   "event_date": "2024-01-26",
+   "publication_date": "2024-01-27",
+   "month": 1,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations",
+   "source_links": [
+    {
+     "title": "Al Jazeera on UNRWA funding suspension",
+     "url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations"
+    },
+    {
+     "title": "WHRO on UN chief's call for continued aid",
+     "url": "https://www.whro.org/2024-01-26/u-n-chief-calls-for-continued-palestinian-aid-after-some-countries-halted-funding"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

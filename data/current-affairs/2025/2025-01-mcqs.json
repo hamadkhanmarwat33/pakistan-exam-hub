@@ -727,6 +727,355 @@
    "personalities": [],
    "difficulty": "Moderate",
    "source_note": "Researched via web search; fact checked against the linked source."
+  },
+  {
+   "answer_index": 1,
+   "category": "pakistan-current-affairs",
+   "event_date": "2025-01-29",
+   "explanation": "Pakistan was placed 12th among 145 countries assessed, with a PowerIndex score of 0.2513, while its air fleet strength was ranked seventh.",
+   "id": "ca-mcq-2025-01-501",
+   "month": 1,
+   "options": [
+    "9th",
+    "12th",
+    "15th",
+    "27th"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-29",
+   "question": "What was Pakistan's position in the 2025 Global Firepower Index reported in January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2525328/pakistan-ranked-among-top-15-global-military-powers",
+   "topic": "Global Firepower Index 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "pakistan-economy",
+   "event_date": "2025-01-31",
+   "explanation": "The benchmark closed January at 114,256 points, down 871 points over the month, after touching an intra-month high of 118,735.",
+   "id": "ca-mcq-2025-01-502",
+   "month": 1,
+   "options": [
+    "111,157 points",
+    "112,030 points",
+    "114,256 points",
+    "118,735 points"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-31",
+   "question": "At what level did the KSE-100 index close on 31 January 2025, ending the month lower?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.dawn.com/news/1889263",
+   "topic": "Pakistan Stock Exchange",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "international-current-affairs",
+   "event_date": "2025-01-27",
+   "explanation": "The Rwanda-backed M23 movement announced it had taken Goma, the largest city in eastern Congo, prompting the Congolese government to call the advance a declaration of war.",
+   "id": "ca-mcq-2025-01-503",
+   "month": 1,
+   "options": [
+    "M23",
+    "ADF",
+    "FDLR",
+    "Wazalendo"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-27",
+   "question": "Which rebel group claimed on 27 January 2025 that it had captured Goma in eastern Democratic Republic of Congo?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/news/international/congos-m23-rebels-say-they-have-taken-control-of-the-key-eastern-city-of-goma/article69145367.ece",
+   "topic": "Goma offensive",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-economy",
+   "event_date": "2025-01-24",
+   "explanation": "The central bank lifted its short-term rate from 0.25 to 0.5 percent, the highest since the 2008 global financial crisis, in an 8-1 vote.",
+   "id": "ca-mcq-2025-01-504",
+   "month": 1,
+   "options": [
+    "0.1 percent",
+    "0.25 percent",
+    "0.5 percent",
+    "1.0 percent"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Kazuo Ueda"
+   ],
+   "publication_date": "2025-01-24",
+   "question": "To what level did the Bank of Japan raise its policy rate on 24 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://srnnews.com/boj-likely-to-raise-rates-to-highest-in-17-years-signal-more-hikes/",
+   "topic": "Bank of Japan policy",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 3,
+   "category": "awards-and-honours",
+   "event_date": "2025-01-28",
+   "explanation": "India fast bowler Jasprit Bumrah took the top honour a day after also being named ICC Men's Test Cricketer of the Year, having claimed 71 Test wickets in 2024.",
+   "id": "ca-mcq-2025-01-505",
+   "month": 1,
+   "options": [
+    "Joe Root",
+    "Harry Brook",
+    "Travis Head",
+    "Jasprit Bumrah"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jasprit Bumrah"
+   ],
+   "publication_date": "2025-01-28",
+   "question": "Who won the Sir Garfield Sobers Trophy as ICC Men's Cricketer of the Year for 2024, announced on 28 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/sport/cricket/jasprit-bumrah-named-icc-mens-cricketer-of-2024-wins-sir-garifield-sobers-award/article69150767.ece",
+   "topic": "ICC Awards 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "awards-and-honours",
+   "event_date": "2025-01-05",
+   "explanation": "The Brutalist also won best director for Brady Corbet and best actor in a drama for Adrien Brody at the 82nd Golden Globes.",
+   "id": "ca-mcq-2025-01-506",
+   "month": 1,
+   "options": [
+    "Conclave",
+    "The Brutalist",
+    "Anora",
+    "Dune: Part Two"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Brady Corbet",
+    "Adrien Brody"
+   ],
+   "publication_date": "2025-01-06",
+   "question": "Which film won Best Motion Picture - Drama at the Golden Globe Awards on 5 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/1/6/the-brutalist-and-emilia-perez-win-top-film-awards-at-golden-globes?traffic_source=rss",
+   "topic": "Golden Globe Awards 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "international-economy",
+   "event_date": "2025-01-30",
+   "explanation": "The ECB lowered its three key rates by 25 basis points, taking the deposit facility rate to 2.75 percent with effect from 5 February 2025.",
+   "id": "ca-mcq-2025-01-507",
+   "month": 1,
+   "options": [
+    "2.75 percent",
+    "3.0 percent",
+    "3.15 percent",
+    "2.5 percent"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Christine Lagarde"
+   ],
+   "publication_date": "2025-01-30",
+   "question": "To what rate did the European Central Bank cut its deposit facility rate on 30 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://invezz.com/news/2025/01/30/ecb-lowers-key-interest-rates-by-25-basis-points-what-it-means-for-markets/",
+   "topic": "ECB monetary policy",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "awards-and-honours",
+   "event_date": "2025-01-23",
+   "explanation": "The Spanish-language musical led the field with 13 nominations, the most ever for a non-English-language film, ahead of Wicked and The Brutalist on 10 each.",
+   "id": "ca-mcq-2025-01-508",
+   "month": 1,
+   "options": [
+    "10",
+    "11",
+    "13",
+    "8"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-23",
+   "question": "How many Oscar nominations did Emilia Perez receive when the 2025 nominations were announced on 23 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/entertainment/movies/oscar-nominations-2025/article69131458.ece/amp/",
+   "topic": "Academy Award nominations",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "international-economy",
+   "event_date": "2025-01-17",
+   "explanation": "Gross domestic product rose 5.0 percent in 2024 to 134.9 trillion yuan, meeting Beijing's target of around 5 percent, with fourth-quarter growth of 5.4 percent.",
+   "id": "ca-mcq-2025-01-509",
+   "month": 1,
+   "options": [
+    "4.6 percent",
+    "5.0 percent",
+    "5.2 percent",
+    "5.4 percent"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-17",
+   "question": "By how much did China's economy grow in 2024, according to official data released on 17 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://english.www.gov.cn/archive/statistics/202501/17/content_WS6789bfcec6d0868f4e8eee31.html",
+   "topic": "China GDP 2024",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "important-appointments",
+   "event_date": "2025-01-20",
+   "explanation": "Senators confirmed Rubio unanimously on inauguration day, making him the first member of President Trump's second cabinet to be approved.",
+   "id": "ca-mcq-2025-01-510",
+   "month": 1,
+   "options": [
+    "51-50",
+    "53-47",
+    "99-0",
+    "67-33"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Marco Rubio"
+   ],
+   "publication_date": "2025-01-20",
+   "question": "By what Senate vote was Marco Rubio confirmed as United States secretary of state on 20 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.govinfo.gov/content/pkg/CREC-2025-01-20/pdf/CREC-2025-01-20-dailydigest.pdf",
+   "topic": "US secretary of state",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-organizations",
+   "event_date": "2025-01-17",
+   "explanation": "Brazil announced Nigeria's formal admission as a partner country, joining Belarus, Bolivia, Cuba, Kazakhstan, Malaysia, Thailand, Uganda and Uzbekistan in that category.",
+   "id": "ca-mcq-2025-01-511",
+   "month": 1,
+   "options": [
+    "Seventh",
+    "Eighth",
+    "Ninth",
+    "Tenth"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-18",
+   "question": "Nigeria became which numbered partner country of BRICS when its admission was announced on 17 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://punchng.com/brazil-announces-nigerias-admission-as-brics-partner-country/",
+   "topic": "BRICS partner countries",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "important-appointments",
+   "event_date": "2025-01-07",
+   "explanation": "Professor Jane Naana Opoku-Agyemang took the oath alongside President John Dramani Mahama at Black Star Square in Accra.",
+   "id": "ca-mcq-2025-01-512",
+   "month": 1,
+   "options": [
+    "Jane Naana Opoku-Agyemang",
+    "Gertrude Torkornoo",
+    "Samira Bawumia",
+    "Nana Konadu Agyeman-Rawlings"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jane Naana Opoku-Agyemang"
+   ],
+   "publication_date": "2025-01-07",
+   "question": "Who became Ghana's first woman vice president when she was sworn in on 7 January 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/1/7/john-mahama-sworn-in-as-ghanas-president-promises-to-reset-the-country",
+   "topic": "Ghana vice president",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "climate-and-environment",
+   "event_date": "2025-01-07",
+   "explanation": "The USGS put the Tingri county quake at 7.1, while China's earthquake network recorded 6.8 for the same event near Mount Everest.",
+   "id": "ca-mcq-2025-01-513",
+   "month": 1,
+   "options": [
+    "6.4",
+    "6.8",
+    "7.1",
+    "7.7"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-07",
+   "question": "What magnitude did the United States Geological Survey assign to the 7 January 2025 Tibet earthquake?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/gallery/2025/1/7/at-least-126-killed-after-strong-earthquake-hits-chinas-tibet",
+   "topic": "Tibet earthquake magnitude",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-current-affairs",
+   "event_date": "2025-01-15",
+   "explanation": "The opening phase was set at 42 days, covering a halt in fighting, hostage and prisoner exchanges, and Israeli withdrawal from densely populated areas of Gaza.",
+   "id": "ca-mcq-2025-01-514",
+   "month": 1,
+   "options": [
+    "14 days",
+    "30 days",
+    "42 days",
+    "60 days"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-01-16",
+   "question": "How long was the first phase of the Gaza ceasefire announced on 15 January 2025 meant to last?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2522464/gaza-peace-in-sight-as-hamas-israel-sign-ceasefire-deal?amp=1",
+   "topic": "Gaza ceasefire phases",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
   }
  ]
 }

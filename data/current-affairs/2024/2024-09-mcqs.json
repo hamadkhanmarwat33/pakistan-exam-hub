@@ -665,6 +665,353 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched and written in own words from the linked source."
+  },
+  {
+   "id": "ca-mcq-2024-09-501",
+   "record_type": "mcq",
+   "question": "Under the Supreme Court (Practice and Procedure) Amendment Ordinance 2024, signed on 20 September, the committee that constitutes benches comprises:",
+   "options": [
+    "The chief justice, the next most senior judge and a judge nominated by the chief justice",
+    "The chief justice and two judges chosen by parliament",
+    "Three judges nominated by the president",
+    "The chief justice and the four senior-most judges"
+   ],
+   "answer_index": 0,
+   "explanation": "The ordinance also provided for cases to be heard in turn and for recordings and transcripts of hearings to be made public.",
+   "category": "pakistan-current-affairs",
+   "topic": "Supreme Court Practice and Procedure Ordinance",
+   "event_date": "2024-09-20",
+   "publication_date": "2024-09-20",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.arabnews.pk/node/2572131/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-502",
+   "record_type": "mcq",
+   "question": "Afghanistan sealed their first ODI series win over South Africa on 20 September 2024 by winning the second match in Sharjah by:",
+   "options": [
+    "6 wickets",
+    "42 runs",
+    "177 runs",
+    "2 wickets"
+   ],
+   "answer_index": 2,
+   "explanation": "Afghanistan made 311 for 4 and bowled South Africa out for 134, their biggest ODI win by runs at the time.",
+   "category": "sports-current-affairs",
+   "topic": "Afghanistan South Africa ODI series",
+   "event_date": "2024-09-20",
+   "publication_date": "2024-09-21",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://sportstar.thehindu.com/cricket/international/afg-vs-sa-2nd-odi-gurbaz-rashid-power-afghanistan-to-series-win-over-south-africa-in-sharjah-score-result/article68666617.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-503",
+   "record_type": "mcq",
+   "question": "India beat Bangladesh in the Chennai Test that ended on 22 September 2024 by:",
+   "options": [
+    "280 runs",
+    "113 runs",
+    "7 wickets",
+    "an innings and 32 runs"
+   ],
+   "answer_index": 0,
+   "explanation": "Ravichandran Ashwin followed a first-innings century with six wickets in Bangladesh's second innings as the visitors were bowled out for 234 chasing 515.",
+   "category": "sports-current-affairs",
+   "topic": "India Bangladesh Chennai Test",
+   "event_date": "2024-09-22",
+   "publication_date": "2024-09-22",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.dhakatribune.com/sport/cricket/359290/india-beat-bangladesh-by-280-runs-in-first-test",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Ravichandran Ashwin"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-09-504",
+   "record_type": "mcq",
+   "question": "Who won the Singapore Grand Prix on 22 September 2024, leading from pole to flag?",
+   "options": [
+    "Max Verstappen",
+    "Oscar Piastri",
+    "Charles Leclerc",
+    "Lando Norris"
+   ],
+   "answer_index": 3,
+   "explanation": "Norris finished about 21 seconds ahead of Verstappen for his third career win, with Piastri third for McLaren.",
+   "category": "sports-current-affairs",
+   "topic": "Singapore Grand Prix 2024",
+   "event_date": "2024-09-22",
+   "publication_date": "2024-09-22",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/amp/sports/2024/9/22/lando-norris-wins-singapore-gp-to-narrow-f1-title-race-with-max-verstappen",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Lando Norris"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-09-505",
+   "record_type": "mcq",
+   "question": "Lebanon's health ministry said Israeli strikes on 23 September 2024 killed how many people that day?",
+   "options": [
+    "1,645",
+    "35",
+    "About 100",
+    "492"
+   ],
+   "answer_index": 3,
+   "explanation": "The ministry said the dead included 35 children and 58 women, with 1,645 wounded, in the deadliest day since the 2006 Israel-Hezbollah war.",
+   "category": "international-current-affairs",
+   "topic": "Israel strikes Lebanon September 2024",
+   "event_date": "2024-09-23",
+   "publication_date": "2024-09-23",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.wvlt.tv/2024/09/23/israeli-army-says-it-has-struck-300-targets-lebanon-stepped-up-pressure-hezbollah/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-506",
+   "record_type": "mcq",
+   "question": "By 27 September 2024, the reported death toll from the renewed tribal clashes in Kurram district had reached:",
+   "options": [
+    "21",
+    "46",
+    "96",
+    "10"
+   ],
+   "answer_index": 1,
+   "explanation": "A hospital official put the toll at 46 dead and 96 injured on the eighth day of clashes that began over a land and bunker dispute.",
+   "category": "pakistan-current-affairs",
+   "topic": "Kurram clashes September 2024",
+   "event_date": "2024-09-27",
+   "publication_date": "2024-09-27",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1861467",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-507",
+   "record_type": "mcq",
+   "question": "Dame Maggie Smith, who died on 27 September 2024, was aged:",
+   "options": [
+    "79",
+    "84",
+    "89",
+    "94"
+   ],
+   "answer_index": 2,
+   "explanation": "Smith, known for roles from Shakespeare to Professor McGonagall in Harry Potter and the Dowager Countess in Downton Abbey, died in hospital in London.",
+   "category": "important-events",
+   "topic": "Death of Maggie Smith",
+   "event_date": "2024-09-27",
+   "publication_date": "2024-09-27",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://aapnews.aap.com.au/news/maggie-smith-stage-film-and-downton-abbey-star-dies",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Maggie Smith"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-09-508",
+   "record_type": "mcq",
+   "question": "The revamped UEFA Champions League league phase that began on 17 September 2024 features how many clubs?",
+   "options": [
+    "36",
+    "48",
+    "24",
+    "32"
+   ],
+   "answer_index": 0,
+   "explanation": "The single league replaced the old group stage, with each club playing eight matches against eight different opponents.",
+   "category": "sports-current-affairs",
+   "topic": "Champions League new format",
+   "event_date": "2024-09-17",
+   "publication_date": "2024-09-17",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1859417",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-509",
+   "record_type": "mcq",
+   "question": "Meta's Orion, unveiled at Connect on 25 September 2024, is best described as:",
+   "options": [
+    "A prototype pair of augmented-reality glasses not for sale to consumers",
+    "A smartwatch with a holographic display",
+    "A phone accessory for Ray-Ban glasses",
+    "A consumer headset already on sale"
+   ],
+   "answer_index": 0,
+   "explanation": "Meta said Orion would be used by employees and selected external partners to develop a future consumer version.",
+   "category": "science-and-technology",
+   "topic": "Meta Orion glasses",
+   "event_date": "2024-09-25",
+   "publication_date": "2024-09-25",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.moneycontrol.com/technology/meta-unveils-orion-ar-glasses-with-cheaper-quest-headset-and-ai-upgrades-article-12829728.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-510",
+   "record_type": "mcq",
+   "question": "What did Ukrainian President Volodymyr Zelenskyy present to President Joe Biden at the White House on 26 September 2024?",
+   "options": [
+    "A ceasefire draft signed by Russia",
+    "His victory plan for the war against Russia",
+    "A request to join the Quad",
+    "Ukraine's EU accession treaty"
+   ],
+   "answer_index": 1,
+   "explanation": "The meeting followed a US announcement of nearly 8 billion dollars in additional military aid for Ukraine.",
+   "category": "international-current-affairs",
+   "topic": "Zelenskyy victory plan",
+   "event_date": "2024-09-26",
+   "publication_date": "2024-09-26",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.trtworld.com/article/18213192/amp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Volodymyr Zelenskyy",
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-09-511",
+   "record_type": "mcq",
+   "question": "Why was Pakistan's proposed constitutional package not tabled in parliament on 16 September 2024?",
+   "options": [
+    "The Supreme Court stayed the bill",
+    "Parliament had been dissolved",
+    "The president refused assent",
+    "The government said it would wait for broader consensus, with JUI-F support still not secured"
+   ],
+   "answer_index": 3,
+   "explanation": "Sessions of both houses were prorogued after the government backed away from tabling the amendments that day.",
+   "category": "pakistan-current-affairs",
+   "topic": "Constitutional package September 2024",
+   "event_date": "2024-09-16",
+   "publication_date": "2024-09-17",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://epaper.dawn.com/news/print/17_09_2024_001_008",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-512",
+   "record_type": "mcq",
+   "question": "Which PTI leader was arrested outside Parliament House on the night of 9 September 2024 and released the next day?",
+   "options": [
+    "Chairman Gohar Ali Khan",
+    "Ali Amin Gandapur",
+    "Hammad Azhar",
+    "Omar Ayub"
+   ],
+   "answer_index": 0,
+   "explanation": "Several PTI lawmakers were detained after the Sangjani rally; Gohar Ali Khan was released later on 10 September while others were remanded by an anti-terrorism court.",
+   "category": "pakistan-current-affairs",
+   "topic": "PTI leaders arrested September 2024",
+   "event_date": "2024-09-09",
+   "publication_date": "2024-09-10",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1858106",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Gohar Ali Khan"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-09-513",
+   "record_type": "mcq",
+   "question": "Storm Boris, which flooded parts of central Europe in mid-September 2024, had killed at least how many people by 17 September?",
+   "options": [
+    "5",
+    "12",
+    "21",
+    "60"
+   ],
+   "answer_index": 2,
+   "explanation": "Deaths were reported in Romania, Poland, Austria and the Czech Republic as rivers burst banks and new areas were put on flood alert.",
+   "category": "climate-and-environment",
+   "topic": "Storm Boris floods",
+   "event_date": "2024-09-17",
+   "publication_date": "2024-09-17",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/9/17/storm-boris-death-toll-rises-flooding-new-areas-on-alert",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-09-514",
+   "record_type": "mcq",
+   "question": "Which team won the Asian Champions Trophy hockey final at Moqi on 17 September 2024, and by what score?",
+   "options": [
+    "Pakistan beat Korea 5-2",
+    "India beat China 1-0",
+    "China beat India 2-1",
+    "Korea beat Pakistan 3-2"
+   ],
+   "answer_index": 1,
+   "explanation": "India retained the title with a single-goal win over hosts China in the final, while Pakistan took bronze in the third-place match.",
+   "category": "sports-current-affairs",
+   "topic": "Asian Champions Trophy hockey final 2024",
+   "event_date": "2024-09-17",
+   "publication_date": "2024-09-17",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.thenews.com.pk/amp/1231631-india-retain-hockey-crown-pakistan-bag-bronze",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

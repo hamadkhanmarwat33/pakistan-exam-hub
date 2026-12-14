@@ -260,6 +260,102 @@
      "body": "Major international-law topic: remember the date, the 11-4 vote, the requesting body and that advisory opinions are non-binding."
     }
    ]
+  },
+  {
+   "id": "ca-2024-07-501",
+   "record_type": "article",
+   "headline": "Bannu Cantonment Attack Kills Eight Security Personnel",
+   "summary": "Ten militants attacked Bannu Cantonment in Khyber Pakhtunkhwa in the early hours of 15 July 2024. Eight Pakistani security personnel were martyred and all ten attackers were killed, according to ISPR.",
+   "explanation": "Security forces stopped the attackers from entering the cantonment, after which the militants rammed an explosive-laden vehicle into its perimeter wall. ISPR blamed the Hafiz Gul Bahadur group operating from Afghanistan.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A group of ten attackers tried to enter Bannu Cantonment before dawn on 15 July 2024. When the attempt was thwarted, an explosive-laden vehicle was driven into the perimeter wall, collapsing part of it and damaging nearby infrastructure. Eight security personnel were martyred, and troops killed all ten attackers in the ensuing operation."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The assault came weeks after the government approved Operation Azm-e-Istehkam against militancy and underlined Pakistan's repeated complaint that armed groups use Afghan territory to stage attacks. It also intensified pressure on Kabul over cross-border militancy."
+    }
+   ],
+   "key_facts": [
+    "Attack took place in the early hours of 15 July 2024",
+    "Eight security personnel were martyred",
+    "All ten attackers were killed",
+    "ISPR blamed the Hafiz Gul Bahadur group operating from Afghanistan"
+   ],
+   "exam_relevance": "A key Pakistan security event of July 2024, relevant to questions on militancy, ISPR statements and Pakistan-Afghanistan tensions.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "topic": "Bannu Cantonment attack",
+   "event_date": "2024-07-15",
+   "publication_date": "2024-07-16",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://tribune.com.pk/story/2480197/eight-soldiers-martyred-as-security-forces-thwart-terrorist-attack-on-bannu-cantonment?amp=1",
+   "source_links": [
+    {
+     "title": "Eight soldiers martyred as security forces thwart terrorist attack on Bannu Cantonment",
+     "url": "https://tribune.com.pk/story/2480197/eight-soldiers-martyred-as-security-forces-thwart-terrorist-attack-on-bannu-cantonment?amp=1"
+    },
+    {
+     "title": "Eight soldiers martyred, 10 terrorists killed in Bannu Cantt attack",
+     "url": "https://www.thenews.com.pk/latest/1210326-eight-soldiers-martyred-10-terrorists-killed-in-bannu-cantt-attack"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2024-07-502",
+   "record_type": "article",
+   "headline": "Palestinian Factions Sign Beijing Declaration on National Unity",
+   "summary": "Fourteen Palestinian factions, including Fatah and Hamas, signed the Beijing Declaration on 23 July 2024 after talks hosted by China. They pledged to end division and form an interim national reconciliation government.",
+   "explanation": "The declaration, signed in Beijing in the presence of Chinese Foreign Minister Wang Yi, committed the factions to Palestinian national unity under the PLO framework. Israel rejected any joint Fatah-Hamas governance of Gaza.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Representatives of fourteen Palestinian groups met in Beijing for three days and signed a declaration on ending division and strengthening national unity on 23 July 2024. Chinese Foreign Minister Wang Yi said the highlight was agreement to form an interim national reconciliation government around the governance of post-war Gaza and the West Bank."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The deal highlighted China's growing diplomatic role in the Middle East after its Saudi-Iran mediation, and raised the question of who would govern Gaza after the war. Past Fatah-Hamas reconciliation agreements since their 2007 split have repeatedly failed to be implemented."
+    }
+   ],
+   "key_facts": [
+    "Signed in Beijing on 23 July 2024",
+    "14 Palestinian factions took part, including Fatah and Hamas",
+    "Factions pledged an interim national reconciliation government",
+    "China's Wang Yi hosted the talks"
+   ],
+   "exam_relevance": "Important for questions on Palestinian politics, China's Middle East diplomacy and the Gaza war's political track.",
+   "category": "international-relations",
+   "subcategory": "Diplomacy",
+   "topic": "Beijing Declaration",
+   "event_date": "2024-07-23",
+   "publication_date": "2024-07-23",
+   "month": 7,
+   "year": 2024,
+   "source_url": "https://mb.com.ph/2024/7/23/hamas-and-fatah-sign-declaration-in-beijing-on-ending-yearslong-rift-as-war-rages-in-gaza",
+   "source_links": [
+    {
+     "title": "Hamas and Fatah sign declaration in Beijing on ending yearslong rift",
+     "url": "https://mb.com.ph/2024/7/23/hamas-and-fatah-sign-declaration-in-beijing-on-ending-yearslong-rift-as-war-rages-in-gaza"
+    },
+    {
+     "title": "Hamas, Fatah ink national unity deal",
+     "url": "https://www.taipeitimes.com/News/world/archives/2024/07/24/2003821256"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Wang Yi"
+   ]
   }
  ]
 }

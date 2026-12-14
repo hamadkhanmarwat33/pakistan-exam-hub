@@ -309,6 +309,102 @@
      "body": "Record questions ask the age, the opponent and whose record fell."
     }
    ]
+  },
+  {
+   "id": "ca-2024-12-501",
+   "record_type": "article",
+   "headline": "Pakistan-Afghanistan strikes and border clashes close a tense December",
+   "summary": "Pakistani jets struck alleged militant camps in Afghanistan's Paktika province on 24 December, days after 16 soldiers were killed at Makeen. Kabul protested that civilians died, and border forces exchanged fire on 28 December.",
+   "explanation": "The sequence showed how militancy along the Durand Line can quickly turn a counter-terrorism strike into a state-to-state confrontation, with sharply disputed casualty claims.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On the night of 20-21 December, attackers hit a checkpost at Makeen in South Waziristan, killing 16 soldiers. On 24 December, Pakistani aircraft bombed four locations described by security officials as Tehreek-i-Taliban Pakistan camps in Paktika, the same day a Pakistani delegation led by Mohammad Sadiq held talks in Kabul. Afghanistan said at least 46 people, mainly women and children, were killed. On 28 December, Afghan and Pakistani forces exchanged fire at border points after a reported infiltration attempt."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The strikes and retaliation underlined the fragility of Pakistan-Afghanistan ties and the difficulty of separating action against militants from harm to civilians. For examinations, the episode links counter-terrorism, border management and diplomacy, and the rival casualty figures are a reminder to attribute contested claims to their sources."
+    }
+   ],
+   "key_facts": [
+    "16 Pakistani soldiers were killed at Makeen on the night of 20-21 December 2024.",
+    "Pakistani jets struck alleged TTP camps in Paktika province on 24 December.",
+    "Kabul claimed at least 46 people, mostly women and children, died in the strikes.",
+    "Border clashes followed on 28 December 2024."
+   ],
+   "exam_relevance": "Useful for questions on Pakistan-Afghanistan relations, border security and the Tehreek-i-Taliban Pakistan.",
+   "category": "foreign-policy",
+   "subcategory": "Regional Policy",
+   "topic": "Pakistan-Afghanistan border escalation",
+   "event_date": "2024-12-24",
+   "publication_date": "2024-12-30",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/print/1881893",
+   "source_links": [
+    {
+     "title": "Eight killed on Afghan side during border clashes",
+     "url": "https://www.dawn.com/news/print/1881893"
+    },
+    {
+     "title": "Afghanistan Taliban forces launch strike at Pakistan",
+     "url": "https://www.wionews.com/south-asia/afghanistan-taliban-launches-strike-at-pakistan-islamabad-retaliates-sources-8572924/amp"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Mohammad Sadiq"
+   ]
+  },
+  {
+   "id": "ca-2024-12-502",
+   "record_type": "article",
+   "headline": "Military courts sentence all 85 May 9 civilians held in custody",
+   "summary": "After the Supreme Court conditionally allowed reserved verdicts to be announced, military courts sentenced 25 civilians on 21 December and the remaining 60 on 27 December. Terms ranged from two to 10 years of rigorous imprisonment.",
+   "explanation": "The December announcements closed the military-custody phase of the May 9 cases while leaving the constitutional question of trying civilians in military courts before the Supreme Court.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 13 December, a constitutional bench of the Supreme Court conditionally permitted military courts to pronounce verdicts in cases involving 85 civilians accused over attacks on military properties during the May 9, 2023 unrest. The army announced sentences for 25 people on 21 December and for the remaining 60 on 27 December, saying all convicts retained rights of appeal and other legal remedies."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Civilian trials by military courts sit at the centre of a debate over due process, judicial independence and accountability for attacks on state installations. Because the verdicts remain subject to the Supreme Court's final decision on the underlying appeals, the legal story did not end with the sentencing announcements."
+    }
+   ],
+   "key_facts": [
+    "The Supreme Court conditionally allowed verdicts to be announced on 13 December 2024.",
+    "25 civilians were sentenced on 21 December and 60 more on 27 December.",
+    "Sentences ranged from two to 10 years of rigorous imprisonment.",
+    "The verdicts remain subject to the Supreme Court's final ruling on military trials of civilians."
+   ],
+   "exam_relevance": "Important for judiciary, constitutional law and civil-military relations questions in Pakistan current affairs.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Judiciary",
+   "topic": "Military courts and May 9 cases",
+   "event_date": "2024-12-13",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1881338",
+   "source_links": [
+    {
+     "title": "Military convicts 60 more people over May 9 riots",
+     "url": "https://www.dawn.com/news/1881338"
+    },
+    {
+     "title": "Update on the Performance of Democratic Institutions, December 2024",
+     "url": "https://pildat.org/inter-institutional-relations/update-on-the-performance-of-democratic-institutions-december-2024"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

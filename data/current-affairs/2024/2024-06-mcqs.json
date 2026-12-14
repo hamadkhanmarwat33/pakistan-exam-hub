@@ -687,6 +687,355 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Checked against Al Jazeera and WHRO/NPR reports."
+  },
+  {
+   "id": "ca-mcq-2024-06-501",
+   "record_type": "mcq",
+   "question": "The June 2024 amendments to the International Health Regulations introduced a formal definition of what?",
+   "options": [
+    "A pandemic emergency",
+    "A global lockdown",
+    "A vaccine passport",
+    "A travel ban"
+   ],
+   "answer_index": 0,
+   "explanation": "The World Health Assembly adopted the package on 1 June, also creating national IHR authorities and a states parties committee. The new term sits above a public health emergency of international concern.",
+   "category": "international-organizations",
+   "topic": "International Health Regulations amendments",
+   "event_date": "2024-06-01",
+   "publication_date": "2024-06-07",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.health.govt.nz/news/international-health-regulation-amendment-update",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-502",
+   "record_type": "mcq",
+   "question": "Copernicus data released on 5 June 2024 showed May 2024 was which consecutive record-warm month for its calendar month?",
+   "options": [
+    "The sixth",
+    "The ninth",
+    "The eighteenth",
+    "The twelfth"
+   ],
+   "answer_index": 3,
+   "explanation": "May averaged 1.52 degrees Celsius above the 1850-1900 level. The preceding 12 months averaged 1.63 degrees above that pre-industrial baseline.",
+   "category": "climate-and-environment",
+   "topic": "Copernicus temperature records",
+   "event_date": "2024-06-05",
+   "publication_date": "2024-06-05",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.amnesty.org/en/?p=212774",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-503",
+   "record_type": "mcq",
+   "question": "To what level did the European Central Bank cut its deposit facility rate on 6 June 2024?",
+   "options": [
+    "2.75 percent",
+    "3.25 percent",
+    "3.75 percent",
+    "4.25 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "The quarter-point cut, from a record 4 percent, was the ECB's first reduction since 2019. The main refinancing rate fell to 4.25 percent.",
+   "category": "international-economy",
+   "topic": "ECB rate cut",
+   "event_date": "2024-06-06",
+   "publication_date": "2024-06-06",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.banque-france.fr/system/files/2024-06/Monetary-policy-decisions.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-504",
+   "record_type": "mcq",
+   "question": "In SpaceX's fourth Starship flight test on 6 June 2024, where did the two stages splash down?",
+   "options": [
+    "Both in the Pacific Ocean",
+    "Booster in the Gulf of Mexico, ship in the Indian Ocean",
+    "Booster in the Atlantic, ship in the Gulf of Mexico",
+    "Both in the Indian Ocean"
+   ],
+   "answer_index": 1,
+   "explanation": "The Super Heavy booster made a controlled splashdown about seven minutes after launch. The ship survived re-entry and splashed down in the Indian Ocean about an hour later.",
+   "category": "science-and-technology",
+   "topic": "Starship fourth flight test",
+   "event_date": "2024-06-06",
+   "publication_date": "2024-06-06",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.spacex.com/launches/starship-flight-4",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-505",
+   "record_type": "mcq",
+   "question": "Why did Benny Gantz resign from Israel's war cabinet on 9 June 2024?",
+   "options": [
+    "He was appointed ambassador",
+    "He opposed the hostage rescue",
+    "No post-war plan for Gaza had been adopted",
+    "His party merged with Likud"
+   ],
+   "answer_index": 2,
+   "explanation": "Gantz had set a deadline for agreement on a strategy including Gaza's future governance. Gadi Eisenkot left the cabinet with him.",
+   "category": "international-current-affairs",
+   "topic": "Gantz resignation",
+   "event_date": "2024-06-09",
+   "publication_date": "2024-06-17",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/6/17/israels-netanyahu-dissolved-the-war-cabinet-does-it-matter",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Benny Gantz"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-06-506",
+   "record_type": "mcq",
+   "question": "What per capita income did Pakistan's Economic Survey report for FY2023-24?",
+   "options": [
+    "$1,368",
+    "$1,551",
+    "$1,680",
+    "$1,940"
+   ],
+   "answer_index": 2,
+   "explanation": "The figure was $129 higher than the previous year's $1,551. The survey linked the rise to stronger activity and rupee appreciation.",
+   "category": "pakistan-economy",
+   "topic": "Per capita income FY2023-24",
+   "event_date": "2024-06-11",
+   "publication_date": "2024-06-11",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.thenews.com.pk/latest/1199354-finmin-aurangzeb-launches-pakistan-economic-survey-2023-24",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-507",
+   "record_type": "mcq",
+   "question": "Pakistan's FY2024-25 budget proposed raising the monthly minimum wage to what amount?",
+   "options": [
+    "Rs32,000",
+    "Rs35,000",
+    "Rs40,000",
+    "Rs37,000"
+   ],
+   "answer_index": 3,
+   "explanation": "The proposed floor rose from Rs32,000. Federal salaries were to increase by 25 percent for grades 1-16 and 20 percent for grades 17-22.",
+   "category": "pakistan-economy",
+   "topic": "Minimum wage proposal",
+   "event_date": "2024-06-12",
+   "publication_date": "2024-06-13",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.nation.com.pk/13-Jun-2024/govt-presents-rs18-9tr-budget-sets-rs13tr-tax-target",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-508",
+   "record_type": "mcq",
+   "question": "Which long-time rival party agreed on 14 June 2024 to join South Africa's ANC in a government of national unity?",
+   "options": [
+    "Economic Freedom Fighters",
+    "Democratic Alliance",
+    "uMkhonto weSizwe",
+    "African Christian Democratic Party"
+   ],
+   "answer_index": 1,
+   "explanation": "The ANC had lost its parliamentary majority in the 29 May election for the first time since 1994. The pact enabled Cyril Ramaphosa's re-election as president.",
+   "category": "international-current-affairs",
+   "topic": "South Africa government of national unity",
+   "event_date": "2024-06-14",
+   "publication_date": "2024-06-17",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://d2461.cms.socastsrm.com/2024/06/17/factbox-south-africas-ramaphosa-re-elected-president-what-happens-next/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Cyril Ramaphosa"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-06-509",
+   "record_type": "mcq",
+   "question": "Pakistan were eliminated from the 2024 T20 World Cup on 14 June after which match was washed out?",
+   "options": [
+    "India v Canada",
+    "USA v Ireland",
+    "Pakistan v Canada",
+    "Ireland v Canada"
+   ],
+   "answer_index": 1,
+   "explanation": "The abandoned game in Florida gave the USA a point and a Super Eight place. Pakistan could no longer catch them even by winning their final group match.",
+   "category": "sports-current-affairs",
+   "topic": "Pakistan T20 World Cup elimination",
+   "event_date": "2024-06-14",
+   "publication_date": "2024-06-14",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.geosuper.tv/amp/37114-pakistan-eliminated-from-t20-world-cup-after-usa-ireland-match-washed-out",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-510",
+   "record_type": "mcq",
+   "question": "The Kanchanjunga Express, hit by a goods train in West Bengal on 17 June 2024, was travelling on which route?",
+   "options": [
+    "Delhi to Patna",
+    "Agartala to Sealdah",
+    "Guwahati to Howrah",
+    "Silchar to New Delhi"
+   ],
+   "answer_index": 1,
+   "explanation": "The Sealdah-bound express was struck from behind near Rangapani in Darjeeling district. Officials initially differed on the casualty toll while rescue work continued.",
+   "category": "international-current-affairs",
+   "topic": "Kanchanjunga Express collision",
+   "event_date": "2024-06-17",
+   "publication_date": "2024-06-17",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.tribuneindia.com/news/india/9-die-41-hurt-in-wb-train-collision-631792/amp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-06-511",
+   "record_type": "mcq",
+   "question": "Who scored Argentina's goals in their 2-0 Copa America opening win over Canada on 20 June 2024?",
+   "options": [
+    "Lionel Messi and Angel Di Maria",
+    "Lautaro Martinez and Alexis Mac Allister",
+    "Julian Alvarez and Lionel Messi",
+    "Julian Alvarez and Lautaro Martinez"
+   ],
+   "answer_index": 3,
+   "explanation": "Alvarez opened the scoring shortly after half-time in Atlanta and substitute Martinez added the second late on. Argentina were the defending champions.",
+   "category": "sports-current-affairs",
+   "topic": "Copa America 2024 opener",
+   "event_date": "2024-06-20",
+   "publication_date": "2024-06-21",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://en.prothomalo.com/amp/story/sports/football/4mt77ta6eb",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Julian Alvarez",
+    "Lautaro Martinez",
+    "Lionel Messi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-06-512",
+   "record_type": "mcq",
+   "question": "How many agreements or documents did India and Bangladesh sign during Sheikh Hasina's New Delhi visit on 22 June 2024?",
+   "options": [
+    "Four",
+    "Seven",
+    "Ten",
+    "Fifteen"
+   ],
+   "answer_index": 2,
+   "explanation": "The package covered areas including digital and green partnerships, maritime cooperation, railways, health and space. Hasina was the first foreign leader on a bilateral state visit of Modi's third term.",
+   "category": "international-relations",
+   "topic": "India-Bangladesh agreements",
+   "event_date": "2024-06-22",
+   "publication_date": "2024-06-22",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.tribuneindia.com/news/india/india-bangladesh-ink-pact-to-boost-ties-in-maritime-sphere-blue-economy-633137",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Sheikh Hasina",
+    "Narendra Modi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-06-513",
+   "record_type": "mcq",
+   "question": "Whom did EU leaders pick on 27 June 2024 as the bloc's next foreign policy chief?",
+   "options": [
+    "Josep Borrell",
+    "Kaja Kallas",
+    "Roberta Metsola",
+    "Charles Michel"
+   ],
+   "answer_index": 1,
+   "explanation": "Estonia's prime minister was chosen to succeed Josep Borrell as high representative. Her appointment still needed European Parliament confirmation.",
+   "category": "important-appointments",
+   "topic": "EU foreign policy chief nomination",
+   "event_date": "2024-06-27",
+   "publication_date": "2024-06-27",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.trtworld.com/article/18177673",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Kaja Kallas"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-06-514",
+   "record_type": "mcq",
+   "question": "What was voter turnout in the first round of Iran's presidential election on 28 June 2024?",
+   "options": [
+    "About 29.9 percent",
+    "About 39.9 percent",
+    "About 49.9 percent",
+    "About 59.9 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Officials reported roughly 24.5 million votes from more than 61 million eligible voters. It was described as the lowest turnout for a presidential election in the Islamic Republic's history.",
+   "category": "international-current-affairs",
+   "topic": "Iran election turnout",
+   "event_date": "2024-06-28",
+   "publication_date": "2024-06-29",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.koreatimes.co.kr/world/20240629/iran-to-hold-runoff-election-with-reformist-pezeshkian-and-hard-liner-jalili-after-low-turnout-vote",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

@@ -229,6 +229,105 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "category": "climate-and-environment",
+   "event_date": "2025-10-28",
+   "exam_relevance": "Major natural disasters and climate-related extreme weather events are frequently asked in current-affairs sections.",
+   "explanation": "Melissa rapidly intensified over the Caribbean and reached Category 5 strength on 27 October. It made landfall near New Hope in Westmoreland Parish the next day, crossed Jamaica, and then made a second landfall in Cuba as a Category 3 hurricane on 29 October. Humanitarian agencies reported that close to 1.6 million people in Jamaica were affected.",
+   "headline": "Hurricane Melissa makes Category 5 landfall in Jamaica",
+   "id": "ca-2025-10-501",
+   "key_facts": [
+    "Melissa made landfall in Jamaica on 28 October 2025 as a Category 5 hurricane.",
+    "The landfall was near New Hope in Westmoreland Parish.",
+    "Reported sustained winds at landfall were about 185 miles per hour.",
+    "Melissa later made landfall in Cuba on 29 October as a Category 3 hurricane.",
+    "Close to 1.6 million people in Jamaica were reported affected."
+   ],
+   "month": 10,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-29",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Melissa formed in the Caribbean in October 2025 and rapidly strengthened into a Category 5 hurricane. On 28 October it made landfall near New Hope, Jamaica, just below its peak intensity, with sustained winds reported at about 185 miles per hour. After crossing the island it weakened and struck Cuba near Chivirico on 29 October as a Category 3 storm.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The storm was described as the strongest hurricane ever to strike Jamaica and one of the most powerful Atlantic hurricanes on record. Its impact highlighted Caribbean vulnerability to rapidly intensifying storms, flooding and damage to housing, hospitals, power and communications.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Jamaica: Hurricane Melissa - Operational Update",
+     "url": "https://reliefweb.int/report/jamaica/jamaica-hurricane-melissa-operational-update-1-mdrjm005"
+    },
+    {
+     "title": "Hurricane Melissa",
+     "url": "https://en.wikipedia.org/wiki/Hurricane_Melissa"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://reliefweb.int/report/jamaica/jamaica-hurricane-melissa-operational-update-1-mdrjm005",
+   "subcategory": "Natural Disasters",
+   "subject_slug": "current-affairs",
+   "summary": "Hurricane Melissa struck Jamaica on 28 October 2025 as a Category 5 storm, the strongest hurricane ever to hit the island. It caused catastrophic damage across western and southern parishes before moving on toward Cuba.",
+   "topic": "Hurricane Melissa",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "category": "sports-current-affairs",
+   "event_date": "2025-10-31",
+   "exam_relevance": "Pakistan cricket records and home series results are common sports current-affairs questions.",
+   "explanation": "South Africa were bowled out for 110, with Faheem Ashraf taking four wickets and Salman Mirza three. Saim Ayub's unbeaten 71 off 38 balls carried Pakistan to 112 for one in 13.1 overs, while Babar's unbeaten 11 took him past Rohit Sharma's T20I runs tally.",
+   "headline": "Babar Azam becomes leading T20I run-scorer as Pakistan level series against South Africa",
+   "id": "ca-2025-10-502",
+   "key_facts": [
+    "Pakistan beat South Africa by nine wickets in Lahore on 31 October 2025.",
+    "South Africa were bowled out for 110 in 19.2 overs.",
+    "Saim Ayub scored an unbeaten 71 off 38 balls.",
+    "Faheem Ashraf took 4 for 23 and Salman Mirza 3 for 14.",
+    "Babar Azam became the leading run-scorer in men's T20Is during the match."
+   ],
+   "month": 10,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Babar Azam",
+    "Saim Ayub"
+   ],
+   "publication_date": "2025-10-31",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "At Gaddafi Stadium, Lahore, Pakistan's pace bowlers dismissed South Africa for 110 in 19.2 overs on 31 October 2025. Saim Ayub then smashed an unbeaten 71 from 38 balls as Pakistan reached the target with nine wickets and 41 balls to spare, levelling the three-match series at 1-1.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Babar Azam's short innings carried a record: he moved to 4,232 T20I runs, becoming the format's leading run-scorer ahead of Rohit Sharma. The match also set up a series decider at the same venue the following day.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Saim smashes half century, pacers run riot as Pakistan thrash South Africa",
+     "url": "https://www.dawn.com/news/1952371"
+    },
+    {
+     "title": "Pakistan pacemen and electric Ayub demolish South Africa",
+     "url": "https://beta.supersport.com/cricket/general/news/16cc4de9-c995-49fa-b7a0-122f12e80e6e/pakistan-pacemen-and-electric-ayub-demolish-south-africa"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.dawn.com/news/1952371",
+   "subcategory": "Cricket",
+   "subject_slug": "current-affairs",
+   "summary": "Pakistan beat South Africa by nine wickets in the second T20I in Lahore on 31 October 2025 to level the series 1-1. During the chase, Babar Azam became the leading run-scorer in men's T20 international cricket.",
+   "topic": "Pakistan vs South Africa T20I series",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
   }
  ]
 }

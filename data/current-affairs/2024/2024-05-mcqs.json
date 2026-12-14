@@ -685,6 +685,365 @@
     "Imad Wasim"
    ],
    "source_note": "Checked against Al Jazeera squad report and other coverage."
+  },
+  {
+   "id": "ca-mcq-2024-05-501",
+   "record_type": "mcq",
+   "question": "How many votes did Jeremiah Manele win in the parliamentary ballot that made him prime minister of Solomon Islands on 2 May 2024?",
+   "options": [
+    "18",
+    "15",
+    "25",
+    "31"
+   ],
+   "answer_index": 3,
+   "explanation": "The former foreign minister defeated opposition leader Matthew Wale by 31 votes to 18 in the secret ballot of the 50-member parliament.",
+   "category": "important-appointments",
+   "topic": "Solomon Islands prime minister election",
+   "event_date": "2024-05-02",
+   "publication_date": "2024-05-02",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/5/2/solomon-islands-elects-jeremiah-manele-as-new-prime-minister",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Jeremiah Manele",
+    "Matthew Wale"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-502",
+   "record_type": "mcq",
+   "question": "What was the theme of the 15th OIC Islamic Summit held in Banjul on 4-5 May 2024?",
+   "options": [
+    "Unity for Peace and Prosperity",
+    "Enhancing Unity and Solidarity through Dialogue for Sustainable Development",
+    "Solidarity for a Just Peace",
+    "Dialogue for a Shared Future"
+   ],
+   "answer_index": 1,
+   "explanation": "The Banjul summit met under the theme of enhancing unity and solidarity through dialogue for sustainable development.",
+   "category": "international-organizations",
+   "topic": "15th OIC Islamic Summit theme",
+   "event_date": "2024-05-04",
+   "publication_date": "2024-05-05",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.ircica.org/activities/conferences/ircica-participated-in-the-15th-islamic-summit-conference",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Adama Barrow"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-503",
+   "record_type": "mcq",
+   "question": "For how many days did Israel initially bar Al Jazeera from operating in the country under its order of 5 May 2024?",
+   "options": [
+    "45 days",
+    "30 days",
+    "60 days",
+    "90 days"
+   ],
+   "answer_index": 0,
+   "explanation": "The communications minister's order shut the network for 45 days, a renewable period under the law passed in April 2024.",
+   "category": "international-current-affairs",
+   "topic": "Israel bans Al Jazeera",
+   "event_date": "2024-05-05",
+   "publication_date": "2024-05-05",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.haaretz.com/israel-news/2024-05-05/ty-article/israeli-government-votes-unanimously-to-shut-down-al-jazeera-in-israel/0000018f-4841-d91a-a5af-e9f5c8de0000",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shlomo Karhi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-504",
+   "record_type": "mcq",
+   "question": "The Pulitzer Prizes announced on 6 May 2024 were which annual edition of the awards?",
+   "options": [
+    "100th",
+    "105th",
+    "108th",
+    "110th"
+   ],
+   "answer_index": 2,
+   "explanation": "Columbia University announced the 108th Pulitzer Prizes in journalism, letters, drama and music on 6 May 2024.",
+   "category": "awards-and-honours",
+   "topic": "2024 Pulitzer Prizes",
+   "event_date": "2024-05-06",
+   "publication_date": "2024-05-08",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://affairscloud.com/2024-pulitzer-prizes-in-journalism-books-drama-and-music-propublica-won-prize-under-public-service/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-05-505",
+   "record_type": "mcq",
+   "question": "Who finished second in Chad's presidential election of 6 May 2024, and with about what share of the vote?",
+   "options": [
+    "Albert Pahimi Padacke, about 17 percent",
+    "Succes Masra, about 28 percent",
+    "Albert Pahimi Padacke, about 25 percent",
+    "Succes Masra, about 18.5 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "Transitional prime minister Succes Masra placed second with about 18.5 percent, behind Mahamat Idriss Deby's roughly 61 percent.",
+   "category": "international-current-affairs",
+   "topic": "Chad presidential election 2024",
+   "event_date": "2024-05-06",
+   "publication_date": "2024-05-10",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.hrw.org/node/388076/printable/print",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Succes Masra",
+    "Mahamat Idriss Deby"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-506",
+   "record_type": "mcq",
+   "question": "By what shootout score did Japan beat Pakistan in the Sultan Azlan Shah Cup final on 11 May 2024?",
+   "options": [
+    "3-2",
+    "4-1",
+    "5-4",
+    "2-0"
+   ],
+   "answer_index": 1,
+   "explanation": "After a 2-2 draw in regulation time in Ipoh, Japan converted all four of its shootout attempts while Pakistan scored only once.",
+   "category": "sports-current-affairs",
+   "topic": "Sultan Azlan Shah Cup 2024 final",
+   "event_date": "2024-05-11",
+   "publication_date": "2024-05-12",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.thenews.com.pk/amp/1188159-japan-beat-pakistan-in-penalty-shoot-out-to-clinch-azlan-shah-cup",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-05-507",
+   "record_type": "mcq",
+   "question": "Georgia's foreign-influence law of May 2024 required NGOs and media to register if they received more than what share of funding from abroad?",
+   "options": [
+    "20 percent",
+    "10 percent",
+    "30 percent",
+    "50 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "Organisations receiving over 20 percent of their funding from abroad had to register as pursuing the interests of a foreign power and disclose their finances.",
+   "category": "international-current-affairs",
+   "topic": "Georgia foreign-influence law",
+   "event_date": "2024-05-14",
+   "publication_date": "2024-05-14",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://cpj.org/2024/05/georgian-parliament-passes-foreign-agent-law-despite-widespread-opposition/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-05-508",
+   "record_type": "mcq",
+   "question": "By how much per litre did Pakistan's government cut the petrol price in the fortnightly review announced on 15 May 2024?",
+   "options": [
+    "Rs5.45",
+    "Rs7.88",
+    "Rs15.39",
+    "Rs10.20"
+   ],
+   "answer_index": 2,
+   "explanation": "Petrol was cut by Rs15.39 to Rs273.10 per litre from 16 May, while high-speed diesel fell by Rs7.88 per litre.",
+   "category": "pakistan-economy",
+   "topic": "Petroleum price revision May 2024",
+   "event_date": "2024-05-15",
+   "publication_date": "2024-05-16",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.arabnews.pk/node/2510931/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-05-509",
+   "record_type": "mcq",
+   "question": "What current account surplus did Pakistan record for April 2024, in State Bank data released on 17 May 2024?",
+   "options": [
+    "$202 million",
+    "$434 million",
+    "$491 million",
+    "$619 million"
+   ],
+   "answer_index": 2,
+   "explanation": "The provisional April surplus was $491 million, up from a revised $434 million in March, while the July-April deficit narrowed to about $0.2 billion.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan current account April 2024",
+   "event_date": "2024-05-17",
+   "publication_date": "2024-05-31",
+   "month": 5,
+   "year": 2024,
+   "source_url": "http://www.finance.gov.pk/economic/economic_update_May_2024.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-05-510",
+   "record_type": "mcq",
+   "question": "Who led the armed group behind the failed coup attempt in Kinshasa, DR Congo, on 19 May 2024?",
+   "options": [
+    "Vital Kamerhe",
+    "Felix Tshisekedi",
+    "Marcel Malanga",
+    "Christian Malanga"
+   ],
+   "answer_index": 3,
+   "explanation": "US-based Congolese politician Christian Malanga was killed after his group attacked a senior politician's residence and breached the Palais de la Nation.",
+   "category": "international-current-affairs",
+   "topic": "DR Congo coup attempt May 2024",
+   "event_date": "2024-05-19",
+   "publication_date": "2024-05-20",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/5/20/who-was-behind-the-drcs-attempted-coup-and-were-americans-involved",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Christian Malanga",
+    "Felix Tshisekedi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-511",
+   "record_type": "mcq",
+   "question": "Whom did Prime Minister Shehbaz Sharif hold a bilateral meeting with in Abu Dhabi on 23 May 2024?",
+   "options": [
+    "Sheikh Mansour bin Zayed Al Nahyan",
+    "Sheikh Mohamed bin Zayed Al Nahyan",
+    "Sheikh Mohammed bin Rashid Al Maktoum",
+    "Sheikh Khaled bin Mohamed Al Nahyan"
+   ],
+   "answer_index": 1,
+   "explanation": "Shehbaz Sharif met UAE President Sheikh Mohamed bin Zayed Al Nahyan on his first visit to the UAE since the February 2024 elections.",
+   "category": "foreign-policy",
+   "topic": "Shehbaz Sharif UAE visit May 2024",
+   "event_date": "2024-05-23",
+   "publication_date": "2024-05-23",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://pakistanembassyuae.org/prime-minister-of-pakistan-muhammad-shehbaz-sharif-held-a-bilateral-meeting-with-his-highness-sheikh-mohamed-bin-zayed-al-nahyan-in-abu-dhabi-today/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Mohamed bin Zayed Al Nahyan"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-512",
+   "record_type": "mcq",
+   "question": "Which elderly Christian factory owner was critically injured in a mob attack in Sargodha on 25 May 2024 over an alleged blasphemy accusation?",
+   "options": [
+    "Nazir Masih",
+    "Sultan Masih",
+    "Irfan Gill",
+    "Rizwan Gill"
+   ],
+   "answer_index": 0,
+   "explanation": "A mob attacked Nazir Masih in Mujahid Colony, torched his family's shoe factory and homes, and police later registered cases against hundreds of unidentified suspects.",
+   "category": "pakistan-current-affairs",
+   "topic": "Sargodha mob attack May 2024",
+   "event_date": "2024-05-25",
+   "publication_date": "2024-05-27",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://economictimes.indiatimes.com/news/international/world-news/pakistan-christians-take-to-streets-to-protest-against-yet-another-mob-attack-over-blasphemy/articleshow/110470740.cms",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Nazir Masih"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-513",
+   "record_type": "mcq",
+   "question": "Payal Kapadia became the first Indian filmmaker to win the Cannes Grand Prix in May 2024 for which film?",
+   "options": [
+    "Anora",
+    "Emilia Perez",
+    "All We Imagine as Light",
+    "The Seed of the Sacred Fig"
+   ],
+   "answer_index": 2,
+   "explanation": "Kapadia's All We Imagine as Light, the first Indian film in Cannes main competition in 30 years, won the festival's second-highest prize.",
+   "category": "awards-and-honours",
+   "topic": "Cannes Film Festival 2024 awards",
+   "event_date": "2024-05-25",
+   "publication_date": "2024-05-26",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.thehindubusinessline.com/news/variety/payal-kapadias-all-we-imagine-as-light-wins-grand-prix-award-at-cannes-2024/article68217521.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Payal Kapadia"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-05-514",
+   "record_type": "mcq",
+   "question": "Kolkata Knight Riders won the IPL final on 26 May 2024 to lift the trophy for which time?",
+   "options": [
+    "Third time",
+    "Second time",
+    "Fourth time",
+    "First time"
+   ],
+   "answer_index": 0,
+   "explanation": "KKR bowled Sunrisers Hyderabad out for 113, the lowest total in an IPL final, and chased it down by eight wickets in Chennai for their third title.",
+   "category": "sports-current-affairs",
+   "topic": "IPL 2024 final",
+   "event_date": "2024-05-26",
+   "publication_date": "2024-05-26",
+   "month": 5,
+   "year": 2024,
+   "source_url": "https://www.thedailystar.net/sports/cricket/news/kkr-thrash-srh-win-3rd-ipl-title-3619581",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Mitchell Starc",
+    "Venkatesh Iyer"
+   ]
   }
  ]
 }

@@ -204,6 +204,112 @@
     }
    ],
    "topic": "March 2024 Attacks on Gwadar, Turbat and Chinese Engineers at Besham"
+  },
+  {
+   "category": "pakistan-current-affairs",
+   "event_date": "2024-03-26",
+   "exam_relevance": "Useful for questions on judicial independence, the Supreme Judicial Council and separation of powers in Pakistan.",
+   "explanation": "The letter, dated 25 March 2024 and received by the chief justice on 26 March, was signed by Justices Mohsin Akhtar Kayani, Tariq Mehmood Jahangiri, Babar Sattar, Sardar Ejaz Ishaq Khan, Arbab Muhammad Tahir and Saman Rafat Imtiaz. It cited instances of alleged intimidation, surveillance and abduction of relatives, and asked the Supreme Judicial Council for guidance. Chief Justice Qazi Faez Isa called a full court meeting and said interference in judicial work would not be tolerated.",
+   "headline": "Six Islamabad High Court Judges Allege Intelligence Interference in Judicial Affairs",
+   "id": "ca-2024-03-501",
+   "key_facts": [
+    "The letter was dated 25 March 2024 and reached the chief justice on 26 March.",
+    "It was signed by six Islamabad High Court judges.",
+    "The judges alleged pressure through relatives, surveillance and intimidation.",
+    "They asked the Supreme Judicial Council to convene a judicial convention.",
+    "Chief Justice Qazi Faez Isa held a full court meeting on the issue."
+   ],
+   "month": 3,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mohsin Akhtar Kayani",
+    "Tariq Mehmood Jahangiri",
+    "Babar Sattar",
+    "Sardar Ejaz Ishaq Khan",
+    "Arbab Muhammad Tahir",
+    "Saman Rafat Imtiaz",
+    "Qazi Faez Isa"
+   ],
+   "publication_date": "2024-03-27",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Six Islamabad High Court judges sent a letter to the Supreme Judicial Council seeking guidance on alleged interference by members of the executive, including intelligence operatives. They listed seven instances of alleged pressure meant to influence cases and attached earlier letters written to the IHC chief justice in May 2023 and February 2024.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The move was described as unprecedented because sitting judges publicly raised claims about pressure on the judiciary. It put judicial independence, the role of intelligence agencies and the Supreme Judicial Council's responsibilities at the centre of national debate.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "IHC judges letter: SC full court meeting deliberates on alleged meddling",
+     "url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary"
+    },
+    {
+     "title": "Six Pakistan high court judges allege intelligence agencies interference",
+     "url": "https://www.thehindu.com/news/international/six-pakistan-high-court-judges-allege-intelligence-agencies-interference-in-judicial-matters/article67997097.ece"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary",
+   "subcategory": "Judiciary",
+   "subject_slug": "current-affairs",
+   "summary": "Six serving Islamabad High Court judges wrote to the Supreme Judicial Council in March 2024 alleging interference by intelligence operatives in judicial work. Their letter described pressure on judges and their relatives and asked for a judicial convention on protecting judicial independence.",
+   "topic": "IHC judges letter",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2024-03-21",
+   "exam_relevance": "Relevant to questions on the United Nations, emerging technology governance and the Sustainable Development Goals.",
+   "explanation": "The resolution was adopted without a vote, with support across the 193-member General Assembly. It encouraged states and other stakeholders to develop governance frameworks for AI, protect personal data and use the technology to advance the Sustainable Development Goals. General Assembly resolutions are not legally binding, but they signal global consensus.",
+   "headline": "UN General Assembly Adopts Its First Resolution on Artificial Intelligence",
+   "id": "ca-2024-03-502",
+   "key_facts": [
+    "The resolution was adopted on 21 March 2024 without a vote.",
+    "It was the General Assembly's first resolution on artificial intelligence.",
+    "The United States led the draft, backed by over 120 co-sponsors.",
+    "It called for AI use consistent with international human rights law.",
+    "It urged help for developing countries to access digital and AI benefits."
+   ],
+   "month": 3,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Linda Thomas-Greenfield"
+   ],
+   "publication_date": "2024-03-21",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "On 21 March 2024 the General Assembly adopted a US-led draft resolution on safe, secure and trustworthy artificial intelligence for sustainable development. It was the Assembly's first resolution on regulating the field and was co-sponsored by more than 120 other member states.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The text linked AI governance to human rights, privacy and equitable access for developing countries. It came days after the European Parliament passed the EU Artificial Intelligence Act, showing parallel moves toward AI rules at global and regional levels.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "General Assembly adopts landmark resolution on artificial intelligence",
+     "url": "https://news.un.org/en/story/2024/03/1147831"
+    },
+    {
+     "title": "UN approves its first resolution on artificial intelligence",
+     "url": "https://www.aljazeera.com/news/2024/3/21/the-un-approves-its-first-resolution-on-artificial-intelligence"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://news.un.org/en/story/2024/03/1147831",
+   "subcategory": "United Nations",
+   "subject_slug": "current-affairs",
+   "summary": "The UN General Assembly adopted its first resolution on artificial intelligence on 21 March 2024, calling for safe, secure and trustworthy AI systems. The US-led text, backed by more than 120 other member states, stressed human rights and closing the digital divide.",
+   "topic": "UN General Assembly AI resolution",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
   }
  ]
 }

@@ -243,6 +243,101 @@
     }
    ],
    "topic": "ICJ delivers unanimous advisory opinion on climate obligations"
+  },
+  {
+   "id": "ca-2025-07-501",
+   "record_type": "article",
+   "headline": "Lyari building collapse kills 27 in Karachi",
+   "summary": "A five-storey residential building collapsed in Karachi's Lyari neighbourhood on 4 July 2025, and a rescue operation lasting about three days recovered 27 bodies. Officials said the decades-old structure had previously been marked unsafe, renewing scrutiny of dangerous buildings in the city.",
+   "explanation": "A five-storey residential building collapsed in Karachi's Lyari neighbourhood on 4 July 2025, and a rescue operation lasting about three days recovered 27 bodies. Officials said the decades-old structure had previously been marked unsafe, renewing scrutiny of dangerous buildings in the city.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Residents reported cracking sounds before the apartment block in Lyari's Baghdadi area crumbled at around 10 a.m. on 4 July. Rescue teams worked for roughly 60 hours before officials confirmed 27 deaths, including women and children, while the Sindh government formed a committee to investigate."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The Sindh Building Control Authority said the roughly 30-year-old building had been declared unsafe, and reports said additional floors had been built illegally. The disaster highlighted the risk from ageing, unauthorised structures in dense Karachi neighbourhoods and the enforcement gap around evacuation orders."
+    }
+   ],
+   "key_facts": [
+    "The building collapsed in Lyari, Karachi, on 4 July 2025",
+    "27 people were confirmed dead after a rescue operation of about three days",
+    "The five-storey building was about 30 years old and had been marked unsafe",
+    "The Sindh government set up a high-level committee to investigate"
+   ],
+   "exam_relevance": "Urban safety, provincial governance and building-control failures in Sindh are recurring themes in Pakistan current-affairs papers.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Provinces",
+   "topic": "Karachi Lyari building collapse",
+   "event_date": "2025-07-04",
+   "publication_date": "2025-07-07",
+   "month": 7,
+   "year": 2025,
+   "source_url": "https://www.arabnews.com/node/2607196/world",
+   "source_links": [
+    {
+     "title": "Arab News report on the completed rescue operation",
+     "url": "https://www.arabnews.com/node/2607196/world"
+    },
+    {
+     "title": "The News report on the Lyari rescue ending",
+     "url": "https://www.thenews.com.pk/latest/1326839-27-dead-as-lyari-building-collapse-rescue-ends-after-60-hours"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2025-07-502",
+   "record_type": "article",
+   "headline": "Magnitude 8.8 earthquake off Kamchatka triggers Pacific tsunami warnings",
+   "summary": "One of the strongest earthquakes ever recorded, measured at magnitude 8.8 by the US Geological Survey, struck off Russia's Kamchatka Peninsula on 30 July 2025 local time. It generated a Pacific-wide tsunami and evacuation warnings from Japan and Hawaii to the Americas, though far-field waves were mostly about a metre or less.",
+   "explanation": "One of the strongest earthquakes ever recorded, measured at magnitude 8.8 by the US Geological Survey, struck off Russia's Kamchatka Peninsula on 30 July 2025 local time. It generated a Pacific-wide tsunami and evacuation warnings from Japan and Hawaii to the Americas, though far-field waves were mostly about a metre or less.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The megathrust quake was centred about 119 kilometres east-southeast of Petropavlovsk-Kamchatsky at a depth of about 20.7 kilometres. Buildings were damaged in Kamchatka, the Kuril Islands town of Severo-Kurilsk was flooded, and Japan advised more than 900,000 residents along its Pacific coast to evacuate."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The quake occurred on the Kuril-Kamchatka subduction zone, where the Pacific Plate underthrusts the Okhotsk Plate, the same zone that produced the great 1952 Kamchatka earthquake. It was described as the strongest anywhere in the world since Japan's magnitude 9.0 earthquake of March 2011, testing tsunami warning systems across the Pacific."
+    }
+   ],
+   "key_facts": [
+    "Magnitude 8.8 according to the US Geological Survey",
+    "Struck off Kamchatka on 30 July 2025 local time (29 July UTC)",
+    "Centred about 119 km east-southeast of Petropavlovsk-Kamchatsky",
+    "Tsunami warnings and advisories issued across the Pacific",
+    "Strongest quake worldwide since Japan's 2011 magnitude 9.0 event"
+   ],
+   "exam_relevance": "Plate tectonics, subduction zones and tsunami warning systems link this event to geography and disaster-management questions.",
+   "category": "climate-and-environment",
+   "subcategory": "Natural Disasters",
+   "topic": "Kamchatka earthquake and tsunami",
+   "event_date": "2025-07-30",
+   "publication_date": "2025-07-30",
+   "month": 7,
+   "year": 2025,
+   "source_url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-8-strikes-off-russias-kamchatka-tsunami-alert-issued/article69872040.ece/amp/",
+   "source_links": [
+    {
+     "title": "The Hindu report on the earthquake and tsunami alerts",
+     "url": "https://www.thehindu.com/news/international/earthquake-of-magnitude-8-strikes-off-russias-kamchatka-tsunami-alert-issued/article69872040.ece/amp/"
+    },
+    {
+     "title": "Nature study of the 2025 Kamchatka tsunami",
+     "url": "https://www.nature.com/articles/s43247-026-04050-5"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

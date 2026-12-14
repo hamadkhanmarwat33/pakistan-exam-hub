@@ -209,6 +209,100 @@
     }
    ],
    "topic": "Odysseus: First Commercial Spacecraft to Land on the Moon"
+  },
+  {
+   "id": "ca-2024-02-501",
+   "record_type": "article",
+   "headline": "Warmest January on Record Completes a Year Above 1.5 Degrees of Warming",
+   "summary": "The EU's Copernicus Climate Change Service reported on 8 February 2024 that January 2024 was the warmest January in its records. The preceding twelve months averaged 1.52 degrees Celsius above the pre-industrial level, the first year-long period above the Paris Agreement's 1.5-degree threshold.",
+   "explanation": "Copernicus said January 2024 averaged 13.14 degrees Celsius, beating the previous January record set in 2020, and that every month since June 2023 had been the warmest on record for that month. Scientists stressed that a single year above 1.5 degrees does not by itself breach the Paris target, which is measured over decades, but warned that rapid emissions cuts are needed to halt further warming.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 8 February 2024 the Copernicus Climate Change Service announced that January 2024 was the warmest January globally in records going back to 1950, surpassing January 2020. It was the eighth consecutive month to set a record for that calendar month, and average sea-surface temperatures were also the highest recorded for any January."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The twelve months from February 2023 to January 2024 averaged 1.52 degrees Celsius above the 1850-1900 pre-industrial average. That made it the first year-long span above the 1.5-degree limit countries aim to hold warming to under the 2015 Paris Agreement, underlining the pace of human-caused warming amplified by El Nino."
+    }
+   ],
+   "key_facts": [
+    "January 2024 was the warmest January on record, averaging 13.14 degrees Celsius",
+    "It beat the previous January record, set in 2020, by 0.12 degrees Celsius",
+    "February 2023 to January 2024 averaged 1.52 degrees Celsius above pre-industrial levels",
+    "Eight consecutive months had each been the warmest on record for that month"
+   ],
+   "exam_relevance": "Useful for climate-change questions on the Paris Agreement threshold and the role of the Copernicus Climate Change Service.",
+   "category": "climate-and-environment",
+   "subcategory": "Climate Change",
+   "topic": "Global temperature records",
+   "event_date": "2024-02-08",
+   "publication_date": "2024-02-08",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/",
+   "source_links": [
+    {
+     "title": "January was world's warmest on record, say EU scientists",
+     "url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/"
+    },
+    {
+     "title": "January 2024 was world's warmest on record, says EU climate service",
+     "url": "https://www.thecable.ng/january-2024-was-worlds-warmest-on-record-says-eu-climate-service/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2024-02-502",
+   "record_type": "article",
+   "headline": "More Than 100 Palestinians Killed Around Gaza Aid Trucks on 29 February",
+   "summary": "More than 100 Palestinians were killed and hundreds wounded on 29 February 2024 as crowds gathered around food aid trucks in northern Gaza. Gaza health officials put the toll at at least 112, while Israel said its troops fired after feeling threatened and that many deaths came from a stampede.",
+   "explanation": "The incident on al-Rashid Street in Gaza City happened as aid trucks carrying flour reached the north, where aid agencies had warned of famine risk. Witnesses said Israeli troops opened fire on people collecting food; the Israeli military acknowledged firing, saying soldiers responded to a threatening crowd, and attributed many casualties to pushing, trampling and trucks. The deaths pushed the reported overall Palestinian toll in the war past 30,000, according to Gaza health officials.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "In the early hours of 29 February 2024, large crowds surrounded aid trucks delivering flour in south-west Gaza City. Gaza's health ministry said at least 112 people were killed and more than 750 wounded. Israel said its forces fired warning shots and then at people it considered a threat, and that dozens died in the ensuing crush."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The killings drew international condemnation and highlighted the desperate food situation in northern Gaza, where deliveries had been scarce for weeks. The incident became widely known as the flour massacre and intensified pressure for a ceasefire and unimpeded humanitarian access."
+    }
+   ],
+   "key_facts": [
+    "The incident occurred on 29 February 2024 near al-Rashid Street in Gaza City",
+    "Gaza health officials reported at least 112 people killed and more than 750 wounded",
+    "Trucks were delivering flour to northern Gaza, where famine risk was acute",
+    "Israel said troops fired after feeling threatened and blamed many deaths on a stampede"
+   ],
+   "exam_relevance": "Important for questions on the Gaza war, humanitarian access and international humanitarian law.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "topic": "Gaza aid convoy killings",
+   "event_date": "2024-02-29",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid",
+   "source_links": [
+    {
+     "title": "Dozens killed by Israeli fire in Gaza while collecting food aid",
+     "url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid"
+    },
+    {
+     "title": "Scores killed trying to get food from an aid convoy in Gaza",
+     "url": "https://www.khsu.org/2024-02-29/scores-killed-trying-to-get-food-from-an-aid-convoy-during-a-chaotic-scene-in-gaza"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

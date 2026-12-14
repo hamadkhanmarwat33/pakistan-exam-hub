@@ -267,6 +267,105 @@
     }
    ],
    "topic": "NATO allies pledge 5 percent defence spending at The Hague summit"
+  },
+  {
+   "id": "ca-2025-06-501",
+   "record_type": "article",
+   "headline": "SCO defence ministers meet in Qingdao without a joint statement",
+   "summary": "Defence ministers of the 10-member Shanghai Cooperation Organisation met in Qingdao, China, on 26 June 2025 but could not adopt a joint statement. India refused to sign the draft, saying it omitted the April attack on tourists in Kashmir while mentioning terrorist activity in Balochistan. Pakistan's Defence Minister Khawaja Asif used the meeting to call terrorism a common threat and urge a peaceful resolution of the Kashmir dispute.",
+   "explanation": "Defence ministers of the 10-member Shanghai Cooperation Organisation met in Qingdao, China, on 26 June 2025 but could not adopt a joint statement. India refused to sign the draft, saying it omitted the April attack on tourists in Kashmir while mentioning terrorist activity in Balochistan. Pakistan's Defence Minister Khawaja Asif used the meeting to call terrorism a common threat and urge a peaceful resolution of the Kashmir dispute.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The SCO defence ministers gathered in Qingdao ahead of the bloc's annual leaders' summit, in the first meeting of senior Indian and Pakistani ministers on one stage since the May 2025 military standoff. The draft joint statement mentioned terrorist incidents in Balochistan but not the 22 April Pahalgam attack, and India declined to endorse it, so no joint communique was issued."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The episode showed how the India-Pakistan rivalry can stall consensus inside the SCO, a bloc where both countries are full members alongside China and Russia. It also underlined Pakistan's effort to keep Balochistan militancy and Kashmir on regional agendas after the May conflict."
+    }
+   ],
+   "key_facts": [
+    "Meeting held in Qingdao, China, on 26 June 2025",
+    "SCO has 10 member states, including Pakistan, India, China, Russia and Iran",
+    "India refused to sign the draft joint statement",
+    "Draft mentioned Balochistan terrorism but not the April Pahalgam attack",
+    "Khawaja Asif led Pakistan's delegation; Rajnath Singh represented India"
+   ],
+   "exam_relevance": "Tests knowledge of the SCO, its membership and Pakistan-India diplomacy after the May 2025 conflict.",
+   "category": "foreign-policy",
+   "subcategory": "SCO",
+   "topic": "SCO defence ministers meeting Qingdao 2025",
+   "event_date": "2025-06-26",
+   "publication_date": "2025-06-26",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://tribune.com.pk/story/2552822/sco-refuses-to-toe-indias-line?amp=1",
+   "source_links": [
+    {
+     "title": "SCO refuses to toe India's line - Express Tribune",
+     "url": "https://tribune.com.pk/story/2552822/sco-refuses-to-toe-indias-line?amp=1"
+    },
+    {
+     "title": "New Delhi refuses to sign SCO statement - TRT World",
+     "url": "https://www.trtworld.com/article/86937ec30394/amp"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Khawaja Asif",
+    "Rajnath Singh"
+   ]
+  },
+  {
+   "id": "ca-2025-06-502",
+   "record_type": "article",
+   "headline": "Court of Arbitration says Indus Waters Treaty cannot be held in abeyance unilaterally",
+   "summary": "In a supplemental award announced on 27 June 2025, the Court of Arbitration hearing the Pakistan-India dispute over the Kishenganga and Ratle hydroelectric projects held that its competence remains intact. The court found the Indus Waters Treaty does not allow either party to hold it in abeyance or suspend it unilaterally. Pakistan welcomed the award and urged India to resume the treaty's normal functioning, while India rejected the court.",
+   "explanation": "In a supplemental award announced on 27 June 2025, the Court of Arbitration hearing the Pakistan-India dispute over the Kishenganga and Ratle hydroelectric projects held that its competence remains intact. The court found the Indus Waters Treaty does not allow either party to hold it in abeyance or suspend it unilaterally. Pakistan welcomed the award and urged India to resume the treaty's normal functioning, while India rejected the court.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The supplemental award followed India's announcement in April 2025 that it was holding the 1960 Indus Waters Treaty in abeyance. The court said the treaty's terms provide for it to continue in force until terminated by mutual consent, and that a party cannot unilaterally suspend an ongoing dispute settlement process. Pakistan's Foreign Office said the award vindicated its position that the treaty remains valid and operational."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The Indus system irrigates most of Pakistan's farmland, so the treaty's status is central to Pakistan's water security and to India-Pakistan relations. The ruling kept the arbitration over the Kishenganga and Ratle projects alive despite the political rupture after the May 2025 conflict."
+    }
+   ],
+   "key_facts": [
+    "Supplemental award announced on 27 June 2025",
+    "Case concerns the Kishenganga and Ratle hydroelectric projects",
+    "Court held its competence remains intact",
+    "Treaty continues in force until terminated by mutual consent, the court found",
+    "Pakistan welcomed the award; India rejected the court's authority"
+   ],
+   "exam_relevance": "Important for questions on the Indus Waters Treaty, water disputes and Pakistan-India relations.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-India",
+   "topic": "Indus Waters Treaty supplemental award",
+   "event_date": "2025-06-27",
+   "publication_date": "2025-06-30",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1921230",
+   "source_links": [
+    {
+     "title": "Pakistan urges India to resume functioning of IWT - Dawn",
+     "url": "https://www.dawn.com/news/1921230"
+    },
+    {
+     "title": "After Hague ruling, Pakistan presses India - Geo News",
+     "url": "https://www.geo.tv/latest/611703-pakistan-urges-india-to-resume-full-implementation-of-water-treaty-after-hague-courts-ruling"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

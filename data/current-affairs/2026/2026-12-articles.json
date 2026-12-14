@@ -253,6 +253,108 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-12-501",
+   "record_type": "article",
+   "headline": "Nobel Prizes presented in Stockholm and Oslo as awards mark 125 years",
+   "summary": "The 2026 Nobel Prizes were presented on 10 December, with nine laureates honoured in Stockholm and Peace Prize winner Navi Pillay receiving her award in Oslo. The ceremonies marked 125 years since the first prizes in 1901.",
+   "explanation": "King Carl XVI Gustaf presented the Stockholm prizes in physics, chemistry, medicine, literature and economic sciences, while Pillay received the Peace Prize at Oslo City Hall. Each full prize carried 12 million Swedish kronor.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 10 December 2026, the anniversary of Alfred Nobel's death, laureates received their medals and diplomas in Stockholm and Oslo. The Stockholm ceremony covered physics, chemistry, medicine, literature and economic sciences, while Navi Pillay received the Peace Prize at Oslo City Hall."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The ceremonies formally completed the 2026 Nobel cycle and underlined the prizes' 125-year history. For exam candidates, the split venue is a recurring fact: the Peace Prize is presented in Oslo and the other prizes in Stockholm."
+    }
+   ],
+   "key_facts": [
+    "Ceremonies were held on 10 December 2026",
+    "Nine laureates were honoured in the Stockholm categories",
+    "Navi Pillay received the Peace Prize in Oslo",
+    "The prizes marked 125 years since 1901",
+    "Each full prize was worth 12 million Swedish kronor"
+   ],
+   "exam_relevance": "Nobel ceremony venues, laureates and anniversary milestones are frequent current-affairs questions.",
+   "category": "awards-and-honours",
+   "subcategory": "Nobel Prizes",
+   "topic": "Nobel Prize ceremonies 2026",
+   "event_date": "2026-12-10",
+   "publication_date": "2026-12-10",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://www.nobelprize.org/nobel-prize-award-ceremonies/?gallery_style=page",
+   "source_links": [
+    {
+     "title": "Nobel Prize award ceremonies",
+     "url": "https://www.nobelprize.org/nobel-prize-award-ceremonies/?gallery_style=page"
+    },
+    {
+     "title": "Nobel prizes awarded to author, scientists and lawyer",
+     "url": "https://gna.org.gh/2026/12/nobel-prizes-awarded-to-author-scientists-and-lawyer/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Navi Pillay"
+   ]
+  },
+  {
+   "id": "ca-2026-12-502",
+   "record_type": "article",
+   "headline": "21st G20 Leaders' Summit opens in Miami under US presidency",
+   "summary": "The 21st G20 Leaders' Summit opened at Trump National Doral Miami on 14 December 2026. The US presidency set growth and deregulation, energy abundance and innovation as the summit's three working-session themes.",
+   "explanation": "Leaders and delegations gathered in Miami for two days of plenary sessions and bilateral meetings. Reports noted Russian President Vladimir Putin joining virtually and South Africa not being invited by the host.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The summit opened on Monday 14 December 2026 at Trump National Doral Miami, launching two days of sessions. European Council President Antonio Costa and European Commission President Ursula von der Leyen met Chinese President Xi Jinping on the sidelines of the opening day."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The Miami meeting tested whether the G20 could still produce common positions on growth, energy and technology amid sharp geopolitical divisions. Attendance choices, including virtual participation and excluded guests, were themselves a major diplomatic signal."
+    }
+   ],
+   "key_facts": [
+    "It was the 21st G20 Leaders' Summit",
+    "The venue was Trump National Doral Miami",
+    "Sessions covered growth and deregulation, energy abundance and innovation",
+    "The summit opened on 14 December 2026"
+   ],
+   "exam_relevance": "G20 summit edition, venue, host and agenda themes are standard current-affairs material.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "G20 Miami summit 2026",
+   "event_date": "2026-12-14",
+   "publication_date": "2026-12-14",
+   "month": 12,
+   "year": 2026,
+   "source_url": "https://strictlyfactual.com/news/eu-leaders-meet-xi-jinping-as-21st-g20-summit-opens-in-miami/",
+   "source_links": [
+    {
+     "title": "EU Leaders Meet Xi Jinping as 21st G20 Summit Opens at Doral Resort",
+     "url": "https://strictlyfactual.com/news/eu-leaders-meet-xi-jinping-as-21st-g20-summit-opens-in-miami/"
+    },
+    {
+     "title": "G20 Summit 2026 in Miami: Dates, Agenda and What India Wants",
+     "url": "https://www.timesindian.com/world-news/g20-summit-2026-in-miami-dates-agenda-and-what-india-wants"
+    }
+   ],
+   "verification_status": "L3_NEEDS_REVIEW",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Donald Trump",
+    "Xi Jinping",
+    "Antonio Costa",
+    "Ursula von der Leyen"
+   ]
   }
  ]
 }

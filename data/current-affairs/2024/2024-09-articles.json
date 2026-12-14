@@ -313,6 +313,104 @@
      "body": "A classic first-since question: pair the 2024 test with the 1980 precedent."
     }
    ]
+  },
+  {
+   "id": "ca-2024-09-501",
+   "record_type": "article",
+   "headline": "China unveils a broad stimulus package to support growth",
+   "summary": "On 24 September 2024, China's central bank and financial regulators announced a package of monetary, property and capital-market measures. The steps included a cut in banks' reserve requirement ratio, lower policy and mortgage rates, and new liquidity support for the stock market.",
+   "explanation": "The announcement was an unusually broad, coordinated easing aimed at lifting growth towards the official target of around 5 percent for 2024 and stabilising a weak property sector.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "People's Bank of China governor Pan Gongsheng said the reserve requirement ratio would be cut by 0.5 percentage points, releasing about one trillion yuan of long-term liquidity, and the seven-day reverse repo rate would fall from 1.7 percent to 1.5 percent. Existing mortgage rates were to be lowered by about 0.5 percentage points on average, and the minimum down payment for second homes was cut from 25 percent to 15 percent. A swap facility was also announced to give securities firms, funds and insurers access to central bank liquidity against collateral."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "For exam purposes, the package is a clear example of monetary easing through several channels at once: reserve requirements, policy rates, housing credit and capital-market liquidity. It also shows how China used financial regulators jointly, rather than a single rate cut, to address weak demand and property-market stress."
+    }
+   ],
+   "key_facts": [
+    "Announced on 24 September 2024 in Beijing",
+    "Reserve requirement ratio cut by 0.5 percentage points, freeing about one trillion yuan",
+    "Seven-day reverse repo rate cut from 1.7 percent to 1.5 percent",
+    "Second-home minimum down payment reduced from 25 percent to 15 percent",
+    "China's 2024 growth target was around 5 percent"
+   ],
+   "exam_relevance": "Useful for questions on monetary policy tools, China's economy and central bank responses to slow growth.",
+   "category": "international-economy",
+   "subcategory": "Global Markets",
+   "topic": "China stimulus September 2024",
+   "event_date": "2024-09-24",
+   "publication_date": "2024-09-25",
+   "month": 9,
+   "year": 2024,
+   "source_url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html",
+   "source_links": [
+    {
+     "title": "China unveils fresh stimulus to boost high-quality economic development",
+     "url": "http://english.scio.gov.cn/in-depth/2024-09/25/content_117448248.html"
+    },
+    {
+     "title": "China's financial regulators announce raft of policy measures to support economy",
+     "url": "https://www.straitstimes.com/asia/china-s-financial-regulators-announce-raft-of-policy-measures-to-support-economy"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Pan Gongsheng"
+   ]
+  },
+  {
+   "id": "ca-2024-09-502",
+   "record_type": "article",
+   "headline": "Hurricane Helene strikes Florida's Big Bend as a Category 4 storm",
+   "summary": "Hurricane Helene made landfall in Florida's Big Bend region late on 26 September 2024 as a Category 4 hurricane with maximum sustained winds of 140 miles per hour. It then moved inland across Georgia and the southeastern United States, bringing destructive winds, storm surge and flooding.",
+   "explanation": "Helene was the strongest hurricane recorded to hit the Big Bend area and one of the deadliest US hurricanes in recent years, underlining the disaster risks of rapid intensification over warm Gulf waters.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Helene strengthened rapidly over the Gulf of Mexico and came ashore just east of the mouth of the Aucilla River in Taylor County, Florida, at about 11:10pm Eastern Time on 26 September. The National Weather Service recorded maximum sustained winds of 140 miles per hour and a minimum central pressure of about 938 millibars. The storm then tracked inland through Georgia, the Carolinas and Tennessee, where heavy rain caused severe flooding far from the coast."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The storm is a standard current-affairs example of how tropical cyclones can intensify quickly and cause their worst damage inland through rain and flooding, not only at landfall. It is also relevant to questions on the Saffir-Simpson scale, under which Category 4 means sustained winds of 130 to 156 miles per hour."
+    }
+   ],
+   "key_facts": [
+    "Landfall late on 26 September 2024 near the Aucilla River, Florida",
+    "Category 4 with maximum sustained winds of 140 mph",
+    "Minimum central pressure about 938 millibars",
+    "Strongest hurricane recorded in Florida's Big Bend region",
+    "Severe inland flooding followed in the southeastern United States"
+   ],
+   "exam_relevance": "Relevant to questions on tropical cyclones, disaster management and climate-linked extreme weather.",
+   "category": "climate-and-environment",
+   "subcategory": "Natural Disasters",
+   "topic": "Hurricane Helene 2024",
+   "event_date": "2024-09-26",
+   "publication_date": "2024-09-27",
+   "month": 9,
+   "year": 2024,
+   "source_url": "https://www.weather.gov/tae/helene2024",
+   "source_links": [
+    {
+     "title": "Hurricane Helene 2024 Florida Big Bend",
+     "url": "https://www.weather.gov/tae/helene2024"
+    },
+    {
+     "title": "Hurricane Helene makes landfall in Florida, moves to Georgia",
+     "url": "https://www.aljazeera.com/amp/news/2024/9/27/hurricane-helene-makes-landfall-in-florida-moves-to-georgia-what-we-know"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

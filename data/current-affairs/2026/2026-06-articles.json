@@ -231,6 +231,104 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-06-501",
+   "record_type": "article",
+   "headline": "AJK proscribes JAAC ahead of planned 9 June protest",
+   "summary": "On 5 June 2026 the Azad Jammu and Kashmir government listed the Jammu Kashmir Joint Awami Action Committee as a proscribed organisation under anti-terrorism law. The move came days before a planned region-wide strike and march centred on abolishing 12 reserved assembly seats.",
+   "explanation": "Authorities said the committee was engaged in terrorism and activity prejudicial to peace and security, while its leaders described the planned mobilisation as a peaceful campaign for democratic, social and economic rights. A travel advisory and additional security deployments accompanied the ban.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The AJK Home Department placed JAAC in the First Schedule of the Azad Jammu and Kashmir Anti-Terrorism Act 2014 under section 12, with presidential approval. The notification covered the committee's alternative names as well. Officials advised visitors to leave or postpone travel during the protest period, and federal and provincial reinforcements were sought for deployment around the 9 June call."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The dispute joined a constitutional question to an election timetable. JAAC wanted the 12 seats reserved for refugees from Indian-administered Jammu and Kashmir abolished, whereas the AJK Legislative Assembly had defended the seats and supported holding elections on schedule. How the ban and protest were handled therefore bore directly on political space and security before the 27 July 2026 AJK elections."
+    }
+   ],
+   "key_facts": [
+    "JAAC was proscribed on 5 June 2026 under section 12 of the AJK Anti-Terrorism Act 2014.",
+    "Its central demand was abolition of 12 reserved Legislative Assembly seats.",
+    "A shutter-down, wheel-jam strike and marches were planned from 9 June 2026.",
+    "AJK authorities issued a travel advisory covering 5-20 June 2026."
+   ],
+   "exam_relevance": "The case links AJK's constitutional arrangements, reserved seats and anti-terrorism proscription powers in one current-affairs topic.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Provinces",
+   "topic": "JAAC proscription in Azad Kashmir",
+   "event_date": "2026-06-05",
+   "publication_date": "2026-06-06",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call",
+   "source_links": [
+    {
+     "title": "AJK outlaws JAAC following protest call",
+     "url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call"
+    },
+    {
+     "title": "AJK govt declares JAAC banned outfit under anti-terrorism law",
+     "url": "https://www.geo.tv/latest/667453-ajk-govt-advises-tourists-to-leave-region-amid-jaac-protest-call-for-june-9"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2026-06-502",
+   "record_type": "article",
+   "headline": "G7 leaders back Ukraine and welcome preliminary US-Iran agreement at Evian",
+   "summary": "Leaders of the Group of Seven met at Evian-les-Bains in France from 15 to 17 June 2026, with Ukraine's war and the preliminary US-Iran agreement dominating the agenda. They pledged stronger support for Ukraine and increased sanctions pressure on Russia while endorsing the Iran deal and action on critical minerals.",
+   "explanation": "The summit brought G7 members together with invited partners including Ukraine, India, Brazil, South Korea, Egypt, Qatar and the United Arab Emirates. Its statements signalled an effort to restore a common transatlantic line after disagreement over the Iran war and support for Kyiv.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "At the 52nd G7 summit, leaders announced military support for Ukraine, including air-defence and long-range strike capabilities, and said pressure on Russia would rise through sanctions. They also endorsed the preliminary agreement between the United States and Iran to end hostilities and reopen the Strait of Hormuz. A separate critical-minerals initiative aimed to reduce dependence on a dominant supplier."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Evian tested whether the G7 could still act collectively on security and economic coercion. Support for Ukraine, implementation of the Iran memorandum and supply-chain resilience each required follow-through beyond summit language, making the commitments a useful marker for later diplomacy in 2026."
+    }
+   ],
+   "key_facts": [
+    "The 52nd G7 summit met in Evian-les-Bains, France, on 15-17 June 2026.",
+    "Leaders pledged stronger military support for Ukraine and more sanctions pressure on Russia.",
+    "The G7 endorsed the preliminary US-Iran agreement and reopening of the Strait of Hormuz.",
+    "A critical minerals resilience and production alliance was announced."
+   ],
+   "exam_relevance": "The summit is relevant to questions on the G7's membership, Ukraine diplomacy, energy chokepoints and critical-minerals competition.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "52nd G7 summit at Evian",
+   "event_date": "2026-06-15",
+   "publication_date": "2026-06-18",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece",
+   "source_links": [
+    {
+     "title": "G7 leaders open summit talks on Ukraine and West Asia",
+     "url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece"
+    },
+    {
+     "title": "G7 summit in France: support for Ukraine and stability in the Middle East",
+     "url": "http://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2034-2026.pdf"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Emmanuel Macron",
+    "Volodymyr Zelenskyy",
+    "Donald Trump"
+   ]
   }
  ]
 }

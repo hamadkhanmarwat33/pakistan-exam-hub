@@ -208,6 +208,106 @@
      "body": "Sequence questions pair the 1 October barrage with Israel's 26 October response."
     }
    ]
+  },
+  {
+   "id": "ca-2024-10-501",
+   "record_type": "article",
+   "headline": "Saudi investment pledges for Pakistan rise to $2.8 billion",
+   "summary": "Saudi Arabia expanded its October 2024 investment understandings with Pakistan from 27 MoUs worth $2.2 billion to 34 worth $2.8 billion. The increase was announced in Riyadh on 30 October during Prime Minister Shehbaz Sharif's visit for the Future Investment Initiative.",
+   "explanation": "The package illustrates Pakistan's effort to convert Gulf pledges into financed projects after securing an IMF programme, though MoUs still require implementation to become actual investment.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A Saudi delegation led by Investment Minister Khalid bin Abdulaziz Al Falih signed 27 MoUs in Islamabad on 10 October. In Riyadh on 30 October, Al Falih announced seven more, adding about $600 million and taking the total to 34 MoUs valued at $2.8 billion."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The announcements covered sectors including energy, agriculture, technology and skilled manpower. Their value for Pakistan depends on how many understandings move into funded projects, a distinction examiners often test against headline pledge figures."
+    }
+   ],
+   "key_facts": [
+    "27 MoUs worth $2.2 billion were signed in Islamabad on 10 October 2024",
+    "Seven more MoUs raised the total to 34 on 30 October 2024",
+    "The announced value rose by about $600 million to $2.8 billion",
+    "Shehbaz Sharif was in Riyadh for the eighth Future Investment Initiative"
+   ],
+   "exam_relevance": "Tests Pakistan-Gulf economic diplomacy and the difference between investment pledges and realised investment.",
+   "category": "pakistan-economy",
+   "subcategory": "Trade",
+   "topic": "Pakistan Saudi investment MoUs",
+   "event_date": "2024-10-30",
+   "publication_date": "2024-10-30",
+   "month": 10,
+   "year": 2024,
+   "source_url": "https://www.arabnews.com/node/2577434",
+   "source_links": [
+    {
+     "title": "Saudi-Pakistan business deals enhanced to $2.8bn",
+     "url": "https://www.arabnews.com/node/2577434"
+    },
+    {
+     "title": "Saudis add $600m to $2.2bn investment pledge",
+     "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=31_10_2024_001_010"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Khalid bin Abdulaziz Al Falih"
+   ]
+  },
+  {
+   "id": "ca-2024-10-502",
+   "record_type": "article",
+   "headline": "North Korean troops in Russia raise Ukraine war stakes",
+   "summary": "The United States said on 23 October 2024 that North Korean troops had been sent to Russia, with about 3,000 transported to the east earlier in the month. By 28 October Washington put the total at around 10,000 and NATO said some had deployed to the Kursk region.",
+   "explanation": "The deployment deepened the Russia-North Korea military partnership and raised fears of a wider internationalisation of the Ukraine war.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "US Defense Secretary Lloyd Austin confirmed evidence of North Korean troops in Russia on 23 October, while their exact role remained unclear. Days later, US officials estimated about 10,000 had been sent to eastern Russia for training and NATO Secretary-General Mark Rutte confirmed a deployment to Kursk."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Foreign troops supporting Russia risk widening the conflict beyond Europe, drawing in the Korean Peninsula and complicating sanctions enforcement. The episode is a key example of how the Ukraine war reshaped alliances in Asia."
+    }
+   ],
+   "key_facts": [
+    "The US first confirmed North Korean troops in Russia on 23 October 2024",
+    "About 3,000 were initially assessed to have reached eastern Russia",
+    "By 28 October the US estimate had risen to around 10,000",
+    "NATO said North Korean troops had deployed to Russia's Kursk region"
+   ],
+   "exam_relevance": "Tests the internationalisation of the Ukraine war and Russia-North Korea military cooperation.",
+   "category": "international-current-affairs",
+   "subcategory": "Conflicts",
+   "topic": "North Korean troops in Russia",
+   "event_date": "2024-10-23",
+   "publication_date": "2024-10-28",
+   "month": 10,
+   "year": 2024,
+   "source_url": "https://beta.japantimes.co.jp/news/2024/10/24/asia-pacific/politics/johnson-nk-rus-confirm/",
+   "source_links": [
+    {
+     "title": "US confirms North Korean troops in Russia",
+     "url": "https://beta.japantimes.co.jp/news/2024/10/24/asia-pacific/politics/johnson-nk-rus-confirm/"
+    },
+    {
+     "title": "US says North Korea sent about 10,000 troops to eastern Russia",
+     "url": "https://en.yna.co.kr/view/AEN20241029000253315"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Lloyd Austin",
+    "Mark Rutte"
+   ]
   }
  ]
 }

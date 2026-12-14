@@ -689,6 +689,361 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "answer_index": 1,
+   "category": "foreign-policy",
+   "event_date": "2025-10-06",
+   "explanation": "Pakistan's Foreign Office said the honorary Doctor of Leadership and Governance was conferred by the Queen of the State of Pahang. The visit ran from 5 to 7 October.",
+   "id": "ca-mcq-2025-10-501",
+   "month": 10,
+   "options": [
+    "Economics",
+    "Leadership and Governance",
+    "International Law",
+    "Public Health"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shehbaz Sharif"
+   ],
+   "publication_date": "2025-10-10",
+   "question": "During his October 2025 Malaysia visit, Prime Minister Shehbaz Sharif was accorded an honorary degree in which field?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-friday-10-october-2025",
+   "topic": "Pakistan-Malaysia relations",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "pakistan-current-affairs",
+   "event_date": "2025-10-13",
+   "explanation": "Punjab's target was 23.3 million children, within a national target of over 45 million. More than 200,000 polio workers and supervisors took part in Punjab.",
+   "id": "ca-mcq-2025-10-502",
+   "month": 10,
+   "options": [
+    "10.6 million",
+    "16.5 million",
+    "23.3 million",
+    "45 million"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-13",
+   "question": "How many children under five was Punjab's October 2025 polio drive aiming to vaccinate?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.dawn.com/news/1948549",
+   "topic": "Polio eradication campaign",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "important-appointments",
+   "event_date": "2025-10-10",
+   "explanation": "Congress president Jose Jeri was sworn in after Boluarte's removal on 10 October. He was to lead a transitional government until the April 2026 elections.",
+   "id": "ca-mcq-2025-10-503",
+   "month": 10,
+   "options": [
+    "Pedro Castillo",
+    "Jose Jeri",
+    "Alberto Fujimori",
+    "Martin Vizcarra"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jose Jeri",
+    "Dina Boluarte"
+   ],
+   "publication_date": "2025-10-10",
+   "question": "Who succeeded Dina Boluarte as president of Peru in October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/10/10/perus-congress-votes-to-remove-president-boluarte-as-crime-grips-nation",
+   "topic": "Peru presidency",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-19",
+   "explanation": "Paz stood for the Christian Democratic Party (PDC) with former police captain Edman Lara as running mate. His party lacked a legislative majority.",
+   "id": "ca-mcq-2025-10-504",
+   "month": 10,
+   "options": [
+    "Movement for Socialism",
+    "Christian Democratic Party",
+    "Alianza Libre",
+    "Creemos"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Rodrigo Paz"
+   ],
+   "publication_date": "2025-10-20",
+   "question": "Rodrigo Paz, winner of Bolivia's October 2025 runoff, belonged to which party?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/10/20/bolivia-elects-centre-right-rodrigo-paz-as-president",
+   "topic": "Bolivia presidential election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-05",
+   "explanation": "Only six women won seats, about five percent of those elected. Observers raised concerns about representation in the transitional assembly.",
+   "id": "ca-mcq-2025-10-505",
+   "month": 10,
+   "options": [
+    "Six",
+    "Fourteen",
+    "Twenty-one",
+    "Thirty"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-06",
+   "question": "How many women were among the 119 members elected to Syria's People's Assembly on 5 October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.idea.int/democracytracker/report/syrian-arab-republic/october-2025",
+   "topic": "Syria parliamentary election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-26",
+   "explanation": "Turnout of about 67.9 percent was among the lowest since Argentina's 1983 return to democracy. Half the lower house and a third of the Senate were contested.",
+   "id": "ca-mcq-2025-10-506",
+   "month": 10,
+   "options": [
+    "About 52 percent",
+    "About 68 percent",
+    "About 79 percent",
+    "About 87 percent"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Javier Milei"
+   ],
+   "publication_date": "2025-10-27",
+   "question": "What was voter turnout in Argentina's midterm elections of 26 October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.newindianexpress.com/world/2025/Oct/27/argentinas-president-milei-vows-more-reforms-after-stunning-midterm-election-win",
+   "topic": "Argentina midterm elections",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "pakistan-current-affairs",
+   "event_date": "2025-10-13",
+   "explanation": "Officials said protesters torched around 40 vehicles during the confrontation. Police dispersed the TLP camp on the Grand Trunk Road after hours of clashes.",
+   "id": "ca-mcq-2025-10-507",
+   "month": 10,
+   "options": [
+    "About 10",
+    "About 25",
+    "About 40",
+    "About 100"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-13",
+   "question": "According to officials, about how many government and private vehicles were set on fire during the Muridke clashes of 13 October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2572156/four-killed-56-injured-as-police-disperse-tlp-supporters-in-muridke",
+   "topic": "TLP Muridke clashes",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-04",
+   "explanation": "SPOLU, led by Prime Minister Petr Fiala, came second with 52 seats. That was down from the 71 seats it won in 2021.",
+   "id": "ca-mcq-2025-10-508",
+   "month": 10,
+   "options": [
+    "80",
+    "52",
+    "22",
+    "18"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Petr Fiala"
+   ],
+   "publication_date": "2025-10-04",
+   "question": "How many seats did the SPOLU coalition win in Czechia's October 2025 parliamentary election?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://data.ipu.org/parliament/CZ/CZ-LC01/election/CZ-LC01-E20251003/",
+   "topic": "Czech parliamentary election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-27",
+   "explanation": "Former minister Issa Tchiroma Bakary finished second to Paul Biya in the official results. He had earlier claimed victory on his own tally.",
+   "id": "ca-mcq-2025-10-509",
+   "month": 10,
+   "options": [
+    "Cabral Libii",
+    "Bello Bouba Maigari",
+    "Issa Tchiroma Bakary",
+    "Maurice Kamto"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Issa Tchiroma Bakary",
+    "Paul Biya"
+   ],
+   "publication_date": "2025-10-27",
+   "question": "Who was the runner-up in Cameroon's October 2025 presidential election, with 35.19 percent of the vote?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/10/27/cameroons-president-paul-biya-declared-election-winner",
+   "topic": "Cameroon presidential election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "science-and-technology",
+   "event_date": "2025-10-20",
+   "explanation": "The DynamoDB DNS failure hit the us-east-1 region in Northern Virginia. Dependent services such as EC2 and Lambda were then affected.",
+   "id": "ca-mcq-2025-10-510",
+   "month": 10,
+   "options": [
+    "eu-west-1 (Ireland)",
+    "us-east-1 (Northern Virginia)",
+    "ap-south-1 (Mumbai)",
+    "us-west-2 (Oregon)"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-24",
+   "question": "The October 2025 AWS outage began in which AWS region?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thousandeyes.com/blog/aws-outage-analysis-october-20-2025",
+   "topic": "AWS outage",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "pakistan-economy",
+   "event_date": "2025-10-19",
+   "explanation": "The joint procurement target was about 6.2 million tons from the 2025-26 crop. A National Wheat Monitoring Committee was to supervise implementation.",
+   "id": "ca-mcq-2025-10-511",
+   "month": 10,
+   "options": [
+    "3.1 million tons",
+    "6.2 million tons",
+    "9.5 million tons",
+    "12 million tons"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-19",
+   "question": "Under the Wheat Policy 2025-26, federal and provincial governments agreed to jointly procure about how much wheat for strategic reserves?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2573166/farmers-to-get-rs3500-per-maund-as-govt-approves-wheat-policy-202526?amp=1",
+   "topic": "National Wheat Policy 2025-26",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-current-affairs",
+   "event_date": "2025-10-23",
+   "explanation": "The four-day plenum ended on 23 October with a communique on the next five-year plan. It set objectives including technological self-reliance and stronger national security.",
+   "id": "ca-mcq-2025-10-512",
+   "month": 10,
+   "options": [
+    "10-13 October",
+    "15-18 October",
+    "20-23 October",
+    "25-28 October"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Xi Jinping"
+   ],
+   "publication_date": "2025-10-23",
+   "question": "China's fourth plenum of the 20th Central Committee met in Beijing on which dates in October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.business-standard.com/world-news/china-communist-party-modern-tech-self-reliance-five-year-plan-communique-125102300737_1.html",
+   "topic": "China fourth plenum",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "sports-current-affairs",
+   "event_date": "2025-10-21",
+   "explanation": "South Africa posted 312 for nine in 40 overs, led by Laura Wolvaardt's 90. Pakistan finished on 83 for seven and were eliminated from semi-final contention.",
+   "id": "ca-mcq-2025-10-513",
+   "month": 10,
+   "options": [
+    "52 runs",
+    "93 runs",
+    "150 runs (DLS method)",
+    "9 wickets"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Laura Wolvaardt",
+    "Fatima Sana"
+   ],
+   "publication_date": "2025-10-21",
+   "question": "By what margin did South Africa's women beat Pakistan in their ICC Women's World Cup match in Colombo on 21 October 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.icc-cricket.com/news/live-pakistan-face-south-africa-in-must-win-cwc25-clash",
+   "topic": "ICC Women's World Cup 2025",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2025
+  },
+  {
+   "answer_index": 3,
+   "category": "pakistan-economy",
+   "event_date": "2025-10-17",
+   "explanation": "The per-tola price jumped by Rs14,100 in a day to Rs456,900. International gold had climbed above 4,300 dollars an ounce amid trade tensions.",
+   "id": "ca-mcq-2025-10-514",
+   "month": 10,
+   "options": [
+    "Rs410,278",
+    "Rs435,100",
+    "Rs442,800",
+    "Rs456,900"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-10-17",
+   "question": "Gold in Pakistan reached a then record price per tola on 17 October 2025 of:",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://pakobserver.net/gold-prices-in-pakistan-break-all-record-hovers-near-rs460000-per-tola/",
+   "topic": "Gold prices in Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
   }
  ]
 }

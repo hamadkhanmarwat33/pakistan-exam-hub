@@ -252,6 +252,108 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-03-501",
+   "record_type": "article",
+   "headline": "Arab leaders back Egypt's $53 billion plan to rebuild Gaza without displacing its people",
+   "summary": "At an extraordinary Arab League summit in Cairo on 4 March 2025, leaders endorsed an Egyptian reconstruction plan for Gaza costing about $53 billion over five years. The plan was presented as an alternative to proposals that Palestinians be removed from the territory.",
+   "explanation": "Arab leaders meeting in Cairo on 4 March 2025 adopted Egypt's plan for rebuilding Gaza at an estimated cost of $53 billion over five years. The blueprint envisages an early recovery phase, followed by two reconstruction stages, with Palestinians remaining on their land. A committee of Palestinian technocrats would run Gaza initially, paving the way for the Palestinian Authority's return.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Egyptian President Abdel Fattah el-Sisi told the Cairo summit the plan would let Gazans stay while their homes and infrastructure are rebuilt. A six-month early recovery phase costing about $3 billion would clear debris and provide temporary housing, followed by a $20 billion stage to 2027 and a $30 billion stage extending to 2030. Palestinian President Mahmoud Abbas said the Palestinian Authority was ready to resume control of Gaza."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The plan was the Arab world's collective answer to US President Donald Trump's proposal that Washington take over Gaza and resettle its population elsewhere, an idea Arab states firmly rejected. Its success depends on international funding, a lasting ceasefire and agreement on who governs and secures Gaza, questions the summit left unresolved."
+    }
+   ],
+   "key_facts": [
+    "The extraordinary Arab League summit met in Cairo on 4 March 2025.",
+    "Egypt's reconstruction plan is costed at about $53 billion over five years.",
+    "The first, early recovery phase is estimated at $3 billion over six months.",
+    "Later phases are put at $20 billion to 2027 and $30 billion to 2030.",
+    "The plan rejects displacement of Palestinians and foresees a technocrat committee before a Palestinian Authority return."
+   ],
+   "exam_relevance": "The Cairo summit and the $53 billion Egyptian plan are key reference points for questions on the Gaza war, Arab diplomacy and reconstruction proposals.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "Arab League Cairo summit on Gaza",
+   "event_date": "2025-03-04",
+   "publication_date": "2025-03-04",
+   "month": 3,
+   "year": 2025,
+   "source_url": "https://gulfnews.com/world/mena/abbas-says-pa-ready-to-run-gaza-as-arab-leaders-discuss-reconstruction-1.500052329",
+   "source_links": [
+    {
+     "title": "Abbas says PA ready to run Gaza as Arab leaders discuss reconstruction",
+     "url": "https://gulfnews.com/world/mena/abbas-says-pa-ready-to-run-gaza-as-arab-leaders-discuss-reconstruction-1.500052329"
+    },
+    {
+     "title": "Arab League adopts Egyptian proposal for Palestinian Authority control in Gaza at Cairo summit",
+     "url": "https://www.haaretz.com/israel-news/2025-03-04/ty-article/.premium/arab-leaders-to-meet-in-cairo-tuesday-to-discuss-gazas-future-and-reconstruction/00000195-608d-da4c-a9f7-f88d352e0000"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Abdel Fattah el-Sisi",
+    "Mahmoud Abbas",
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "ca-2025-03-502",
+   "record_type": "article",
+   "headline": "Sindh Assembly unanimously opposes six new Indus canals as protests spread",
+   "summary": "On 13 March 2025 the Sindh Assembly unanimously passed a resolution demanding an immediate halt to six proposed canals on the Indus River, including the Cholistan canal. The move came amid widening protests by farmers, lawyers and nationalist groups across Sindh.",
+   "explanation": "The Sindh Assembly on 13 March 2025 unanimously opposed the construction of six new canals on the Indus to irrigate Cholistan, demanding the project be stopped to protect the province's water. Chief Minister Murad Ali Shah tabled the resolution, which cited the 1991 Water Accord and warned of severe shortages for Sindh's agriculture and the Indus delta. By late March the Sindh government had also sought a Council of Common Interests meeting and nullification of IRSA's water availability certificate for the Cholistan canal.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The resolution, supported across party lines, urged the federal government to take provinces into confidence and halt work on the canals. It argued that equitable distribution under the 1991 Water Accord barred additional canals and that lower Sindh already faced scarcity. Lawyers, growers and parties including JUI-F were meanwhile staging protests, and on 29 March Sindh's chief secretary wrote seeking a CCI meeting and cancellation of IRSA's certificate."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The dispute pits Punjab's Green Pakistan Initiative irrigation ambitions against Sindh's position as the lower riparian province, making it a major test of inter-provincial water politics. How the CCI handles the canals will shape federal-provincial relations and future irrigation policy."
+    }
+   ],
+   "key_facts": [
+    "The Sindh Assembly passed the anti-canals resolution unanimously on 13 March 2025.",
+    "The resolution targeted six proposed Indus canals, including the Cholistan canal.",
+    "It invoked the 1991 Water Accord and demanded an immediate halt to the project.",
+    "Chief Minister Murad Ali Shah tabled the resolution.",
+    "Sindh later sought a CCI meeting and nullification of IRSA's water availability certificate."
+   ],
+   "exam_relevance": "The canals controversy links the 1991 Water Accord, IRSA and the CCI, making it important for Pakistan affairs and federalism questions.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Provinces",
+   "topic": "Sindh opposition to Indus canals",
+   "event_date": "2025-03-13",
+   "publication_date": "2025-03-14",
+   "month": 3,
+   "year": 2025,
+   "source_url": "https://epaper.brecorder.com/2025/03/14/12-page/1041778-news.html",
+   "source_links": [
+    {
+     "title": "Sindh Assembly resolution against six canals (Business Recorder e-paper, 14 March 2025)",
+     "url": "https://epaper.brecorder.com/2025/03/14/12-page/1041778-news.html"
+    },
+    {
+     "title": "Hold CCI meeting for Cholistan canal",
+     "url": "https://tribune.com.pk/story/2537067/hold-cci-meeting-for-cholistan-canal"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Murad Ali Shah"
+   ]
   }
  ]
 }

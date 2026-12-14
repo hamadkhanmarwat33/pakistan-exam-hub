@@ -233,6 +233,101 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-04-501",
+   "record_type": "article",
+   "headline": "Tisza landslide ends Orban era in Hungary",
+   "summary": "Peter Magyar's Tisza Party won 141 of 199 seats in Hungary's 12 April 2026 election. The result ended Viktor Orban's 16-year rule and gave Tisza a two-thirds majority.",
+   "explanation": "A two-thirds majority is the threshold needed to amend Hungary's Fundamental Law, making the scale of victory constitutionally significant.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Tisza won 141 seats, Fidesz-KDNP won 52 and Our Homeland won six, according to IPU Parline. Turnout reached 79.6 percent and a record 54 women were elected."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The result replaced a government in power since 2010 and gave the incoming administration the parliamentary strength to pursue constitutional change."
+    }
+   ],
+   "key_facts": [
+    "Election held on 12 April 2026",
+    "Tisza won 141 of 199 seats",
+    "Fidesz-KDNP won 52 seats",
+    "Turnout was 79.6 percent",
+    "A record 54 women were elected"
+   ],
+   "exam_relevance": "Hungary's 2026 election is a key European politics and constitutional-majority fact for current-affairs papers.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "Hungary parliamentary election",
+   "event_date": "2026-04-12",
+   "publication_date": "2026-04-12",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/",
+   "source_links": [
+    {
+     "title": "IPU Parline Hungary election results",
+     "url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Peter Magyar",
+    "Viktor Orban"
+   ]
+  },
+  {
+   "id": "ca-2026-04-502",
+   "record_type": "article",
+   "headline": "Pakistan returns to Eurobond market and upsizes issue to $750 million",
+   "summary": "Pakistan returned to international capital markets in April 2026 with a US$500 million three-year Eurobond, then upsized it to US$750 million through a green-shoe option. The bond carried a 6.975 percent coupon and matures in April 2029.",
+   "explanation": "The issue followed repayment of a maturing Eurobond and came as higher oil imports increased Pakistan's foreign-exchange needs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The initial US$500 million issue was announced on 17 April. Strong demand allowed an additional US$250 million placement, announced on 20 April, taking the total to US$750 million."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The sale marked Pakistan's return to international capital markets after four years and tested investor confidence during an energy-price shock."
+    }
+   ],
+   "key_facts": [
+    "Initial issue was US$500 million",
+    "Green-shoe option added US$250 million",
+    "Final size was US$750 million",
+    "Coupon was 6.975 percent",
+    "Maturity is April 2029"
+   ],
+   "exam_relevance": "The Eurobond return links Pakistan's external financing, debt management and IMF programme in economy questions.",
+   "category": "pakistan-economy",
+   "subcategory": "Banking and Finance",
+   "topic": "Pakistan Eurobond issuance",
+   "event_date": "2026-04-20",
+   "publication_date": "2026-04-20",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1993495",
+   "source_links": [
+    {
+     "title": "Dawn on Pakistan Eurobond increase",
+     "url": "https://www.dawn.com/news/1993495"
+    },
+    {
+     "title": "Geo News on Eurobond upsizing",
+     "url": "https://www.geo.tv/latest/660854-pakistan-upsizes-eurobond-issuance-to-750m-amid-strong-investor-demand"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

@@ -226,6 +226,100 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "category": "foreign-policy",
+   "event_date": "2025-11-08",
+   "exam_relevance": "Tests understanding of Pakistan-Afghanistan relations, mediation by Qatar and Turkiye, and the TTP issue.",
+   "explanation": "Mediated by Turkiye and Qatar, the two-day Istanbul talks were meant to finalise a mechanism to monitor and prevent cross-border terrorism after October's border clashes. Pakistan said Kabul refused a written commitment against militant attacks from Afghan soil, while the Taliban government called Pakistan's demands unreasonable, leaving the Doha ceasefire intact but fragile.",
+   "headline": "Pakistan-Afghanistan Istanbul talks collapse, ceasefire holds",
+   "id": "ca-2025-11-501",
+   "key_facts": [
+    "Third round of talks held in Istanbul on 6-7 November 2025, mediated by Turkiye and Qatar",
+    "Talks ended without agreement; no fourth round was planned",
+    "Pakistan sought a written commitment on cross-border terrorism",
+    "The October Doha ceasefire remained in place despite the breakdown"
+   ],
+   "month": 11,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-11-08",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Talks on 6-7 November broke down late on Friday, and officials confirmed on Saturday 8 November that negotiations had entered an indefinite pause. Defence Minister Khawaja Asif said the Afghan delegation would not sign a written agreement, while Taliban spokesman Zabiullah Mujahid blamed Pakistan's stance. Cross-border clashes during the talks reportedly killed four Afghan civilians.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The collapse left the Qatar-brokered October ceasefire without a verification mechanism and border crossings closed, disrupting trade and transit. For Pakistan, the core dispute remains action against the TTP operating from Afghanistan, a recurring exam theme in regional security and foreign policy.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Pakistan-Afghanistan peace talks in Istanbul fail",
+     "url": "https://www.thehindu.com/news/international/pakistan-afghanistan-talks-end-without-agreement/article70255449.ece"
+    },
+    {
+     "title": "Istanbul talks break down, but truce holds",
+     "url": "https://epaper.dawn.com/DetailImage.php?StoryImage=08_11_2025_001_006"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.thehindu.com/news/international/pakistan-afghanistan-talks-end-without-agreement/article70255449.ece",
+   "subcategory": "Regional Policy",
+   "subject_slug": "current-affairs",
+   "summary": "The third round of Pakistan-Afghanistan peace talks in Istanbul ended without agreement on 8 November 2025, with both sides blaming each other. The October ceasefire remained in place, but with no plan for a fourth round.",
+   "topic": "Pakistan-Afghanistan Istanbul talks",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "category": "climate-and-environment",
+   "event_date": "2025-11-30",
+   "exam_relevance": "Relevant to climate change, natural disasters in South Asia and disaster-management institutions.",
+   "explanation": "Record rainfall from Ditwah swelled rivers including the Kelani and set off landslides in central districts such as Kandy, Badulla, Nuwara Eliya and Matale. More than a million people were affected and nearly 200,000 displaced into safety centres, making it Sri Lanka's deadliest disaster since 2017 at that stage, with the toll still rising.",
+   "headline": "Cyclone Ditwah devastates Sri Lanka in late November 2025",
+   "id": "ca-2025-11-502",
+   "key_facts": [
+    "Cyclone Ditwah caused floods and landslides across Sri Lanka in late November 2025",
+    "At least 334 deaths and 370 missing were reported by 30 November",
+    "Over 1.1 million people were affected and nearly 200,000 displaced",
+    "Sri Lanka declared a state of emergency and sought international help"
+   ],
+   "month": 11,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-11-30",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "By Saturday 29 November officials reported 153 deaths and 191 missing, and Sri Lanka declared a state of emergency. By Sunday evening 30 November the reported toll had risen to at least 334 dead and 370 missing, with over 11 lakh people affected and nearly two lakh in safety centres, according to the Disaster Management Centre.",
+     "heading": "What happened"
+    },
+    {
+     "body": "Ditwah underlined South Asia's exposure to intense cyclones and extreme rainfall, straining disaster response, housing and infrastructure. It also prompted regional relief efforts, a relevant theme for climate and disaster-management questions.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Cyclone Ditwah: 334 dead, over 300 missing in Sri Lanka",
+     "url": "https://www.thehindu.com/news/international/cyclone-ditwah-death-toll-rises-in-sri-lanka-india-helps/article70341559.ece"
+    },
+    {
+     "title": "Death toll in Sri Lanka rises after Cyclone Ditwah",
+     "url": "https://japannews.yomiuri.co.jp/news-services/reuters/20251130-295617/"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.thehindu.com/news/international/cyclone-ditwah-death-toll-rises-in-sri-lanka-india-helps/article70341559.ece",
+   "subcategory": "Natural Disasters",
+   "subject_slug": "current-affairs",
+   "summary": "Cyclone Ditwah triggered floods and landslides across Sri Lanka in late November 2025, killing at least 334 people by 30 November with hundreds missing. The government declared a state of emergency and appealed for international assistance.",
+   "topic": "Cyclone Ditwah Sri Lanka",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
   }
  ]
 }

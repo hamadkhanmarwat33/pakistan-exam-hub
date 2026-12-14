@@ -215,6 +215,106 @@
      "body": "Important Pakistan security topic: remember the date, the Musakhail killings, the claiming group and the official casualty figures."
     }
    ]
+  },
+  {
+   "id": "ca-2024-08-501",
+   "record_type": "article",
+   "headline": "Former ISI chief Faiz Hameed taken into military custody for court martial",
+   "summary": "On 12 August 2024 the army announced that retired Lt Gen Faiz Hameed, a former director general of the ISI, had been taken into military custody and that Field General Court Martial proceedings had begun. The action followed a court of inquiry into complaints in the Top City housing scheme case, making him the first former ISI chief to face such proceedings.",
+   "explanation": "On 12 August 2024 the army announced that retired Lt Gen Faiz Hameed, a former director general of the ISI, had been taken into military custody and that Field General Court Martial proceedings had begun. ISPR said the inquiry, held under Supreme Court orders, examined complaints in the Top City case and that post-retirement violations of the Pakistan Army Act had also been established. The move was unprecedented for a former spymaster in Pakistan.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "ISPR said a detailed court of inquiry had examined the Top City complaints against Faiz Hameed and that disciplinary action under the Pakistan Army Act followed. He was taken into military custody as the Field General Court Martial process was initiated."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The case tested whether senior retired officers could be held to account through military law, and it drew intense political attention because of Hameed's former role at the head of the ISI."
+    }
+   ],
+   "key_facts": [
+    "Faiz Hameed was taken into military custody on 12 August 2024",
+    "Field General Court Martial proceedings were initiated under the Pakistan Army Act",
+    "The inquiry concerned complaints in the Top City housing scheme case",
+    "ISPR said post-retirement violations of the Army Act had also been established",
+    "It was the first court martial process against a former ISI chief in Pakistan"
+   ],
+   "exam_relevance": "A landmark civil-military accountability case frequently relevant to Pakistan current affairs and defence questions.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "topic": "Faiz Hameed court martial",
+   "event_date": "2024-08-12",
+   "publication_date": "2024-08-12",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1851818",
+   "source_links": [
+    {
+     "title": "Former DG ISI Faiz Hameed taken into military custody, court martial initiated: ISPR - Dawn",
+     "url": "https://www.dawn.com/news/1851818"
+    },
+    {
+     "title": "Update on the Performance of Democratic Institutions, August 2024 - PILDAT",
+     "url": "https://pildat.org/wp-content/uploads/2024/09/Update-August-English-2024.pdf"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Faiz Hameed"
+   ]
+  },
+  {
+   "id": "ca-2024-08-502",
+   "record_type": "article",
+   "headline": "WHO confirms Gaza's first polio case in 25 years",
+   "summary": "In August 2024 the World Health Organization confirmed that a 10-month-old infant in Deir al Balah had been paralysed by type 2 poliovirus, Gaza's first polio case in 25 years. UN agencies sought humanitarian pauses to vaccinate more than 640,000 children in two rounds.",
+   "explanation": "Palestinian health officials reported the case in mid-August and WHO confirmed it on 23 August 2024, linking it through genomic sequencing to poliovirus type 2 detected in Gaza wastewater samples in June. The infant from Deir al Balah had paralysis in the lower left leg and was in stable condition. WHO and UNICEF planned two vaccination rounds for children under 10 and asked all parties for seven-day humanitarian pauses.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A 10-month-old infant in Deir al Balah was confirmed with type 2 polio, the first case detected in Gaza in 25 years, after the virus had been found in wastewater samples. UN agencies prepared a mass vaccination campaign for over 640,000 children."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Polio's return showed how war had disrupted routine immunisation and sanitation, and health agencies warned that one paralysis case can signal many silent infections."
+    }
+   ],
+   "key_facts": [
+    "First confirmed polio case in Gaza in 25 years",
+    "The patient was a 10-month-old infant from Deir al Balah",
+    "The infection was linked to poliovirus type 2 found in June wastewater samples",
+    "WHO confirmed the case in August 2024",
+    "UN agencies planned two rounds targeting more than 640,000 children"
+   ],
+   "exam_relevance": "Links conflict, public health and UN agencies, a recurring theme in international current affairs papers.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "topic": "Polio in Gaza",
+   "event_date": "2024-08-23",
+   "publication_date": "2024-08-23",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://news.un.org/en/story/2024/08/1153486",
+   "source_links": [
+    {
+     "title": "Gaza: First polio case confirmed in war-shattered enclave - UN News",
+     "url": "https://news.un.org/en/story/2024/08/1153486"
+    },
+    {
+     "title": "Resurgence of polio during Gaza conflict - WHO EMRO",
+     "url": "https://www.emro.who.int/emhj-volume-31-2025/volume-31-issue-2/resurgence-of-polio-during-gaza-conflict.html"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Tedros Adhanom Ghebreyesus"
+   ]
   }
  ]
 }

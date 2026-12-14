@@ -221,6 +221,107 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-01-501",
+   "record_type": "article",
+   "headline": "Coordinated BLA attacks strike about 12 locations across Balochistan",
+   "summary": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing.",
+   "explanation": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing. The BLA said it had launched the second phase of what it called Operation Herof.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Attacks involving gunfire and suicide operations were reported from Quetta, coastal Gwadar, Pasni, Mastung, Nushki and other areas, prompting the army, police and counter-terrorism units to respond. Balochistan Chief Minister Sarfaraz Bugti said about 70 militants had been killed while clearance operations were still under way, and Interior Minister Mohsin Naqvi confirmed 10 police and Frontier Corps personnel among the dead."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The scale and simultaneity of the attacks made it one of the deadliest days of Balochistan's insurgency in recent years. It followed counter-terrorism operations in Panjgur and Harnai earlier that week in which 41 militants were reported killed."
+    }
+   ],
+   "key_facts": [
+    "Attacks reported at about 12 locations on 31 January 2026",
+    "BLA claimed the second phase of Operation Herof",
+    "More than 70 people reported killed in early official counts",
+    "At least 10 security personnel confirmed dead by the interior minister"
+   ],
+   "exam_relevance": "Tests knowledge of Pakistan's internal security challenges and Balochistan militancy.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "topic": "Balochistan attacks",
+   "event_date": "2026-01-31",
+   "publication_date": "2026-01-31",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026",
+   "source_links": [
+    {
+     "title": "Qatar News Agency: Over 70 killed in armed attacks in Balochistan",
+     "url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026"
+    },
+    {
+     "title": "The Tribune: 80 killed as Baloch militants strike 12 locations",
+     "url": "https://www.thetribuneonline.com/foreign-archives163.html"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Sarfaraz Bugti",
+    "Mohsin Naqvi"
+   ]
+  },
+  {
+   "id": "ca-2026-01-502",
+   "record_type": "article",
+   "headline": "Iran imposes nationwide internet shutdown amid protest crackdown",
+   "summary": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January.",
+   "explanation": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January, with many more cases under investigation.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Protests began on 28 December 2025 in Tehran's markets as merchants closed shops over inflation and the plummeting rial, then spread nationwide with huge demonstrations from 8 January. That day the authorities blocked the internet and telephone lines, and rights groups accused security forces of shooting directly at protesters under cover of the shutdown."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The blackout obstructed documentation of the crackdown, leaving the true toll uncertain and drawing international condemnation. Iran also warned the United States against intervening, raising regional tensions weeks before later escalation."
+    }
+   ],
+   "key_facts": [
+    "Protests began 28 December 2025 over inflation and the rial",
+    "Nationwide internet shutdown imposed 8 January 2026",
+    "Iranian authorities reported 3,117 deaths on 21 January",
+    "HRANA had confirmed 5,848 deaths by 26 January, with 17,091 under investigation"
+   ],
+   "exam_relevance": "Tests understanding of Middle East politics and the regional impact of unrest in Iran.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "topic": "Iran protests",
+   "event_date": "2026-01-08",
+   "publication_date": "2026-01-26",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece",
+   "source_links": [
+    {
+     "title": "The Hindu: Rights group says Iran protest toll nears 6,000 dead",
+     "url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece"
+    },
+    {
+     "title": "GOV.UK country bulletin: Iran protests December 2025 to January 2026",
+     "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-protests-of-december-2025-to-january-2026-accessible"
+    },
+    {
+     "title": "Amnesty International: militarized clampdown in Iran",
+     "url": "https://www.amnestyusa.org/press-releases/iran-authorities-unleash-heavily-militarized-clampdown-to-hide-protest-massacres/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

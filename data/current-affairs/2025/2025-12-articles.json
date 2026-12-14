@@ -226,6 +226,108 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "id": "ca-2025-12-501",
+   "record_type": "article",
+   "headline": "Israel becomes first country to recognise Somaliland",
+   "summary": "On 26 December 2025 Israel formally recognised the self-declared Republic of Somaliland as an independent and sovereign state, the first country to do so. Somalia and several regional states condemned the move.",
+   "explanation": "Israel's recognition broke more than three decades of international non-recognition of Somaliland, which broke away from Somalia. Prime Minister Benjamin Netanyahu said cooperation would begin in agriculture, health, technology and the economy, while Somaliland's president said it would join the Abraham Accords.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Netanyahu, Foreign Minister Gideon Sa'ar and Somaliland President Abdirahman Mohamed Abdullahi signed a joint declaration of mutual recognition on 26 December 2025. Israel said the declaration was in the spirit of the Abraham Accords."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The foreign ministers of Somalia, Egypt, Turkey and Djibouti condemned the recognition, which tests Somalia's opposition to Somaliland's secession and could reshape Horn of Africa diplomacy."
+    }
+   ],
+   "key_facts": [
+    "Recognition announced 26 December 2025",
+    "Israel was the first country to recognise Somaliland",
+    "Joint declaration signed by Netanyahu, Sa'ar and Abdullahi",
+    "Somaliland said it would join the Abraham Accords",
+    "Somalia, Egypt, Turkey and Djibouti condemned the move"
+   ],
+   "exam_relevance": "Useful for questions on recognition of states, the Horn of Africa and the Abraham Accords.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "Israel recognises Somaliland",
+   "event_date": "2025-12-26",
+   "publication_date": "2025-12-26",
+   "month": 12,
+   "year": 2025,
+   "source_url": "https://www.timesofisrael.com/israel-becomes-first-country-to-recognize-breakaway-somaliland-as-independent-state/",
+   "source_links": [
+    {
+     "title": "Times of Israel report",
+     "url": "https://www.timesofisrael.com/israel-becomes-first-country-to-recognize-breakaway-somaliland-as-independent-state/"
+    },
+    {
+     "title": "Arab News report",
+     "url": "https://www.arabnews.pk/node/2627527"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Benjamin Netanyahu",
+    "Gideon Sa'ar",
+    "Abdirahman Mohamed Abdullahi"
+   ]
+  },
+  {
+   "id": "ca-2025-12-502",
+   "record_type": "article",
+   "headline": "Myanmar holds first phase of junta-organised election",
+   "summary": "Myanmar's military government held the first phase of its general election on 28 December 2025 in 102 of the country's 330 townships. Later phases were scheduled for 11 and 25 January 2026 amid civil war and international scepticism.",
+   "explanation": "The phased vote was Myanmar's first nationwide voting exercise in five years, but large areas were excluded because the junta lacked control. Official figures later put first-phase turnout at 52.13 percent of more than 11.69 million registered voters.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Voting took place in 102 townships on 28 December, including eight in Nay Pyi Taw and twelve each in Yangon and Sagaing. The second phase was set for 100 townships on 11 January and the third for 63 on 25 January."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Critics and rights groups condemned the poll as designed to consolidate military rule, while the pro-military USDP claimed an overwhelming early lead."
+    }
+   ],
+   "key_facts": [
+    "First phase held 28 December 2025",
+    "Voting in 102 of 330 townships",
+    "Later phases set for 11 and 25 January 2026",
+    "First-phase turnout reported at 52.13 percent",
+    "56 townships excluded from voting altogether"
+   ],
+   "exam_relevance": "Useful for questions on Myanmar, ASEAN politics and elections under military rule.",
+   "category": "international-current-affairs",
+   "subcategory": "East Asia",
+   "topic": "Myanmar election first phase",
+   "event_date": "2025-12-28",
+   "publication_date": "2025-12-31",
+   "month": 12,
+   "year": 2025,
+   "source_url": "https://english.news.cn/asiapacific/20251231/39301fd4b3bd4c7f9d86d2cb4082fa47/c.html",
+   "source_links": [
+    {
+     "title": "Xinhua turnout report",
+     "url": "https://english.news.cn/asiapacific/20251231/39301fd4b3bd4c7f9d86d2cb4082fa47/c.html"
+    },
+    {
+     "title": "Irrawaddy phase-one explainer",
+     "url": "https://www.irrawaddy.com/news/burma/who-where-and-why-inside-the-myanmar-juntas-phase-one-election.html"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Min Aung Hlaing"
+   ]
   }
  ]
 }

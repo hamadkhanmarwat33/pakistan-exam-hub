@@ -751,6 +751,362 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-05-501",
+   "record_type": "mcq",
+   "question": "The US-Ukraine minerals agreement, ratified by Ukraine's parliament on 8 May 2025, entered into force on which date?",
+   "options": [
+    "23 May 2025",
+    "8 May 2025",
+    "13 May 2025",
+    "30 May 2025"
+   ],
+   "answer_index": 0,
+   "explanation": "The reconstruction investment fund agreement was signed on 30 April, ratified on 8 May and took effect on 23 May 2025.",
+   "category": "agreements-and-treaties",
+   "topic": "US-Ukraine minerals agreement",
+   "event_date": "2025-05-23",
+   "publication_date": "2025-05-23",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/E8DDE486209E9EFCF81BF207DCC53622/S0002930025101140a.pdf/usukraine_strategic_minerals_partnership_in_the_wake_of_russias_war_of_aggression.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-502",
+   "record_type": "mcq",
+   "question": "The US arms package for Saudi Arabia announced during President Trump's Riyadh visit on 13 May 2025 was worth nearly how much?",
+   "options": [
+    "$96 billion",
+    "$300 billion",
+    "$600 billion",
+    "$142 billion"
+   ],
+   "answer_index": 3,
+   "explanation": "The White House called the nearly $142 billion package the largest defence sales agreement of its kind, within a wider $600 billion Saudi investment commitment.",
+   "category": "international-economy",
+   "topic": "US-Saudi arms package",
+   "event_date": "2025-05-13",
+   "publication_date": "2025-05-13",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.thehindu.com/news/international/trump-says-us-to-lift-syria-sanctions-secures-600-billion-saudi-deal/article69572944.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-503",
+   "record_type": "mcq",
+   "question": "Who scored the only goal as Crystal Palace beat Manchester City 1-0 in the FA Cup final on 17 May 2025?",
+   "options": [
+    "Jean-Philippe Mateta",
+    "Eberechi Eze",
+    "Ismaila Sarr",
+    "Daniel Munoz"
+   ],
+   "answer_index": 1,
+   "explanation": "Eze's first-half volley gave Palace the first major trophy in the club's history at Wembley.",
+   "category": "sports-current-affairs",
+   "topic": "FA Cup final 2025",
+   "event_date": "2025-05-17",
+   "publication_date": "2025-05-17",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/sports/2025/5/17/fa-cup-final-2025-crystal-palace-defeat-man-city-in-major-upset",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Eberechi Eze"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-504",
+   "record_type": "mcq",
+   "question": "Pakistan's Meteorological Department warned in mid-May 2025 that the heatwave in Karachi and Sindh would persist until which date?",
+   "options": [
+    "17 May 2025",
+    "24 May 2025",
+    "20 May 2025",
+    "31 May 2025"
+   ],
+   "answer_index": 2,
+   "explanation": "Sustained high atmospheric pressure kept temperatures several degrees above seasonal norms across Sindh.",
+   "category": "climate-and-environment",
+   "topic": "Sindh heatwave",
+   "event_date": "2025-05-17",
+   "publication_date": "2025-05-17",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.geo.tv/latest/604897",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-505",
+   "record_type": "mcq",
+   "question": "Two new wild poliovirus cases confirmed in Lakki Marwat and Bannu in May 2025 raised Pakistan's 2025 polio tally to what?",
+   "options": [
+    "5",
+    "8",
+    "13",
+    "10"
+   ],
+   "answer_index": 3,
+   "explanation": "The National Institute of Health laboratory confirmed the cases ahead of a nationwide vaccination campaign starting 26 May.",
+   "category": "science-and-technology",
+   "topic": "Polio cases in Pakistan",
+   "event_date": "2025-05-21",
+   "publication_date": "2025-05-21",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.arabnews.pk/pakistan/pakistan-reports-two-new-polio-cases-bringing-2025-tally-to-10-2601548",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-506",
+   "record_type": "mcq",
+   "question": "Pakistan's federal budget 2025-26, originally expected on 2 June, was postponed in May 2025 to which date?",
+   "options": [
+    "10 June 2025",
+    "9 June 2025",
+    "16 June 2025",
+    "30 June 2025"
+   ],
+   "answer_index": 0,
+   "explanation": "The government cited continuing IMF discussions and the Eid break; the Economic Survey was set for 9 June.",
+   "category": "pakistan-economy",
+   "topic": "Federal budget postponement",
+   "event_date": "2025-05-23",
+   "publication_date": "2025-05-23",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1912931",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-507",
+   "record_type": "mcq",
+   "question": "Mohamed Salah won the Premier League Golden Boot for 2024-25 with how many goals?",
+   "options": [
+    "23 goals",
+    "27 goals",
+    "29 goals",
+    "31 goals"
+   ],
+   "answer_index": 2,
+   "explanation": "Salah also topped the assists chart with 18, becoming the first player to win the Golden Boot, Playmaker and Player of the Season awards in one campaign.",
+   "category": "sports-current-affairs",
+   "topic": "Premier League Golden Boot",
+   "event_date": "2025-05-25",
+   "publication_date": "2025-05-25",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.espn.ph/football/story/_/id/45297942/mohamed-salah-breaks-record-wins-golden-boot-playmaker-awards",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Mohamed Salah"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-508",
+   "record_type": "mcq",
+   "question": "Lando Norris's Monaco Grand Prix win on 25 May 2025 was McLaren's first victory at the event since which year?",
+   "options": [
+    "1998",
+    "2015",
+    "2021",
+    "2008"
+   ],
+   "answer_index": 3,
+   "explanation": "Norris converted pole position into victory ahead of Charles Leclerc and team-mate Oscar Piastri.",
+   "category": "sports-current-affairs",
+   "topic": "Monaco Grand Prix 2025",
+   "event_date": "2025-05-25",
+   "publication_date": "2025-05-25",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://frontofficesports.com/article/end-of-an-era-f1-final-monaco-weekend-criticism/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Lando Norris"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-509",
+   "record_type": "mcq",
+   "question": "Alex Palou won which edition of the Indianapolis 500 on 25 May 2025?",
+   "options": [
+    "109th",
+    "107th",
+    "108th",
+    "110th"
+   ],
+   "answer_index": 0,
+   "explanation": "The Spanish IndyCar champion took the lead on lap 187 for his first oval victory and fifth win in six races that season.",
+   "category": "sports-current-affairs",
+   "topic": "Indianapolis 500",
+   "event_date": "2025-05-25",
+   "publication_date": "2025-05-25",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://grandprixweekly.com/2025/05/26/f1weekly-podcast-1096/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Alex Palou"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-510",
+   "record_type": "mcq",
+   "question": "China won how many of the five gold medals at the World Table Tennis Championships in Doha, ending 25 May 2025?",
+   "options": [
+    "Two",
+    "Four",
+    "Three",
+    "All five"
+   ],
+   "answer_index": 1,
+   "explanation": "Wang Chuqin and Sun Yingsha won the singles titles as China took four golds; Japan won the men's doubles.",
+   "category": "sports-current-affairs",
+   "topic": "World Table Tennis Championships",
+   "event_date": "2025-05-25",
+   "publication_date": "2025-05-25",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://thepeninsulaqatar.com/article/26/05/2025/chuqinyingsha-win-singles-crowns-as-table-tennis-world-finals-conclude",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Wang Chuqin",
+    "Sun Yingsha"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-511",
+   "record_type": "mcq",
+   "question": "King Charles III's Speech from the Throne in Ottawa on 27 May 2025 was the first by a Canadian monarch since which year?",
+   "options": [
+    "1957",
+    "1967",
+    "1982",
+    "1977"
+   ],
+   "answer_index": 3,
+   "explanation": "Charles opened the 45th Canadian Parliament, the first throne speech by the sovereign since Queen Elizabeth II delivered one in 1977.",
+   "category": "important-events",
+   "topic": "King Charles in Canada",
+   "event_date": "2025-05-27",
+   "publication_date": "2025-05-27",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.newindianexpress.com/world/2025/May/27/king-charles-iii-says-canada-facing-unprecedented-challenges-as-trump-threatens-annexation",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "King Charles III",
+    "Mark Carney"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-512",
+   "record_type": "mcq",
+   "question": "At the Pakistan-Turkiye-Azerbaijan trilateral summit in Lachin on 28 May 2025, Azerbaijan reaffirmed a commitment to invest how much in Pakistan?",
+   "options": [
+    "$2 billion",
+    "$500 million",
+    "$1 billion",
+    "$4.2 billion"
+   ],
+   "answer_index": 0,
+   "explanation": "Prime Minister Shehbaz Sharif said Baku would deepen cooperation in commerce, defence, education and health alongside the investment pledge.",
+   "category": "foreign-policy",
+   "topic": "Azerbaijan investment in Pakistan",
+   "event_date": "2025-05-28",
+   "publication_date": "2025-05-28",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.arabnews.pk/node/2602586/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Ilham Aliyev",
+    "Recep Tayyip Erdogan"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-05-513",
+   "record_type": "mcq",
+   "question": "China's Tianwen-2 probe, launched on 28 May 2025, is to collect samples from which near-Earth asteroid?",
+   "options": [
+    "Bennu",
+    "Kamo'oalewa (2016 HO3)",
+    "Ryugu",
+    "Itokawa"
+   ],
+   "answer_index": 1,
+   "explanation": "The decade-long mission will return asteroid samples to Earth before heading on to the main-belt comet 311P/PanSTARRS.",
+   "category": "science-and-technology",
+   "topic": "Tianwen-2 mission",
+   "event_date": "2025-05-28",
+   "publication_date": "2025-05-28",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/china-launching-tianwen-2-mission-today-to-snag-samples-of-a-near-earth-asteroid",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-05-514",
+   "record_type": "mcq",
+   "question": "Which US court ruled on 28 May 2025 that President Trump's IEEPA-based tariffs exceeded his authority?",
+   "options": [
+    "The Supreme Court",
+    "The Court of Appeals for the Federal Circuit",
+    "The Court of International Trade",
+    "The District Court for the District of Columbia"
+   ],
+   "answer_index": 2,
+   "explanation": "A three-judge panel held that the emergency-powers law did not delegate unbounded tariff authority; an appeals court later stayed the ruling.",
+   "category": "international-economy",
+   "topic": "US tariffs court ruling",
+   "event_date": "2025-05-28",
+   "publication_date": "2025-05-28",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.taiwannews.com.tw/news/6122412",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Donald Trump"
+   ]
   }
  ]
 }

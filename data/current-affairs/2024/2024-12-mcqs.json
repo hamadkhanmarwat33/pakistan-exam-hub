@@ -667,6 +667,358 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched and written in own words from the linked source."
+  },
+  {
+   "id": "ca-mcq-2024-12-501",
+   "record_type": "mcq",
+   "question": "Which Indian player scored four goals in the 2024 Men's Junior Asia Cup hockey final against Pakistan?",
+   "options": [
+    "Dilraj Singh",
+    "Araijeet Singh Hundal",
+    "Sufyan Khan",
+    "Shahid Hannan"
+   ],
+   "answer_index": 1,
+   "explanation": "Araijeet Singh Hundal scored in the 4th, 18th, 47th and 54th minutes as India won 5-3 in Muscat.",
+   "category": "sports-current-affairs",
+   "topic": "Junior Asia Cup hockey final",
+   "event_date": "2024-12-04",
+   "publication_date": "2024-12-04",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://sportstar.thehindu.com/hockey/junior-asia-cup-2024-india-beats-pakistan-finals-fifth-title-ind-v-pak-score-report-highlights/article68947451.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Araijeet Singh Hundal"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-502",
+   "record_type": "mcq",
+   "question": "The four Mercosur countries whose leaders finalised the December 2024 agreement with the EU were:",
+   "options": [
+    "Brazil, Argentina, Paraguay and Uruguay",
+    "Brazil, Chile, Peru and Colombia",
+    "Argentina, Bolivia, Ecuador and Venezuela",
+    "Uruguay, Paraguay, Mexico and Panama"
+   ],
+   "answer_index": 0,
+   "explanation": "The European Commission named the presidents of Brazil, Argentina, Paraguay and Uruguay as the Mercosur counterparts.",
+   "category": "agreements-and-treaties",
+   "topic": "EU-Mercosur agreement",
+   "event_date": "2024-12-06",
+   "publication_date": "2024-12-06",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6244/IP_24_6244_EN.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-12-503",
+   "record_type": "mcq",
+   "question": "Who won the season-ending Abu Dhabi Grand Prix on 8 December 2024?",
+   "options": [
+    "Carlos Sainz",
+    "Charles Leclerc",
+    "Max Verstappen",
+    "Lando Norris"
+   ],
+   "answer_index": 3,
+   "explanation": "Norris led from the start, and his fourth win of the year secured McLaren the constructors' championship.",
+   "category": "sports-current-affairs",
+   "topic": "Abu Dhabi Grand Prix",
+   "event_date": "2024-12-08",
+   "publication_date": "2024-12-08",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-mclaren-clinches-constructors-title-as-norris-wins-race/10680663/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Lando Norris"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-504",
+   "record_type": "mcq",
+   "question": "How many electoral-college votes did Mikheil Kavelashvili receive to become Georgia's president-elect on 14 December 2024?",
+   "options": [
+    "151",
+    "200",
+    "224",
+    "300"
+   ],
+   "answer_index": 2,
+   "explanation": "The sole candidate received 224 of the 225 votes cast by the 300-member electoral college.",
+   "category": "international-current-affairs",
+   "topic": "Georgia presidential election",
+   "event_date": "2024-12-14",
+   "publication_date": "2024-12-14",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://azertag.az/en/xeber/new_georgian_president_elected_by_electoral_college-3332059",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Mikheil Kavelashvili"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-505",
+   "record_type": "mcq",
+   "question": "Who won FIFA's Best women's player award for a second straight year in December 2024?",
+   "options": [
+    "Barbra Banda",
+    "Aitana Bonmati",
+    "Caroline Graham Hansen",
+    "Alyssa Naeher"
+   ],
+   "answer_index": 1,
+   "explanation": "The Barcelona and Spain midfielder retained the honour at the ceremony in Doha on 17 December.",
+   "category": "awards-and-honours",
+   "topic": "FIFA The Best awards",
+   "event_date": "2024-12-17",
+   "publication_date": "2024-12-17",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://supersport.com/en-KE/news/7479f233-3688-4f2e-9c7e-61f274cfcb2b/fifa-s-best-vinicius-and-bonmati-named-players-of-the-year",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Aitana Bonmati"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-506",
+   "record_type": "mcq",
+   "question": "The 2024 FIFA Puskas Award for the best goal went to:",
+   "options": [
+    "Vinicius Junior",
+    "Jude Bellingham",
+    "Alejandro Garnacho",
+    "Rodri"
+   ],
+   "answer_index": 2,
+   "explanation": "Garnacho was honoured for his bicycle-kick goal for Manchester United against Everton.",
+   "category": "awards-and-honours",
+   "topic": "FIFA Puskas Award",
+   "event_date": "2024-12-17",
+   "publication_date": "2024-12-17",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.beinsports.com/en-mena/football/articles-video/vinicius-and-bonmati-named-fifa-best-players-of-the-year-2024-12-17?fb_comment_id=1649045215212456_1666348160148828",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Alejandro Garnacho"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-507",
+   "record_type": "mcq",
+   "question": "How many Pakistani soldiers were killed in the attack on a checkpost at Makeen, South Waziristan, on the night of 20-21 December 2024?",
+   "options": [
+    "8",
+    "12",
+    "16",
+    "25"
+   ],
+   "answer_index": 2,
+   "explanation": "The military said 16 soldiers died repelling the assault and eight attackers were also killed.",
+   "category": "pakistan-current-affairs",
+   "topic": "Makeen checkpost attack",
+   "event_date": "2024-12-21",
+   "publication_date": "2024-12-21",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1880161",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-12-508",
+   "record_type": "mcq",
+   "question": "The first 25 civilians sentenced by military courts over the May 9 riots on 21 December 2024 received prison terms of:",
+   "options": [
+    "Six months to two years",
+    "Two to 10 years",
+    "Five to 14 years",
+    "Life imprisonment"
+   ],
+   "answer_index": 1,
+   "explanation": "Fourteen of the first group received the maximum 10-year term announced in that phase.",
+   "category": "pakistan-current-affairs",
+   "topic": "Military court sentences",
+   "event_date": "2024-12-21",
+   "publication_date": "2024-12-21",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1880141",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-12-509",
+   "record_type": "mcq",
+   "question": "The stopgap funding law signed by President Joe Biden on 21 December 2024 financed the US government until:",
+   "options": [
+    "31 December 2024",
+    "20 January 2025",
+    "14 March 2025",
+    "30 September 2025"
+   ],
+   "answer_index": 2,
+   "explanation": "Congress passed the measure after midnight, averting a Christmas-period shutdown.",
+   "category": "international-current-affairs",
+   "topic": "US government funding law",
+   "event_date": "2024-12-21",
+   "publication_date": "2024-12-21",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/12/21/biden-signs-funding-bill-into-law-averting-us-government-shutdown",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Joe Biden"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-510",
+   "record_type": "mcq",
+   "question": "Pakistani jets bombed alleged Tehreek-i-Taliban Pakistan camps in which Afghan province on 24 December 2024?",
+   "options": [
+    "Khost",
+    "Paktika",
+    "Nangarhar",
+    "Kandahar"
+   ],
+   "answer_index": 1,
+   "explanation": "Security officials said four locations in eastern Paktika were targeted, while Kabul said civilians were hit.",
+   "category": "foreign-policy",
+   "topic": "Pakistan-Afghanistan strikes",
+   "event_date": "2024-12-24",
+   "publication_date": "2024-12-30",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/print/1881893",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-12-511",
+   "record_type": "mcq",
+   "question": "Which tanker did Finland seize on 26 December 2024 over suspected damage to Baltic Sea cables?",
+   "options": [
+    "Eagle S",
+    "Estlink 2",
+    "Turva",
+    "Caravella"
+   ],
+   "answer_index": 0,
+   "explanation": "Investigators suspected the Cook Islands-registered Eagle S had dragged its anchor across the Estlink 2 power cable and data lines.",
+   "category": "international-current-affairs",
+   "topic": "Baltic Sea cable damage",
+   "event_date": "2024-12-26",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.straitstimes.com/world/europe/nato-to-boost-baltic-sea-presence-after-undersea-power-internet-cables-broken",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-12-512",
+   "record_type": "mcq",
+   "question": "By what vote did South Korea's National Assembly impeach acting President Han Duck-soo on 27 December 2024?",
+   "options": [
+    "151-149",
+    "190-0",
+    "192-0",
+    "204-85"
+   ],
+   "answer_index": 2,
+   "explanation": "All 192 lawmakers who took part supported impeachment, the first of an acting president in South Korea.",
+   "category": "international-current-affairs",
+   "topic": "South Korea acting president impeachment",
+   "event_date": "2024-12-27",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://newsonair.gov.in/south-korea-national-assembly-votes-to-impeach-acting-president-han/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Han Duck-soo"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-513",
+   "record_type": "mcq",
+   "question": "Who became South Korea's acting president after Han Duck-soo was impeached on 27 December 2024?",
+   "options": [
+    "Yoon Suk Yeol",
+    "Choi Sang-mok",
+    "Woo Won-shik",
+    "Lee Jae-myung"
+   ],
+   "answer_index": 1,
+   "explanation": "Finance Minister Choi Sang-mok was next in line and took over as acting president and acting prime minister.",
+   "category": "important-appointments",
+   "topic": "South Korea acting president",
+   "event_date": "2024-12-27",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.koreaherald.com/article/10032371",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Choi Sang-mok"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-12-514",
+   "record_type": "mcq",
+   "question": "When the remaining 60 May 9 accused were sentenced on 27 December 2024, how many civilians had military courts convicted in total?",
+   "options": [
+    "60",
+    "75",
+    "110",
+    "85"
+   ],
+   "answer_index": 3,
+   "explanation": "The 60 followed 25 sentenced on 21 December, completing trials of the 85 men held in military custody.",
+   "category": "pakistan-current-affairs",
+   "topic": "Military court sentences",
+   "event_date": "2024-12-27",
+   "publication_date": "2024-12-27",
+   "month": 12,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1881338",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

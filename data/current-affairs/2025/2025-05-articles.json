@@ -275,6 +275,105 @@
     }
    ],
    "topic": "Supreme Court restores military trials of civilians by 5-2 majority"
+  },
+  {
+   "id": "ca-2025-05-501",
+   "record_type": "article",
+   "headline": "Khuzdar school bus bombing kills children in Balochistan",
+   "summary": "A suicide bombing struck an Army Public School bus near Zero Point in Khuzdar on 21 May 2025, killing schoolchildren and staff and injuring dozens. The attack, for which no group immediately claimed responsibility, drew nationwide condemnation days after the India-Pakistan ceasefire.",
+   "explanation": "A suicide bombing struck an Army Public School bus near Zero Point in Khuzdar on 21 May 2025, killing schoolchildren and staff and injuring dozens. Pakistan's government blamed India-backed proxies, while no group had claimed responsibility in the days after the attack.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "An explosive-laden vehicle rammed the bus as it carried Army Public School students through Khuzdar in Balochistan on the morning of 21 May 2025. Officials initially reported five deaths, including three children, with more than 40 people injured; the toll rose in the following days as injured students died in hospital."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The bombing underlined the persistent militant threat in Balochistan and sharpened Pakistan-India tensions barely two weeks after their May ceasefire. It also renewed debate over school security and the protection of civilians in conflict-affected districts."
+    }
+   ],
+   "key_facts": [
+    "The attack took place on 21 May 2025 near Zero Point, Khuzdar.",
+    "The bus was carrying students of the Army Public School, Khuzdar Cantonment.",
+    "Initial reports said five people, including three children, were killed and over 40 injured.",
+    "The death toll rose to eight by 25 May 2025 as more injured students died.",
+    "No group had claimed responsibility in the days immediately after the attack."
+   ],
+   "exam_relevance": "A key Pakistan security event of May 2025, relevant to questions on Balochistan militancy and post-ceasefire tensions.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Security",
+   "topic": "Khuzdar school bus attack",
+   "event_date": "2025-05-21",
+   "publication_date": "2025-05-21",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/news/2025/5/21/at-least-four-children-killed-in-southwest-pakistin-blast",
+   "source_links": [
+    {
+     "title": "At least six killed in school bus blast in Pakistan's Balochistan",
+     "url": "https://www.aljazeera.com/news/2025/5/21/at-least-four-children-killed-in-southwest-pakistin-blast"
+    },
+    {
+     "title": "Khuzdar blast death toll hits eight after two more injured students die",
+     "url": "https://www.thenews.com.pk/latest/1315206-khuzdar-blast-death-toll-hits-eight-after-two-more-injured-students-die"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2025-05-502",
+   "record_type": "article",
+   "headline": "PKK announces dissolution, ending four decades of armed struggle against Turkiye",
+   "summary": "The Kurdistan Workers' Party (PKK) announced on 12 May 2025 that it would dissolve and end its armed struggle against Turkiye. The decision followed a February call by jailed founder Abdullah Ocalan and a party congress held in northern Iraq.",
+   "explanation": "The Kurdistan Workers' Party (PKK) announced on 12 May 2025 that it would dissolve its organisational structure and end its armed struggle against Turkiye, which began in 1984. The move followed Abdullah Ocalan's February 2025 appeal and raised hopes of a political settlement of the Kurdish issue.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The PKK's 12th congress, held from 5 to 7 May 2025 in northern Iraq with 232 delegates, decided to dissolve the organisation and end the armed struggle. The decision was announced publicly on 12 May, two months after founder Abdullah Ocalan, imprisoned since 1999, called on the movement to lay down its arms."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The insurgency claimed more than 40,000 lives over four decades, so dissolution could reshape Turkish domestic politics and regional dynamics in Iraq and Syria. Questions remained over disarmament arrangements and the legal status of PKK members."
+    }
+   ],
+   "key_facts": [
+    "The PKK announced its dissolution on 12 May 2025.",
+    "Its 12th congress met in northern Iraq from 5 to 7 May 2025.",
+    "Founder Abdullah Ocalan had called in February 2025 for the group to disband.",
+    "The armed struggle against Turkiye began in 1984.",
+    "The conflict caused more than 40,000 deaths."
+   ],
+   "exam_relevance": "A landmark conflict-resolution development for questions on Turkiye, the Kurdish issue and Middle East politics.",
+   "category": "international-current-affairs",
+   "subcategory": "Conflicts",
+   "topic": "PKK dissolution",
+   "event_date": "2025-05-12",
+   "publication_date": "2025-05-12",
+   "month": 5,
+   "year": 2025,
+   "source_url": "https://www.vaticannews.va/en/world/news/2025-05/pkk-announces-dissolution-ending-decades-long-conflict.html",
+   "source_links": [
+    {
+     "title": "PKK announces dissolution, ending decades-long conflict",
+     "url": "https://www.vaticannews.va/en/world/news/2025-05/pkk-announces-dissolution-ending-decades-long-conflict.html"
+    },
+    {
+     "title": "Kurdish PKK disbands and ends 40-year Turkey insurgency",
+     "url": "https://www.gulftoday.ae/news/2025/05/12/kurdish-pkk-disbands-and-ends-40-year-turkey-insurgency"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Abdullah Ocalan",
+    "Recep Tayyip Erdogan"
+   ]
   }
  ]
 }

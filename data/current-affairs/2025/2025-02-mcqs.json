@@ -777,6 +777,369 @@
    "personalities": [],
    "difficulty": "Moderate",
    "source_note": "Researched via web search; fact checked against the linked source."
+  },
+  {
+   "answer_index": 1,
+   "category": "awards-and-honours",
+   "event_date": "2025-02-02",
+   "explanation": "Chappell Roan won Best New Artist at the 67th Grammy Awards in Los Angeles.",
+   "id": "ca-mcq-2025-02-501",
+   "month": 2,
+   "options": [
+    "Sabrina Carpenter",
+    "Chappell Roan",
+    "Charli XCX",
+    "Doechii"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Chappell Roan"
+   ],
+   "publication_date": "2025-02-02",
+   "question": "Who won Best New Artist at the Grammy Awards on 2 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.whro.org/2025-02-02/at-the-2025-grammys-beyonce-takes-home-album-of-the-year-and-kendrick-lamar-wins-big",
+   "topic": "Grammy Awards 2025",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "important-appointments",
+   "event_date": "2025-02-05",
+   "explanation": "Prince Rahim was designated in his father's will and named Aga Khan V, the 50th hereditary Imam, after the will was unsealed.",
+   "id": "ca-mcq-2025-02-502",
+   "month": 2,
+   "options": [
+    "Prince Hussain Aga Khan",
+    "Prince Aly Muhammad Aga Khan",
+    "Prince Rahim Aga Khan V",
+    "Princess Zahra Aga Khan"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Prince Rahim Aga Khan V",
+    "Prince Karim Aga Khan IV"
+   ],
+   "publication_date": "2025-02-06",
+   "question": "Who was named the 50th hereditary Imam of the Shia Ismaili Muslims after Aga Khan IV's death in February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2526823/prince-karim-aga-khan-passes-away-at-88?amp=1",
+   "topic": "Aga Khan succession",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "sports-current-affairs",
+   "event_date": "2025-02-09",
+   "explanation": "Eagles quarterback Jalen Hurts threw two touchdown passes and ran for another score in the 40-22 win over Kansas City.",
+   "id": "ca-mcq-2025-02-503",
+   "month": 2,
+   "options": [
+    "Jalen Hurts",
+    "Patrick Mahomes",
+    "Saquon Barkley",
+    "Cooper DeJean"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Jalen Hurts"
+   ],
+   "publication_date": "2025-02-09",
+   "question": "Who was named Most Valuable Player of Super Bowl LIX on 9 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/sport/other-sports/super-bowl-lix-eagles-end-chiefs-three-peat-hopes-with-40-22-victory/article69201577.ece/amp/",
+   "topic": "Super Bowl LIX",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 3,
+   "category": "summits-and-conferences",
+   "event_date": "2025-02-11",
+   "explanation": "About sixty countries signed the declaration on open and trustworthy AI, but the United States and United Kingdom did not.",
+   "id": "ca-mcq-2025-02-504",
+   "month": 2,
+   "options": [
+    "China and India",
+    "France and Germany",
+    "Canada and Japan",
+    "United States and United Kingdom"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-02-12",
+   "question": "Which two countries declined to sign the final declaration of the Paris AI Action Summit in February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/2/12/paris-ai-summit-why-wont-us-uk-sign-global-artificial-intelligence-pact",
+   "topic": "Paris AI Action Summit",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "important-appointments",
+   "event_date": "2025-02-14",
+   "explanation": "Chief Justice Yahya Afridi administered oath to six new permanent judges, besides one acting judge, in an outdoor ceremony at the Supreme Court.",
+   "id": "ca-mcq-2025-02-505",
+   "month": 2,
+   "options": [
+    "Four",
+    "Five",
+    "Six",
+    "Seven"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Yahya Afridi"
+   ],
+   "publication_date": "2025-02-14",
+   "question": "How many new permanent judges took oath as Supreme Court judges in Pakistan on 14 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2528478/newly-appointed-supreme-court-judges-sworn-in",
+   "topic": "Supreme Court appointments Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "important-appointments",
+   "event_date": "2025-02-14",
+   "explanation": "President Asif Ali Zardari administered oath to Justice Sardar Muhammad Sarfraz Dogar as acting chief justice of the Islamabad High Court.",
+   "id": "ca-mcq-2025-02-506",
+   "month": 2,
+   "options": [
+    "Justice Junaid Ghaffar",
+    "Justice Sardar Muhammad Sarfraz Dogar",
+    "Justice Ejaz Swati",
+    "Justice S. M. Attique Shah"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sardar Muhammad Sarfraz Dogar",
+    "Asif Ali Zardari"
+   ],
+   "publication_date": "2025-02-14",
+   "question": "Who took oath as acting chief justice of the Islamabad High Court on 14 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thenews.com.pk/print/1282992-cjp-administers-oath-to-six-new-sc-judges",
+   "topic": "Islamabad High Court acting chief justice",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "international-relations",
+   "event_date": "2025-02-18",
+   "explanation": "Foreign Minister Sergey Lavrov led the Russian side, while Secretary of State Marco Rubio led the United States delegation at Diriyah Palace.",
+   "id": "ca-mcq-2025-02-507",
+   "month": 2,
+   "options": [
+    "Yuri Ushakov",
+    "Dmitry Peskov",
+    "Sergey Lavrov",
+    "Kirill Dmitriev"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sergey Lavrov",
+    "Marco Rubio"
+   ],
+   "publication_date": "2025-02-18",
+   "question": "Who led the Russian delegation at the United States-Russia talks in Riyadh on 18 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/news/international/russia-us-to-name-negotiators-on-ending-ukraine-war-washington/article69234654.ece",
+   "topic": "United States-Russia Riyadh talks",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 0,
+   "category": "science-and-technology",
+   "event_date": "2025-02-19",
+   "explanation": "Microsoft said eight topological qubits were placed on the chip, which it designed to scale toward one million qubits.",
+   "id": "ca-mcq-2025-02-508",
+   "month": 2,
+   "options": [
+    "Eight",
+    "Sixteen",
+    "Fifty",
+    "One million"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Chetan Nayak"
+   ],
+   "publication_date": "2025-02-19",
+   "question": "How many topological qubits did Microsoft say its Majorana 1 chip, announced on 19 February 2025, carried?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.hpcwire.com/2025/02/19/microsofts-big-bet-on-majorana-pays-off-with-new-topological-quantum-chip/",
+   "topic": "Microsoft Majorana 1 chip",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "foreign-policy",
+   "event_date": "2025-02-24",
+   "explanation": "The two leaders witnessed the exchange of six documents covering areas including energy, trade, education and environmental protection.",
+   "id": "ca-mcq-2025-02-509",
+   "month": 2,
+   "options": [
+    "Four",
+    "Six",
+    "Nine",
+    "Twenty-four"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Ilham Aliyev"
+   ],
+   "publication_date": "2025-02-24",
+   "question": "How many documents were exchanged between Pakistan and Azerbaijan during Prime Minister Shehbaz Sharif's Baku visit on 24 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thenews.com.pk/print/1286133-pakistan-azerbaijan-to-sign-2bn-investment-accords-in-april-pm",
+   "topic": "Pakistan-Azerbaijan relations",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "foreign-policy",
+   "event_date": "2025-02-26",
+   "explanation": "Both sides backed the Uzbekistan-Afghanistan-Pakistan, or Trans-Afghan, railway to link Central Asia with South Asia and Pakistani ports.",
+   "id": "ca-mcq-2025-02-510",
+   "month": 2,
+   "options": [
+    "Karachi Circular Railway",
+    "China-Pakistan railway ML-1",
+    "Uzbekistan-Afghanistan-Pakistan railway",
+    "Trans-Siberian railway"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shehbaz Sharif",
+    "Shavkat Mirziyoyev"
+   ],
+   "publication_date": "2025-02-26",
+   "question": "Which railway project did Pakistan and Uzbekistan reaffirm commitment to during talks in Tashkent on 26 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.nation.com.pk/27-Feb-2025/pakistan-uzbekistan-agree-to-boost-trade-connectivity",
+   "topic": "Pakistan-Uzbekistan relations",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "science-and-technology",
+   "event_date": "2025-02-26",
+   "explanation": "Intuitive Machines' Athena lander carried NASA instruments to search for water ice near Mons Mouton in the lunar south polar region.",
+   "id": "ca-mcq-2025-02-511",
+   "month": 2,
+   "options": [
+    "Mare Tranquillitatis",
+    "Mons Mouton near the lunar south pole",
+    "Copernicus crater",
+    "Oceanus Procellarum"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-02-26",
+   "question": "Near which lunar region was the Athena lander, launched on 26 February 2025, headed to land?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-rocket-launches-private-moon-lander-and-nasa-trailblazer-to-hunt-for-lunar-water",
+   "topic": "Athena lunar lander launch",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2025-02-28",
+   "explanation": "The planned signing and joint press conference were cancelled after Donald Trump and Volodymyr Zelenskyy argued in the Oval Office.",
+   "id": "ca-mcq-2025-02-512",
+   "month": 2,
+   "options": [
+    "It was signed in the East Room",
+    "It was not signed after a public clash between the presidents",
+    "It was referred to the United Nations",
+    "It was signed by the vice presidents"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "Volodymyr Zelenskyy",
+    "JD Vance"
+   ],
+   "publication_date": "2025-02-28",
+   "question": "What happened to the proposed United States-Ukraine minerals deal at the White House meeting on 28 February 2025?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2025/2/28/key-takeaways-from-the-fiery-white-house-meeting-with-trump-and-zelenskyy",
+   "topic": "Trump-Zelenskyy White House meeting",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 2,
+   "category": "pakistan-economy",
+   "event_date": "2025-02-28",
+   "explanation": "IT exports reached $305 million in February 2025, up 19 percent year on year, taking eight-month exports to $2.48 billion.",
+   "id": "ca-mcq-2025-02-513",
+   "month": 2,
+   "options": [
+    "$257 million",
+    "$278 million",
+    "$305 million",
+    "$342 million"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-02-28",
+   "question": "What were Pakistan's IT exports in February 2025, according to State Bank data reported in March?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thenews.com.pk/print/1293070-it-exports-up-19pc-yoy-in-february-to-305m",
+   "topic": "Pakistan IT exports",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "answer_index": 1,
+   "category": "pakistan-economy",
+   "event_date": "2025-02-28",
+   "explanation": "State Bank data put cumulative Roshan Digital Account inflows at $9.768 billion by end-February 2025, with about 797,350 accounts registered.",
+   "id": "ca-mcq-2025-02-514",
+   "month": 2,
+   "options": [
+    "$8.50 billion",
+    "$9.768 billion",
+    "$10.003 billion",
+    "$10.180 billion"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2025-02-28",
+   "question": "What was the cumulative inflow through Roshan Digital Accounts by the end of February 2025?",
+   "record_type": "mcq",
+   "source_note": "Single report citing State Bank data; figure not independently corroborated in search results.",
+   "source_url": "https://www.inp.net.pk/ur/article-detail/inp-wealthpk/expatriates-growing-trust-takes-rda-inflows-to-9768bn",
+   "topic": "Roshan Digital Account inflows",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2025
   }
  ]
 }

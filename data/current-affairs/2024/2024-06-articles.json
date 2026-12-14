@@ -225,6 +225,106 @@
      "body": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal."
     }
    ]
+  },
+  {
+   "id": "ca-2024-06-501",
+   "record_type": "article",
+   "headline": "Karachi Heatwave: Morgues Overflow as Temperatures Pass 40 Degrees",
+   "summary": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather.",
+   "explanation": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather. The episode underlined the danger that heat, humidity and power cuts together pose to poor and homeless residents.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Temperatures in Karachi rose above 40 degrees Celsius for several days, with humidity making conditions feel far hotter. The Edhi Foundation said it received 427 bodies in four days, and later reporting put the figure at 568 bodies collected over six days, including 141 on 25 June alone. Civil Hospital Karachi admitted 267 heatstroke patients between 23 and 26 June, of whom 12 died."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The figures were contested: local authorities attributed far fewer deaths directly to weather, and the cause of each death brought to a morgue was not established. Even so, the surge exposed how heatwaves strain hospitals, morgues and electricity supply, and why exam questions on climate adaptation increasingly focus on cities such as Karachi."
+    }
+   ],
+   "key_facts": [
+    "Edhi Foundation reported receiving 427 bodies in four days during the heatwave",
+    "Later reporting put bodies collected over six days at 568, with 141 on 25 June",
+    "Civil Hospital Karachi admitted 267 heatstroke patients from 23 to 26 June; 12 died",
+    "Karachi temperatures exceeded 40 degrees Celsius with high humidity",
+    "Officials disputed the share of deaths directly caused by heat"
+   ],
+   "exam_relevance": "A Pakistan-specific climate case linking heatwaves, urban vulnerability, public health and disputed disaster statistics.",
+   "category": "climate-and-environment",
+   "subcategory": "Natural Disasters",
+   "topic": "Karachi heatwave June 2024",
+   "event_date": "2024-06-26",
+   "publication_date": "2024-06-27",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1841993",
+   "source_links": [
+    {
+     "title": "Relatives blame outages for deaths amid severe heat - Dawn",
+     "url": "https://www.dawn.com/news/1841993"
+    },
+    {
+     "title": "More than 500 die in six days as Pakistan swelters",
+     "url": "https://www.myjoyonline.com/more-than-500-die-in-six-days-as-pakistan-swelters/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Faisal Edhi"
+   ]
+  },
+  {
+   "id": "ca-2024-06-502",
+   "record_type": "article",
+   "headline": "Ukraine Peace Summit in Switzerland Ends With 80 Countries Backing Joint Communique",
+   "summary": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign.",
+   "explanation": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign. The text centred on nuclear safety, food security and prisoner exchanges rather than a full peace settlement.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The communique reaffirmed sovereignty and territorial integrity, including Ukraine's within its internationally recognised borders. It said nuclear threats were inadmissible, food security must not be weaponised, prisoners of war should be exchanged completely, and deported Ukrainian children and detained civilians should be returned."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Supporters presented the summit as a first step that kept Ukraine's position at the centre of diplomacy. Critics and non-signatories argued that a durable settlement would need Russia at the table, a point India made while refusing to endorse the document."
+    }
+   ],
+   "key_facts": [
+    "Summit held at Burgenstock, Switzerland, on 15-16 June 2024",
+    "80 countries and four organisations signed the joint communique",
+    "India, Saudi Arabia, South Africa, Thailand, Indonesia, Mexico and the UAE were among non-signatories",
+    "Russia was not invited and China did not attend",
+    "Three themes: nuclear safety, food security and humanitarian issues"
+   ],
+   "exam_relevance": "Tests understanding of multilateral diplomacy, territorial integrity and the limits of peace talks without both warring parties.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "Summit on Peace in Ukraine",
+   "event_date": "2024-06-16",
+   "publication_date": "2024-06-17",
+   "month": 6,
+   "year": 2024,
+   "source_url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/",
+   "source_links": [
+    {
+     "title": "Swiss peace summit: India opts out of Ukraine declaration - Indian Express",
+     "url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/"
+    },
+    {
+     "title": "Ukraine peace summit in Switzerland ends with joint communique - TRT World",
+     "url": "https://www.trtworld.com/article/18173886/amp"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Volodymyr Zelenskyy"
+   ]
   }
  ]
 }

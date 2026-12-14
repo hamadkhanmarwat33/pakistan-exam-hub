@@ -602,6 +602,372 @@
    "publication_date": "2024-03-16",
    "source_note": "Researched and written in own words; checked against the linked source.",
    "answer_index": 2
+  },
+  {
+   "answer_index": 1,
+   "category": "pakistan-economy",
+   "event_date": "2024-03-01",
+   "explanation": "The caretaker government raised petrol by Rs4.13 per litre for the fortnight to 15 March. High-speed diesel was kept unchanged at Rs287.33 per litre.",
+   "id": "ca-mcq-2024-03-501",
+   "month": 3,
+   "options": [
+    "Rs275.62 per litre",
+    "Rs279.75 per litre",
+    "Rs287.33 per litre",
+    "Rs289.41 per litre"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-03-01",
+   "question": "What was the new petrol price in Pakistan from 1 March 2024 after a rise of about Rs4 per litre?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.arabnews.pk/pakistan/pakistan-increases-petrol-price-by-rs4-per-liter-2469256",
+   "topic": "Petrol price revision",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "climate-and-environment",
+   "event_date": "2024-03-07",
+   "explanation": "February 2024 was the warmest February on record and the ninth straight record-breaking month. Its average temperature was 13.54 degrees Celsius.",
+   "id": "ca-mcq-2024-03-502",
+   "month": 3,
+   "options": [
+    "0.81 degrees Celsius",
+    "1.45 degrees Celsius",
+    "1.77 degrees Celsius",
+    "2.10 degrees Celsius"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-03-07",
+   "question": "According to Copernicus data reported on 7 March 2024, February 2024 was how much warmer than the 1850-1900 February average?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/sci-tech/energy-and-environment/february-2024-warmest-on-record-with-average-temperature-177-degree-celsius-above-pre-industrial-period-european-union-climate-agency/article67923688.ece/amp/",
+   "topic": "Warmest February on record",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2024-03-07",
+   "explanation": "Biden said the temporary pier would receive large shipments of food, water, medicine and shelter supplies. He said no US troops would be on the ground in Gaza.",
+   "id": "ca-mcq-2024-03-503",
+   "month": 3,
+   "options": [
+    "A permanent naval base",
+    "A temporary pier for aid shipments",
+    "An airfield for cargo planes",
+    "A refugee camp in Cyprus"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Joe Biden"
+   ],
+   "publication_date": "2024-03-07",
+   "question": "In his State of the Union address on 7 March 2024, President Joe Biden announced a US military mission to build what off Gaza?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.rappler.com/world/middle-east/united-states-build-temporary-port-deliver-gaza-aid/",
+   "topic": "US Gaza aid pier announcement",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "sports-current-affairs",
+   "event_date": "2024-03-09",
+   "explanation": "Anderson became the first fast bowler and only the third bowler overall to reach 700 Test wickets. The milestone came in his 187th Test, at Dharamsala.",
+   "id": "ca-mcq-2024-03-504",
+   "month": 3,
+   "options": [
+    "Shubman Gill",
+    "Rohit Sharma",
+    "Kuldeep Yadav",
+    "Jasprit Bumrah"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "James Anderson",
+    "Kuldeep Yadav"
+   ],
+   "publication_date": "2024-03-09",
+   "question": "James Anderson took his 700th Test wicket on 9 March 2024 by dismissing which Indian batter?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/sport/cricket/ind-vs-eng-at-41-anderson-becomes-first-pacer-to-take-700-test-wickets/article67931529.ece",
+   "topic": "Anderson 700 Test wickets",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "awards-and-honours",
+   "event_date": "2024-03-10",
+   "explanation": "Nolan won for Oppenheimer, his first Academy Award for directing. The film also won Best Picture.",
+   "id": "ca-mcq-2024-03-505",
+   "month": 3,
+   "options": [
+    "Martin Scorsese",
+    "Justine Triet",
+    "Jonathan Glazer",
+    "Christopher Nolan"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Christopher Nolan"
+   ],
+   "publication_date": "2024-03-11",
+   "question": "Who won the Best Director Oscar on 10 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/entertainment/movies/oscars-2024-here-is-the-full-list-of-winners/article67937088.ece",
+   "topic": "Academy Awards 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 0,
+   "category": "sports-current-affairs",
+   "event_date": "2024-03-09",
+   "explanation": "Bearman replaced Carlos Sainz, who was sidelined by appendicitis, and scored points on debut. Max Verstappen won the race ahead of Sergio Perez.",
+   "id": "ca-mcq-2024-03-506",
+   "month": 3,
+   "options": [
+    "Oliver Bearman",
+    "Oscar Piastri",
+    "Yuki Tsunoda",
+    "Lando Norris"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Oliver Bearman",
+    "Carlos Sainz",
+    "Max Verstappen"
+   ],
+   "publication_date": "2024-03-09",
+   "question": "Which 18-year-old finished seventh on his Formula One debut for Ferrari at the Saudi Arabian Grand Prix on 9 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/sports/2024/3/9/verstappen-wins-f1-saudi-arabian-grand-prix-to-extend-winning-streak",
+   "topic": "Saudi Arabian Grand Prix 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "international-relations",
+   "event_date": "2024-03-17",
+   "explanation": "The package combined concessional financing, investment guarantees and technical support. Egypt and the EU raised ties to a comprehensive and strategic partnership.",
+   "id": "ca-mcq-2024-03-507",
+   "month": 3,
+   "options": [
+    "600 million euros",
+    "1.8 billion euros",
+    "5 billion euros",
+    "7.4 billion euros"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Abdel Fattah El-Sisi",
+    "Ursula von der Leyen"
+   ],
+   "publication_date": "2024-03-17",
+   "question": "What was the size of the financial package in the EU-Egypt strategic partnership signed in Cairo on 17 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D9%81%D8%B9%D8%A7%D9%84%D9%8A%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%A4%D8%AA%D9%85%D8%B1%D8%A7%D8%AA/event-1732024/",
+   "topic": "EU-Egypt strategic partnership",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "international-current-affairs",
+   "event_date": "2024-03-16",
+   "explanation": "The junta said the accord on US military and defence civilian personnel was ended with immediate effect. The move followed a visit by a senior US delegation.",
+   "id": "ca-mcq-2024-03-508",
+   "month": 3,
+   "options": [
+    "France",
+    "Russia",
+    "The United States",
+    "China"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Amadou Abdramane"
+   ],
+   "publication_date": "2024-03-16",
+   "question": "Niger's military government revoked its military cooperation agreement with which country on 16 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.wionews.com/world/niger-junta-revokes-military-accord-with-us-with-immediate-effect-over-condescending-attitude-701077/amp",
+   "topic": "Niger ends US military accord",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "international-economy",
+   "event_date": "2024-03-21",
+   "explanation": "The quarter-point cut made Switzerland the first major developed economy to ease policy in that cycle. The bank said the fight against inflation was working.",
+   "id": "ca-mcq-2024-03-509",
+   "month": 3,
+   "options": [
+    "1.25 percent",
+    "1.50 percent",
+    "1.75 percent",
+    "2.00 percent"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Thomas Jordan"
+   ],
+   "publication_date": "2024-03-21",
+   "question": "The Swiss National Bank cut its main interest rate on 21 March 2024 to what level?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.moneycontrol.com/news/business/banks/swiss-central-bank-cuts-rate-in-first-among-developed-economies-12501991.html",
+   "topic": "Swiss interest rate cut",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "sports-current-affairs",
+   "event_date": "2024-03-18",
+   "explanation": "Islamabad United captain Shadab Khan won the award for his all-round displays. Imad Wasim was player of the final.",
+   "id": "ca-mcq-2024-03-510",
+   "month": 3,
+   "options": [
+    "Babar Azam",
+    "Usama Mir",
+    "Shadab Khan",
+    "Imad Wasim"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shadab Khan",
+    "Imad Wasim"
+   ],
+   "publication_date": "2024-03-19",
+   "question": "Who was named Player of the Tournament in HBL PSL 9, which ended on 18 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://cricketpakistan.com.pk/en/news/detail/psl-9-stars-shine-bright-awards-galore",
+   "topic": "PSL 9 awards",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 0,
+   "category": "important-appointments",
+   "event_date": "2024-03-25",
+   "explanation": "Boeing also announced that board chair Larry Kellner would not stand for re-election. Stephanie Pope was named to lead Boeing Commercial Airplanes.",
+   "id": "ca-mcq-2024-03-511",
+   "month": 3,
+   "options": [
+    "Dave Calhoun",
+    "Larry Kellner",
+    "Stan Deal",
+    "Steve Mollenkopf"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Dave Calhoun",
+    "Larry Kellner",
+    "Stephanie Pope"
+   ],
+   "publication_date": "2024-03-25",
+   "question": "Which Boeing chief executive announced on 25 March 2024 that he would step down at the end of the year?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://boeing.mediaroom.com/2024-03-25-Boeing-Announces-Board-and-Management-Changes?asPDF=1",
+   "topic": "Boeing leadership changes",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "climate-and-environment",
+   "event_date": "2024-03-27",
+   "explanation": "That was about one-fifth of food available to consumers, with households responsible for 60 percent. The report was co-authored by UNEP and WRAP.",
+   "id": "ca-mcq-2024-03-512",
+   "month": 3,
+   "options": [
+    "631 million tonnes",
+    "783 million tonnes",
+    "1.05 billion tonnes",
+    "1.30 billion tonnes"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-03-27",
+   "question": "According to the UNEP Food Waste Index Report 2024, released on 27 March 2024, how much food was wasted worldwide in 2022?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.wam.ae/article/b2csh5o-with-783-million-people-going-hungry-fifth-all",
+   "topic": "UNEP Food Waste Index Report 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2024-03-27",
+   "explanation": "Kahneman shared the 2002 Nobel Prize in Economic Sciences for work on judgement and decision-making under uncertainty. His research helped found behavioural economics.",
+   "id": "ca-mcq-2024-03-513",
+   "month": 3,
+   "options": [
+    "Richard Thaler",
+    "Daniel Kahneman",
+    "Amos Tversky",
+    "Vernon Smith"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Daniel Kahneman"
+   ],
+   "publication_date": "2024-03-27",
+   "question": "Which Nobel Prize-winning psychologist and pioneer of behavioural economics died on 27 March 2024, aged 90?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.psychologicalscience.org/news/daniel-kahneman-nobel-winning-economist-dies-at-90.html",
+   "topic": "Death of Daniel Kahneman",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "international-economy",
+   "event_date": "2024-03-28",
+   "explanation": "A Manhattan judge sentenced him for stealing billions of dollars from FTX customers. He was also ordered to forfeit more than 11 billion dollars.",
+   "id": "ca-mcq-2024-03-514",
+   "month": 3,
+   "options": [
+    "10 years",
+    "15 years",
+    "20 years",
+    "25 years"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sam Bankman-Fried",
+    "Lewis Kaplan"
+   ],
+   "publication_date": "2024-03-28",
+   "question": "What prison sentence did FTX founder Sam Bankman-Fried receive on 28 March 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.rappler.com/technology/sam-bankman-fried-sentencing-ftx-fraud-march-28-2024/",
+   "topic": "Sam Bankman-Fried sentencing",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
   }
  ]
 }

@@ -230,6 +230,108 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-03-501",
+   "record_type": "article",
+   "headline": "Nepal's RSP wins landslide as Balendra Shah heads for premiership",
+   "summary": "Balendra Shah's Rastriya Swatantra Party won 182 of 275 lower-house seats in Nepal's March 2026 election. The result, confirmed on 12 March, left established parties far behind and put the former Kathmandu mayor on course to become prime minister.",
+   "explanation": "The election was Nepal's first since youth-led protests toppled the previous government in 2025. Voters backed a party founded only in 2022 over the Nepali Congress and the Marxist party of former prime minister K. P. Sharma Oli.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 5 March vote elected a 275-member House of Representatives, with 165 seats chosen directly and 110 by proportional representation. The RSP won 125 direct seats and 57 proportional seats. Shah defeated Oli in Jhapa-5 by 49,614 votes."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The scale of the win showed a strong public rejection of established parties after the 2025 uprising. With a clear majority, the RSP could form a government without coalition partners, though it fell two seats short of a two-thirds majority."
+    }
+   ],
+   "key_facts": [
+    "RSP won 182 of 275 seats",
+    "125 seats were won directly and 57 through proportional representation",
+    "Nepali Congress finished second with 38 seats",
+    "Turnout was about 60 percent"
+   ],
+   "exam_relevance": "Useful for South Asia politics questions on Nepal's 2026 election and Balendra Shah's rise.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "topic": "Nepal election 2026",
+   "event_date": "2026-03-12",
+   "publication_date": "2026-03-12",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory",
+   "source_links": [
+    {
+     "title": "Al Jazeera on Nepal landslide",
+     "url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory"
+    },
+    {
+     "title": "The Hindu on RSP majority",
+     "url": "https://www.thehindu.com/news/international/nepals-rsp-party-of-balendra-shah-wins-majority-election-commission/article70736058.ece"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Balendra Shah",
+    "K. P. Sharma Oli"
+   ]
+  },
+  {
+   "id": "ca-2026-03-502",
+   "record_type": "article",
+   "headline": "Pakistan hosts four foreign ministers and offers Islamabad for US-Iran talks",
+   "summary": "Pakistan, Saudi Arabia, Turkiye and Egypt held their second quadrilateral foreign ministers' meeting in Islamabad on 29 March 2026. Ishaq Dar said both Iran and the United States had expressed confidence in Pakistan facilitating talks.",
+   "explanation": "The meeting came as the US-Israel war on Iran disrupted Gulf energy routes and pushed Pakistan into an active mediation role. The four ministers backed de-escalation and structured negotiations.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Saudi foreign minister Prince Faisal bin Farhan, Turkiye's Hakan Fidan and Egypt's Badr Abdelatty joined Dar in Islamabad, following a first meeting in Riyadh on 19 March. Dar briefed them on prospects for US-Iran talks in Islamabad and said Pakistan would be honoured to host them."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The format showed Pakistan coordinating with key Muslim-majority states while keeping channels open to Washington and Tehran. It set the stage for Islamabad's later role as venue for US-Iran engagement."
+    }
+   ],
+   "key_facts": [
+    "Second quadrilateral meeting held in Islamabad on 29 March 2026",
+    "First meeting was in Riyadh on 19 March 2026",
+    "Ministers backed dialogue and de-escalation",
+    "Pakistan offered to host US-Iran talks"
+   ],
+   "exam_relevance": "Important for Pakistan foreign policy and Middle East mediation questions.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan Foreign Policy",
+   "topic": "Islamabad quadrilateral meeting",
+   "event_date": "2026-03-29",
+   "publication_date": "2026-03-29",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers",
+   "source_links": [
+    {
+     "title": "Pakistan Foreign Office statement",
+     "url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers"
+    },
+    {
+     "title": "We News on Islamabad talks",
+     "url": "https://wenewsenglish.com/pakistan-to-host-talks-on-iran-war-with-saudi-arabia-turkiye-and-egypt/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Ishaq Dar",
+    "Faisal bin Farhan Al Saud",
+    "Hakan Fidan",
+    "Badr Abdelatty"
+   ]
   }
  ]
 }

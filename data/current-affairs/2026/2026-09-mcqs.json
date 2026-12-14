@@ -594,6 +594,356 @@
    "topic": "FBR annual target FY2027",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-mcq-2026-09-501",
+   "record_type": "mcq",
+   "question": "How much humanitarian assistance did Pakistan dispatch to flood-hit Nepal on 6 September 2026?",
+   "options": [
+    "50 tonnes",
+    "100 tonnes",
+    "150 tonnes",
+    "200 tonnes"
+   ],
+   "answer_index": 1,
+   "explanation": "The NDMA-coordinated consignment of tents, blankets, mats, hygiene kits and medicines was flown from Islamabad to Kathmandu.",
+   "category": "foreign-policy",
+   "topic": "Aid to Nepal",
+   "event_date": "2026-09-06",
+   "publication_date": "2026-09-06",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://mofa.gov.pk/press-releases/pakistan-dispatches-100-tons-of-humanitarian-assistance-to-nepal",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-502",
+   "record_type": "mcq",
+   "question": "By what margin did PPP candidate Akhtar Abbas Nashad win the GBA-09 Skardu-III by-election in September 2026?",
+   "options": [
+    "105 votes",
+    "205 votes",
+    "455 votes",
+    "305 votes"
+   ],
+   "answer_index": 3,
+   "explanation": "Official Form 47 figures gave Nashad 8,399 votes against independent Wazir Saleem's 8,094.",
+   "category": "pakistan-current-affairs",
+   "topic": "Skardu by-election",
+   "event_date": "2026-09-05",
+   "publication_date": "2026-09-07",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://tribune.com.pk/story/2627832/ppp-candidate-wins-skardu-by-election-1",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Akhtar Abbas Nashad"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-503",
+   "record_type": "mcq",
+   "question": "How many pensioners obtained NADRA proof-of-life certificates in the first month reported in September 2026?",
+   "options": [
+    "174,906",
+    "237,000",
+    "337,000",
+    "437,000"
+   ],
+   "answer_index": 2,
+   "explanation": "Of these, 174,906 used the Pak ID app from home.",
+   "category": "pakistan-current-affairs",
+   "topic": "Proof of life certificates",
+   "event_date": "2026-09-19",
+   "publication_date": "2026-09-20",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://epaper.dawn.com:443/DetailImage.php?StoryImage=20_09_2026_005_001",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-504",
+   "record_type": "mcq",
+   "question": "Who became Morocco's first woman prime minister in September 2026?",
+   "options": [
+    "Fatima Ezzahra El Mansouri",
+    "Nabila Mounib",
+    "Amina Bouayach",
+    "Leila Benali"
+   ],
+   "answer_index": 0,
+   "explanation": "King Mohammed VI appointed the PAM leader on 29 September after her party won the most seats in the 23 September election.",
+   "category": "important-appointments",
+   "topic": "Morocco prime minister",
+   "event_date": "2026-09-29",
+   "publication_date": "2026-09-29",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://data.ipu.org/parliament/MA/MA-LC01/election/MA-LC01-E20260923/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Fatima Ezzahra El Mansouri"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-505",
+   "record_type": "mcq",
+   "question": "Who became acting president of Serbia after Aleksandar Vucic resigned in September 2026?",
+   "options": [
+    "Ana Brnabic",
+    "Ivica Dacic",
+    "Milos Vucevic",
+    "Djordje Macut"
+   ],
+   "answer_index": 0,
+   "explanation": "Under the constitution the parliament speaker serves as interim president until a new president is elected.",
+   "category": "international-current-affairs",
+   "topic": "Serbia acting president",
+   "event_date": "2026-09-27",
+   "publication_date": "2026-09-27",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.vanguardngr.com/2026/09/serbias-president-resigns-to-run-for-pm-in-october-election/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Ana Brnabic"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-506",
+   "record_type": "mcq",
+   "question": "Luke Lindberg was appointed in September 2026 to succeed whom as WFP executive director?",
+   "options": [
+    "David Beasley",
+    "Cindy McCain",
+    "Carl Skau",
+    "Josette Sheeran"
+   ],
+   "answer_index": 1,
+   "explanation": "McCain served from April 2023 to May 2026 and stepped down for health reasons; Carl Skau acted in the interim.",
+   "category": "international-organizations",
+   "topic": "WFP leadership",
+   "event_date": "2026-09-18",
+   "publication_date": "2026-09-18",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.wfp.org/news/statement-by-world-food-programme-executive-board-president-on-appointment-of-new-executive-director",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Luke Lindberg",
+    "Cindy McCain"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-507",
+   "record_type": "mcq",
+   "question": "Who hosted the 78th Primetime Emmy Awards on 14 September 2026?",
+   "options": [
+    "Jane Lynch",
+    "Mariska Hargitay",
+    "Jimmy Kimmel",
+    "Nate Bargatze"
+   ],
+   "answer_index": 1,
+   "explanation": "The ceremony was held at the Peacock Theater in Los Angeles.",
+   "category": "awards-and-honours",
+   "topic": "Emmy Awards host",
+   "event_date": "2026-09-14",
+   "publication_date": "2026-09-15",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.usatoday.com/story/entertainment/tv/2026/09/14/emmys-2026-awards-show-live-updates--live/91711008007/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Mariska Hargitay"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-508",
+   "record_type": "mcq",
+   "question": "Whom did Alexander Zverev beat in the 2026 US Open men's final?",
+   "options": [
+    "Carlos Alcaraz",
+    "Jannik Sinner",
+    "Ben Shelton",
+    "Frances Tiafoe"
+   ],
+   "answer_index": 2,
+   "explanation": "Zverev won 6-3, 7-6(2), 5-7, 6-2 on 13 September.",
+   "category": "sports-current-affairs",
+   "topic": "US Open final",
+   "event_date": "2026-09-13",
+   "publication_date": "2026-09-13",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/sports/2026/9/13/zverev-beats-shelton-in-four-sets-to-win-us-open-title",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Alexander Zverev",
+    "Ben Shelton"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-09-509",
+   "record_type": "mcq",
+   "question": "How many seats did the AfD win in Saxony-Anhalt's 83-member parliament in September 2026?",
+   "options": [
+    "35",
+    "37",
+    "42",
+    "39"
+   ],
+   "answer_index": 3,
+   "explanation": "The AfD fell three seats short of the 42 needed for an absolute majority.",
+   "category": "international-current-affairs",
+   "topic": "Saxony-Anhalt seats",
+   "event_date": "2026-09-06",
+   "publication_date": "2026-09-07",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://businessmirror.com.ph/2026/09/07/germanys-far-right-wins-in-regional-election-but-falls-short-of-majority/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-510",
+   "record_type": "mcq",
+   "question": "What was Pakistan-Kyrgyzstan bilateral trade before the September 2026 agreement to raise it?",
+   "options": [
+    "About $16 million",
+    "About $60 million",
+    "About $116 million",
+    "About $160 million"
+   ],
+   "answer_index": 0,
+   "explanation": "The two sides set a target of $200 million within two years.",
+   "category": "international-relations",
+   "topic": "Pakistan-Kyrgyzstan trade",
+   "event_date": "2026-09-02",
+   "publication_date": "2026-09-02",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.geo.tv/latest/680263-pm-shehbaz-vows-to-boost-bilateral-trade-with-kyrgyzstan-to-200m",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-511",
+   "record_type": "mcq",
+   "question": "What total annual dividend per share did OGDCL declare for FY2025-26?",
+   "options": [
+    "Rs11",
+    "Rs14",
+    "Rs17",
+    "Rs20"
+   ],
+   "answer_index": 2,
+   "explanation": "A final dividend of Rs6 per share took the annual total to Rs17, described as the highest in the company's history.",
+   "category": "pakistan-economy",
+   "topic": "OGDCL dividend",
+   "event_date": "2026-09-04",
+   "publication_date": "2026-09-04",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.thenews.pk/print/1435637-ogdc-posts-record-rs242bn-profit",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-512",
+   "record_type": "mcq",
+   "question": "Under the September 2026 fuel relief scheme, motorcycles were eligible for relief on up to how much petrol a month?",
+   "options": [
+    "10 litres",
+    "15 litres",
+    "30 litres",
+    "20 litres"
+   ],
+   "answer_index": 3,
+   "explanation": "Cars up to 800cc were eligible on up to 30 litres a month, at Rs100 per litre.",
+   "category": "pakistan-economy",
+   "topic": "Fuel relief quota",
+   "event_date": "2026-09-13",
+   "publication_date": "2026-09-14",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://tribune.com.pk/story/2629284/govt-increases-petrol-price-by-rs442-hsd-by-rs610-per-litre-for-sept-15",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-513",
+   "record_type": "mcq",
+   "question": "India beat which team in the Women's T20 Asia Cup final on 13 September 2026 to win a record eighth title?",
+   "options": [
+    "Pakistan",
+    "Bangladesh",
+    "Sri Lanka",
+    "Thailand"
+   ],
+   "answer_index": 2,
+   "explanation": "India won the Dubai final by 72 runs against defending champions Sri Lanka.",
+   "category": "sports-current-affairs",
+   "topic": "Women's Asia Cup final",
+   "event_date": "2026-09-13",
+   "publication_date": "2026-09-13",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.freepressjournal.in/sports/from-thailand-to-sri-lanka-team-indias-unbeaten-run-to-womens-asia-cup-2026-glory",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-09-514",
+   "record_type": "mcq",
+   "question": "What was Pakistan's trade balance in September 2026, according to the Pakistan Bureau of Statistics?",
+   "options": [
+    "A surplus of $981 million",
+    "A deficit of $3,531 million",
+    "A deficit of $1,803 million",
+    "A surplus of $3,531 million"
+   ],
+   "answer_index": 1,
+   "explanation": "Provisional PBS figures put September exports at $2,961 million and imports at $6,492 million.",
+   "category": "pakistan-economy",
+   "topic": "September trade balance",
+   "event_date": "2026-09-30",
+   "publication_date": "2026-10-05",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.pbs.gov.pk/wp-content/uploads/2020/07/Release_Statement_September-2026.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

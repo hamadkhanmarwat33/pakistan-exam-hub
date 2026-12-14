@@ -203,6 +203,107 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-08-501",
+   "record_type": "article",
+   "headline": "Bangladesh elects Mirza Fakhrul Islam Alamgir president in first contested poll in 35 years",
+   "summary": "Bangladesh's parliament elected BNP veteran Mirza Fakhrul Islam Alamgir as the country's 23rd president on 20 August 2026. He defeated Oli Ahmed by 255 votes to 88 in the first contested presidential election in 35 years.",
+   "explanation": "The election filled the vacancy left by Mohammed Shahabuddin's resignation on health grounds and tested Bangladesh's post-transition politics.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Lawmakers voted at the Jatiya Sangsad on 20 August 2026, with 343 of 349 registered voters casting ballots. Alamgir, 78, secured 255 votes against 88 for Liberal Democratic Party chairman Oli Ahmed, the nominee of the Jamaat-e-Islami-led 11-party opposition alliance, and was due to take oath at Bangabhaban on 21 August."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The presidency is largely ceremonial, but a contested vote after decades of consensus choices signalled a more competitive political order in Bangladesh. For exam candidates, the result links South Asian politics with constitutional practice on filling a presidential vacancy."
+    }
+   ],
+   "key_facts": [
+    "Mirza Fakhrul Islam Alamgir became Bangladesh's 23rd president",
+    "He won by 255 votes to 88 against Oli Ahmed",
+    "It was the first contested presidential poll in 35 years",
+    "343 of 349 registered voters cast ballots",
+    "The vacancy followed Mohammed Shahabuddin's resignation"
+   ],
+   "exam_relevance": "Useful for South Asia and comparative constitutional questions on Bangladesh's presidency and recent political transition.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "topic": "Bangladesh presidential election 2026",
+   "event_date": "2026-08-20",
+   "publication_date": "2026-08-20",
+   "month": 8,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/amp/news/2026/8/20/bangladesh-elects-ruling-party-veteran-alamgir-as-president",
+   "source_links": [
+    {
+     "title": "Bangladesh elects ruling party veteran Alamgir as president",
+     "url": "https://www.aljazeera.com/amp/news/2026/8/20/bangladesh-elects-ruling-party-veteran-alamgir-as-president"
+    },
+    {
+     "title": "BNP's Mirza Fakhrul elected as Bangladesh's new President",
+     "url": "https://www.thehindu.com/news/international/bnps-mirza-fakhrul-islam-alamgir-elected-as-bangladeshs-new-president/article71369253.ece"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Mirza Fakhrul Islam Alamgir",
+    "Oli Ahmed"
+   ]
+  },
+  {
+   "id": "ca-2026-08-502",
+   "record_type": "article",
+   "headline": "NASA launches Roman Space Telescope to probe dark energy and exoplanets",
+   "summary": "NASA's Nancy Grace Roman Space Telescope lifted off aboard a SpaceX Falcon Heavy from Kennedy Space Center on 30 August 2026. The roughly $4.3 billion observatory began a journey of more than three months to its observation point about 1.6 million kilometres from Earth.",
+   "explanation": "Roman pairs a field of view more than 100 times wider than Hubble's with infrared vision to survey the sky and study dark energy, dark matter and distant planets.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The bus-sized telescope, named after Nancy Grace Roman, NASA's first chief astronomer, launched shortly after daybreak on 30 August 2026. It separated from the Falcon Heavy about 31 minutes into flight and deployed its solar panels as it headed for the Sun-Earth L2 region also used by the Webb telescope."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Roman is NASA's first space telescope named after a woman and launched nearly a year ahead of schedule. Its wide-field surveys should help astronomers map cosmic structure and search for exoplanets, making it a standard science-and-technology topic for competitive exams."
+    }
+   ],
+   "key_facts": [
+    "Roman launched on 30 August 2026 aboard a Falcon Heavy",
+    "The mission costs about $4.3 billion",
+    "Its destination is about 1.6 million kilometres from Earth",
+    "Its field of view is over 100 times wider than Hubble's",
+    "It is named after Nancy Grace Roman, NASA's first chief astronomer"
+   ],
+   "exam_relevance": "A key space-science development for questions on NASA missions, telescopes and dark-energy research.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "topic": "Roman Space Telescope launch",
+   "event_date": "2026-08-30",
+   "publication_date": "2026-08-30",
+   "month": 8,
+   "year": 2026,
+   "source_url": "https://phys.org/news/2026-08-nasa-roman-space-telescope-quest.html",
+   "source_links": [
+    {
+     "title": "NASA's newest space telescope launches on a quest to explore the hidden universe",
+     "url": "https://phys.org/news/2026-08-nasa-roman-space-telescope-quest.html"
+    },
+    {
+     "title": "Lift-off! NASA launches Roman Space Telescope to tackle dark-energy mysteries",
+     "url": "https://www.nature.com/articles/d41586-026-02727-7?error=cookies_not_supported&code=777bfc4e-3b16-4bc2-9a06-c8f05ce3eaf3"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Nancy Grace Roman"
+   ]
   }
  ]
 }

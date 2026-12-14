@@ -209,6 +209,104 @@
      "body": "Appointment questions test each name against the post; Wiles and Rubio carry firsts."
     }
    ]
+  },
+  {
+   "id": "ca-2024-11-501",
+   "record_type": "article",
+   "headline": "Lahore smog emergency closes schools as pollution hits record levels",
+   "summary": "In early November 2024 Lahore recorded its highest-ever air pollution reading, with the air quality index touching about 1,900 in some areas. Punjab authorities closed primary schools, ordered many employees to work from home and later set up a smog war room as hospitals reported more patients.",
+   "explanation": "The episode showed how winter smog in Punjab had become a public-health and governance emergency, not only an environmental problem.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "IQAir and Punjab government data put Lahore's air quality index above 1,000 over the weekend of 2-3 November, far beyond the 300 level classed as dangerous, with a peak reading of about 1,900 near the border. The Punjab government closed all classes up to grade five in Lahore from 4 to 9 November, restricted polluting vehicles and eateries in hot spots, and told government and private offices to have half their staff work from home. On 6 November the province extended school closures in several areas until 17 November, moved teaching online and created a smog war room bringing together eight departments."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Smog from diesel fumes, farm-residue burning and winter cooling repeatedly pushes Lahore to the top of world pollution rankings, and fine particles were reported at many times the level the World Health Organization deems acceptable. For exam purposes the case links provincial governance, environmental law, public health and Pakistan-India airshed politics in one current-affairs story."
+    }
+   ],
+   "key_facts": [
+    "Lahore's AQI exceeded 1,000 and peaked at about 1,900 in early November 2024",
+    "Primary schools in Lahore were closed from 4 to 9 November 2024",
+    "Half of government and private office staff were told to work from home",
+    "Punjab set up a smog war room of eight departments on 6 November 2024",
+    "School closures in several Punjab areas were extended to 17 November 2024"
+   ],
+   "exam_relevance": "Useful for questions on environment, provincial governance and public-health responses to air pollution in Pakistan.",
+   "category": "climate-and-environment",
+   "subcategory": "Pollution",
+   "topic": "Lahore smog emergency November 2024",
+   "event_date": "2024-11-03",
+   "publication_date": "2024-11-06",
+   "month": 11,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1869574",
+   "source_links": [
+    {
+     "title": "Govt shuts primary schools in Lahore over record pollution",
+     "url": "https://www.dawn.com/news/1869574"
+    },
+    {
+     "title": "Pakistan's Punjab shuts schools, sets up 'smog war room' over air pollution",
+     "url": "https://www.aljazeera.com/news/2024/11/6/pakistans-punjab-shuts-schools-sets-up-smog-war-room-over-air-pollution"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Marriyum Aurangzeb"
+   ]
+  },
+  {
+   "id": "ca-2024-11-502",
+   "record_type": "article",
+   "headline": "Syrian rebels seize most of Aleppo in lightning offensive",
+   "summary": "Days after launching a surprise offensive on 27 November 2024, Hayat Tahrir al-Sham and allied fighters swept into Aleppo and by 30 November controlled most of Syria's second city. The Syrian army said it was redeploying, and rebels also took the city's airport, reversing government control held since 2016.",
+   "explanation": "The fall of Aleppo showed the Assad government's front lines collapsing and opened the road toward Hama and, within days, Damascus.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The offensive began in northwestern Syria on 27 November, the day a ceasefire took effect in neighbouring Lebanon. Rebel forces reached Aleppo's outskirts on 29 November and fanned out across the city the next day with little resistance. The military command said large attacks from several directions forced a redeployment to strengthen defence lines, while rebel statements and security sources said Aleppo airport had also fallen."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Aleppo had been retaken by the government in 2016 after a long battle, so losing it in about three days signalled a decisive shift in the civil war. The advance also drew in the Turkish-backed Syrian National Army and prompted Russian air strikes on the city, with regional powers watching the balance between the government, rebels and Kurdish-led forces."
+    }
+   ],
+   "key_facts": [
+    "The rebel offensive began on 27 November 2024",
+    "Rebels controlled most of Aleppo by 30 November 2024",
+    "Aleppo airport also fell to the rebels",
+    "The Syrian army described its withdrawal as a redeployment",
+    "Government forces had held Aleppo since 2016"
+   ],
+   "exam_relevance": "Important for Middle East questions on the Syrian civil war, Hayat Tahrir al-Sham and regional intervention.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "topic": "Fall of Aleppo November 2024",
+   "event_date": "2024-11-30",
+   "publication_date": "2024-11-30",
+   "month": 11,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/gallery/2024/12/1/syrian-rebels-seize-control-of-aleppo-city-in-a-lightning-offensive?traffic_source=rss",
+   "source_links": [
+    {
+     "title": "Syrian opposition fighters seize Aleppo city in a lightning offensive",
+     "url": "https://www.aljazeera.com/gallery/2024/12/1/syrian-rebels-seize-control-of-aleppo-city-in-a-lightning-offensive?traffic_source=rss"
+    },
+    {
+     "title": "Syria war monitor says rebels control most of Aleppo",
+     "url": "https://en.prothomalo.com/amp/story/international/middle-east/p56752opjy"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

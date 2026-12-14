@@ -256,6 +256,106 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-10-501",
+   "record_type": "article",
+   "headline": "Pakistan named to chair IMF and World Bank boards for first time since 1953",
+   "summary": "Pakistan was announced in Bangkok as incoming chair of the Boards of Governors of the IMF and World Bank Group for 2027. Economic Affairs Minister Ahad Khan Cheema was formally named during the 2026 annual meetings, returning Pakistan to the role for the first time since 1953.",
+   "explanation": "The chairmanship is a rotating governance role rather than control over lending decisions, but it gives Pakistan visibility in the institutions that anchor its external financing.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "At the plenary session of the IMF-World Bank annual meetings in Bangkok, Pakistan was named incoming chair of both Boards of Governors for the following year. The Economic Affairs ministry said Ahad Khan Cheema, Pakistan's governor to the World Bank, was formally announced in the role."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The announcement came days after Pakistan reached a staff-level agreement with the IMF and while the Fund projected FY2026-27 growth of 3.5 percent with inflation near double digits. A board chairmanship does not change programme conditionality, but it places Pakistan inside the governance calendar of both institutions at a sensitive point in its stabilisation."
+    }
+   ],
+   "key_facts": [
+    "Pakistan will chair the IMF and World Bank Boards of Governors in 2027",
+    "It last held the chairmanship in 1953",
+    "Ahad Khan Cheema was announced as incoming chair",
+    "The announcement was made at the Bangkok annual meetings"
+   ],
+   "exam_relevance": "Useful for questions on Pakistan's role in international financial institutions and the IMF programme.",
+   "category": "international-organizations",
+   "subcategory": "IMF and World Bank",
+   "topic": "Pakistan IMF World Bank chairmanship",
+   "event_date": "2026-10-16",
+   "publication_date": "2026-10-16",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.thehindubusinessline.com/news/pakistan-to-chair-imf-world-bank-boards-next-year-for-first-time-since-1953/article71591827.ece",
+   "source_links": [
+    {
+     "title": "Pakistan to chair IMF, World Bank boards next year for first time since 1953",
+     "url": "https://www.thehindubusinessline.com/news/pakistan-to-chair-imf-world-bank-boards-next-year-for-first-time-since-1953/article71591827.ece"
+    },
+    {
+     "title": "Pakistan to assume IMF, WB Boards Chair for first time in over 7 decades",
+     "url": "https://observerbd.com/news/600235"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Ahad Khan Cheema"
+   ]
+  },
+  {
+   "id": "ca-2026-10-502",
+   "record_type": "article",
+   "headline": "Israel's election leaves no bloc with a Knesset majority",
+   "summary": "Israel's 27 October election made Likud the largest party with 27 seats, but Benjamin Netanyahu's bloc stopped at 53 of 120 seats. Gadi Eisenkot's opposition bloc won 48 and Arab parties a record 19, leaving coalition-building open.",
+   "explanation": "The result weakened the outgoing coalition without giving the opposition a majority, making smaller parties central to government formation.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Final counting confirmed Likud on 27 seats, Yashar on 21 and B'Yachad on 12. Netanyahu's wider bloc held 53 seats and Eisenkot's bloc 48, both short of the 61 needed for a majority, while Arab parties together won 19."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "A fragmented Knesset means the next government depends on coalition negotiations rather than a single bloc's mandate. For exam purposes, the key numbers are 120 total seats, 61 for a majority, and the 53-48-19 split between the Netanyahu bloc, the opposition bloc and Arab parties."
+    }
+   ],
+   "key_facts": [
+    "Election held on 27 October 2026 for the 26th Knesset",
+    "Likud won 27 seats, the most of any party",
+    "Netanyahu's bloc won 53 seats; Eisenkot's bloc 48",
+    "Arab parties won a combined 19 seats",
+    "A majority requires 61 of 120 seats"
+   ],
+   "exam_relevance": "Useful for Middle East current affairs and comparative parliamentary-system questions.",
+   "category": "international-current-affairs",
+   "subcategory": "Middle East",
+   "topic": "Israel Knesset election",
+   "event_date": "2026-10-27",
+   "publication_date": "2026-10-30",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://gulfnews.com/world/mena/israel-election-100-of-votes-counted-netanyahu-bloc-gets-53-seats-likud-emerges-as-largest-party-1.500728965",
+   "source_links": [
+    {
+     "title": "Israel election: Netanyahu bloc gets 53 seats, Likud largest party",
+     "url": "https://gulfnews.com/world/mena/israel-election-100-of-votes-counted-netanyahu-bloc-gets-53-seats-likud-emerges-as-largest-party-1.500728965"
+    },
+    {
+     "title": "Israel Election 2026 live updates",
+     "url": "https://www.jpost.com/israel-election-2026/2026-10-29/live-updates-913178"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Benjamin Netanyahu",
+    "Gadi Eisenkot"
+   ]
   }
  ]
 }

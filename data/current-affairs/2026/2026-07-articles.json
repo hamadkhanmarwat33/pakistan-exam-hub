@@ -255,6 +255,105 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-07-501",
+   "record_type": "article",
+   "headline": "NATO allies pledge 70 billion euros for Ukraine at Ankara summit",
+   "summary": "NATO heads of state and government met in Ankara on 7-8 July 2026 and issued a declaration reaffirming collective defence under Article 5. Allies pledged 70 billion euros in military equipment, assistance and training for Ukraine in 2026 and announced over $50 billion in new procurements.",
+   "explanation": "The Ankara declaration tied higher defence spending to deterrence against Russia and terrorism, noted that European allies and Canada raised core defence investment by over $139 billion in 2025, and called on Iran to respect freedom of navigation in the Strait of Hormuz.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Leaders gathered in Ankara on 8 July 2026 to issue the summit declaration. They announced more than $50 billion in new procurements, committed to expand collective manufacturing capacity, and pledged 70 billion euros of support for Ukraine in 2026 with at least equivalent levels in 2027."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The summit showed European allies and Canada taking a larger share of the alliance's defence burden while keeping the transatlantic bond and Article 5 commitment at the centre. Its Ukraine pledge and Hormuz language also link European security to the wider Middle East crisis."
+    }
+   ],
+   "key_facts": [
+    "Summit held in Ankara on 7-8 July 2026",
+    "70 billion euros pledged for Ukraine in 2026",
+    "Over $50 billion in new procurements announced",
+    "European allies and Canada raised core defence investment by over $139 billion in 2025",
+    "Article 5 collective defence reaffirmed"
+   ],
+   "exam_relevance": "Useful for questions on NATO, collective defence and Ukraine war support.",
+   "category": "summits-and-conferences",
+   "subcategory": "International Summits",
+   "topic": "NATO Ankara Summit 2026",
+   "event_date": "2026-07-08",
+   "publication_date": "2026-07-08",
+   "month": 7,
+   "year": 2026,
+   "source_url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration",
+   "source_links": [
+    {
+     "title": "The Ankara Summit Declaration",
+     "url": "https://www.ncia.nato.int/newsroom/news/the-ankara-summit-declaration"
+    },
+    {
+     "title": "2026 NATO Summit in Ankara overview",
+     "url": "https://www.nato.int/en/news-and-events/events/2026/07/overview---2026-nato-summit-in-ankara-"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2026-07-502",
+   "record_type": "article",
+   "headline": "Pakistan gets first Commander of the National Strategic Command",
+   "summary": "Prime Minister Shehbaz Sharif promoted Lieutenant General Syed Aamer Raza to four-star rank and appointed him Pakistan's first Commander of the National Strategic Command on 24 July 2026. The post, created by the 27th Constitutional Amendment, oversees operational integration of the strategic forces.",
+   "explanation": "The appointment completes a major step in restructuring Pakistan's higher military command after the abolition of the Chairman Joint Chiefs of Staff Committee office. The commander serves a three-year term on the recommendation of the Chief of Defence Forces, while the National Command Authority retains ultimate authority over nuclear policy.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 24 July 2026 the Prime Minister's Office announced Aamer Raza's promotion and appointment. He had been serving as Chief of the General Staff, and the new command brings the army, navy and air force strategic commands under one operational headquarters."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The change reshapes how Pakistan manages its nuclear and strategic forces under the 27th Amendment, alongside the new Chief of Defence Forces office. It is a key development for defence and constitutional questions in competitive exams."
+    }
+   ],
+   "key_facts": [
+    "General Syed Aamer Raza appointed on 24 July 2026",
+    "First holder of the Commander National Strategic Command post",
+    "Post created under the 27th Constitutional Amendment",
+    "Three-year term on the Chief of Defence Forces' recommendation",
+    "National Command Authority keeps ultimate nuclear policy authority"
+   ],
+   "exam_relevance": "Important for Pakistan defence structure and 27th Amendment questions.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Defence and Security",
+   "topic": "National Strategic Command appointment",
+   "event_date": "2026-07-24",
+   "publication_date": "2026-07-24",
+   "month": 7,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2018019",
+   "source_links": [
+    {
+     "title": "Lt Gen Aamer Raza promoted and appointed first CNSC",
+     "url": "https://www.dawn.com/news/2018019"
+    },
+    {
+     "title": "New strategic command gets first chief",
+     "url": "https://www.dawn.com/news/2018205/new-strategic-command-gets-first-chief"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Syed Aamer Raza",
+    "Shehbaz Sharif"
+   ]
   }
  ]
 }

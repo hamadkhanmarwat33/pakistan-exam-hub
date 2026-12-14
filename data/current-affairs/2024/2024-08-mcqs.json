@@ -687,6 +687,363 @@
     "Donald Trump"
    ],
    "source_note": "Checked against NPR Illinois, Al Jazeera and Straits Times reports."
+  },
+  {
+   "id": "ca-mcq-2024-08-501",
+   "record_type": "mcq",
+   "question": "Who conferred the Hilal-i-Imtiaz on Arshad Nadeem at Aiwan-e-Sadr on 29 August 2024?",
+   "options": [
+    "Prime Minister Shehbaz Sharif",
+    "Punjab Chief Minister Maryam Nawaz",
+    "Army Chief Asim Munir",
+    "President Asif Ali Zardari"
+   ],
+   "answer_index": 3,
+   "explanation": "The president presented Pakistan's second-highest civilian award to the Olympic javelin champion and announced a Rs100 million reward from his side.",
+   "category": "awards-and-honours",
+   "topic": "Arshad Nadeem honour",
+   "event_date": "2024-08-29",
+   "publication_date": "2024-08-29",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://president.gov.pk/president-confers-hilal-i-imtiaz-upon-arshad-nadeem-2",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Arshad Nadeem",
+    "Asif Ali Zardari"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-502",
+   "record_type": "mcq",
+   "question": "Which former Pakistani leader was named posthumously for the Nishan-e-Pakistan in the August 2024 national awards?",
+   "options": [
+    "Liaquat Ali Khan",
+    "Benazir Bhutto",
+    "Zulfikar Ali Bhutto",
+    "Muhammad Ali Jinnah"
+   ],
+   "answer_index": 2,
+   "explanation": "The award recognised Zulfikar Ali Bhutto's public service and was among honours announced on 14 August 2024 for presentation in March 2025.",
+   "category": "awards-and-honours",
+   "topic": "Pakistan national awards",
+   "event_date": "2024-08-14",
+   "publication_date": "2024-08-14",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.geo.tv/amp/559191-president-zardari-confers-national-awards-on-104-pakistanis-foreigners-on-independence-day",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Zulfikar Ali Bhutto"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-503",
+   "record_type": "mcq",
+   "question": "Pakistan's merchandise trade deficit in August 2024 narrowed to about what amount?",
+   "options": [
+    "$1.68 billion",
+    "$2.11 billion",
+    "$3.58 billion",
+    "$4.42 billion"
+   ],
+   "answer_index": 0,
+   "explanation": "Exports rose to about $2.74 billion while imports were about $4.42 billion, cutting the deficit by roughly a fifth from a year earlier.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan trade",
+   "event_date": "2024-08-31",
+   "publication_date": "2024-09-03",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://mettisglobal.news/pakistans-trade-deficit-narrows-20-5-in-aug/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-08-504",
+   "record_type": "mcq",
+   "question": "Net foreign direct investment into Pakistan in August 2024 was about:",
+   "options": [
+    "$214 million",
+    "$142 million",
+    "$350 million",
+    "$771 million"
+   ],
+   "answer_index": 0,
+   "explanation": "State Bank figures put August FDI at $214 million, up from $142 million in August 2023.",
+   "category": "pakistan-economy",
+   "topic": "Foreign direct investment",
+   "event_date": "2024-08-31",
+   "publication_date": "2024-09-19",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://e.thenews.com.pk/detail?id=343191",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-08-505",
+   "record_type": "mcq",
+   "question": "What net revenue did the FBR collect in July-August 2024 against a Rs1,554 billion target?",
+   "options": [
+    "Rs1,588 billion",
+    "Rs1,554 billion",
+    "Rs1,456 billion",
+    "Rs785 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Gross collection was Rs1,588 billion, but after Rs132 billion in refunds the net figure was Rs1,456 billion, below target.",
+   "category": "pakistan-economy",
+   "topic": "Tax collection",
+   "event_date": "2024-08-31",
+   "publication_date": "2024-09-01",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://fbr.gov.pk/fbr-collects-rs-1588-billion-in-gross-revenue-in-first-two-months-of-202425/174126",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-08-506",
+   "record_type": "mcq",
+   "question": "Which Thai party did the Constitutional Court dissolve on 7 August 2024?",
+   "options": [
+    "Pheu Thai",
+    "Democrat Party",
+    "Palang Pracharath",
+    "Move Forward Party"
+   ],
+   "answer_index": 3,
+   "explanation": "The court dissolved the 2023 election-winning Move Forward Party over its campaign to reform the law against insulting the crown, a week before removing the prime minister.",
+   "category": "international-current-affairs",
+   "topic": "Thailand politics",
+   "event_date": "2024-08-07",
+   "publication_date": "2024-08-15",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/8/15/big-shock-thailand-faces-political-upheaval-as-pm-removed-from-office",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-08-507",
+   "record_type": "mcq",
+   "question": "Hezbollah said its 25 August 2024 retaliation for Fuad Shukr's killing involved more than how many Katyusha rockets?",
+   "options": [
+    "120",
+    "220",
+    "320",
+    "520"
+   ],
+   "answer_index": 2,
+   "explanation": "The group said it fired over 320 rockets plus drones at 11 Israeli military targets, while Israel said about 100 jets struck launch sites pre-emptively.",
+   "category": "international-current-affairs",
+   "topic": "Israel-Hezbollah escalation",
+   "event_date": "2024-08-25",
+   "publication_date": "2024-08-25",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/8/25/israel-launches-attacks-on-lebanon-hezbollah-launches-rockets-at-israel",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Fuad Shukr"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-508",
+   "record_type": "mcq",
+   "question": "Who won the 2024 Dutch Grand Prix on 25 August, ending Max Verstappen's home winning streak?",
+   "options": [
+    "Lando Norris",
+    "Charles Leclerc",
+    "Oscar Piastri",
+    "George Russell"
+   ],
+   "answer_index": 0,
+   "explanation": "McLaren's Norris retook the lead on lap 18 and won by about 23 seconds, cutting Verstappen's championship lead to 70 points.",
+   "category": "sports-current-affairs",
+   "topic": "Formula One",
+   "event_date": "2024-08-25",
+   "publication_date": "2024-08-25",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.sportsnet.ca/formula-1/lando-norris-beats-max-verstappen-to-win-the-dutch-grand-prix-and-cut-standings-gap/sn-amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Lando Norris",
+    "Max Verstappen"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-509",
+   "record_type": "mcq",
+   "question": "Libya's eastern authorities shut down oil production on 26 August 2024 mainly in protest at what?",
+   "options": [
+    "A new export tax",
+    "A UN arms embargo",
+    "Falling global oil prices",
+    "The move to replace Central Bank governor Sadiq al-Kabir"
+   ],
+   "answer_index": 3,
+   "explanation": "The shutdown followed the Tripoli-based Presidential Council's decision to replace the long-serving central bank chief, and output fell by more than half within days.",
+   "category": "international-economy",
+   "topic": "Libya oil shutdown",
+   "event_date": "2024-08-26",
+   "publication_date": "2024-08-29",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.GlobalSecurity.org/wmd/library/news/libya/2024/libya-240829-presstv01.htm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Sadiq al-Kabir"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-510",
+   "record_type": "mcq",
+   "question": "Qaid Farhan al-Qadi, rescued from a Gaza tunnel on 27 August 2024, had been held hostage for how long?",
+   "options": [
+    "226 days",
+    "426 days",
+    "326 days",
+    "126 days"
+   ],
+   "answer_index": 2,
+   "explanation": "The 52-year-old Bedouin Israeli was the eighth living hostage rescued by Israeli forces since the October 2023 attack.",
+   "category": "international-current-affairs",
+   "topic": "Gaza hostage rescue",
+   "event_date": "2024-08-27",
+   "publication_date": "2024-08-27",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/8/27/israeli-military-says-hostage-rescued-from-gaza",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Qaid Farhan al-Qadi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-511",
+   "record_type": "mcq",
+   "question": "Who knocked Carlos Alcaraz out of the 2024 US Open in the second round on 29 August?",
+   "options": [
+    "Jack Draper",
+    "Grigor Dimitrov",
+    "Alex de Minaur",
+    "Botic van de Zandschulp"
+   ],
+   "answer_index": 3,
+   "explanation": "The Dutch world No. 74 beat the third seed in straight sets, ending Alcaraz's 15-match Grand Slam winning streak.",
+   "category": "sports-current-affairs",
+   "topic": "US Open tennis",
+   "event_date": "2024-08-29",
+   "publication_date": "2024-08-30",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.espn.ph/tennis/story/_/id/41049519/us-open-2024-carlos-alcaraz-upset-botic-van-de-zandschulp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Carlos Alcaraz",
+    "Botic van de Zandschulp"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-512",
+   "record_type": "mcq",
+   "question": "Which Japanese animator was among the five 2024 Ramon Magsaysay awardees announced on 31 August 2024?",
+   "options": [
+    "Hayao Miyazaki",
+    "Makoto Shinkai",
+    "Mamoru Hosoda",
+    "Hideaki Anno"
+   ],
+   "answer_index": 0,
+   "explanation": "The Studio Ghibli co-founder was honoured for using animation to illuminate the human condition, alongside recipients from Bhutan, Thailand, Vietnam and Indonesia.",
+   "category": "awards-and-honours",
+   "topic": "Ramon Magsaysay Award",
+   "event_date": "2024-08-31",
+   "publication_date": "2024-08-31",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.rappler.com/world/asia-pacific/ramon-magsaysay-awardees-2024/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Hayao Miyazaki"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-08-513",
+   "record_type": "mcq",
+   "question": "August 2024 tied August 2023 as the warmest August on record with what global average surface air temperature?",
+   "options": [
+    "15.82 degrees Celsius",
+    "17.82 degrees Celsius",
+    "14.82 degrees Celsius",
+    "16.82 degrees Celsius"
+   ],
+   "answer_index": 3,
+   "explanation": "Copernicus put the month 0.71 degrees Celsius above the 1991-2020 August average, completing the warmest boreal summer on record.",
+   "category": "climate-and-environment",
+   "topic": "Global temperature record",
+   "event_date": "2024-08-31",
+   "publication_date": "2024-09-06",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://eu-space.europa.eu/components/earth-observation-copernicus/image-of-the-day/august-2024-warmest-august-record",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-08-514",
+   "record_type": "mcq",
+   "question": "Iran's parliament approving all 19 of President Pezeshkian's ministers on 21 August 2024 was the first such clean sweep since which year?",
+   "options": [
+    "2001",
+    "2005",
+    "2013",
+    "2017"
+   ],
+   "answer_index": 0,
+   "explanation": "Every nominee won approval, the first time a president had got his whole cabinet through parliament in over two decades.",
+   "category": "international-current-affairs",
+   "topic": "Iran cabinet",
+   "event_date": "2024-08-21",
+   "publication_date": "2024-08-21",
+   "month": 8,
+   "year": 2024,
+   "source_url": "https://www.arabnews.com/middle-east/irans-hardline-parliament-approves-all-members-of-presidents-cabinet-first-time-since-2001-2568272",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Masoud Pezeshkian"
+   ]
   }
  ]
 }

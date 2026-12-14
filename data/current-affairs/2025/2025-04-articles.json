@@ -198,6 +198,104 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "id": "ca-2025-04-501",
+   "record_type": "article",
+   "headline": "CCI halts new Indus canals pending provincial consensus",
+   "summary": "On 28 April 2025 the Council of Common Interests endorsed halting the proposed new canals on the Indus River until mutual understanding is reached among the provinces. The meeting, chaired by Prime Minister Shehbaz Sharif and attended by all four chief ministers, also returned the earlier provisional approvals for the project.",
+   "explanation": "The canals plan had drawn strong opposition in Sindh, where protesters warned it would cut the province's water share. The CCI decision tied any future move to consensus documents, the 1991 Water Apportionment Accord and the 2018 Water Policy, and set up a federal-provincial committee on long-term agriculture and water needs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The CCI met in Islamabad on 28 April 2025, earlier than its previously planned 2 May date, at the Sindh government's request. It endorsed the federal position that no new canals would be built without mutual understanding in the CCI, and decided that the provisional ECNEC approval of 7 February 2024 and the IRSA water availability certificate of 17 January 2024 be returned. A committee with federal and provincial representation was to propose solutions in line with the 1991 Water Apportionment Accord and the 2018 Water Policy."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Water distribution is one of Pakistan's most sensitive federal questions, and the six-canal proposal had triggered widespread protests in Sindh. By making provincial consensus a precondition, the CCI defused an immediate centre-province confrontation, though it stopped short of declaring the project permanently abandoned."
+    }
+   ],
+   "key_facts": [
+    "CCI met on 28 April 2025 under Prime Minister Shehbaz Sharif with all four chief ministers present",
+    "No new canals to be built without mutual understanding among provinces",
+    "Provisional ECNEC approval and IRSA water certificate were returned",
+    "A federal-provincial committee was formed on agriculture and water management",
+    "The 1991 Water Apportionment Accord and 2018 Water Policy were cited as consensus documents"
+   ],
+   "exam_relevance": "Useful for questions on the CCI, interprovincial water disputes and the 1991 Water Apportionment Accord.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Provinces",
+   "topic": "Indus canals controversy",
+   "event_date": "2025-04-28",
+   "publication_date": "2025-04-28",
+   "month": 4,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1907108",
+   "source_links": [
+    {
+     "title": "CCI endorses govt move to halt contentious canals project until mutual understanding among provinces",
+     "url": "https://www.dawn.com/news/1907108"
+    },
+    {
+     "title": "CCI rejects Centre's plan to construct contentious canals on Indus River",
+     "url": "https://www.geo.tv/latest/602219-cci-meeting-underway-to-discuss-contentious-canals-project-amid-sindh-protests"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Shehbaz Sharif"
+   ]
+  },
+  {
+   "id": "ca-2025-04-502",
+   "record_type": "article",
+   "headline": "WHO member states agree text of pandemic agreement",
+   "summary": "In the early hours of 16 April 2025, WHO member states reached consensus on the proposed text of a pandemic agreement after more than three years of negotiations. The draft was then to go to the World Health Assembly in May 2025 for consideration and adoption.",
+   "explanation": "The agreement aims to strengthen prevention, preparedness and response after the inequities exposed by COVID-19. Its centrepiece is a proposed Pathogen Access and Benefit-Sharing system, alongside a One Health approach linking human, animal and environmental health; the United States did not take part in the final talks.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Intergovernmental Negotiating Body, set up in December 2021, concluded its work on 16 April 2025 with consensus on the draft agreement. WHO said the text would be submitted to the Seventy-eighth World Health Assembly. Proposals in the text include establishing a pathogen access and benefit-sharing system and concrete prevention measures through One Health."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "A pandemic treaty has been a major test of multilateral health governance since COVID-19. Consensus on the text was a milestone, but adoption, signature and ratification steps still lay ahead, and the absence of the United States limited the agreement's reach."
+    }
+   ],
+   "key_facts": [
+    "Consensus on the draft text was reached on 16 April 2025",
+    "Negotiations had run for more than three years through the Intergovernmental Negotiating Body",
+    "The draft was sent to the Seventy-eighth World Health Assembly",
+    "A Pathogen Access and Benefit-Sharing system is a core proposal",
+    "The United States did not participate in the final round"
+   ],
+   "exam_relevance": "Relevant to questions on the WHO, global health governance and post-COVID reforms.",
+   "category": "international-organizations",
+   "subcategory": "United Nations",
+   "topic": "WHO Pandemic Agreement",
+   "event_date": "2025-04-16",
+   "publication_date": "2025-04-16",
+   "month": 4,
+   "year": 2025,
+   "source_url": "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord",
+   "source_links": [
+    {
+     "title": "Pandemic prevention, preparedness and response agreement",
+     "url": "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord"
+    },
+    {
+     "title": "WHO Member States Conclude Negotiations on Pandemic Agreement",
+     "url": "https://sdg.iisd.org/news/who-member-states-conclude-negotiations-on-pandemic-agreement/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

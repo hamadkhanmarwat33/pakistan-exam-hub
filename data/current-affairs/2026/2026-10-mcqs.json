@@ -617,6 +617,357 @@
    "topic": "CDWP projects October 2026",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-mcq-2026-10-501",
+   "record_type": "mcq",
+   "question": "Within how many days was the front-loaded diesel release under the G7's October 2026 plan to take place?",
+   "options": [
+    "10 days",
+    "20 days",
+    "30 days",
+    "60 days"
+   ],
+   "answer_index": 1,
+   "explanation": "The G7 statement paired a four-month, 100-million-barrel IEA release with a substantial diesel release concentrated in the first 20 days.",
+   "category": "international-economy",
+   "topic": "G7 diesel release",
+   "event_date": "2026-10-02",
+   "publication_date": "2026-10-02",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.newindianexpress.com/amp/story/business/2026/Oct/02/g7-agree-to-release-100-mn-barrels-of-diesel-and-crude-amid-us-pressure-on-europe",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-502",
+   "record_type": "mcq",
+   "question": "What was voter turnout in Latvia's 3 October 2026 parliamentary election?",
+   "options": [
+    "59.4 percent",
+    "68.9 percent",
+    "41.8 percent",
+    "51.8 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "Turnout of about 51.8 percent was reported as the lowest in a Latvian parliamentary election since independence was restored.",
+   "category": "international-current-affairs",
+   "topic": "Latvia turnout",
+   "event_date": "2026-10-03",
+   "publication_date": "2026-10-04",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.gulf-times.com/article/734825/international/latvias-united-list-secures-historic-election-victory",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-503",
+   "record_type": "mcq",
+   "question": "Under which Rome Statute provision did the ICC frame the alleged persecution in the Taliban warrants unsealed in October 2026?",
+   "options": [
+    "Article 6",
+    "Article 7(1)(h)",
+    "Article 8(2)(b)",
+    "Article 25(3)"
+   ],
+   "answer_index": 1,
+   "explanation": "Article 7(1)(h) covers persecution as a crime against humanity.",
+   "category": "international-organizations",
+   "topic": "ICC Rome Statute",
+   "event_date": "2026-10-05",
+   "publication_date": "2026-10-05",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://news.un.org/en/node/1168521",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-504",
+   "record_type": "mcq",
+   "question": "Which Pakistani body won the Digital Government Award at the ASOCIO awards in Jakarta in October 2026?",
+   "options": [
+    "Khyber Pakhtunkhwa Information Technology Board",
+    "National Information Technology Board",
+    "Pakistan Software Export Board",
+    "Punjab Information Technology Board"
+   ],
+   "answer_index": 0,
+   "explanation": "The Khyber Pakhtunkhwa Information Technology Board was among 11 Pakistani award winners.",
+   "category": "science-and-technology",
+   "topic": "ASOCIO Digital Government Award",
+   "event_date": "2026-10-06",
+   "publication_date": "2026-10-07",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://propakistani.pk/2026/10/07/pakistan-wins-11-awards-at-major-asian-tech-event/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-505",
+   "record_type": "mcq",
+   "question": "What headline inflation did the IMF project for Pakistan in FY2026-27 in October 2026?",
+   "options": [
+    "7.1 percent",
+    "8.2 percent",
+    "9.9 percent",
+    "11.1 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "The IMF raised its FY2026-27 inflation projection to 9.9 percent, above the government's 8.2 percent target.",
+   "category": "pakistan-economy",
+   "topic": "IMF inflation forecast",
+   "event_date": "2026-10-13",
+   "publication_date": "2026-10-13",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://profit.pakistantoday.com.pk/2026/10/13/imf-raises-pakistans-fy27-inflation-forecast-to-99percent-keeps-growth-projection-at-35percent",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-506",
+   "record_type": "mcq",
+   "question": "What was Pakistan's Multidimensional Poverty Index value in the 2026 global MPI update?",
+   "options": [
+    "0.067",
+    "0.090",
+    "0.198",
+    "0.517"
+   ],
+   "answer_index": 2,
+   "explanation": "The MPI value of 0.198 combines a 38.3 percent headcount with 51.7 percent deprivation intensity.",
+   "category": "pakistan-current-affairs",
+   "topic": "MPI value",
+   "event_date": "2026-10-13",
+   "publication_date": "2026-10-13",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.hdr.undp.org/sites/default/files/Country-Profiles/MPI2026/PAK.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-507",
+   "record_type": "mcq",
+   "question": "Under Banking on Equality Policy 2026, regulated entities must plan to raise women's share of their workforce to what level by 31 December 2028?",
+   "options": [
+    "17 percent",
+    "20 percent",
+    "22 percent",
+    "25 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "The State Bank circular sets a rise from 17 percent to 22 percent by the end of 2028.",
+   "category": "pakistan-economy",
+   "topic": "Women in banking workforce",
+   "event_date": "2026-10-13",
+   "publication_date": "2026-10-13",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.sbp.org.pk/circulars/acfid-circular-no-02-of-2026",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-508",
+   "record_type": "mcq",
+   "question": "The Pakistan-Oman Joint Ministerial Commission session held in Islamabad in October 2026 was which session?",
+   "options": [
+    "Ninth",
+    "Sixth",
+    "Seventh",
+    "Eighth"
+   ],
+   "answer_index": 3,
+   "explanation": "The eighth session was co-chaired by Ishaq Dar and Sayyid Badr bin Hamad Al Busaidi; the ninth was planned for Muscat in 2027.",
+   "category": "international-relations",
+   "topic": "Pakistan-Oman JMC",
+   "event_date": "2026-10-14",
+   "publication_date": "2026-10-14",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.geo.tv/amp/686587-shehbaz-hosts-omani-foreign-minister-as-six-cooperation-agreements-are-signed",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Ishaq Dar",
+    "Sayyid Badr bin Hamad Al Busaidi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-10-509",
+   "record_type": "mcq",
+   "question": "Who was formally announced as Pakistan's incoming chair of the IMF and World Bank boards in October 2026?",
+   "options": [
+    "Jameel Ahmad",
+    "Ishaq Dar",
+    "Muhammad Aurangzeb",
+    "Ahad Khan Cheema"
+   ],
+   "answer_index": 3,
+   "explanation": "Economic Affairs Minister Ahad Khan Cheema, Pakistan's governor to the World Bank, was announced as incoming chair in Bangkok.",
+   "category": "important-appointments",
+   "topic": "IMF World Bank chair",
+   "event_date": "2026-10-16",
+   "publication_date": "2026-10-16",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.thehindubusinessline.com/news/pakistan-to-chair-imf-world-bank-boards-next-year-for-first-time-since-1953/article71591827.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Ahad Khan Cheema"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-10-510",
+   "record_type": "mcq",
+   "question": "What share of Indian exports received duty-free access to New Zealand when the bilateral FTA entered into force in October 2026?",
+   "options": [
+    "70 percent",
+    "85 percent",
+    "95 percent",
+    "100 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "New Zealand eliminated duties on all tariff lines covering Indian exports from entry into force.",
+   "category": "agreements-and-treaties",
+   "topic": "India-New Zealand duty-free access",
+   "event_date": "2026-10-20",
+   "publication_date": "2026-10-20",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.thehindu.com/business/Economy/india-new-zealand-fta-comes-into-force-october-20-2026/article71603429.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-10-511",
+   "record_type": "mcq",
+   "question": "How many seats did Aleksandar Vucic's United Serbia list win in Serbia's October 2026 election?",
+   "options": [
+    "96",
+    "103",
+    "126",
+    "140"
+   ],
+   "answer_index": 1,
+   "explanation": "United Serbia finished second with 103 seats, behind the Student List's 140.",
+   "category": "international-current-affairs",
+   "topic": "Serbia United Serbia seats",
+   "event_date": "2026-10-25",
+   "publication_date": "2026-11-05",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://izbornimonitor.rs/en/results-2026/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Aleksandar Vucic"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-10-512",
+   "record_type": "mcq",
+   "question": "Who co-chaired the third Russia-Africa Summit with Vladimir Putin in Moscow in October 2026?",
+   "options": [
+    "Evariste Ndayishimiye",
+    "Sergey Lavrov",
+    "Abdel Fattah el-Sisi",
+    "Mahmoud Ali Youssouf"
+   ],
+   "answer_index": 0,
+   "explanation": "Burundi's President Evariste Ndayishimiye co-chaired in his capacity as African Union chairperson.",
+   "category": "summits-and-conferences",
+   "topic": "Russia-Africa co-chair",
+   "event_date": "2026-10-28",
+   "publication_date": "2026-10-29",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://ukrainianweek.com/russia-africa-summit-ukraine/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Vladimir Putin",
+    "Evariste Ndayishimiye"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-10-513",
+   "record_type": "mcq",
+   "question": "Who led Pakistan's delegation at the signing of the Sost-Khunjerab green channel agreement with China on 29 October 2026?",
+   "options": [
+    "Syed Shakeel Shah",
+    "Rashid Mahmood Langrial",
+    "Li Qinghua",
+    "Jameel Ahmad"
+   ],
+   "answer_index": 0,
+   "explanation": "Member Customs (Operations) Syed Shakeel Shah led Pakistan's side; Li Qinghua led the Chinese customs delegation.",
+   "category": "pakistan-economy",
+   "topic": "Khunjerab green channel",
+   "event_date": "2026-10-29",
+   "publication_date": "2026-10-29",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://arynews.tv/pakistan-and-china-to-operationalize-green-channel-at-sost-khunjerab-border",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Syed Shakeel Shah",
+    "Li Qinghua"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-10-514",
+   "record_type": "mcq",
+   "question": "Who moved the National Assembly resolution on workplace harassment adopted on 30 October 2026?",
+   "options": [
+    "Shazia Marri",
+    "Nafisa Shah",
+    "Sherry Rehman",
+    "Dr Shahida Rehmani"
+   ],
+   "answer_index": 3,
+   "explanation": "Dr Shahida Rehmani, secretary of the Women's Parliamentary Caucus, moved the resolution.",
+   "category": "pakistan-current-affairs",
+   "topic": "Workplace harassment resolution",
+   "event_date": "2026-10-30",
+   "publication_date": "2026-10-31",
+   "month": 10,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2041104",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shahida Rehmani"
+   ]
   }
  ]
 }

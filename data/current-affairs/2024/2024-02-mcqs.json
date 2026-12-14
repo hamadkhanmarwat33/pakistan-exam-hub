@@ -603,6 +603,354 @@
    "publication_date": "2024-02-22",
    "source_note": "Researched and written in own words; checked against the linked source.",
    "answer_index": 0
+  },
+  {
+   "id": "ca-mcq-2024-02-501",
+   "record_type": "mcq",
+   "question": "The US Senate passed a foreign aid package for Ukraine, Israel and Taiwan on 13 February 2024. What was its approximate total value and the vote?",
+   "options": [
+    "$61 billion; 51-49",
+    "$118 billion; 60-40",
+    "$75 billion; 66-33",
+    "$95.3 billion; 70-29"
+   ],
+   "answer_index": 3,
+   "explanation": "The package included about $61 billion for Ukraine and $14 billion for Israel, and then moved to the House of Representatives.",
+   "category": "international-current-affairs",
+   "topic": "US foreign aid package",
+   "event_date": "2024-02-13",
+   "publication_date": "2024-02-13",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/2/13/us-senate-passes-long-delayed-bill-for-aid-to-ukraine-and-israel",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-502",
+   "record_type": "mcq",
+   "question": "Official figures released on 15 February 2024 showed the UK economy had entered a technical recession. By how much did GDP shrink in the last quarter of 2023?",
+   "options": [
+    "0.1%",
+    "0.3%",
+    "0.5%",
+    "1.0%"
+   ],
+   "answer_index": 1,
+   "explanation": "Output had also fallen 0.1% in the third quarter, so two consecutive quarterly contractions met the common definition of a technical recession.",
+   "category": "international-economy",
+   "topic": "UK recession",
+   "event_date": "2024-02-15",
+   "publication_date": "2024-02-15",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/economy/2024/2/15/uk-economy-slips-into-recession-official-data-shows",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-503",
+   "record_type": "mcq",
+   "question": "Which Western leaders travelled to Kyiv on 24 February 2024 to mark two years since Russia's full-scale invasion of Ukraine?",
+   "options": [
+    "Giorgia Meloni, Justin Trudeau, Ursula von der Leyen and Alexander De Croo",
+    "Joe Biden, Rishi Sunak and Emmanuel Macron",
+    "Olaf Scholz, Donald Tusk and Pedro Sanchez",
+    "Fumio Kishida, Anthony Albanese and Jacinda Ardern"
+   ],
+   "answer_index": 0,
+   "explanation": "The four leaders joined President Zelensky in Kyiv while other G7 leaders took part in a video conference pledging continued support for Ukraine.",
+   "category": "summits-and-conferences",
+   "topic": "G7 Kyiv meeting",
+   "event_date": "2024-02-24",
+   "publication_date": "2024-02-25",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.thehindu.com/news/international/g7-leaders-pledge-support-for-ukraine-on-war-anniversary/article67883422.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-504",
+   "record_type": "mcq",
+   "question": "Awais Qadir Shah was elected Speaker of the Sindh Assembly on 25 February 2024. How many votes did he receive?",
+   "options": [
+    "84",
+    "96",
+    "111",
+    "130"
+   ],
+   "answer_index": 2,
+   "explanation": "The PPP candidate defeated MQM-P nominee Sofia Shah, who received 36 votes; Anthony Naveed was elected deputy speaker by the same margin.",
+   "category": "pakistan-current-affairs",
+   "topic": "Sindh Assembly speaker election",
+   "event_date": "2024-02-25",
+   "publication_date": "2024-02-25",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://arynews.tv/ppps-awais-qadir-shah-elected-as-sindh-assembly-speaker",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Awais Qadir Shah"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-505",
+   "record_type": "mcq",
+   "question": "At a Paris conference on 26 February 2024, French President Emmanuel Macron said sending Western ground troops to Ukraine was:",
+   "options": [
+    "Agreed by all European leaders",
+    "Not ruled out, though there was no consensus",
+    "Ruled out permanently",
+    "Already under way in secret"
+   ],
+   "answer_index": 1,
+   "explanation": "Macron said nothing should be ruled out to prevent a Russian victory, while allies including Germany and the United States said they had no plans to send combat troops.",
+   "category": "international-current-affairs",
+   "topic": "Macron on troops for Ukraine",
+   "event_date": "2024-02-26",
+   "publication_date": "2024-02-26",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/2/26/macron-holds-meeting-in-paris-to-rally-european-support-for-ukraine",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Emmanuel Macron"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-506",
+   "record_type": "mcq",
+   "question": "Hungary's parliament elected a new president on 26 February 2024 to succeed Katalin Novak. Who was he?",
+   "options": [
+    "Viktor Orban",
+    "Laszlo Kover",
+    "Peter Magyar",
+    "Tamas Sulyok"
+   ],
+   "answer_index": 3,
+   "explanation": "Sulyok, head of the Constitutional Court, won 134 votes and was due to take office on 5 March for a five-year term.",
+   "category": "important-appointments",
+   "topic": "Hungary president election",
+   "event_date": "2024-02-26",
+   "publication_date": "2024-02-26",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.thehindu.com/news/international/hungary-parliament-elects-new-president-following-scandal/article67889598.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Tamas Sulyok"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-507",
+   "record_type": "mcq",
+   "question": "The Smokehouse Creek Fire, which began in the Texas Panhandle on 26 February 2024, became notable by 28 February because it was:",
+   "options": [
+    "The first wildfire ever recorded in Texas",
+    "The largest wildfire in Texas history",
+    "Contained within one day",
+    "Caused by a volcanic eruption"
+   ],
+   "answer_index": 1,
+   "explanation": "It had burned more than a million acres within days, surpassing the 2006 East Amarillo Complex fire as the state's largest on record.",
+   "category": "climate-and-environment",
+   "topic": "Texas wildfire",
+   "event_date": "2024-02-28",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://phys.org/news/2024-02-texas-largest-wildfire-history.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-508",
+   "record_type": "mcq",
+   "question": "The European Parliament adopted the Nature Restoration Law on 27 February 2024. What share of the EU's land and sea areas must member states put restoration measures on by 2030?",
+   "options": [
+    "5%",
+    "10%",
+    "20%",
+    "50%"
+   ],
+   "answer_index": 2,
+   "explanation": "The law passed by 329 votes to 275 and aims to restore at least a fifth of EU land and sea by 2030, with all ecosystems needing restoration covered by 2050.",
+   "category": "climate-and-environment",
+   "topic": "EU Nature Restoration Law",
+   "event_date": "2024-02-27",
+   "publication_date": "2024-02-27",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.esgtoday.com/eu-parliament-adopts-nature-restoration-law-overcoming-last-minute-objections/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-509",
+   "record_type": "mcq",
+   "question": "Bitcoin rose above $60,000 on 28 February 2024 for the first time since which month?",
+   "options": [
+    "June 2022",
+    "January 2023",
+    "November 2021",
+    "October 2023"
+   ],
+   "answer_index": 2,
+   "explanation": "Inflows into new US spot bitcoin exchange-traded funds fuelled a roughly 42% February rally, its strongest month since December 2020.",
+   "category": "international-economy",
+   "topic": "Bitcoin price",
+   "event_date": "2024-02-28",
+   "publication_date": "2024-02-28",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.bangkokpost.com/business/general/2750021/bitcoin-hits-60-000-as-fans-eye-record-highs",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-510",
+   "record_type": "mcq",
+   "question": "Ghana's parliament passed a controversial bill on 28 February 2024 that would:",
+   "options": [
+    "Legalise same-sex marriage",
+    "Criminalise LGBTQ identity and advocacy",
+    "Abolish the death penalty",
+    "Lower the voting age to 16"
+   ],
+   "answer_index": 1,
+   "explanation": "The Human Sexual Rights and Family Values Bill proposed prison terms for same-sex acts and for promoting LGBTQ activities, and still required presidential assent.",
+   "category": "international-current-affairs",
+   "topic": "Ghana anti-LGBTQ bill",
+   "event_date": "2024-02-28",
+   "publication_date": "2024-02-28",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/2/28/ghanas-parliament-passes-anti-lgbtq-bill",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2024-02-511",
+   "record_type": "mcq",
+   "question": "Chadian opposition leader Yaya Dillo, killed on 28 February 2024, headed which party?",
+   "options": [
+    "Patriotic Salvation Movement",
+    "Socialist Party Without Borders",
+    "National Union for Democracy and Renewal",
+    "Chadian Action for Unity and Socialism"
+   ],
+   "answer_index": 1,
+   "explanation": "Dillo died during a security-force assault on his party headquarters in N'Djamena, weeks before a presidential election in which he was expected to challenge the transitional president.",
+   "category": "international-current-affairs",
+   "topic": "Chad opposition leader killed",
+   "event_date": "2024-02-28",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/news/2024/2/29/chadian-opposition-leader-dies-in-gun-exchange-state-prosecutor-says",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Yaya Dillo"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-512",
+   "record_type": "mcq",
+   "question": "Who was elected Speaker of the Khyber Pakhtunkhwa Assembly on 29 February 2024, with 89 votes?",
+   "options": [
+    "Mushtaq Ghani",
+    "Ihsanullah Khan",
+    "Ali Amin Gandapur",
+    "Babar Saleem Swati"
+   ],
+   "answer_index": 3,
+   "explanation": "The PTI-backed Sunni Ittehad Council candidate defeated the PPP's Ihsanullah Khan, who received 17 votes; Suraya Bibi became deputy speaker.",
+   "category": "pakistan-current-affairs",
+   "topic": "KP Assembly speaker election",
+   "event_date": "2024-02-29",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.radio.gov.pk/29-02-2024/babar-saleem-swati-takes-oath-as-new-kp-assembly-speaker",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Babar Saleem Swati"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-513",
+   "record_type": "mcq",
+   "question": "Who was elected Speaker of the Balochistan Assembly unopposed on 29 February 2024?",
+   "options": [
+    "Zamrak Khan Achakzai",
+    "Abdul Khaliq Achakzai",
+    "Sarfraz Bugti",
+    "Jan Muhammad Jamali"
+   ],
+   "answer_index": 1,
+   "explanation": "The PML-N lawmaker faced no rival candidate, while PPP's Ghazala Gola was likewise elected deputy speaker unopposed.",
+   "category": "pakistan-current-affairs",
+   "topic": "Balochistan Assembly speaker election",
+   "event_date": "2024-02-29",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.dawn.com/news/1818029",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Abdul Khaliq Achakzai"
+   ]
+  },
+  {
+   "id": "ca-mcq-2024-02-514",
+   "record_type": "mcq",
+   "question": "How many people were killed in the fire at a commercial building on Bailey Road in Dhaka on 29 February 2024?",
+   "options": [
+    "46",
+    "22",
+    "33",
+    "75"
+   ],
+   "answer_index": 0,
+   "explanation": "The blaze spread through a seven-storey building housing restaurants; officials said it lacked a proper fire-safety system and many victims died from suffocation.",
+   "category": "international-current-affairs",
+   "topic": "Dhaka Bailey Road fire",
+   "event_date": "2024-02-29",
+   "publication_date": "2024-02-29",
+   "month": 2,
+   "year": 2024,
+   "source_url": "https://www.straitstimes.com/asia/fire-kills-43-in-bangladesh-capital-afp-reports",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

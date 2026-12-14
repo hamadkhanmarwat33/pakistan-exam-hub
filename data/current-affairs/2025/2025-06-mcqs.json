@@ -711,6 +711,355 @@
     "Mohammad Haris"
    ],
    "source_note": "Researched from the linked source and cross-checked where marked L2; wording is original."
+  },
+  {
+   "id": "ca-mcq-2025-06-501",
+   "record_type": "mcq",
+   "question": "How many votes did Bahrain receive in the UN Security Council election of 3 June 2025?",
+   "options": [
+    "178",
+    "180",
+    "186",
+    "181"
+   ],
+   "answer_index": 2,
+   "explanation": "Bahrain received 186 votes, ahead of the DR Congo with 183, Liberia with 181, Colombia with 180 and Latvia with 178.",
+   "category": "international-organizations",
+   "topic": "UN Security Council election 2025",
+   "event_date": "2025-06-03",
+   "publication_date": "2025-06-03",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://news.un.org/en/story/2025/06/1163971",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-502",
+   "record_type": "mcq",
+   "question": "Under President Trump's proclamation of 4 June 2025, nationals of how many countries faced a full suspension of entry to the United States?",
+   "options": [
+    "7",
+    "12",
+    "19",
+    "9"
+   ],
+   "answer_index": 1,
+   "explanation": "The proclamation fully suspended entry for nationals of 12 countries and partially restricted entry for seven others, effective 9 June 2025.",
+   "category": "international-current-affairs",
+   "topic": "US travel ban proclamation June 2025",
+   "event_date": "2025-06-04",
+   "publication_date": "2025-06-04",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.americanimmigrationcouncil.org/fact-sheet/analysis-trump-travel-ban/?form=FUNBNHXTFVD&recurring=monthly",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Donald Trump"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-503",
+   "record_type": "mcq",
+   "question": "What rate of Digital Presence Proceeds Tax did Pakistan's Finance Bill 2025 propose on foreign vendors with a significant digital presence?",
+   "options": [
+    "2 percent",
+    "10 percent",
+    "18 percent",
+    "5 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "The proposed levy charged 5 percent on proceeds of digitally ordered goods and services supplied from outside Pakistan by foreign vendors.",
+   "category": "pakistan-economy",
+   "topic": "Digital Presence Proceeds Tax",
+   "event_date": "2025-06-10",
+   "publication_date": "2025-06-10",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.pwc.com.pk/en/tax-memorandum/AFFs%20Tax%20Memorandum%20on%20Finance%20Bill%202025.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-504",
+   "record_type": "mcq",
+   "question": "What was the name of Israel's military operation against Iran launched on 13 June 2025?",
+   "options": [
+    "Operation Rising Lion",
+    "Operation Midnight Hammer",
+    "Operation Glad Tidings of Victory",
+    "Operation Bunyan-um-Marsoos"
+   ],
+   "answer_index": 0,
+   "explanation": "Prime Minister Benjamin Netanyahu announced Operation Rising Lion as a targeted operation against Iranian nuclear and military targets.",
+   "category": "international-current-affairs",
+   "topic": "Israel-Iran war June 2025",
+   "event_date": "2025-06-13",
+   "publication_date": "2025-06-13",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://globalnation.inquirer.net/280427/israel-attacks-iran-nuke-sites-missile-factories",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Benjamin Netanyahu"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-505",
+   "record_type": "mcq",
+   "question": "What surplus did the Khyber Pakhtunkhwa budget for 2025-26, presented on 13 June 2025, project?",
+   "options": [
+    "Rs74 billion",
+    "Rs157 billion",
+    "Rs38 billion",
+    "Rs292 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Finance Minister Aftab Alam put expected revenues at Rs2.119 trillion against expenditure of Rs1.962 trillion, leaving a projected surplus of Rs157 billion.",
+   "category": "pakistan-economy",
+   "topic": "Khyber Pakhtunkhwa budget 2025-26",
+   "event_date": "2025-06-13",
+   "publication_date": "2025-06-13",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://tribune.com.pk/story/2550688/k-p-proposes-10-salary-hike-7-pension-increase-for-govt-employees",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Aftab Alam"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-506",
+   "record_type": "mcq",
+   "question": "Iran's missile attack of 23 June 2025 targeted the Al Udeid air base in which country?",
+   "options": [
+    "Bahrain",
+    "Kuwait",
+    "Qatar",
+    "United Arab Emirates"
+   ],
+   "answer_index": 2,
+   "explanation": "Al Udeid, the largest US military installation in the Middle East, hosts the regional headquarters of US Central Command; Qatar said its air defences intercepted the missiles with no casualties.",
+   "category": "international-current-affairs",
+   "topic": "Iranian strike on Al Udeid",
+   "event_date": "2025-06-23",
+   "publication_date": "2025-06-23",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.thedailystar.net/world/israel-iran-conflict/news/qatar-thwarts-iran-missile-attack-us-base-3924221",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-507",
+   "record_type": "mcq",
+   "question": "About how many previously unseen asteroids did the Vera C. Rubin Observatory discover in just over 10 hours of test observations, reported on 23 June 2025?",
+   "options": [
+    "2,104",
+    "678",
+    "210",
+    "21,040"
+   ],
+   "answer_index": 0,
+   "explanation": "In just over 10 hours the observatory captured millions of galaxies and stars and discovered 2,104 never-before-seen asteroids.",
+   "category": "science-and-technology",
+   "topic": "Rubin Observatory first images",
+   "event_date": "2025-06-23",
+   "publication_date": "2025-06-23",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://earthsky.org/space/vera-c-rubin-observatory/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-508",
+   "record_type": "mcq",
+   "question": "Shubhanshu Shukla, launched on Axiom Mission 4 on 25 June 2025, became the first Indian astronaut to do what?",
+   "options": [
+    "Walk in space",
+    "Visit the International Space Station",
+    "Land on the Moon",
+    "Command a space station"
+   ],
+   "answer_index": 1,
+   "explanation": "Group Captain Shukla served as pilot of the four-member crew and was set to become the first Indian to visit the orbiting laboratory.",
+   "category": "science-and-technology",
+   "topic": "Axiom Mission 4",
+   "event_date": "2025-06-25",
+   "publication_date": "2025-06-25",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.thehindu.com/sci-tech/science/axiom-4-shubanshu-shukla-launch-details-updates-june-25/article69734764.ece/amp/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shubhanshu Shukla",
+    "Peggy Whitson"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-509",
+   "record_type": "mcq",
+   "question": "How many security personnel were martyred in the suicide attack on a military convoy in North Waziristan on 28 June 2025, according to ISPR?",
+   "options": [
+    "8",
+    "14",
+    "13",
+    "10"
+   ],
+   "answer_index": 2,
+   "explanation": "ISPR said a vehicle-borne suicide attacker rammed a vehicle of the convoy's leading group in the Mir Ali area, martyring 13 personnel.",
+   "category": "pakistan-current-affairs",
+   "topic": "North Waziristan suicide attack June 2025",
+   "event_date": "2025-06-28",
+   "publication_date": "2025-06-28",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.dawn.com/news/1920798",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-510",
+   "record_type": "mcq",
+   "question": "How much in loans did China roll over and refinance for Pakistan, as reported on 29 June 2025?",
+   "options": [
+    "$2.1 billion",
+    "$1.3 billion",
+    "$4.3 billion",
+    "$3.4 billion"
+   ],
+   "answer_index": 3,
+   "explanation": "Beijing rolled over $2.1 billion held in the central bank's reserves and refinanced another $1.3 billion commercial loan, helping Pakistan meet the IMF reserves target.",
+   "category": "pakistan-economy",
+   "topic": "China loan rollover June 2025",
+   "event_date": "2025-06-29",
+   "publication_date": "2025-06-29",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.thenews.com.pk/amp/1325452-pakistan-secures-34bn-debt-rollover-from-china",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-511",
+   "record_type": "mcq",
+   "question": "At what record level did the benchmark KSE-100 index close on 30 June 2025, the last day of fiscal year 2024-25?",
+   "options": [
+    "120,451 points",
+    "125,627 points",
+    "124,379 points",
+    "141,035 points"
+   ],
+   "answer_index": 1,
+   "explanation": "The index gained 1,248 points, or 1 percent, to close at 125,627, a new all-time high for the fiscal year-end.",
+   "category": "pakistan-economy",
+   "topic": "Pakistan Stock Exchange record close",
+   "event_date": "2025-06-30",
+   "publication_date": "2025-06-30",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.brecorder.com/news/40370266",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2025-06-512",
+   "record_type": "mcq",
+   "question": "Which Pakistan player was named Young Player of the Tournament at the 2025 FIH Hockey Nations Cup?",
+   "options": [
+    "Zikriya Hayat",
+    "Abdul Hannan Shahid",
+    "Sufyan Khan",
+    "Afraz"
+   ],
+   "answer_index": 2,
+   "explanation": "Sufyan Khan scored a late consolation goal in the final and earned the young player award, while New Zealand's Nick Woods was player of the tournament.",
+   "category": "sports-current-affairs",
+   "topic": "FIH Hockey Nations Cup 2025",
+   "event_date": "2025-06-21",
+   "publication_date": "2025-06-22",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.nation.com.pk/22-Jun-2025/dominant-new-zealand-down-pakistan-to-clinch-fih-nations-hockey-cup",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Sufyan Khan"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-513",
+   "record_type": "mcq",
+   "question": "Who was named NBA Finals Most Valuable Player after Game 7 on 22 June 2025?",
+   "options": [
+    "Tyrese Haliburton",
+    "Shai Gilgeous-Alexander",
+    "Jalen Williams",
+    "Pascal Siakam"
+   ],
+   "answer_index": 1,
+   "explanation": "Gilgeous-Alexander scored 29 points with 12 assists in the deciding game to cap his league MVP season with the Finals MVP award.",
+   "category": "sports-current-affairs",
+   "topic": "NBA Finals 2025",
+   "event_date": "2025-06-22",
+   "publication_date": "2025-06-23",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.skysports.com/basketball/news/36244/13387294/nba-finals-oklahoma-city-thunder-cap-incredible-season-by-beating-indiana-pacers-in-game-7-to-win-title",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Shai Gilgeous-Alexander"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-06-514",
+   "record_type": "mcq",
+   "question": "Which two governments co-hosted the UN Ocean Conference held in Nice from 9 to 13 June 2025?",
+   "options": [
+    "France and Costa Rica",
+    "France and Brazil",
+    "Costa Rica and Portugal",
+    "Spain and France"
+   ],
+   "answer_index": 0,
+   "explanation": "The conference was co-hosted by France and Costa Rica and drew 55 heads of state and government and about 15,000 participants.",
+   "category": "summits-and-conferences",
+   "topic": "UN Ocean Conference Nice 2025",
+   "event_date": "2025-06-13",
+   "publication_date": "2025-06-13",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.un.org/en/desa-en/UNOC3-delivers-unified-call-to-action",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
   }
  ]
 }

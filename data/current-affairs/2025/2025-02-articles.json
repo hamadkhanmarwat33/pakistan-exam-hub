@@ -254,6 +254,107 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Researched via web search; facts checked against the linked sources."
+  },
+  {
+   "category": "pakistan-current-affairs",
+   "event_date": "2025-02-14",
+   "exam_relevance": "Judicial appointments under the 26th Amendment are a recurring topic in Pakistan current affairs and constitutional law questions.",
+   "explanation": "Chief Justice Yahya Afridi administered oath to six new permanent Supreme Court judges and one acting judge on 14 February 2025 in an outdoor ceremony at the Supreme Court. The appointments had been approved by the Judicial Commission of Pakistan on 10 February amid a boycott by Pakistan Tehreek-e-Insaf members and two senior judges, and acting chief justices were also sworn in for four high courts.",
+   "headline": "Six new Supreme Court judges take oath in Pakistan amid controversy",
+   "id": "ca-2025-02-501",
+   "key_facts": [
+    "Six permanent judges and one acting judge took oath on 14 February 2025",
+    "Chief Justice Yahya Afridi administered the oath",
+    "The Judicial Commission approved the appointments on 10 February 2025",
+    "Acting chief justices took oath for the Islamabad, Sindh, Peshawar and Balochistan high courts"
+   ],
+   "month": 2,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Yahya Afridi",
+    "Sardar Muhammad Sarfraz Dogar"
+   ],
+   "publication_date": "2025-02-14",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "The new permanent judges were Muhammad Hashim Khan Kakar, Muhammad Shafi Siddiqui, Salahuddin Panhwar, Shakeel Ahmad, Aamer Farooq and Ishtiaq Ibrahim, while Miangul Hassan Aurangzeb took oath as an acting judge. Separately, Sardar Muhammad Sarfraz Dogar became acting chief justice of the Islamabad High Court, with acting chief justices also taking oath in Sindh, Peshawar and Balochistan.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The elevations followed the 26th Constitutional Amendment's changes to judicial appointments and were contested by the opposition and sections of the legal fraternity. The composition of the Supreme Court matters for constitutional benches and politically sensitive cases.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Newly-appointed Supreme Court judges sworn in",
+     "url": "https://tribune.com.pk/story/2528478/newly-appointed-supreme-court-judges-sworn-in"
+    },
+    {
+     "title": "CJP administers oath to six new SC judges",
+     "url": "https://www.thenews.com.pk/print/1282992-cjp-administers-oath-to-six-new-sc-judges"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://tribune.com.pk/story/2528478/newly-appointed-supreme-court-judges-sworn-in",
+   "subcategory": "Judiciary",
+   "subject_slug": "current-affairs",
+   "summary": "Chief Justice Yahya Afridi administered oath to six new permanent Supreme Court judges and one acting judge on 14 February 2025. The appointments, approved by the Judicial Commission of Pakistan on 10 February, drew a boycott from opposition members and two senior judges.",
+   "topic": "Supreme Court appointments Pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
+  },
+  {
+   "category": "international-current-affairs",
+   "event_date": "2025-02-28",
+   "exam_relevance": "The meeting is central to questions on the Ukraine war, United States foreign policy and transatlantic relations in 2025.",
+   "explanation": "Ukrainian President Volodymyr Zelenskyy arrived at the White House on 28 February 2025 expecting to sign a deal giving the United States access to Ukrainian rare earth minerals while pressing for security assurances. The Oval Office meeting turned into a public shouting match, after which Trump said Zelenskyy was not ready for peace, the signing was called off and Zelenskyy departed without an agreement.",
+   "headline": "Trump-Zelenskyy Oval Office clash derails Ukraine minerals deal",
+   "id": "ca-2025-02-502",
+   "key_facts": [
+    "The meeting took place in the Oval Office on 28 February 2025",
+    "No minerals agreement was signed",
+    "Zelenskyy sought security assurances for Ukraine",
+    "Trump said Zelenskyy could return when ready for peace"
+   ],
+   "month": 2,
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "Volodymyr Zelenskyy",
+    "JD Vance"
+   ],
+   "publication_date": "2025-02-28",
+   "record_type": "article",
+   "sections": [
+    {
+     "body": "Zelenskyy argued that a minerals deal alone would not deter further Russian aggression and that Russia had repeatedly broken past agreements. Trump and Vance accused him of disrespect and ingratitude, and the planned lunch, signing ceremony and joint press conference were cancelled.",
+     "heading": "What happened"
+    },
+    {
+     "body": "The clash exposed a widening gap between Washington and Kyiv over how to end the war, days after United States and Russian officials met in Riyadh without Ukraine present. It raised questions about future United States military support and Europe's role in any settlement.",
+     "heading": "Why it matters"
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Key takeaways from the fiery White House meeting with Trump and Zelenskyy",
+     "url": "https://www.aljazeera.com/news/2025/2/28/key-takeaways-from-the-fiery-white-house-meeting-with-trump-and-zelenskyy"
+    },
+    {
+     "title": "Trump and Zelensky fail to sign minerals deal after clash",
+     "url": "https://www.straitstimes.com/world/united-states/trump-says-ukraines-zelensky-not-ready-for-peace-disrespected-the-us"
+    }
+   ],
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_url": "https://www.aljazeera.com/news/2025/2/28/key-takeaways-from-the-fiery-white-house-meeting-with-trump-and-zelenskyy",
+   "subcategory": "Conflicts",
+   "subject_slug": "current-affairs",
+   "summary": "Ukrainian President Volodymyr Zelenskyy's White House visit on 28 February 2025 ended without the planned minerals agreement after a heated public argument with President Donald Trump and Vice President JD Vance. Zelenskyy left early and the joint press conference was cancelled.",
+   "topic": "Trump-Zelenskyy White House meeting",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2025
   }
  ]
 }

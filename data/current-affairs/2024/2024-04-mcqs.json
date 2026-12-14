@@ -626,6 +626,354 @@
    "publication_date": "2024-04-02",
    "source_note": "Researched and written in own words; checked against the linked source.",
    "answer_index": 1
+  },
+  {
+   "answer_index": 0,
+   "category": "pakistan-economy",
+   "event_date": "2024-04-30",
+   "explanation": "Workers' remittances reached $2.812 billion in April 2024, up 27.9 percent year on year, with Saudi Arabia the largest source at $712.0 million.",
+   "id": "ca-mcq-2024-04-501",
+   "month": 4,
+   "options": [
+    "$2.812 billion",
+    "$2.349 billion",
+    "$3.812 billion",
+    "$1.812 billion"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-30",
+   "question": "How much did overseas Pakistanis remit home in April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.brecorder.com/news/40302652",
+   "topic": "Workers remittances April 2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "pakistan-economy",
+   "event_date": "2024-04-15",
+   "explanation": "Petrol rose by Rs4.53 to Rs293.94 per litre from 16 April, while high-speed diesel rose by Rs8.14 to Rs290.38.",
+   "id": "ca-mcq-2024-04-502",
+   "month": 4,
+   "options": [
+    "Rs283.94",
+    "Rs293.94",
+    "Rs303.94",
+    "Rs290.38"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-15",
+   "question": "To what price per litre was petrol raised in Pakistan in the revision announced on 15 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://tribune.com.pk/story/2462683/petrol-price-hiked-for-2nd-time-in-april?amp=1",
+   "topic": "Petrol price revision",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "pakistan-economy",
+   "event_date": "2024-04-30",
+   "explanation": "Exports were $2.349 billion in April 2024, up 10.02 percent year on year, while the trade deficit stood at $2.374 billion.",
+   "id": "ca-mcq-2024-04-503",
+   "month": 4,
+   "options": [
+    "$3.349 billion",
+    "$1.349 billion",
+    "$2.349 billion",
+    "$2.374 billion"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-30",
+   "question": "What were Pakistan's exports in April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.commerce.gov.pk/wp-content/uploads/2024/05/Summary-of-Trade-for-the-Month-of-April-2024.pdf",
+   "topic": "Pakistan exports April 2024",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "international-current-affairs",
+   "event_date": "2024-04-25",
+   "explanation": "The bill completed its passage through Parliament on 22 April and received Royal Assent on 25 April 2024.",
+   "id": "ca-mcq-2024-04-504",
+   "month": 4,
+   "options": [
+    "22 April 2024",
+    "23 April 2024",
+    "24 April 2024",
+    "25 April 2024"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-25",
+   "question": "On what date did the UK Safety of Rwanda Act receive Royal Assent in April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.parliament.uk/business/news/2024/march/safety-of-rwanda-asylum-and-immigration-bill-returns-to-the-lords/",
+   "topic": "Safety of Rwanda Act",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2024
+  },
+  {
+   "answer_index": 0,
+   "category": "international-current-affairs",
+   "event_date": "2024-04-29",
+   "explanation": "Sanchez said he would stay on despite a corruption investigation involving his wife, Begona Gomez.",
+   "id": "ca-mcq-2024-04-505",
+   "month": 4,
+   "options": [
+    "He would remain in office",
+    "He would resign immediately",
+    "He would call a snap election",
+    "He would form a unity government"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Pedro Sanchez"
+   ],
+   "publication_date": "2024-04-29",
+   "question": "What did Spanish Prime Minister Pedro Sanchez announce on 29 April 2024 after five days considering resignation?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.aljazeera.com/news/2024/4/29/spains-pm-sanchez-steps-down-to-remain-in",
+   "topic": "Pedro Sanchez decision",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "climate-and-environment",
+   "event_date": "2024-04-29",
+   "explanation": "The flood hit near Mai Mahiu in Nakuru County after heavy rain; officials later clarified debris had blocked drainage beneath a railway embankment.",
+   "id": "ca-mcq-2024-04-506",
+   "month": 4,
+   "options": [
+    "Naivasha",
+    "Mai Mahiu",
+    "Nakuru town",
+    "Gilgil"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-29",
+   "question": "Near which Kenyan town did the deadly flash flood of 29 April 2024 strike?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://en.prothomalo.com/amp/story/international/africa/sjrto3ph53",
+   "topic": "Kenya flash flood",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "climate-and-environment",
+   "event_date": "2024-04-30",
+   "explanation": "G7 energy and climate ministers agreed to phase out unabated coal generation during the first half of the 2030s, commonly reported as by 2035.",
+   "id": "ca-mcq-2024-04-507",
+   "month": 4,
+   "options": [
+    "2030",
+    "2040",
+    "2035",
+    "2050"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-30",
+   "question": "By which year did G7 ministers agree in Turin on 30 April 2024 to phase out existing unabated coal power?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.straitstimes.com/world/g-7-energy-ministers-reach-deal-to-exit-from-coal-by-2035",
+   "topic": "G7 coal phase-out",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "pakistan-current-affairs",
+   "event_date": "2024-04-15",
+   "explanation": "She took the NA-207 Shaheed Benazirabad seat vacated by her father Asif Ali Zardari after he became president, having been elected unopposed on 29 March.",
+   "id": "ca-mcq-2024-04-508",
+   "month": 4,
+   "options": [
+    "NA-200 Larkana",
+    "NA-204 Khairpur",
+    "NA-213 Nawabshah",
+    "NA-207 Shaheed Benazirabad"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Aseefa Bhutto-Zardari",
+    "Asif Ali Zardari"
+   ],
+   "publication_date": "2024-04-15",
+   "question": "From which constituency did Aseefa Bhutto-Zardari take oath as an MNA on 15 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.dawn.com/news/1827719",
+   "topic": "Aseefa Bhutto-Zardari oath",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 0,
+   "category": "international-current-affairs",
+   "event_date": "2024-04-24",
+   "explanation": "Siljanovska-Davkova of VMRO-DPMNE won 40.08 percent of the vote, ahead of incumbent Stevo Pendarovski on 19.93 percent, forcing a runoff.",
+   "id": "ca-mcq-2024-04-509",
+   "month": 4,
+   "options": [
+    "Gordana Siljanovska-Davkova",
+    "Stevo Pendarovski",
+    "Bujar Osmani",
+    "Arben Taravari"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Gordana Siljanovska-Davkova",
+    "Stevo Pendarovski"
+   ],
+   "publication_date": "2024-04-25",
+   "question": "Who led the first round of North Macedonia's presidential election on 24 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.straitstimes.com/world/europe/north-macedonias-opposition-rightist-leads-ahead-of-may-8-presidential-poll-runoff",
+   "topic": "North Macedonia presidential election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2024-04-26",
+   "explanation": "Polling covered 88 constituencies across 13 states, including all 20 seats in Kerala.",
+   "id": "ca-mcq-2024-04-510",
+   "month": 4,
+   "options": [
+    "102 seats",
+    "88 seats",
+    "94 seats",
+    "89 seats"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-26",
+   "question": "How many Lok Sabha seats voted in the second phase of India's 2024 general election on 26 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.thehindu.com/elections/lok-sabha/lok-sabha-2024-elections-second-phase-on-april-26-2024/article68111474.ece/amp/",
+   "topic": "India election second phase",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 2,
+   "category": "sports-current-affairs",
+   "event_date": "2024-04-23",
+   "explanation": "West Indies women won all three one-day internationals, closing the series with an 88-run win on 23 April.",
+   "id": "ca-mcq-2024-04-511",
+   "month": 4,
+   "options": [
+    "Pakistan won 2-1",
+    "Series drawn 1-1",
+    "West Indies won 3-0",
+    "West Indies won 2-1"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-23",
+   "question": "What was the result of the Pakistan-West Indies women's ODI series completed in Karachi on 23 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.cricinfo.com/series/west-indies-women-tour-of-pakistan-2024-1426078/match-schedule-fixtures",
+   "topic": "Pakistan women ODI series",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
+  },
+  {
+   "answer_index": 3,
+   "category": "pakistan-economy",
+   "event_date": "2024-04-07",
+   "explanation": "Collection reached Rs6.710 trillion, about Rs3 billion above the Rs6.707 trillion target for the period.",
+   "id": "ca-mcq-2024-04-512",
+   "month": 4,
+   "options": [
+    "Rs5.710 trillion",
+    "Rs7.710 trillion",
+    "Rs6.207 trillion",
+    "Rs6.710 trillion"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2024-04-07",
+   "question": "How much tax did the FBR collect in the first three quarters of FY2024, as reported on 7 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.arabnews.pk/node/2489546/pakistan",
+   "topic": "FBR tax collection",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2024
+  },
+  {
+   "answer_index": 0,
+   "category": "awards-and-honours",
+   "event_date": "2024-04-29",
+   "explanation": "India's Alok Shukla was recognised for campaigning to protect the Hasdeo Arand forest in Chhattisgarh from planned coal mines.",
+   "id": "ca-mcq-2024-04-513",
+   "month": 4,
+   "options": [
+    "Alok Shukla",
+    "Medha Patkar",
+    "Sunita Narain",
+    "Vandana Shiva"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Alok Shukla"
+   ],
+   "publication_date": "2024-04-29",
+   "question": "Who received the 2024 Goldman Environmental Prize for Asia, announced on 29 April 2024?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://dev.utkarsh.com/current-affairs/international/award-honour/alok-shukla-gets-2024-goldman-prize-for-his-hasdeo-arand-movement",
+   "topic": "Goldman Environmental Prize",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "year": 2024
+  },
+  {
+   "answer_index": 1,
+   "category": "international-current-affairs",
+   "event_date": "2024-04-29",
+   "explanation": "Provisional results gave President Faure Gnassingbe's UNIR 108 of 113 seats, with turnout reported at about 61 percent.",
+   "id": "ca-mcq-2024-04-514",
+   "month": 4,
+   "options": [
+    "95 seats",
+    "108 seats",
+    "75 seats",
+    "61 seats"
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Faure Gnassingbe"
+   ],
+   "publication_date": "2024-05-05",
+   "question": "How many of Togo's 113 parliamentary seats did the ruling UNIR party win in the 29 April 2024 election?",
+   "record_type": "mcq",
+   "source_note": "",
+   "source_url": "https://www.urdupoint.com/en/world/togo-ruling-party-wins-majority-after-parliam-1821659.html",
+   "topic": "Togo parliamentary election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2024
   }
  ]
 }

@@ -256,6 +256,105 @@
    "updated_date": "2026-12-13",
    "verification_status": "L3_NEEDS_REVIEW",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-09-501",
+   "record_type": "article",
+   "headline": "Punjab rolls out body-worn cameras for police, starting in Lahore",
+   "summary": "Punjab began deploying body-worn cameras for its police field force on 15 September 2026, starting in Lahore. The cameras link to Smart Safe City systems in 43 cities for live monitoring.",
+   "explanation": "The rollout is presented by the provincial government as an accountability and modernisation measure, with facial recognition and number-plate reading built into the devices.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Punjab government rolled out body-worn cameras on the directives of Chief Minister Maryam Nawaz, with trained personnel ready to use them in the field and docking stations being installed at police stations. Personnel of the Punjab Police, Punjab Highway Patrol, Dolphin Force and traffic wardens are to wear the cameras on duty."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The cameras connect policing on the street to district Safe City control rooms, creating a recorded and live-monitored trail of encounters. Their value for accountability will depend on rules for access, retention and enforcement, which remain the key governance questions."
+    }
+   ],
+   "key_facts": [
+    "Rollout began in Lahore on 15 September 2026",
+    "Cameras linked to Smart Safe City systems in 43 cities",
+    "Features include facial recognition, plate reading, push-to-talk and an SOS button",
+    "Covered forces include Punjab Police, Highway Patrol, Dolphin Force and traffic wardens"
+   ],
+   "exam_relevance": "Useful for questions on technology in governance and police reform in Pakistan.",
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "topic": "Punjab police body cameras",
+   "event_date": "2026-09-15",
+   "publication_date": "2026-09-15",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2030143/punjab-rolls-out-body-cameras-for-police-officials-to-strengthen-accountability-modernise-policing",
+   "source_links": [
+    {
+     "title": "Dawn: Punjab rolls out body cameras for police officials",
+     "url": "https://www.dawn.com/news/2030143/punjab-rolls-out-body-cameras-for-police-officials-to-strengthen-accountability-modernise-policing"
+    },
+    {
+     "title": "The Nation: policemen to wear body-worn cameras in Punjab",
+     "url": "https://www.nation.com.pk/16-Sep-2026/first-policemen-wear-body-worn-cameras-filed-duty-punjab"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Maryam Nawaz"
+   ]
+  },
+  {
+   "id": "ca-2026-09-502",
+   "record_type": "article",
+   "headline": "Serbia's President Vucic resigns to run for prime minister",
+   "summary": "Serbian President Aleksandar Vucic resigned on 27 September 2026, cutting short his second term to lead his party into snap parliamentary elections on 25 October. Parliament Speaker Ana Brnabic became acting president.",
+   "explanation": "The resignation followed nearly two years of student-led protests and set up an early presidential election that must be completed within 90 days.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Vucic announced his resignation in Belgrade on 27 September, seven months before his term was due to end. He is constitutionally barred from a third presidential term and said he would lead the Serbian Progressive Party in the 25 October parliamentary ballot, allowing him to become prime minister if his party forms the government."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The move transfers the contest from the presidency to parliament and tests Vucic's dominance after mass anti-corruption protests sparked by the 2024 Novi Sad railway station collapse. An early presidential election must follow within three months, reshaping Serbia's leadership in quick succession."
+    }
+   ],
+   "key_facts": [
+    "Vucic resigned on 27 September 2026, in his second and final term",
+    "Snap parliamentary elections were set for 25 October 2026",
+    "Parliament Speaker Ana Brnabic became acting president",
+    "A presidential election must be completed within 90 days"
+   ],
+   "exam_relevance": "Useful for questions on European politics, constitutional succession and protest movements.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "Serbia presidential resignation",
+   "event_date": "2026-09-27",
+   "publication_date": "2026-09-27",
+   "month": 9,
+   "year": 2026,
+   "source_url": "https://www.straitstimes.com/world/europe/serbias-president-vucic-resigns-ahead-of-october-parliamentary-elections",
+   "source_links": [
+    {
+     "title": "Straits Times: Serbia's President Vucic resigns",
+     "url": "https://www.straitstimes.com/world/europe/serbias-president-vucic-resigns-ahead-of-october-parliamentary-elections"
+    },
+    {
+     "title": "Vanguard: Serbia's President resigns to run for PM",
+     "url": "https://www.vanguardngr.com/2026/09/serbias-president-resigns-to-run-for-pm-in-october-election/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Aleksandar Vucic",
+    "Ana Brnabic"
+   ]
   }
  ]
 }

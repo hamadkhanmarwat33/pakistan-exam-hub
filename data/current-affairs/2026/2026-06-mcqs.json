@@ -686,6 +686,354 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Checked against the source linked in source_url and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-06-501",
+   "record_type": "mcq",
+   "question": "In the 2 June 2026 UN General Assembly presidential election, Khalilur Rahman defeated Andreas Kakouris by what vote?",
+   "options": [
+    "99 votes to 91",
+    "91 votes to 99",
+    "120 votes to 70",
+    "96 votes to 94"
+   ],
+   "answer_index": 0,
+   "explanation": "A total of 190 ballots were cast, with no invalid votes or abstentions.",
+   "category": "international-organizations",
+   "topic": "UNGA president vote",
+   "event_date": "2026-06-02",
+   "publication_date": "2026-06-02",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://news.un.org/en/story/2026/06/1167626",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Khalilur Rahman",
+    "Andreas Kakouris"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-06-502",
+   "record_type": "mcq",
+   "question": "Which major European country missed a UN Security Council seat on 3 June 2026 after receiving 104 votes?",
+   "options": [
+    "France",
+    "Italy",
+    "Spain",
+    "Germany"
+   ],
+   "answer_index": 3,
+   "explanation": "Portugal received 134 votes and Austria 131 for the two Western European and Others Group seats.",
+   "category": "international-organizations",
+   "topic": "Germany UNSC bid",
+   "event_date": "2026-06-03",
+   "publication_date": "2026-06-03",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.reuters.com/world/americas/austria-portugal-trinidad-tobago-zimbabwe-elected-un-security-council-2026-06-03/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-503",
+   "record_type": "mcq",
+   "question": "The JAAC protest call that preceded its June 2026 proscription centred on abolishing how many reserved AJK Legislative Assembly seats?",
+   "options": [
+    "Six",
+    "Ten",
+    "Twelve",
+    "Twenty-four"
+   ],
+   "answer_index": 2,
+   "explanation": "The seats are reserved for refugees from Indian-administered Jammu and Kashmir who settled in Pakistan after 1947.",
+   "category": "pakistan-current-affairs",
+   "topic": "JAAC reserved seats demand",
+   "event_date": "2026-06-05",
+   "publication_date": "2026-06-05",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.geo.tv/latest/667453-ajk-govt-advises-tourists-to-leave-region-amid-jaac-protest-call-for-june-9",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-504",
+   "record_type": "mcq",
+   "question": "Pakistan and Tajikistan agreed in June 2026 to hold a CASA-1000 Joint Working Group meeting in which city?",
+   "options": [
+    "Dushanbe",
+    "Istanbul",
+    "Islamabad",
+    "Kabul"
+   ],
+   "answer_index": 1,
+   "explanation": "The meeting was to settle outstanding commercial and operational matters for the regional electricity project.",
+   "category": "agreements-and-treaties",
+   "topic": "CASA-1000 Joint Working Group",
+   "event_date": "2026-06-04",
+   "publication_date": "2026-06-05",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.pakistantoday.com.pk/2026/06/05/pakistan-tajikistan-move-to-finalise-casa-1000-terms-after-dushanbe-talks",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-505",
+   "record_type": "mcq",
+   "question": "Slovenia's parliament confirmed Janez Jansa's government on 4 June 2026 by what vote?",
+   "options": [
+    "51 to 36",
+    "43 to 47",
+    "60 to 30",
+    "49 to 30"
+   ],
+   "answer_index": 3,
+   "explanation": "The confirmation began Jansa's fourth term as prime minister at the head of Slovenia's 16th government.",
+   "category": "international-current-affairs",
+   "topic": "Slovenia government confirmation",
+   "event_date": "2026-06-04",
+   "publication_date": "2026-06-04",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://en.vijesti.me/amp/811779/Slovenian-parliament-votes-for-new-government-led-by-Jans",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Janez Jansa"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-06-506",
+   "record_type": "mcq",
+   "question": "Who won the men's and women's singles titles at the 2026 French Open?",
+   "options": [
+    "Carlos Alcaraz and Coco Gauff",
+    "Alexander Zverev and Mirra Andreeva",
+    "Jannik Sinner and Aryna Sabalenka",
+    "Flavio Cobolli and Maja Chwalinska"
+   ],
+   "answer_index": 1,
+   "explanation": "Zverev beat Cobolli in five sets on 7 June, a day after Andreeva defeated qualifier Chwalinska in straight sets; both were first-time Grand Slam champions.",
+   "category": "sports-current-affairs",
+   "topic": "2026 French Open champions",
+   "event_date": "2026-06-07",
+   "publication_date": "2026-06-07",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://en.wikipedia.org/wiki/2026_French_Open",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Alexander Zverev",
+    "Mirra Andreeva"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-06-507",
+   "record_type": "mcq",
+   "question": "Pakistan's fiscal deficit in July-March FY2025-26 narrowed to what share of GDP, according to the Economic Survey?",
+   "options": [
+    "0.7 percent",
+    "2.6 percent",
+    "3.2 percent",
+    "6.8 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "The primary surplus over the same nine months was 3.2 percent of GDP.",
+   "category": "pakistan-economy",
+   "topic": "Economic Survey fiscal deficit",
+   "event_date": "2026-06-11",
+   "publication_date": "2026-06-11",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://propakistani.pk/2026/06/11/govt-unveils-economic-survey-2025-26/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-508",
+   "record_type": "mcq",
+   "question": "State Bank foreign exchange reserves had reached what level by 5 June 2026, as cited in its 15 June policy decision?",
+   "options": [
+    "US$14.5 billion",
+    "US$16.2 billion",
+    "US$17.2 billion",
+    "US$18.4 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "The central bank projected reserves of about US$18 billion by the end of June 2026.",
+   "category": "pakistan-economy",
+   "topic": "State Bank reserves June 2026",
+   "event_date": "2026-06-15",
+   "publication_date": "2026-06-15",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://platform.regxplora.com/monetary-policy/decisions/4860/state-bank-of-pakistan-2026-06-15",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-509",
+   "record_type": "mcq",
+   "question": "Which team won the women's T20I tri-series in Ireland that ended with a washout on 4 June 2026?",
+   "options": [
+    "Pakistan",
+    "Ireland",
+    "West Indies",
+    "Scotland"
+   ],
+   "answer_index": 2,
+   "explanation": "West Indies and Ireland both finished on 10 points, but West Indies took the title on net run rate; Pakistan finished winless.",
+   "category": "sports-current-affairs",
+   "topic": "Ireland women's T20I tri-series",
+   "event_date": "2026-06-04",
+   "publication_date": "2026-06-04",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.geosuper.tv/amp/56537-west-indies-win-t20i-tri-series-after-pakistan-ireland-washout",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-510",
+   "record_type": "mcq",
+   "question": "Which party was second in Ethiopia's June 2026 parliamentary results, with 13 seats?",
+   "options": [
+    "EZEMA",
+    "National Movement of Amhara",
+    "Medrek",
+    "Prosperity Party"
+   ],
+   "answer_index": 0,
+   "explanation": "The ruling Prosperity Party won 438 seats, while the National Movement of Amhara took six.",
+   "category": "international-current-affairs",
+   "topic": "Ethiopia election opposition seats",
+   "event_date": "2026-06-21",
+   "publication_date": "2026-06-21",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://en.wikipedia.org/wiki/2026_Ethiopian_general_election",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-511",
+   "record_type": "mcq",
+   "question": "How many members took oath at the first session of the sixth Gilgit-Baltistan Assembly on 22 June 2026?",
+   "options": [
+    "24",
+    "27",
+    "30",
+    "33"
+   ],
+   "answer_index": 2,
+   "explanation": "Results for three general constituencies were still pending because of legal and electoral proceedings.",
+   "category": "pakistan-current-affairs",
+   "topic": "Sixth Gilgit-Baltistan Assembly oath",
+   "event_date": "2026-06-22",
+   "publication_date": "2026-06-22",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2009973",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-512",
+   "record_type": "mcq",
+   "question": "Who administered the oath to Justice Syed Hasan Azhar Rizvi as acting chief justice of the Federal Constitutional Court on 23 June 2026?",
+   "options": [
+    "Justice Yahya Afridi",
+    "Justice Munib Akhtar",
+    "Justice Mohammad Karim Khan Agha",
+    "Justice Muhammad Shafi Siddiqui"
+   ],
+   "answer_index": 2,
+   "explanation": "Rizvi, the court's senior puisne judge, acted during Chief Justice Aminuddin Khan's absence abroad.",
+   "category": "important-appointments",
+   "topic": "Acting Federal Constitutional Court chief justice",
+   "event_date": "2026-06-23",
+   "publication_date": "2026-06-23",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.thenews.pk/print/1422232-justice-hasan-azhar-rizvi-takes-oath-as-fcc-acting-chief-justice",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Syed Hasan Azhar Rizvi"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-06-513",
+   "record_type": "mcq",
+   "question": "By how many seconds did Venezuela's magnitude 7.5 mainshock follow its 7.2 foreshock on 24 June 2026?",
+   "options": [
+    "About 10 seconds",
+    "About five minutes",
+    "About one hour",
+    "About 39 seconds"
+   ],
+   "answer_index": 3,
+   "explanation": "USGS described the pair as a seismic doublet west of Caracas.",
+   "category": "climate-and-environment",
+   "topic": "Venezuela earthquake doublet interval",
+   "event_date": "2026-06-24",
+   "publication_date": "2026-06-25",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://en.prothomalo.com/international/americas/tny6u6xyo5",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": []
+  },
+  {
+   "id": "ca-mcq-2026-06-514",
+   "record_type": "mcq",
+   "question": "Karachi Port Trust said in June 2026 that it had handled a record volume of containerised cargo of more than what in FY2025-26?",
+   "options": [
+    "1.65 million TEUs",
+    "3.65 million TEUs",
+    "5.47 million TEUs",
+    "2.65 million TEUs"
+   ],
+   "answer_index": 3,
+   "explanation": "The port also surpassed its previous annual cargo record of 54.685 million tonnes, set in FY2017-18.",
+   "category": "pakistan-economy",
+   "topic": "Karachi Port container record",
+   "event_date": "2026-06-28",
+   "publication_date": "2026-06-28",
+   "month": 6,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2011398",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "source_note": "",
+   "personalities": [
+    "Junaid Anwar Chaudhry"
+   ]
   }
  ]
 }

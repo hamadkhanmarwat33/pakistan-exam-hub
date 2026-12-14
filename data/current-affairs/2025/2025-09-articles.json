@@ -226,6 +226,102 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Checked against cited source, December 2026 expansion."
+  },
+  {
+   "id": "ca-2025-09-501",
+   "record_type": "article",
+   "headline": "Albania appoints Diella, the world's first AI cabinet minister",
+   "summary": "Albania in September 2025 became the first country to name an artificial intelligence system, Diella, as a cabinet-level minister. Prime Minister Edi Rama said the virtual minister would oversee public procurement to make tenders transparent and free of corruption.",
+   "explanation": "Albania in September 2025 became the first country to name an artificial intelligence system, Diella, as a cabinet-level minister. Prime Minister Edi Rama said the virtual minister would oversee public procurement to make tenders transparent and free of corruption.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Rama introduced Diella at a Socialist Party assembly in Tirana on 11 September 2025, calling her the first cabinet member not physically present but virtually created by artificial intelligence. Diella, whose name means sun in Albanian, had served since January 2025 as the voice assistant on the e-Albania services portal, helping issue over 36,600 digital documents."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The appointment tests whether automated decision-making can reduce political influence in public tenders, a long-standing corruption concern in Albania. It also raises questions about accountability, since a virtual minister cannot be questioned or removed like a human office-holder."
+    }
+   ],
+   "key_facts": [
+    "Diella was presented on 11 September 2025",
+    "She will oversee public procurement and tenders",
+    "Her name means sun in Albanian",
+    "She previously assisted users on the e-Albania portal",
+    "Albania is described as the first country with an AI cabinet minister"
+   ],
+   "exam_relevance": "Useful for questions on artificial intelligence in governance and historic firsts in public administration.",
+   "category": "science-and-technology",
+   "subcategory": "Information Technology",
+   "topic": "Albania AI minister",
+   "event_date": "2025-09-11",
+   "publication_date": "2025-09-12",
+   "month": 9,
+   "year": 2025,
+   "source_url": "https://indianexpress.com/article/world/albania-ai-virtual-minister-fight-corruption-public-procurement-10245306/",
+   "source_links": [
+    {
+     "title": "Albania appoints AI-powered virtual minister",
+     "url": "https://indianexpress.com/article/world/albania-ai-virtual-minister-fight-corruption-public-procurement-10245306/"
+    },
+    {
+     "title": "Albania appoints AI-generated minister to avoid corruption",
+     "url": "https://techxplore.com/news/2025-09-albania-ai-generated-minister-corruption.html"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2025-09-502",
+   "record_type": "article",
+   "headline": "Azad Kashmir strike over 38-point charter of demands",
+   "summary": "A region-wide shutter-down and wheel-jam strike began across Azad Jammu and Kashmir on 29 September 2025 on the call of the Jammu Kashmir Joint Awami Action Committee. The committee pressed a 38-point charter including abolition of elite privileges and of 12 reserved assembly seats.",
+   "explanation": "A region-wide shutter-down and wheel-jam strike began across Azad Jammu and Kashmir on 29 September 2025 on the call of the Jammu Kashmir Joint Awami Action Committee. The committee pressed a 38-point charter including abolition of elite privileges and of 12 reserved assembly seats.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Markets and transport shut in Muzaffarabad and other towns as the committee, an alliance of traders, transporters, students and civil society groups, began an indefinite strike. Authorities suspended internet and mobile services in parts of the region, and clashes between rival groups left at least one person dead on the first day."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The protest grew from earlier campaigns for subsidised flour and electricity into wider demands on governance, reserved seats and official privileges. How Islamabad and Muzaffarabad respond affects the constitutional and fiscal relationship between Pakistan and Azad Kashmir."
+    }
+   ],
+   "key_facts": [
+    "Strike began on 29 September 2025",
+    "Called by the Jammu Kashmir Joint Awami Action Committee",
+    "Charter contained 38 demands",
+    "Demands included ending 12 reserved migrant seats",
+    "Communications were suspended in parts of AJK"
+   ],
+   "exam_relevance": "Relevant to Pakistan affairs questions on Azad Kashmir's governance, reserved seats and centre-region relations.",
+   "category": "pakistan-current-affairs",
+   "subcategory": "Provinces",
+   "topic": "Azad Kashmir protests",
+   "event_date": "2025-09-29",
+   "publication_date": "2025-09-29",
+   "month": 9,
+   "year": 2025,
+   "source_url": "https://www.hindustantimes.com/world-news/one-killed-several-injured-in-pok-as-rival-groups-clash-during-protests-101759207061492.html",
+   "source_links": [
+    {
+     "title": "One killed as rival groups clash during protests",
+     "url": "https://www.hindustantimes.com/world-news/one-killed-several-injured-in-pok-as-rival-groups-clash-during-protests-101759207061492.html"
+    },
+    {
+     "title": "General strike observed in Azad Kashmir",
+     "url": "https://english.varthabharati.in/world/pakistan-occupied-kashmir-observes-general-strike"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
   }
  ]
 }

@@ -515,12 +515,16 @@ def latest_cards(p, n=8, subject_slugs=None):
 # ---------------- HOME ----------------
 def build_home():
     p = ""
+    ca_oneliners = sum(len(m["one-liners"]) for m in CA_MONTHS.values())
+    ca_mcqs = sum(len(m["mcqs"]) for m in CA_MONTHS.values())
+    total_oneliners = len(questions) + ca_oneliners
+    total_mcqs = len(questions) + ca_mcqs
     lib = [
       ("note", "Study Notes", f"{len(notes)} revision notes plus {len(topics)} topic-wise explanations with key points, examples and common mistakes.", "study-notes/index.html", "Read study notes"),
-      ("bolt", "One-Liner Q&A", f"{len(questions)} short question → answer lines grouped by subject for memorisation and last-day revision.", "one-liners/index.html", "Read one-liners"),
-      ("check", "MCQs & Explanations", f"{len(questions)} important MCQs shown with options, correct answers and explanations — readable, no test session needed.", "mcqs/index.html", "Read MCQs with answers"),
+      ("bolt", "One-Liner Q&A", f"{total_oneliners:,} short question → answer lines — {len(questions)} grouped by subject plus {ca_oneliners:,} dated current-affairs one-liners — for memorisation and last-day revision.", "one-liners/index.html", "Read one-liners"),
+      ("check", "MCQs & Explanations", f"{total_mcqs:,} important MCQs shown with options, correct answers and explanations — {len(questions)} by subject plus {ca_mcqs:,} current-affairs MCQs — readable, no test session needed.", "mcqs/index.html", "Read MCQs with answers"),
       ("archive", "Solved Past Papers", "Only verifiably sourced papers, with source and verification status shown. Nothing fabricated.", "past-papers/index.html", "Past papers library"),
-      ("news", "Current Affairs", "Dated, sourced current-affairs notes by category, plus the concepts behind the news.", "current-affairs/index.html", "Current affairs notes"),
+      ("news", "Current Affairs", f"{len(affairs)} dated, sourced current-affairs articles, plus {ca_oneliners:,} one-liners and {ca_mcqs:,} MCQs by month.", "current-affairs/index.html", "Current affairs notes"),
       ("landmark", "Competitive Exams", f"{len(exams)} examination categories — FPSC, PPSC, KPPSC, SPSC, BPSC, CSS, PMS, testing services and more — with syllabus outlines.", "exams/index.html", "Explore exams"),
     ]
     lib_cards = "".join(
@@ -547,8 +551,8 @@ def build_home():
 <div class="hero-stats">
 <div><b>{len(subjects)}</b>subjects</div>
 <div><b>{len(topics)}</b>topic notes</div>
-<div><b>{len(questions)}</b>MCQs with answers</div>
-<div><b>{len(questions)}</b>one-liner Q&amp;A</div>
+<div><b>{total_mcqs:,}</b>MCQs with answers</div>
+<div><b>{total_oneliners:,}</b>one-liner Q&amp;A</div>
 <div><b>{len(notes)}</b>study notes</div></div></div></div>
 
 <section class="block"><div class="wrap">

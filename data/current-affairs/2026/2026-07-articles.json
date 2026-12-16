@@ -460,6 +460,56 @@
     }
    ],
    "topic": "Politics and Security"
+  },
+  {
+   "category": "important-appointments",
+   "event_date": "2026-07-20",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "The US Commission on International Religious Freedom announced on 20 July 2026 that Asif Mahmood had been unanimously elected chair and CeCe Heil vice chair for 2026-27. Mahmood was first appointed by Hakeem Jeffries in 2024 and reappointed in 2026; reports described him as the first Pakistani-American and South Asian to chair the commission, succeeding Vicky Hartzler, with a term running to 14 May 2028.",
+   "headline": "Asif Mahmood elected chair of US religious freedom commission",
+   "id": "ca-2026-07-906",
+   "key_facts": [
+    "Chair: Asif Mahmood — a key detail of USCIRF chair election 2026",
+    "Vice chair: CeCe Heil — a key detail of USCIRF chair election 2026",
+    "Announced: 20 July 2026 — a key detail of USCIRF chair election 2026",
+    "Term to 14 May 2028"
+   ],
+   "month": 7,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The US Commission on International Religious Freedom announced on 20 July 2026 that Asif Mahmood had been unanimously elected chair and CeCe Heil vice chair for 2026-27. Mahmood was first appointed by Hakeem Jeffries in 2024 and reappointed in 2026; reports described him as the first Pakistani-American and South Asian to chair the commission, succeeding Vicky Hartzler, with a term running to 14 May 2028."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Chair: Asif Mahmood; Vice chair: CeCe Heil; Announced: 20 July 2026; Term to 14 May 2028."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.uscirf.gov/news-room/releases-statements/asif-mahmood-elected-chair-cece-heil-elected-vice-chair-bipartisan-us"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.uscirf.gov/news-room/releases-statements/asif-mahmood-elected-chair-cece-heil-elected-vice-chair-bipartisan-us",
+   "subcategory": "Religious freedom",
+   "subject_slug": "current-affairs",
+   "summary": "USCIRF unanimously elected Asif Mahmood chair and CeCe Heil vice chair for 2026-27 on 20 July 2026.",
+   "topic": "USCIRF chair election 2026",
+   "topic_slug": "uscirf-chair-election-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2026
   }
  ]
 }

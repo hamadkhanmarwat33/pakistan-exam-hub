@@ -47,10 +47,10 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://www.brecorder.com/print/2026-05-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder 1 May 2026 print archive records expressions of interest for three DISCOs, IESCO, GEPCO and FESCO."
   },
   {
    "id": "ca-mcq-2026-05-922",
@@ -71,10 +71,10 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://www.brecorder.com/print/2026-05-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder 1 May 2026 print archive records the Foreign Office engaging Somalia and Cambodia over release of Pakistani nationals."
   },
   {
    "id": "ca-mcq-2026-05-923",
@@ -94,11 +94,11 @@
    "publication_date": "2026-12-14",
    "month": 5,
    "year": 2026,
-   "source_url": "https://www.brecorder.com/print/2026-05-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.brecorder.com/news/40419118/",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder reported Finance Minister Muhammad Aurangzeb met Dr Ma Jun of China Institute of Finance and Sustainability on climate economy and sustainable finance cooperation, published 1 May 2026."
   },
   {
    "id": "ca-mcq-2026-05-901",
@@ -435,10 +435,10 @@
    "publication_date": "2026-05-12",
    "month": 5,
    "year": 2026,
-   "source_url": "https://epaper.dawn.com/DetailImage.php?StoryImage=12_05_2026_003_005",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.pakistantoday.com.pk/2026/05/12/sc-reverses-own-ruling-against-anwar-saifullah-khan-in-corruption-case",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Verified 2026-12-16: Pakistan Today reported the Supreme Court overturned Anwar Saifullah 2016 conviction on 11 May 2026, restoring the 2002 Lahore High Court acquittal.",
    "personalities": [
     "Anwar Saifullah"
    ]
@@ -757,11 +757,11 @@
    "publication_date": "2026-12-14",
    "month": 5,
    "year": 2026,
-   "source_url": "https://www.facebook.com/HumayunKhanMPA/posts/pfbid0LAQfU5mvGS5gT8xqwrB1zhYM5ib1kKMK6h4uCcYBwgTCQz2y7Ltja2JeH8LpknSgl",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/2002339",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn reported Tariq Saeed assigned Home and Tribal Affairs among KP special assistants on 21 May 2026."
   },
   {
    "id": "ca-mcq-2026-05-919",
@@ -781,11 +781,11 @@
    "publication_date": "2026-12-14",
    "month": 5,
    "year": 2026,
-   "source_url": "https://srca.com.pk/2026/06/13/may-2026-monthly-bulletin/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.brecorder.com/news/amp/40423184",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder reported SBP data putting liquid reserves at $22.6465 billion on 22 May 2026."
   },
   {
    "id": "ca-mcq-2026-05-007",
@@ -976,9 +976,9 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://www.dawn.com/news/2003360",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Verified 2026-12-16: Dawn reported the Supreme Court upheld legitimate expectation under the wedlock policy, judgment uploaded 25 May and reported 27 May 2026.",
    "personalities": []
   },
   {
@@ -999,10 +999,10 @@
    "publication_date": "2026-05-29",
    "month": 5,
    "year": 2026,
-   "source_url": "https://wenewsenglish.com/pakistans-foreign-exchange-reserves-edge-up-to-22-64-billion-with-0-25-weekly-gain/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.thenews.pk/print/1418865-sbp-forex-reserves-increase-43m-to-17-19bn-as-of-may-29",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Verified 2026-12-16: The News reported total liquid reserves of about $22.64 billion on 29 May 2026.",
    "personalities": []
   },
   {
@@ -1108,7 +1108,7 @@
    "options": [
     "Rs794 billion",
     "Rs894 billion",
-    "Rs994 billion",
+    "Rs967 billion",
     "Rs1,094 billion"
    ],
    "answer_index": 2,
@@ -1119,10 +1119,10 @@
    "publication_date": "2026-06-15",
    "month": 5,
    "year": 2026,
-   "source_url": "https://www.pakistantoday.com.pk/2026/06/15/pakistans-fiscal-strains-deepen-as-revenues-miss-targets-debt-costs-climb",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://profit.pakistantoday.com.pk/2026/05/31/fbr-revenue-misses-target-again-as-may-collections-fall-rs28bn-short",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Verified 2026-12-16: Profit by Pakistan Today reported FBR actually collected Rs967 billion in May 2026; Rs994 billion was the revised target. Correct option corrected.",
    "personalities": []
   },
   {
@@ -1167,11 +1167,11 @@
    "publication_date": "2026-12-14",
    "month": 5,
    "year": 2026,
-   "source_url": "https://srca.com.pk/2026/06/13/may-2026-monthly-bulletin/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.thenews.pk/print/1418865-sbp-forex-reserves-increase-43m-to-17-19bn-as-of-may-29",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: The News reported about $1.3 billion received under IMF EFF and RSF in May 2026, reflected in the reserves jump for the week ended 15 May."
   },
   {
    "id": "ca-mcq-2026-05-924",
@@ -1191,11 +1191,11 @@
    "publication_date": "2026-12-14",
    "month": 5,
    "year": 2026,
-   "source_url": "https://srca.com.pk/2026/06/13/may-2026-monthly-bulletin/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.sbp.org.pk/assets/document/publications/May-Inflation-Monitor-2026.pdf",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: SBP May 2026 Inflation Monitor confirms CPI rose 0.52 percent month on month in May 2026, 11.66 percent year on year."
   },
   {
    "id": "ca-mcq-2026-05-926",
@@ -1216,10 +1216,266 @@
    "month": 5,
    "year": 2026,
    "source_url": "https://srca.com.pk/2026/06/13/may-2026-monthly-bulletin/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: SRCA May 2026 bulletin records July-April FY26 remittances of $33.9 billion, up 8.5 percent."
+  },
+  {
+   "id": "ca-mcq-2026-05-927",
+   "record_type": "mcq",
+   "question": "Who top-scored for Hyderabad Kingsmen in the PSL 11 final with 54?",
+   "options": [
+    "Saim Ayub",
+    "Usman Khan",
+    "Marnus Labuschagne",
+    "Irfan Khan"
+   ],
+   "answer_index": 0,
+   "explanation": "Saim Ayub's 54 held together Hyderabad's 129 all out in the Lahore final. The correct answer is: Saim Ayub.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Hyderabad final top scorer",
+   "event_date": "2026-05-03",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://thepsl.pk/psl/psl-2026-final-peshawar-zalmi-hyderabad-kingsmen/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Saim Ayub"
+   ],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-05-928",
+   "record_type": "mcq",
+   "question": "Babar Azam's PSL 11 final ended how, despite his season run record?",
+   "options": [
+    "A century",
+    "A golden duck",
+    "Retired hurt on 30",
+    "Run out for 49"
+   ],
+   "answer_index": 1,
+   "explanation": "Babar fell first ball in the final yet finished as the season's top scorer with 588 runs. The correct answer is: A golden duck.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Babar final duck",
+   "event_date": "2026-05-03",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://thepsl.pk/psl/psl-2026-final-peshawar-zalmi-hyderabad-kingsmen/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Babar Azam"
+   ],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-05-929",
+   "record_type": "mcq",
+   "question": "The cap awarded to the PSL's top run-scorer is named after:",
+   "options": [
+    "Fazal Mahmood",
+    "Imran Khan",
+    "Hanif Mohammad",
+    "Javed Miandad"
+   ],
+   "answer_index": 2,
+   "explanation": "Babar Azam won the Hanif Mohammad Cap; Sufyan Muqeem took the Fazal Mahmood Cap for wickets. The correct answer is: Hanif Mohammad.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Hanif Mohammad Cap",
+   "event_date": "2026-05-03",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://thepsl.pk/psl/psl-2026-final-peshawar-zalmi-hyderabad-kingsmen/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-05-930",
+   "record_type": "mcq",
+   "question": "Pakistan's debut Panda bond was oversubscribed by more than:",
+   "options": [
+    "Two times",
+    "Three times",
+    "Eight times",
+    "Five times"
+   ],
+   "answer_index": 3,
+   "explanation": "Demand of RMB8.8 billion covered the RMB1.75 billion issue more than five times over. The correct answer is: Five times.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "Panda oversubscription",
+   "event_date": "2026-05-31",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/2000249",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-05-931",
+   "record_type": "mcq",
+   "question": "How many banks joined the State Bank's Go Cashless Eid-ul-Azha campaign in 2026?",
+   "options": [
+    "22",
+    "12",
+    "17",
+    "30"
+   ],
+   "answer_index": 0,
+   "explanation": "Twenty-two banks offered digital payment services across the campaign's cattle markets. The correct answer is: 22.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "Go Cashless banks",
+   "event_date": "2026-05-15",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://archive.sbp.org.pk/press/2026/Pr-15-May-2026.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-05-932",
+   "record_type": "mcq",
+   "question": "Ahmadou Al Aminou Lo previously headed the Senegal branch of which institution?",
+   "options": [
+    "The World Bank",
+    "The Central Bank of West African States",
+    "The African Development Bank",
+    "The IMF"
+   ],
+   "answer_index": 1,
+   "explanation": "Lo is a former official of the regional central bank, the BCEAO. The correct answer is: The Central Bank of West African States.",
+   "difficulty": "medium",
+   "category": "important-appointments",
+   "topic": "Lo central bank background",
+   "event_date": "2026-05-25",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://www.straitstimes.com/world/senegals-faye-names-economist-lo-as-new-prime-minister",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ahmadou Al Aminou Lo"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-05-933",
+   "record_type": "mcq",
+   "question": "Senegal's National Assembly speaker El Malick Ndiaye resigned to clear Sonko's path on:",
+   "options": [
+    "22 May 2026",
+    "26 May 2026",
+    "24 May 2026",
+    "29 May 2026"
+   ],
+   "answer_index": 2,
+   "explanation": "Ndiaye stepped down on 24 May, two days before Sonko's election as speaker. The correct answer is: 24 May 2026.",
+   "difficulty": "hard",
+   "category": "international-current-affairs",
+   "topic": "Ndiaye resignation",
+   "event_date": "2026-05-24",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://www.arabnews.pk/world/senegal-president-sacks-pm-sonko-dissolves-government-after-months-of-tensions-2644638",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-05-935",
+   "record_type": "mcq",
+   "question": "Provisional FY2025-26 growth for Pakistan's industry was estimated at:",
+   "options": [
+    "3.51 percent",
+    "2.89 percent",
+    "4.09 percent",
+    "4.65 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "Full-year provisional figures put industry at 3.51 percent, agriculture 2.89 and services 4.09. The correct answer is: 3.51 percent.",
+   "difficulty": "hard",
+   "category": "pakistan-economy",
+   "topic": "Industry FY26 provisional",
+   "event_date": "2026-05-31",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1999933",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-05-936",
+   "record_type": "mcq",
+   "question": "The Princess of Asturias Awards ceremony is held each October in which Spanish city?",
+   "options": [
+    "Madrid",
+    "Oviedo",
+    "Barcelona",
+    "Seville"
+   ],
+   "answer_index": 1,
+   "explanation": "Laureates receive their prizes, including a Joan Miro sculpture, in Oviedo. The correct answer is: Oviedo.",
+   "difficulty": "medium",
+   "category": "awards-and-honours",
+   "topic": "Asturias ceremony city",
+   "event_date": "2026-05-13",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://www.fpa.es/en/2026-princess-of-asturias-awards/",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-05-937",
+   "record_type": "mcq",
+   "question": "About how much did Pakistan expect under the IMF Resilience and Sustainability Facility, per the finance minister in May 2026?",
+   "options": [
+    "$80 million",
+    "$450 million",
+    "$200 million",
+    "$700 million"
+   ],
+   "answer_index": 2,
+   "explanation": "Aurangzeb expected roughly $200 million of RSF climate financing. The correct answer is: $200 million.",
+   "difficulty": "medium",
+   "category": "climate-and-environment",
+   "topic": "IMF RSF expectation",
+   "event_date": "2026-05-06",
+   "publication_date": "2026-12-16",
+   "month": 5,
+   "year": 2026,
+   "source_url": "https://profit.pakistantoday.com.pk/2026/05/07/pakistan-to-get-200-million-climate-financing-under-imf-resilience-and-sustainability-facility-says-finance-minister",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
   }
  ]
 }

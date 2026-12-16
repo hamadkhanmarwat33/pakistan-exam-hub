@@ -1,425 +1,545 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2026,
- "month": 2,
- "items": [
-  {
-   "id": "ca-2026-02-503",
-   "record_type": "article",
-   "headline": "Pakistan pledges $1 billion for artificial intelligence by 2030",
-   "summary": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals.",
-   "explanation": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals.\n\nInvestment pledge: $1 billion by 2030 1,000 fully funded AI PhD scholarships One million non-IT professionals to be trained Indus AI Week: 9-15 February 2026, Islamabad.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Investment pledge: $1 billion by 2030",
-    "1,000 fully funded AI PhD scholarships",
-    "One million non-IT professionals to be trained",
-    "Indus AI Week: 9-15 February 2026, Islamabad"
-   ],
-   "sections": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2026,
+  "month": 2,
+  "items": [
     {
-     "heading": "What happened",
-     "body": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals."
+      "id": "ca-2026-02-503",
+      "record_type": "article",
+      "headline": "Pakistan pledges $1 billion for artificial intelligence by 2030",
+      "summary": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals.",
+      "explanation": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals.\n\nInvestment pledge: $1 billion by 2030 1,000 fully funded AI PhD scholarships One million non-IT professionals to be trained Indus AI Week: 9-15 February 2026, Islamabad.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Investment pledge: $1 billion by 2030",
+        "1,000 fully funded AI PhD scholarships",
+        "One million non-IT professionals to be trained",
+        "Indus AI Week: 9-15 February 2026, Islamabad"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Prime Minister Shehbaz Sharif announced at Indus AI Week in Islamabad on 9 February 2026 that Pakistan would invest $1 billion in artificial intelligence by 2030. The plan included 1,000 fully funded AI PhD scholarships, AI curriculum in federally run schools and training for one million non-IT professionals."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Investment pledge: $1 billion by 2030 1,000 fully funded AI PhD scholarships One million non-IT professionals to be trained Indus AI Week: 9-15 February 2026, Islamabad"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "science-and-technology",
+      "subcategory": "Information Technology",
+      "topic": "Pakistan AI investment plan",
+      "topic_slug": "pakistan-ai-investment-plan",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-02-09",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://asianews.network/pakistan-to-invest-us1bil-in-artificial-intelligence-by-2030-announces-pm-shehbaz/",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://asianews.network/pakistan-to-invest-us1bil-in-artificial-intelligence-by-2030-announces-pm-shehbaz/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
     },
     {
-     "heading": "Key facts",
-     "body": "Investment pledge: $1 billion by 2030 1,000 fully funded AI PhD scholarships One million non-IT professionals to be trained Indus AI Week: 9-15 February 2026, Islamabad"
+      "id": "ca-2026-02-003",
+      "record_type": "article",
+      "headline": "BNP sweeps Bangladesh election as Tarique Rahman returns to power",
+      "explanation": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
+      "summary": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
+      "category": "international-current-affairs",
+      "subcategory": "South Asia",
+      "event_date": "2026-02-12",
+      "publication_date": "2026-02-12",
+      "month": 2,
+      "year": 2026,
+      "key_facts": [
+        "Election held 12 February 2026 for the 13th Jatiya Sangsad",
+        "BNP 209 seats alone, 212 with allies; Jamaat-e-Islami 68",
+        "Turnout about 59-60 percent of over 127 million voters",
+        "Tarique Rahman sworn in as prime minister on 17 February 2026",
+        "July Charter referendum passed alongside the election"
+      ],
+      "exam_relevance": "South Asia politics is a staple of CSS/PMS papers: seat counts, turnout, the referendum and the new prime minister all matter.",
+      "source_links": [
+        {
+          "title": "Source report",
+          "url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html"
+        }
+      ],
+      "source_url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "bangladesh-election-2026",
+      "topic": "bangladesh-election-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The National Citizen Party, formed by leaders of the 2024 student movement, won only six of the 30 seats it contested as part of the Jamaat-led alliance. Results for two Chattogram seats were withheld on court orders."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The result ended nearly two decades out of power for the BNP and gave it the numbers to amend the constitution, while Jamaat entered parliament as the main opposition for the first time."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Remember 209, 212, 68 and 17 February, and that the Awami League did not contest this election."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [
+        "Tarique Rahman"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
     },
     {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-    }
-   ],
-   "category": "science-and-technology",
-   "subcategory": "Information Technology",
-   "topic": "Pakistan AI investment plan",
-   "topic_slug": "pakistan-ai-investment-plan",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-02-09",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 2,
-   "year": 2026,
-   "source_url": "https://asianews.network/pakistan-to-invest-us1bil-in-artificial-intelligence-by-2030-announces-pm-shehbaz/",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://asianews.network/pakistan-to-invest-us1bil-in-artificial-intelligence-by-2030-announces-pm-shehbaz/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  },
-  {
-   "id": "ca-2026-02-003",
-   "record_type": "article",
-   "headline": "BNP sweeps Bangladesh election as Tarique Rahman returns to power",
-   "explanation": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
-   "summary": "Bangladesh voted on 12 February 2026 in its 13th parliamentary election, the first genuinely competitive poll since 2008 and the first since the 2024 uprising that toppled Sheikh Hasina. The Bangladesh Nationalist Party won 209 seats on its own and 212 with allies, a two-thirds majority, while Jamaat-e-Islami took 68 seats, its best result ever, to become the main opposition. BNP chairman Tarique Rahman, back from years of exile in London, was sworn in as prime minister on 17 February. Voters also backed the July Charter reform proposals in a referendum held the same day.",
-   "category": "international-current-affairs",
-   "subcategory": "South Asia",
-   "event_date": "2026-02-12",
-   "publication_date": "2026-02-12",
-   "month": 2,
-   "year": 2026,
-   "key_facts": [
-    "Election held 12 February 2026 for the 13th Jatiya Sangsad",
-    "BNP 209 seats alone, 212 with allies; Jamaat-e-Islami 68",
-    "Turnout about 59-60 percent of over 127 million voters",
-    "Tarique Rahman sworn in as prime minister on 17 February 2026",
-    "July Charter referendum passed alongside the election"
-   ],
-   "exam_relevance": "South Asia politics is a staple of CSS/PMS papers: seat counts, turnout, the referendum and the new prime minister all matter.",
-   "source_links": [
-    {
-     "title": "Source report",
-     "url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html"
-    }
-   ],
-   "source_url": "https://english.news.cn/asiapacific/20260213/6da2227c66724922ae029b6647e62851/c.html",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "bangladesh-election-2026",
-   "topic": "bangladesh-election-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The National Citizen Party, formed by leaders of the 2024 student movement, won only six of the 30 seats it contested as part of the Jamaat-led alliance. Results for two Chattogram seats were withheld on court orders."
+      "id": "ca-2026-02-001",
+      "record_type": "article",
+      "headline": "Arif Habib consortium moves to buy the remaining 25 percent of PIA for about Rs45 billion",
+      "explanation": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
+      "summary": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
+      "category": "pakistan-economy",
+      "subcategory": "Privatisation",
+      "event_date": "2026-02-15",
+      "publication_date": "2026-02-15",
+      "month": 2,
+      "year": 2026,
+      "key_facts": [
+        "Consortium announced intent in February 2026 to acquire the remaining 25% for about Rs45 billion",
+        "75% stake bought in December 2025 for Rs135 billion; nearest rival bid was Rs134 billion",
+        "Consortium: Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, City School, AKD Group",
+        "About Rs125 billion fresh equity planned; total private investment about Rs180 billion",
+        "Share purchase agreement signed 29 January 2026; management control transfer expected by 25 May 2026"
+      ],
+      "exam_relevance": "A landmark privatisation: figures, bidders and dates are all standard exam fare.",
+      "source_links": [
+        {
+          "title": "Dawn report, 15 February 2026",
+          "url": "https://www.dawn.com/news/1973316"
+        }
+      ],
+      "source_url": "https://www.dawn.com/news/1973316",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "pia-privatisation-2026",
+      "topic": "pia-privatisation-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "After winning 75 percent of PIA in December 2025, the Arif Habib-led consortium used the call option in its share purchase and subscription agreement to signal it would take the last quarter of the airline as well. The government gave it a 90-day window to complete the purchase, and a change of sponsors was scheduled for late April or early May 2026."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "PIA had lost money for decades and survived on state support, so a full private takeover was the most far-reaching privatisation in Pakistan's recent history. The buyers promised fleet growth and a commercial reset, with the airline aiming to raise its fleet from about 21 working aircraft towards 50 by September 2026."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Pair the numbers: 75 percent for Rs135 billion in December 2025, then 25 percent for about Rs45 billion, with Rs125 billion of fresh equity on top."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
     },
     {
-     "heading": "Why it matters",
-     "body": "The result ended nearly two decades out of power for the BNP and gave it the numbers to amend the constitution, while Jamaat entered parliament as the main opposition for the first time."
+      "id": "ca-2026-02-501",
+      "record_type": "article",
+      "headline": "Board of Peace holds inaugural meeting in Washington as Pakistan urges end to Gaza ceasefire violations",
+      "summary": "The US-led Board of Peace met for the first time in Washington on 19 February 2026, with participating countries pledging $7 billion for Gaza reconstruction and the United States announcing a further $10 billion contribution. Prime Minister Shehbaz Sharif called for ceasefire violations to end and for a credible path to Palestinian self-determination.",
+      "explanation": "Pakistan attended as a member of the new body while stressing Palestinian control over their land and future, in line with UN Security Council resolutions.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "President Donald Trump chaired the inaugural session at the Donald J. Trump Institute of Peace. He announced $7 billion in initial pledges from participating countries, a $10 billion US contribution, $2 billion from the United Nations for humanitarian assistance and a FIFA effort to raise $75 million for football projects in Gaza. Prime Minister Shehbaz Sharif told the meeting that ending ceasefire violations was essential to preserve life and advance reconstruction."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The meeting tested whether the Board of Peace could move from pledges to reconstruction and a stabilisation force in Gaza. For Pakistan, participation placed it inside a US-led diplomatic initiative while it continued to call publicly for an independent, sovereign and contiguous Palestinian state."
+        }
+      ],
+      "key_facts": [
+        "The inaugural Board of Peace meeting was held in Washington on 19 February 2026.",
+        "Participating countries pledged $7 billion towards Gaza reconstruction.",
+        "The United States announced a $10 billion contribution to the board.",
+        "Shehbaz Sharif called for an end to Gaza ceasefire violations and a credible pathway to Palestinian self-determination."
+      ],
+      "exam_relevance": "The meeting is important for questions on Pakistan's foreign policy, Gaza diplomacy and new multilateral peace mechanisms.",
+      "category": "summits-and-conferences",
+      "subcategory": "International Summits",
+      "topic": "Board of Peace inaugural meeting",
+      "event_date": "2026-02-19",
+      "publication_date": "2026-02-19",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/",
+      "source_links": [
+        {
+          "title": "At Board of Peace meeting, Pakistan PM urges end to Gaza ceasefire violations",
+          "url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/"
+        },
+        {
+          "title": "PM Shehbaz arrives in Washington for inaugural Gaza Board of Peace Summit",
+          "url": "https://minutemirror.com.pk/pm-shehbaz-arrives-in-washington-for-inaugural-gaza-board-of-peace-summit-508095/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Shehbaz Sharif",
+        "Donald Trump"
+      ]
     },
     {
-     "heading": "Exam angle",
-     "body": "Remember 209, 212, 68 and 17 February, and that the Awami League did not contest this election."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [
-    "Tarique Rahman"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  },
-  {
-   "id": "ca-2026-02-001",
-   "record_type": "article",
-   "headline": "Arif Habib consortium moves to buy the remaining 25 percent of PIA for about Rs45 billion",
-   "explanation": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
-   "summary": "In February 2026 the consortium led by Arif Habib Corporation told the government it intended to buy the remaining 25 percent stake in Pakistan International Airlines for about Rs45 billion, a step that would leave the national carrier fully in private hands. The group had already bought a 75 percent stake for Rs135 billion in December 2025, beating the Lucky consortium's Rs134 billion. The consortium - Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, the City School and AKD Group - planned to put about Rs125 billion of fresh equity into the airline for fleet expansion and better service, taking total private investment in the deal to about Rs180 billion.",
-   "category": "pakistan-economy",
-   "subcategory": "Privatisation",
-   "event_date": "2026-02-15",
-   "publication_date": "2026-02-15",
-   "month": 2,
-   "year": 2026,
-   "key_facts": [
-    "Consortium announced intent in February 2026 to acquire the remaining 25% for about Rs45 billion",
-    "75% stake bought in December 2025 for Rs135 billion; nearest rival bid was Rs134 billion",
-    "Consortium: Arif Habib Corporation, Fatima Fertilizer, Fauji Fertilizer, Lake City, City School, AKD Group",
-    "About Rs125 billion fresh equity planned; total private investment about Rs180 billion",
-    "Share purchase agreement signed 29 January 2026; management control transfer expected by 25 May 2026"
-   ],
-   "exam_relevance": "A landmark privatisation: figures, bidders and dates are all standard exam fare.",
-   "source_links": [
-    {
-     "title": "Dawn report, 15 February 2026",
-     "url": "https://www.dawn.com/news/1973316"
-    }
-   ],
-   "source_url": "https://www.dawn.com/news/1973316",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "pia-privatisation-2026",
-   "topic": "pia-privatisation-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "After winning 75 percent of PIA in December 2025, the Arif Habib-led consortium used the call option in its share purchase and subscription agreement to signal it would take the last quarter of the airline as well. The government gave it a 90-day window to complete the purchase, and a change of sponsors was scheduled for late April or early May 2026."
+      "id": "ca-2026-02-502",
+      "record_type": "article",
+      "headline": "Pakistan strikes targets in Afghanistan as UNAMA reports civilian casualties",
+      "summary": "Pakistan carried out overnight airstrikes inside Afghanistan late on 21 February 2026, saying it had hit seven militant camps and hideouts in response to suicide bombings in Pakistan. The UN Assistance Mission in Afghanistan reported credible accounts of at least 13 civilians killed and seven injured in Nangarhar, while Afghan officials gave a higher civilian toll and Pakistan said more than 80 militants were killed.",
+      "explanation": "The disputed casualty figures and competing accounts of the targets marked a sharp escalation in Pakistan-Afghanistan tensions days before wider fighting later in February.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Pakistan said intelligence-based strikes targeted camps linked to the Tehreek-i-Taliban Pakistan and an Islamic State affiliate along the border region. UNAMA said strikes in Behsud and Khogyani districts of Nangarhar killed at least 13 civilians and injured seven, and that strikes in Barmal and Urgun districts of Paktika damaged a madrassa, a mosque and a vacant house. Taliban officials said homes were hit and at least 18 people were killed."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The strikes showed how attacks inside Pakistan, including in Islamabad, Bajaur and Bannu, were driving cross-border military action. The differing casualty claims also underlined the difficulty of verifying events in border districts and the risk of further escalation between Islamabad and Kabul."
+        }
+      ],
+      "key_facts": [
+        "Pakistani airstrikes took place late on 21 February and into 22 February 2026.",
+        "Islamabad said seven militant camps and hideouts were targeted.",
+        "UNAMA reported at least 13 civilians killed and seven injured in Nangarhar.",
+        "Afghan officials reported at least 18 deaths, while a Pakistani security source claimed more than 80 militants were killed."
+      ],
+      "exam_relevance": "The episode is central to Pakistan-Afghanistan relations, counterterrorism policy and civilian-protection questions in current affairs.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Defence and Security",
+      "topic": "Pakistan airstrikes in Afghanistan February 2026",
+      "event_date": "2026-02-21",
+      "publication_date": "2026-02-23",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf",
+      "source_links": [
+        {
+          "title": "UNAMA statement on civilian casualties",
+          "url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf"
+        },
+        {
+          "title": "Pakistan air strikes kill 18 in Afghanistan",
+          "url": "https://www.thedailystar.net/news/asia/news/militant-targets-pakistan-air-strikes-kill-18-afghanistan-4112621"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
     },
     {
-     "heading": "Why it matters",
-     "body": "PIA had lost money for decades and survived on state support, so a full private takeover was the most far-reaching privatisation in Pakistan's recent history. The buyers promised fleet growth and a commercial reset, with the airline aiming to raise its fleet from about 21 working aircraft towards 50 by September 2026."
+      "id": "ca-2026-02-504",
+      "record_type": "article",
+      "headline": "Klaebo wins six golds at one Winter Olympics in historic sweep",
+      "summary": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall.",
+      "explanation": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall.\n\nSix golds at Milano Cortina 2026 Career Winter Olympic golds: 11 Broke Eric Heiden's five-gold single-Games record from 1980.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Six golds at Milano Cortina 2026",
+        "Career Winter Olympic golds: 11",
+        "Broke Eric Heiden's five-gold single-Games record from 1980"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Six golds at Milano Cortina 2026 Career Winter Olympic golds: 11 Broke Eric Heiden's five-gold single-Games record from 1980"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Olympics",
+      "topic": "Klaebo Winter Olympics record",
+      "topic_slug": "klaebo-winter-olympics-record",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-02-21",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://www.olympics.com/en/news/winter-olympics-cross-country-skiing-men-norway-johannes-hosflot-klaebo-six-golds-no-limits",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.olympics.com/en/news/winter-olympics-cross-country-skiing-men-norway-johannes-hosflot-klaebo-six-golds-no-limits"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
     },
     {
-     "heading": "Exam angle",
-     "body": "Pair the numbers: 75 percent for Rs135 billion in December 2025, then 25 percent for about Rs45 billion, with Rs125 billion of fresh equity on top."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-02-501",
-   "record_type": "article",
-   "headline": "Board of Peace holds inaugural meeting in Washington as Pakistan urges end to Gaza ceasefire violations",
-   "summary": "The US-led Board of Peace met for the first time in Washington on 19 February 2026, with participating countries pledging $7 billion for Gaza reconstruction and the United States announcing a further $10 billion contribution. Prime Minister Shehbaz Sharif called for ceasefire violations to end and for a credible path to Palestinian self-determination.",
-   "explanation": "Pakistan attended as a member of the new body while stressing Palestinian control over their land and future, in line with UN Security Council resolutions.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "President Donald Trump chaired the inaugural session at the Donald J. Trump Institute of Peace. He announced $7 billion in initial pledges from participating countries, a $10 billion US contribution, $2 billion from the United Nations for humanitarian assistance and a FIFA effort to raise $75 million for football projects in Gaza. Prime Minister Shehbaz Sharif told the meeting that ending ceasefire violations was essential to preserve life and advance reconstruction."
+      "id": "ca-2026-02-002",
+      "record_type": "article",
+      "headline": "IMF staff mission arrives in Pakistan for the third review of the $7 billion Extended Fund Facility",
+      "explanation": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
+      "summary": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
+      "category": "pakistan-economy",
+      "subcategory": "IMF Programme",
+      "event_date": "2026-02-25",
+      "publication_date": "2026-02-25",
+      "month": 2,
+      "year": 2026,
+      "key_facts": [
+        "IMF mission 25 February to 11 March 2026, led by Iva Petrova",
+        "Third review of the 37-month, $7 billion EFF; second review of the RSF",
+        "Talks began in Karachi with the State Bank, then moved to Islamabad",
+        "IMF: primary fiscal surplus of 1.3% of GDP; first current account surplus in 14 years in FY2025",
+        "Pakistan had missed the IMF revenue target by about Rs336 billion",
+        "Successful completion would unlock about $1 billion under the EFF and about $200 million under the RSF"
+      ],
+      "exam_relevance": "The EFF review cycle is a recurring exam theme; know the review number, the mission dates and the amounts at stake.",
+      "source_links": [
+        {
+          "title": "Arab News report on IMF mission",
+          "url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743"
+        }
+      ],
+      "source_url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "imf-third-review-2026",
+      "topic": "imf-third-review-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The IMF team arrived to check Pakistan's performance up to end-December 2025 against the programme's targets. The agenda covered tax collection, energy-sector reform, privatisation, governance and anti-corruption measures, including transparency in appointments to key institutions. The talks also opened discussion of the 2026-27 budget."
+        },
+        {
+          "heading": "What the IMF said beforehand",
+          "body": "At her 19-20 February briefing, Julie Kozack said the programme had helped steady the economy, with inflation contained and a primary surplus of 1.3 percent of GDP in line with targets. She also confirmed the governance and corruption diagnostic report had been published, and that the mission would test whether Pakistan stayed on track."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "The EFF is a 37-month, $7 billion arrangement approved on 25 September 2024. This was its third review; the RSF review running alongside it was the second. The prize was roughly $1 billion plus about $200 million."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
     },
     {
-     "heading": "Why it matters",
-     "body": "The meeting tested whether the Board of Peace could move from pledges to reconstruction and a stabilisation force in Gaza. For Pakistan, participation placed it inside a US-led diplomatic initiative while it continued to call publicly for an independent, sovereign and contiguous Palestinian state."
-    }
-   ],
-   "key_facts": [
-    "The inaugural Board of Peace meeting was held in Washington on 19 February 2026.",
-    "Participating countries pledged $7 billion towards Gaza reconstruction.",
-    "The United States announced a $10 billion contribution to the board.",
-    "Shehbaz Sharif called for an end to Gaza ceasefire violations and a credible pathway to Palestinian self-determination."
-   ],
-   "exam_relevance": "The meeting is important for questions on Pakistan's foreign policy, Gaza diplomacy and new multilateral peace mechanisms.",
-   "category": "summits-and-conferences",
-   "subcategory": "International Summits",
-   "topic": "Board of Peace inaugural meeting",
-   "event_date": "2026-02-19",
-   "publication_date": "2026-02-19",
-   "month": 2,
-   "year": 2026,
-   "source_url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/",
-   "source_links": [
-    {
-     "title": "At Board of Peace meeting, Pakistan PM urges end to Gaza ceasefire violations",
-     "url": "https://wenewsenglish.com/at-board-of-peace-meeting-pakistan-pm-urges-end-to-gaza-ceasefire-violations/"
+      "id": "ca-2026-02-004",
+      "record_type": "article",
+      "headline": "Pakistan declares open war on Afghan Taliban and launches Operation Ghazab Lil Haq",
+      "explanation": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
+      "summary": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Security",
+      "event_date": "2026-02-27",
+      "publication_date": "2026-02-27",
+      "month": 2,
+      "year": 2026,
+      "key_facts": [
+        "Afghan attacks on border posts on the night of 26 February 2026",
+        "Pakistani airstrikes on Kabul, Kandahar and Paktia on 27 February",
+        "Operation named Ghazab Lil Haq",
+        "Khawaja Asif declared 'open war' with Afghanistan",
+        "Casualty claims by both sides conflicted and were not independently verified"
+      ],
+      "exam_relevance": "Pakistan-Afghanistan relations and the Durand Line are recurring exam themes; the operation name and dates are key facts.",
+      "source_links": [
+        {
+          "title": "Source report",
+          "url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true"
+        }
+      ],
+      "source_url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "operation-ghazab-lil-haq",
+      "topic": "operation-ghazab-lil-haq",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Pakistan said the operation answered unprovoked aggression; the Taliban said their attacks retaliated for the 22 February Pakistani strikes on alleged militant hideouts in the border areas."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "It was the most sustained cross-border conflict since the Taliban returned to power in 2021, and it pushed the 2,611 km Durand Line dispute back to the centre of regional politics."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Pair Ghazab Lil Haq with 27 February 2026 and Khawaja Asif's 'open war' statement; treat casualty numbers as claims, not settled facts."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [
+        "Khawaja Asif"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
     },
     {
-     "title": "PM Shehbaz arrives in Washington for inaugural Gaza Board of Peace Summit",
-     "url": "https://minutemirror.com.pk/pm-shehbaz-arrives-in-washington-for-inaugural-gaza-board-of-peace-summit-508095/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Shehbaz Sharif",
-    "Donald Trump"
-   ]
-  },
-  {
-   "id": "ca-2026-02-502",
-   "record_type": "article",
-   "headline": "Pakistan strikes targets in Afghanistan as UNAMA reports civilian casualties",
-   "summary": "Pakistan carried out overnight airstrikes inside Afghanistan late on 21 February 2026, saying it had hit seven militant camps and hideouts in response to suicide bombings in Pakistan. The UN Assistance Mission in Afghanistan reported credible accounts of at least 13 civilians killed and seven injured in Nangarhar, while Afghan officials gave a higher civilian toll and Pakistan said more than 80 militants were killed.",
-   "explanation": "The disputed casualty figures and competing accounts of the targets marked a sharp escalation in Pakistan-Afghanistan tensions days before wider fighting later in February.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Pakistan said intelligence-based strikes targeted camps linked to the Tehreek-i-Taliban Pakistan and an Islamic State affiliate along the border region. UNAMA said strikes in Behsud and Khogyani districts of Nangarhar killed at least 13 civilians and injured seven, and that strikes in Barmal and Urgun districts of Paktika damaged a madrassa, a mosque and a vacant house. Taliban officials said homes were hit and at least 18 people were killed."
+      "id": "ca-2026-02-505",
+      "record_type": "article",
+      "headline": "Alcaraz beats Djokovic to become youngest man to complete the career Grand Slam",
+      "summary": "Carlos Alcaraz defeated Novak Djokovic 2-6, 6-2, 6-3, 7-5 in the Australian Open final on 1 February 2026 to complete the career Grand Slam at 22 years and 272 days, breaking Don Budge's record from 1938. It was Alcaraz's seventh major title and Djokovic's first loss in 11 Melbourne finals.",
+      "explanation": "Carlos Alcaraz defeated Novak Djokovic 2-6, 6-2, 6-3, 7-5 in the Australian Open final on 1 February 2026 to complete the career Grand Slam at 22 years and 272 days, breaking Don Budge's record from 1938. It was Alcaraz's seventh major title and Djokovic's first loss in 11 Melbourne finals.\n\nFinal played 1 February 2026 in Melbourne Alcaraz won 2-6, 6-2, 6-3, 7-5 Youngest man to complete career Grand Slam, aged 22 years 272 days Broke Don Budge's record held since 1938 Djokovic's first defeat in 11 Australian Open finals\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Final played 1 February 2026 in Melbourne",
+        "Alcaraz won 2-6, 6-2, 6-3, 7-5",
+        "Youngest man to complete career Grand Slam, aged 22 years 272 days",
+        "Broke Don Budge's record held since 1938",
+        "Djokovic's first defeat in 11 Australian Open finals"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Djokovic, chasing a 25th Grand Slam title, took the opening set before Alcaraz seized control of the rallies and closed out the fourth set 7-5. The win gave the Spaniard the one major trophy he had not previously lifted."
+        },
+        {
+          "heading": "The record",
+          "body": "By collecting all four major titles at 22, Alcaraz became the youngest man in history to complete the career Grand Slam, undercutting the mark Don Budge set in 1938."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The final symbolised a changing of the guard in men's tennis, with the 38-year-old Djokovic denied a record-extending title by the sport's leading young champion."
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Tennis",
+      "topic": "Alcaraz career Grand Slam",
+      "topic_slug": "alcaraz-career-grand-slam",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-02-01",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Carlos Alcaraz",
+        "Novak Djokovic"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original record based on the cited source and corroborating reports of the same development."
     },
     {
-     "heading": "Why it matters",
-     "body": "The strikes showed how attacks inside Pakistan, including in Islamabad, Bajaur and Bannu, were driving cross-border military action. The differing casualty claims also underlined the difficulty of verifying events in border districts and the risk of further escalation between Islamabad and Kabul."
+      "id": "ca-2026-02-506",
+      "record_type": "article",
+      "headline": "Knight's record goal crowns American hockey double at Milano Cortina",
+      "summary": "Hilary Knight scored a record 15th Olympic goal and 33rd point as the United States beat Canada 2-1 in overtime in the women's ice hockey final on 19 February 2026. With the men also taking gold, the US became the first country to win both hockey titles at one Winter Olympics, finishing with a record 12 golds and 33 medals.",
+      "explanation": "Hilary Knight scored a record 15th Olympic goal and 33rd point as the United States beat Canada 2-1 in overtime in the women's ice hockey final on 19 February 2026. With the men also taking gold, the US became the first country to win both hockey titles at one Winter Olympics, finishing with a record 12 golds and 33 medals.\n\nWomen's final 19 February 2026: USA 2-1 Canada in overtime Hilary Knight record 15th Olympic goal and 33rd point First country to win men's and women's hockey gold at one Games USA record 12 gold medals and 33 medals overall Norway topped the table with a record 18 golds\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Women's final 19 February 2026: USA 2-1 Canada in overtime",
+        "Hilary Knight record 15th Olympic goal and 33rd point",
+        "First country to win men's and women's hockey gold at one Games",
+        "USA record 12 gold medals and 33 medals overall",
+        "Norway topped the table with a record 18 golds"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Knight's late equaliser forced overtime before Megan Keller settled the final 2-1. It was Knight's second gold medal at her fifth Olympic Games."
+        },
+        {
+          "heading": "The double",
+          "body": "The American men completed the sweep days later, giving the United States both hockey crowns at a single Winter Games for the first time in history."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Hockey golds headlined a record American Winter Olympics of 12 golds and 33 medals, even as Norway topped the table with a record 18 golds."
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Olympics",
+      "topic": "USA hockey double gold Milano Cortina",
+      "topic_slug": "usa-hockey-double-gold-milano-cortina",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-02-19",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 2,
+      "year": 2026,
+      "source_url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-ice-hockey-women-usa-hilary-knight-goal-record-gold-medal",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-ice-hockey-women-usa-hilary-knight-goal-record-gold-medal"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-2026-usa-defeat-canada-2-1-overtime-win-womens-ice-hockey-gold"
+        },
+        {
+          "title": "Source",
+          "url": "https://duquesneduke.org/u-s-hockey-tops-the-world-as-olympics-close/sports/"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Hilary Knight",
+        "Megan Keller"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original record based on the official source cited."
     }
-   ],
-   "key_facts": [
-    "Pakistani airstrikes took place late on 21 February and into 22 February 2026.",
-    "Islamabad said seven militant camps and hideouts were targeted.",
-    "UNAMA reported at least 13 civilians killed and seven injured in Nangarhar.",
-    "Afghan officials reported at least 18 deaths, while a Pakistani security source claimed more than 80 militants were killed."
-   ],
-   "exam_relevance": "The episode is central to Pakistan-Afghanistan relations, counterterrorism policy and civilian-protection questions in current affairs.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Defence and Security",
-   "topic": "Pakistan airstrikes in Afghanistan February 2026",
-   "event_date": "2026-02-21",
-   "publication_date": "2026-02-23",
-   "month": 2,
-   "year": 2026,
-   "source_url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf",
-   "source_links": [
-    {
-     "title": "UNAMA statement on civilian casualties",
-     "url": "https://unama.unmissions.org/sites/default/files/2026-02/23_february_2026_-_unama_statement_on_civilian_casualties_english.pdf"
-    },
-    {
-     "title": "Pakistan air strikes kill 18 in Afghanistan",
-     "url": "https://www.thedailystar.net/news/asia/news/militant-targets-pakistan-air-strikes-kill-18-afghanistan-4112621"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2026-02-504",
-   "record_type": "article",
-   "headline": "Klaebo wins six golds at one Winter Olympics in historic sweep",
-   "summary": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall.",
-   "explanation": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall.\n\nSix golds at Milano Cortina 2026 Career Winter Olympic golds: 11 Broke Eric Heiden's five-gold single-Games record from 1980.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Six golds at Milano Cortina 2026",
-    "Career Winter Olympic golds: 11",
-    "Broke Eric Heiden's five-gold single-Games record from 1980"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Norway's Johannes Hoesflot Klaebo swept all six men's cross-country skiing events at Milano Cortina 2026, becoming the first athlete to win six gold medals at a single Winter Olympics. His career tally reached 11 Winter Olympic golds, second only to Michael Phelps overall."
-    },
-    {
-     "heading": "Key facts",
-     "body": "Six golds at Milano Cortina 2026 Career Winter Olympic golds: 11 Broke Eric Heiden's five-gold single-Games record from 1980"
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-    }
-   ],
-   "category": "sports-current-affairs",
-   "subcategory": "Olympics",
-   "topic": "Klaebo Winter Olympics record",
-   "topic_slug": "klaebo-winter-olympics-record",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-02-21",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 2,
-   "year": 2026,
-   "source_url": "https://www.olympics.com/en/news/winter-olympics-cross-country-skiing-men-norway-johannes-hosflot-klaebo-six-golds-no-limits",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.olympics.com/en/news/winter-olympics-cross-country-skiing-men-norway-johannes-hosflot-klaebo-six-golds-no-limits"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  },
-  {
-   "id": "ca-2026-02-002",
-   "record_type": "article",
-   "headline": "IMF staff mission arrives in Pakistan for the third review of the $7 billion Extended Fund Facility",
-   "explanation": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
-   "summary": "An IMF staff mission led by Iva Petrova reached Pakistan on 25 February 2026 to hold the third review of the 37-month Extended Fund Facility and the second review of the Resilience and Sustainability Facility, with talks running to 11 March. The mission began in Karachi with the State Bank of Pakistan before moving to Islamabad. Days earlier, IMF communications director Julie Kozack had said Pakistan's policy efforts under the facility had helped stabilise the economy and rebuild confidence, pointing to a primary fiscal surplus of 1.3 percent of GDP and Pakistan's first current account surplus in 14 years in fiscal year 2025. The review also covered a revenue shortfall of about Rs336 billion against the IMF target.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF Programme",
-   "event_date": "2026-02-25",
-   "publication_date": "2026-02-25",
-   "month": 2,
-   "year": 2026,
-   "key_facts": [
-    "IMF mission 25 February to 11 March 2026, led by Iva Petrova",
-    "Third review of the 37-month, $7 billion EFF; second review of the RSF",
-    "Talks began in Karachi with the State Bank, then moved to Islamabad",
-    "IMF: primary fiscal surplus of 1.3% of GDP; first current account surplus in 14 years in FY2025",
-    "Pakistan had missed the IMF revenue target by about Rs336 billion",
-    "Successful completion would unlock about $1 billion under the EFF and about $200 million under the RSF"
-   ],
-   "exam_relevance": "The EFF review cycle is a recurring exam theme; know the review number, the mission dates and the amounts at stake.",
-   "source_links": [
-    {
-     "title": "Arab News report on IMF mission",
-     "url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743"
-    }
-   ],
-   "source_url": "https://www.arabnews.pk/pakistan/imf-staff-to-visit-pakistan-feb-25-for-key-loan-reviews-as-reforms-stabilize-economy-2633743",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "imf-third-review-2026",
-   "topic": "imf-third-review-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The IMF team arrived to check Pakistan's performance up to end-December 2025 against the programme's targets. The agenda covered tax collection, energy-sector reform, privatisation, governance and anti-corruption measures, including transparency in appointments to key institutions. The talks also opened discussion of the 2026-27 budget."
-    },
-    {
-     "heading": "What the IMF said beforehand",
-     "body": "At her 19-20 February briefing, Julie Kozack said the programme had helped steady the economy, with inflation contained and a primary surplus of 1.3 percent of GDP in line with targets. She also confirmed the governance and corruption diagnostic report had been published, and that the mission would test whether Pakistan stayed on track."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "The EFF is a 37-month, $7 billion arrangement approved on 25 September 2024. This was its third review; the RSF review running alongside it was the second. The prize was roughly $1 billion plus about $200 million."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-02-004",
-   "record_type": "article",
-   "headline": "Pakistan declares open war on Afghan Taliban and launches Operation Ghazab Lil Haq",
-   "explanation": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
-   "summary": "After Afghan Taliban forces attacked Pakistani border posts on the night of 26 February 2026, Pakistan struck targets in Kabul, Kandahar and Paktia early on 27 February under Operation Ghazab Lil Haq. Defence Minister Khawaja Asif declared that the two neighbours were in a state of 'open war' and that Pakistan's patience had run out. Islamabad said hundreds of Taliban fighters were killed, while Kabul claimed heavy Pakistani losses; both sides rejected each other's figures. The fighting followed Pakistani airstrikes on militant camps in Afghanistan on 22 February and years of tension over cross-border militancy.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Security",
-   "event_date": "2026-02-27",
-   "publication_date": "2026-02-27",
-   "month": 2,
-   "year": 2026,
-   "key_facts": [
-    "Afghan attacks on border posts on the night of 26 February 2026",
-    "Pakistani airstrikes on Kabul, Kandahar and Paktia on 27 February",
-    "Operation named Ghazab Lil Haq",
-    "Khawaja Asif declared 'open war' with Afghanistan",
-    "Casualty claims by both sides conflicted and were not independently verified"
-   ],
-   "exam_relevance": "Pakistan-Afghanistan relations and the Durand Line are recurring exam themes; the operation name and dates are key facts.",
-   "source_links": [
-    {
-     "title": "Source report",
-     "url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true"
-    }
-   ],
-   "source_url": "https://www.rediff.com/news/report/pakistan-bombs-kabul-kandahar-over-130-killed/20260227.htm?print=true",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "operation-ghazab-lil-haq",
-   "topic": "operation-ghazab-lil-haq",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Pakistan said the operation answered unprovoked aggression; the Taliban said their attacks retaliated for the 22 February Pakistani strikes on alleged militant hideouts in the border areas."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "It was the most sustained cross-border conflict since the Taliban returned to power in 2021, and it pushed the 2,611 km Durand Line dispute back to the centre of regional politics."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Pair Ghazab Lil Haq with 27 February 2026 and Khawaja Asif's 'open war' statement; treat casualty numbers as claims, not settled facts."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [
-    "Khawaja Asif"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  }
- ]
+  ]
 }

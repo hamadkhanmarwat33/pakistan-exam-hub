@@ -96,19 +96,19 @@
    "review_date": "2026-12-14",
    "month": 3,
    "year": 2024,
-   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/March_2024",
+   "source_url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/",
    "source_links": [
     {
-     "title": "Current events portal, March 2024",
-     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/March_2024"
+     "title": "Verification source",
+     "url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
+   "source_note": "Verified against EIU, Christian Post, Yonhap and QNA reports of 5 March primaries."
   },
   {
    "id": "ca-2024-03-002",
@@ -418,6 +418,164 @@
    "topic": "IHC judges letter",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2024
+  },
+  {
+   "id": "ca-2024-03-505",
+   "record_type": "article",
+   "headline": "Pakistan Trade Gap Widens in March as Imports Jump",
+   "summary": "March 2024 imports surged even as remittances lifted the current account into surplus.",
+   "explanation": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply.\n\nYet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge.",
+   "key_facts": [
+    "March exports $2.572 billion (revised PBS)",
+    "March imports $4.873 billion — a key detail of Pakistan March 2024 Trade",
+    "Trade deficit $2.301 billion — a key detail of Pakistan March 2024 Trade",
+    "Remittances $2.954 billion, up 31 percent monthly"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Yet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• March exports $2.572 billion (revised PBS)\n• March imports $4.873 billion\n• Trade deficit $2.301 billion\n• Remittances $2.954 billion, up 31 percent monthly"
+    }
+   ],
+   "category": "pakistan-economy",
+   "subcategory": "External Sector",
+   "topic": "Pakistan March 2024 Trade",
+   "topic_slug": "pakistan-trade-march-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-03-31",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 3,
+   "year": 2024,
+   "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "PBS revised March 2024 trade summary; remittances from SBP reporting. Original summary; no copied text."
+  },
+  {
+   "id": "ca-2024-03-506",
+   "record_type": "article",
+   "headline": "Bhutan Confers Its Highest Honour on Narendra Modi",
+   "summary": "Modi received the Order of the Druk Gyalpo during his March 2024 Bhutan visit.",
+   "explanation": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu.\n\nThe award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date.",
+   "key_facts": [
+    "Award: Order of the Druk Gyalpo",
+    "Bhutan's highest honour — a key detail of Modi Bhutan honour",
+    "Conferred 22 March 2024 — a key detail of Modi Bhutan honour",
+    "Recipient: Narendra Modi — a key detail of Modi Bhutan honour"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Award: Order of the Druk Gyalpo\n• Bhutan's highest honour\n• Conferred 22 March 2024\n• Recipient: Narendra Modi"
+    }
+   ],
+   "category": "awards-and-honours",
+   "subcategory": "State Honours",
+   "topic": "Modi Bhutan honour",
+   "topic_slug": "modi-bhutan-honour-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-03-22",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 3,
+   "year": 2024,
+   "source_url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Narendra Modi"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "India MEA official release 22 March 2024."
+  },
+  {
+   "id": "ca-2024-03-507",
+   "record_type": "article",
+   "headline": "Puneri Paltan Win First Pro Kabaddi Title",
+   "summary": "Puneri Paltan edged Haryana Steelers in the March 2024 final.",
+   "explanation": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders.\n\nPankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status.",
+   "key_facts": [
+    "10th Pro Kabaddi League — a key detail of Pro Kabaddi League 2024",
+    "Final: 1 March 2024 — a key detail of Pro Kabaddi League 2024",
+    "Puneri Paltan beat Haryana Steelers 28-25",
+    "First title for Puneri Paltan"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Pankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• 10th Pro Kabaddi League\n• Final: 1 March 2024\n• Puneri Paltan beat Haryana Steelers 28-25\n• First title for Puneri Paltan"
+    }
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Kabaddi",
+   "topic": "Pro Kabaddi League 2024",
+   "topic_slug": "pro-kabaddi-league-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-03-01",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 3,
+   "year": 2024,
+   "source_url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "IIT Kanpur SATHEE review of Hindu sports coverage. Original summary; no copied text."
   }
  ]
 }

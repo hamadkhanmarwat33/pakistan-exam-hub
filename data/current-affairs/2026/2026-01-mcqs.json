@@ -49,11 +49,11 @@
    "publication_date": "2026-12-14",
    "month": 1,
    "year": 2026,
-   "source_url": "https://www.dawn.com/latest-news/2026-01-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1964488",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn and Express Tribune both reported Tahir Ashrafi appointed coordinator for religious harmony and diaspora in Muslim countries on 1 Jan 2026."
   },
   {
    "id": "ca-mcq-2026-01-920",
@@ -73,11 +73,11 @@
    "publication_date": "2026-12-14",
    "month": 1,
    "year": 2026,
-   "source_url": "https://www.dawn.com/latest-news/2026-01-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1964378",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn reported Pakistan Financial Inclusion Index score of 58.1 for 2024 at its launch around 31 Dec 2025-1 Jan 2026."
   },
   {
    "id": "ca-mcq-2026-01-921",
@@ -97,11 +97,11 @@
    "publication_date": "2026-12-14",
    "month": 1,
    "year": 2026,
-   "source_url": "https://www.dawn.com/latest-news/2026-01-01",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1964481",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn reported PBS Household Integrated Economic Survey finding that 70 percent of homes had internet access."
   },
   {
    "id": "ca-mcq-2026-01-902",
@@ -858,10 +858,10 @@
    "publication_date": "2026-01-22",
    "month": 1,
    "year": 2026,
-   "source_url": "https://wenewsenglish.com/widespread-snow-rain-intensify-cold-wave-across-pakistan/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://english.aaj.tv/news/amp/330450534",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Verified 2026-12-16: Aaj English and Daily Pakistan both reported Leh at minus 11 degrees Celsius during the January 2026 cold wave.",
    "personalities": []
   },
   {
@@ -1055,11 +1055,11 @@
    "publication_date": "2026-12-14",
    "month": 1,
    "year": 2026,
-   "source_url": "https://www.dawn.com/latest-news/2026-01-30",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://epaper.brecorder.com/2026/02/02/1-page/1087100-news.html",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder market report confirms KSE-100 closed at 184,174.48 points on 30 Jan 2026."
   },
   {
    "id": "ca-mcq-2026-01-507",
@@ -1155,11 +1155,11 @@
    "publication_date": "2026-12-14",
    "month": 1,
    "year": 2026,
-   "source_url": "https://srca.com.pk/wp-content/uploads/2026/03/Monthly-Newsletter-Jan-26-Final.pdf#new_tab",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://dunyanews.tv/amp/english/932461.php",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dunya News reported Rs3,654 billion of domestic debt retired early over 14 months."
   },
   {
    "id": "ca-mcq-2026-01-923",
@@ -1180,10 +1180,10 @@
    "month": 1,
    "year": 2026,
    "source_url": "https://srca.com.pk/wp-content/uploads/2026/03/Monthly-Newsletter-Jan-26-Final.pdf#new_tab",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: SRCA January 2026 bulletin records the $565.7 billion finance requirement by 2035 for NDC 3.0 targets."
   },
   {
    "id": "ca-mcq-2026-01-925",
@@ -1204,10 +1204,317 @@
    "month": 1,
    "year": 2026,
    "source_url": "https://srca.com.pk/wp-content/uploads/2026/03/Monthly-Newsletter-Jan-26-Final.pdf#new_tab",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: SRCA January 2026 bulletin records PIA air-to-rail partnerships covering Canada and the UK."
+  },
+  {
+   "id": "ca-mcq-2026-01-926",
+   "record_type": "mcq",
+   "question": "Which four figures were named to the executive board of the Board of Peace in January 2026?",
+   "options": [
+    "Marco Rubio, Steve Witkoff, Tony Blair and Jared Kushner",
+    "Marco Rubio, Mike Waltz, Tony Blair and Ivanka Trump",
+    "Steve Witkoff, Jared Kushner, John Kerry and Tony Blair",
+    "Marco Rubio, Steve Witkoff, Gordon Brown and Jared Kushner"
+   ],
+   "answer_index": 0,
+   "explanation": "The founding executive board paired senior US officials with former British prime minister Tony Blair. The correct answer is: Marco Rubio, Steve Witkoff, Tony Blair and Jared Kushner.",
+   "difficulty": "hard",
+   "category": "international-organizations",
+   "topic": "Board of Peace executive board",
+   "event_date": "2026-01-22",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.geo.tv/latest/646598-pm-shehbaz-other-global-leaders-sign-trump-led-board-of-peace-charter",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Marco Rubio",
+    "Steve Witkoff",
+    "Tony Blair",
+    "Jared Kushner"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-927",
+   "record_type": "mcq",
+   "question": "Prime Minister Shehbaz Sharif said Pakistan joined the Board of Peace after approval from:",
+   "options": [
+    "The National Assembly",
+    "The federal cabinet",
+    "The Senate",
+    "The Council of Common Interests"
+   ],
+   "answer_index": 1,
+   "explanation": "The prime minister told reporters the decision had the cabinet's backing before he signed in Davos. The correct answer is: The federal cabinet.",
+   "difficulty": "easy",
+   "category": "foreign-policy",
+   "topic": "Pakistan joins Board of Peace",
+   "event_date": "2026-01-22",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://tribune.com.pk/story/2588916/joined-trumps-board-of-peace-after-cabinets-nod-pm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shehbaz Sharif"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-928",
+   "record_type": "mcq",
+   "question": "Pakistan's merchandise trade deficit in the first seven months of FY2025-26 widened to:",
+   "options": [
+    "$18.4 billion",
+    "$20.1 billion",
+    "$22.038 billion",
+    "$24.6 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "The July-January gap was 28.22 percent larger than a year earlier despite record January exports. The correct answer is: $22.038 billion.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "Seven-month trade deficit",
+   "event_date": "2026-01-31",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.brecorder.com/news/40405429",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-929",
+   "record_type": "mcq",
+   "question": "Pakistan's goods imports in January 2026 stood at:",
+   "options": [
+    "$4.92 billion",
+    "$6.31 billion",
+    "$5.12 billion",
+    "$5.786 billion"
+   ],
+   "answer_index": 3,
+   "explanation": "The import bill kept the monthly trade deficit at $2.725 billion even as exports topped $3 billion. The correct answer is: $5.786 billion.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "January imports",
+   "event_date": "2026-01-31",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.brecorder.com/news/40405429",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-930",
+   "record_type": "mcq",
+   "question": "What share of Pakistanis used mobile money services, according to the HIES 2024-25?",
+   "options": [
+    "9 percent",
+    "14 percent",
+    "21 percent",
+    "27 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "Mobile-money use, at 9 percent, trailed even the low 12 percent bank-account ownership rate. The correct answer is: 9 percent.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "Mobile money use",
+   "event_date": "2026-01-01",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1964481",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-931",
+   "record_type": "mcq",
+   "question": "In the Pakistan Financial Inclusion Index reported in January 2026, the access component scored:",
+   "options": [
+    "43.9",
+    "72.3",
+    "62.5",
+    "58.1"
+   ],
+   "answer_index": 1,
+   "explanation": "Access scored 72.3, ahead of usage at 62.5 and quality at 43.9, while the overall index was 58.1. The correct answer is: 72.3.",
+   "difficulty": "hard",
+   "category": "pakistan-economy",
+   "topic": "Financial inclusion access score",
+   "event_date": "2026-01-01",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1964378",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-932",
+   "record_type": "mcq",
+   "question": "The KSE-100 index touched an all-time high of 189,167 points on which January 2026 date?",
+   "options": [
+    "9 January",
+    "16 January",
+    "23 January",
+    "30 January"
+   ],
+   "answer_index": 2,
+   "explanation": "The benchmark set its record intraday level on 23 January during a strong start to the year. The correct answer is: 23 January.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "KSE-100 all-time high",
+   "event_date": "2026-01-23",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://sachapakistani.com/pakistan-stock-exchange-2026/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-933",
+   "record_type": "mcq",
+   "question": "Platinum also set a record in late January 2026, reaching about:",
+   "options": [
+    "$1,850 an ounce",
+    "$3,410 an ounce",
+    "$2,260 an ounce",
+    "$2,933 an ounce"
+   ],
+   "answer_index": 3,
+   "explanation": "Platinum joined gold and silver at record levels as investors crowded into precious metals. The correct answer is: $2,933 an ounce.",
+   "difficulty": "hard",
+   "category": "international-economy",
+   "topic": "Platinum record price",
+   "event_date": "2026-01-26",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.nasdaq.com/articles/new-world-disorder-gold-smashes-us-5000-and-silver-soars-above-us-100",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-934",
+   "record_type": "mcq",
+   "question": "Silver's intraday record on 29 January 2026 was about:",
+   "options": [
+    "$121.62 an ounce",
+    "$104 an ounce",
+    "$112 an ounce",
+    "$98 an ounce"
+   ],
+   "answer_index": 0,
+   "explanation": "Silver peaked near $121.62, up about 68.5 percent for January alone, before the selloff. The correct answer is: $121.62 an ounce.",
+   "difficulty": "hard",
+   "category": "international-economy",
+   "topic": "Silver intraday record",
+   "event_date": "2026-01-29",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://bulliontradingllc.com/blog/gold-price-5000-record-high-2026-drivers/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-935",
+   "record_type": "mcq",
+   "question": "Pakistan's core inflation in December 2025, reported in January 2026, stood at:",
+   "options": [
+    "5.6 percent",
+    "7.4 percent",
+    "6.1 percent",
+    "8.2 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Headline CPI was 5.6 percent while the core measure remained higher at 7.4 percent. The correct answer is: 7.4 percent.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "December core inflation",
+   "event_date": "2026-01-01",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://srca.com.pk/wp-content/uploads/2026/03/Monthly-Newsletter-Jan-26-Final.pdf#new_tab",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-936",
+   "record_type": "mcq",
+   "question": "How many countries were represented on stage when the Board of Peace charter was signed at Davos?",
+   "options": [
+    "12",
+    "27",
+    "19",
+    "35"
+   ],
+   "answer_index": 2,
+   "explanation": "Nineteen countries stood on stage for the 22 January 2026 signing ceremony. The correct answer is: 19.",
+   "difficulty": "medium",
+   "category": "international-organizations",
+   "topic": "Board of Peace signing countries",
+   "event_date": "2026-01-22",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.geo.tv/latest/646598-pm-shehbaz-other-global-leaders-sign-trump-led-board-of-peace-charter",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-01-937",
+   "record_type": "mcq",
+   "question": "Overseas employment registrations in January 2026 rose year on year by:",
+   "options": [
+    "7 percent",
+    "12 percent",
+    "19 percent",
+    "26 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "The Bureau of Emigration registered 75,663 workers, 19 percent more than a year earlier. The correct answer is: 19 percent.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "Emigration registration growth",
+   "event_date": "2026-01-31",
+   "publication_date": "2026-12-16",
+   "month": 1,
+   "year": 2026,
+   "source_url": "https://www.brecorder.com/news/amp/40409407",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
   }
  ]
 }

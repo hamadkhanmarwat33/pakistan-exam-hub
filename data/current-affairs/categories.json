@@ -21,7 +21,8 @@
     "Security",
     "Politics and Security",
     "Constitution and Provinces",
-    "Defence"
+    "Defence",
+    "Social Indicators"
    ]
   },
   {
@@ -38,7 +39,20 @@
     "South Asia",
     "US Election",
     "Middle East",
-    "East Asia"
+    "East Asia",
+    "Infrastructure",
+    "Georgia foreign influence law",
+    "US Supreme Court presidential immunity",
+    "Rwanda 2024 general election",
+    "Australia right to disconnect",
+    "European Politics",
+    "African Politics",
+    "Gaza ceasefire",
+    "Sudan war",
+    "Ukraine",
+    "Syria",
+    "Gaza war",
+    "Africa"
    ]
   },
   {
@@ -51,7 +65,12 @@
     "Multilateral Relations",
     "Diplomacy",
     "Pakistan and the World",
-    "Bilateral visits"
+    "Bilateral visits",
+    "Ukraine receives first F-16s",
+    "Ukraine war",
+    "Maritime security",
+    "Arctic security",
+    "Sanctions"
    ]
   },
   {
@@ -75,7 +94,10 @@
     "External Support",
     "Fiscal and External Sector",
     "Digital Economy and Ratings",
-    "Economic Survey"
+    "Economic Survey",
+    "External Sector",
+    "Pakistan reserves 26-month high",
+    "IT exports"
    ]
   },
   {
@@ -88,7 +110,12 @@
     "IMF and World Bank",
     "Global Markets",
     "Development Economics",
-    "Trade"
+    "Trade",
+    "EU-China EV tariffs",
+    "China Economy",
+    "Oil markets",
+    "Commodities",
+    "Trade agreements"
    ]
   },
   {
@@ -110,7 +137,9 @@
     "Diplomacy - WEF",
     "Pakistan-China Relations",
     "Defence Agreements",
-    "United Nations"
+    "United Nations",
+    "Palestinian state recognition",
+    "Pakistan diplomacy"
    ]
   },
   {
@@ -129,7 +158,10 @@
     "UN Security Council",
     "ECO",
     "Human Development",
-    "Mediation"
+    "Mediation",
+    "International Criminal Court",
+    "WHO",
+    "Cartography"
    ]
   },
   {
@@ -142,7 +174,10 @@
     "International Appointments",
     "Judiciary Appointments",
     "Military Appointments",
-    "Defence"
+    "Defence",
+    "Church of England",
+    "D-8 Organization",
+    "Religious freedom"
    ]
   },
   {
@@ -154,7 +189,14 @@
     "Nobel Prizes",
     "National Awards",
     "International Awards",
-    "Sports Awards"
+    "Sports Awards",
+    "Music Awards",
+    "Civilian Honours",
+    "State Honours",
+    "Photojournalism",
+    "Music awards",
+    "Film awards",
+    "Laureus Awards"
    ]
   },
   {
@@ -166,7 +208,10 @@
     "International Summits",
     "Regional Summits",
     "Pakistan-Hosted Events",
-    "COP and Climate Summits"
+    "COP and Climate Summits",
+    "Multilateral Summits",
+    "Artificial intelligence",
+    "Regional cooperation"
    ]
   },
   {
@@ -182,7 +227,13 @@
     "Defence Technology",
     "Space programme",
     "Telecom - 5G",
-    "Space - Satellites"
+    "Space - Satellites",
+    "Space tourism",
+    "Astronomy",
+    "Supercomputing",
+    "Infrastructure",
+    "Spaceflight",
+    "Chang'e-6 lunar mission"
    ]
   },
   {
@@ -197,7 +248,10 @@
     "Olympics",
     "Pakistan Sports",
     "Cricket - PSL",
-    "Football - World Cup"
+    "Football - World Cup",
+    "Kabaddi",
+    "Tennis",
+    "Cricket - T20 World Cup"
    ]
   },
   {
@@ -213,7 +267,9 @@
     "Pollution",
     "Climate Summits",
     "Floods and climate",
-    "Climate summits"
+    "Climate summits",
+    "Oceans",
+    "Biodiversity"
    ]
   },
   {
@@ -225,7 +281,9 @@
     "National Events",
     "International Events",
     "Anniversaries",
-    "Historic Firsts"
+    "Historic Firsts",
+    "Aviation disaster",
+    "Vatican"
    ]
   },
   {
@@ -237,7 +295,9 @@
     "Bilateral Agreements",
     "Multilateral Treaties",
     "Trade Agreements",
-    "Climate Agreements"
+    "Climate Agreements",
+    "Treaties",
+    "Pakistan Malaysia relations"
    ]
   },
   {

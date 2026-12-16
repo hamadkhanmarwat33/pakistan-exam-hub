@@ -464,6 +464,112 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Original summary based on cited sources."
+  },
+  {
+   "id": "ca-2025-06-906",
+   "record_type": "article",
+   "headline": "Rubin Observatory releases first images from the world's largest digital camera",
+   "summary": "The Vera C. Rubin Observatory in Chile released its first images on 23 June 2025, including a composite of the Trifid and Lagoon Nebulae from 678 exposures, previewing a ten-year survey of the southern sky.",
+   "explanation": "On 23 June 2025 the NSF-DOE Vera C. Rubin Observatory unveiled its first images, taken during about ten hours of test observations from Cerro Pachon in Chile. The observatory pairs the 8.4-metre Simonyi Survey Telescope with the LSST Camera, at 3,200 megapixels the largest digital camera ever built and about the size of a car. One image combined 678 exposures over roughly seven hours to show the Trifid and Lagoon Nebulae, star-forming regions several thousand light-years away. Another view of the Virgo Cluster captured about 10 million galaxies, a tiny fraction of the roughly 20 billion Rubin expects to record. In the same test period it found more than 2,100 previously unseen asteroids. The images preview the Legacy Survey of Space and Time, a ten-year programme repeatedly imaging the southern sky to study dark matter, dark energy and the changing universe. The observatory is named for Vera Rubin, whose work provided early evidence for dark matter.",
+   "key_facts": [
+    "First images released: 23 June 2025, from Cerro Pachon, Chile.",
+    "LSST Camera: 3,200 megapixels, the largest digital camera ever built.",
+    "Trifid and Lagoon Nebulae image: 678 exposures over about seven hours.",
+    "Virgo Cluster view: about 10 million galaxies captured.",
+    "More than 2,100 new asteroids found in about ten hours of test observations.",
+    "Flagship programme: the ten-year Legacy Survey of Space and Time (LSST)."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Rubin released first images from its test observations on 23 June 2025, showing nebulae and galaxy clusters in unprecedented detail and discovering thousands of new asteroids."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The ten-year LSST will create a time-lapse record of the southern sky, advancing research on dark matter and dark energy and cataloguing asteroids, including near-Earth objects."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Astronomy",
+   "topic": "Rubin Observatory first images",
+   "topic_slug": "rubin-observatory-first-images-june-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Major science milestones, telescope names, locations and camera specifications are common general-knowledge and science current-affairs questions.",
+   "event_date": "2025-06-23",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.smithsonianmag.com/smart-news/see-the-first-breathtaking-images-captured-by-the-powerful-new-telescope-at-the-rubin-observatory-180986867/",
+   "source_links": [
+    {
+     "title": "Smithsonian Magazine on the first images",
+     "url": "https://www.smithsonianmag.com/smart-news/see-the-first-breathtaking-images-captured-by-the-powerful-new-telescope-at-the-rubin-observatory-180986867/"
+    },
+    {
+     "title": "APS Physics report",
+     "url": "https://physics.aps.org/articles/v18/122"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Vera C. Rubin"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on Smithsonian Magazine and American Physical Society reporting of the 23 June 2025 release."
+  },
+  {
+   "id": "ca-2025-06-907",
+   "record_type": "article",
+   "headline": "UN Ocean Conference in Nice pushes High Seas Treaty towards entry into force",
+   "summary": "The third UN Ocean Conference in Nice from 9 to 13 June 2025 adopted the Nice Ocean Action Plan and saw 19 new ratifications of the High Seas Treaty, bringing the total to about 51 of the 60 needed.",
+   "explanation": "The 2025 UN Ocean Conference, co-hosted by France and Costa Rica, met in Nice from 9 to 13 June 2025 with about 15,000 participants including more than 60 heads of state and government. It adopted the Nice Ocean Action Plan, a two-part framework combining the political declaration 'Our ocean, our future: united for urgent action' with over 800 voluntary commitments. The week's biggest momentum came on the High Seas Treaty, formally the BBNJ Agreement on marine biodiversity beyond national jurisdiction: 19 countries deposited ratifications during the conference, taking the total to about 51, nine short of the 60 required for the treaty to enter into force 120 days after the sixtieth ratification. More countries pledged to ratify soon, while calls for a moratorium or precautionary pause on deep-sea mining grew to 37 states and ministers backed an ambitious plastics treaty through the 'Nice Wake Up Call'.",
+   "key_facts": [
+    "Conference: Nice, France, 9-13 June 2025, co-hosted by France and Costa Rica.",
+    "About 15,000 participants, including over 60 heads of state and government.",
+    "Adopted the Nice Ocean Action Plan with over 800 voluntary commitments.",
+    "19 new High Seas Treaty ratifications deposited during the conference.",
+    "Total ratifications about 51; 60 needed for entry into force.",
+    "37 countries now back a moratorium or precautionary pause on deep-sea mining."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Governments in Nice adopted the Nice Ocean Action Plan and deposited 19 new ratifications of the High Seas (BBNJ) Treaty, nearing its entry-into-force threshold."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The treaty will enable marine protected areas on the high seas, supporting the goal of protecting 30 percent of the ocean, with direct relevance to coastal states including Pakistan."
+    }
+   ],
+   "category": "climate-and-environment",
+   "subcategory": "Oceans",
+   "topic": "UN Ocean Conference 2025",
+   "topic_slug": "un-ocean-conference-nice-june-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Ocean governance, the BBNJ Treaty and SDG 14 conferences are recurring environment and international-organisations topics.",
+   "event_date": "2025-06-13",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 6,
+   "year": 2025,
+   "source_url": "https://www.genevaenvironmentnetwork.org/resources/updates/un-ocean-conference-2025-from-geneva-to-nice/",
+   "source_links": [
+    {
+     "title": "Geneva Environment Network outcomes summary",
+     "url": "https://www.genevaenvironmentnetwork.org/resources/updates/un-ocean-conference-2025-from-geneva-to-nice/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on the Geneva Environment Network outcomes summary of the Nice conference."
   }
  ]
 }

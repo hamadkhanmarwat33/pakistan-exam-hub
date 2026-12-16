@@ -159,7 +159,7 @@
   },
   {
    "category": "summits-and-conferences",
-   "event_date": "2026-11-19",
+   "event_date": "2026-11-18",
    "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
    "explanation": "China hosted the Asia-Pacific Economic Cooperation summit in Shenzhen on 18-19 November 2026, bringing together member economies and invited leaders under the theme of building an Asia-Pacific community to prosper together. The meeting reaffirmed China's regional economic leadership amid global trade tensions.",
    "headline": "APEC leaders meet in Shenzhen for the 33rd summit",
@@ -192,18 +192,18 @@
    "source_links": [
     {
      "title": "Source",
-     "url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247"
+     "url": "https://www.apec.org/press/news-releases/2026/1121_AELM"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://cadernossaudeglobalfiocruz.net/csgf/en/article/download/739/713/1247",
+   "source_note": "APEC official: 33rd Economic Leaders' Meeting, Shenzhen, 18-19 November 2026, theme Building an Asia-Pacific Community to Prosper Together; Viet Nam host 2027.",
+   "source_url": "https://www.apec.org/press/news-releases/2026/1121_AELM",
    "subcategory": "International Summits",
    "subject_slug": "current-affairs",
    "summary": "China hosted the 33rd APEC Economic Leaders' Meeting on 18-19 November 2026.",
    "topic": "APEC Leaders Meeting 2026",
    "topic_slug": "apec-leaders-meeting-2026",
    "updated_date": "2026-12-13",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -354,12 +354,12 @@
      "url": "https://www.dawn.com/news/2046822"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
+   "source_note": "Dawn: Japan-Pakistan Startup Expansion Programme by AWAJ with Ignite; eight startups to travel to Tokyo."
   },
   {
    "category": "pakistan-current-affairs",
@@ -397,18 +397,18 @@
    "source_links": [
     {
      "title": "Source",
-     "url": "https://www.familylawkarachi.com/resources/national-framework-end-child-marriage-2026/"
+     "url": "https://pid.gov.pk/site/press_detail/35008"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://www.familylawkarachi.com/resources/national-framework-end-child-marriage-2026/",
+   "source_note": "PID: National Framework to End Child Marriage 2027-2031 launched 27 November 2026, aiming to enforce minimum age 18.",
+   "source_url": "https://pid.gov.pk/site/press_detail/35008",
    "subcategory": "Politics",
    "subject_slug": "current-affairs",
    "summary": "The National Framework to End Child Marriage 2027-2031 was launched on 27 November 2026.",
    "topic": "Child marriage framework 2026",
    "topic_slug": "child-marriage-framework-2026",
    "updated_date": "2026-12-13",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -515,6 +515,56 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Original summary based on the cited source."
+  },
+  {
+   "category": "summits-and-conferences",
+   "event_date": "2026-11-16",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "The 30th ECO Council of Ministers met in Islamabad on 15-16 November 2026 under Pakistan's 2026-27 chairmanship and the theme Reviving Regionalism for a Resilient ECO. Ministers adopted the Strategic Goals of Economic Cooperation 2035 and the Islamabad Communique, welcomed Shusha as ECO Tourism Capital 2026, and noted Lahore for 2027, Mary for 2028, Karakol for 2029 and Aktau for 2030.",
+   "headline": "ECO Islamabad meeting adopts 2035 strategic goals",
+   "id": "ca-2026-11-907",
+   "key_facts": [
+    "Meeting: 30th ECO Council of Ministers, Islamabad",
+    "Adopted: Strategic Goals 2035, Islamabad Communique",
+    "Lahore ECO Tourism Capital 2027",
+    "Pakistan chairs ECO 2026-27 — a key detail of ECO Council of Ministers Islamabad 2026"
+   ],
+   "month": 11,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 30th ECO Council of Ministers met in Islamabad on 15-16 November 2026 under Pakistan's 2026-27 chairmanship and the theme Reviving Regionalism for a Resilient ECO. Ministers adopted the Strategic Goals of Economic Cooperation 2035 and the Islamabad Communique, welcomed Shusha as ECO Tourism Capital 2026, and noted Lahore for 2027, Mary for 2028, Karakol for 2029 and Aktau for 2030."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Meeting: 30th ECO Council of Ministers, Islamabad; Adopted: Strategic Goals 2035, Islamabad Communique; Lahore ECO Tourism Capital 2027; Pakistan chairs ECO 2026-27."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://mofa.gov.pk/press-releases/30th-meeting-of-the-council-of-ministers-com-of-the-economic-cooperation-organization-eco-islamabad-pakistan-november-16-2026-islamabad-communique"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://mofa.gov.pk/press-releases/30th-meeting-of-the-council-of-ministers-com-of-the-economic-cooperation-organization-eco-islamabad-pakistan-november-16-2026-islamabad-communique",
+   "subcategory": "Regional cooperation",
+   "subject_slug": "current-affairs",
+   "summary": "The 30th ECO Council of Ministers in Islamabad adopted the Strategic Goals of Economic Cooperation 2035 and the Islamabad Communique.",
+   "topic": "ECO Council of Ministers Islamabad 2026",
+   "topic_slug": "eco-council-of-ministers-islamabad-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2026
   }
  ]
 }

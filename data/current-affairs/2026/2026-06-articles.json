@@ -1,439 +1,500 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2026,
- "month": 6,
- "items": [
-  {
-   "id": "ca-2026-06-501",
-   "record_type": "article",
-   "headline": "AJK proscribes JAAC ahead of planned 9 June protest",
-   "summary": "On 5 June 2026 the Azad Jammu and Kashmir government listed the Jammu Kashmir Joint Awami Action Committee as a proscribed organisation under anti-terrorism law. The move came days before a planned region-wide strike and march centred on abolishing 12 reserved assembly seats.",
-   "explanation": "Authorities said the committee was engaged in terrorism and activity prejudicial to peace and security, while its leaders described the planned mobilisation as a peaceful campaign for democratic, social and economic rights. A travel advisory and additional security deployments accompanied the ban.",
-   "sections": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2026,
+  "month": 6,
+  "items": [
     {
-     "heading": "What happened",
-     "body": "The AJK Home Department placed JAAC in the First Schedule of the Azad Jammu and Kashmir Anti-Terrorism Act 2014 under section 12, with presidential approval. The notification covered the committee's alternative names as well. Officials advised visitors to leave or postpone travel during the protest period, and federal and provincial reinforcements were sought for deployment around the 9 June call."
+      "id": "ca-2026-06-501",
+      "record_type": "article",
+      "headline": "AJK proscribes JAAC ahead of planned 9 June protest",
+      "summary": "On 5 June 2026 the Azad Jammu and Kashmir government listed the Jammu Kashmir Joint Awami Action Committee as a proscribed organisation under anti-terrorism law. The move came days before a planned region-wide strike and march centred on abolishing 12 reserved assembly seats.",
+      "explanation": "Authorities said the committee was engaged in terrorism and activity prejudicial to peace and security, while its leaders described the planned mobilisation as a peaceful campaign for democratic, social and economic rights. A travel advisory and additional security deployments accompanied the ban.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The AJK Home Department placed JAAC in the First Schedule of the Azad Jammu and Kashmir Anti-Terrorism Act 2014 under section 12, with presidential approval. The notification covered the committee's alternative names as well. Officials advised visitors to leave or postpone travel during the protest period, and federal and provincial reinforcements were sought for deployment around the 9 June call."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The dispute joined a constitutional question to an election timetable. JAAC wanted the 12 seats reserved for refugees from Indian-administered Jammu and Kashmir abolished, whereas the AJK Legislative Assembly had defended the seats and supported holding elections on schedule. How the ban and protest were handled therefore bore directly on political space and security before the 27 July 2026 AJK elections."
+        }
+      ],
+      "key_facts": [
+        "JAAC was proscribed on 5 June 2026 under section 12 of the AJK Anti-Terrorism Act 2014.",
+        "Its central demand was abolition of 12 reserved Legislative Assembly seats.",
+        "A shutter-down, wheel-jam strike and marches were planned from 9 June 2026.",
+        "AJK authorities issued a travel advisory covering 5-20 June 2026."
+      ],
+      "exam_relevance": "The case links AJK's constitutional arrangements, reserved seats and anti-terrorism proscription powers in one current-affairs topic.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Provinces",
+      "topic": "JAAC proscription in Azad Kashmir",
+      "event_date": "2026-06-05",
+      "publication_date": "2026-06-06",
+      "month": 6,
+      "year": 2026,
+      "source_url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call",
+      "source_links": [
+        {
+          "title": "AJK outlaws JAAC following protest call",
+          "url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call"
+        },
+        {
+          "title": "AJK govt declares JAAC banned outfit under anti-terrorism law",
+          "url": "https://www.geo.tv/latest/667453-ajk-govt-advises-tourists-to-leave-region-amid-jaac-protest-call-for-june-9"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
     },
     {
-     "heading": "Why it matters",
-     "body": "The dispute joined a constitutional question to an election timetable. JAAC wanted the 12 seats reserved for refugees from Indian-administered Jammu and Kashmir abolished, whereas the AJK Legislative Assembly had defended the seats and supported holding elections on schedule. How the ban and protest were handled therefore bore directly on political space and security before the 27 July 2026 AJK elections."
+      "id": "ca-2026-06-004",
+      "record_type": "article",
+      "headline": "Record $4.3 billion remittances lift Pakistan's external account",
+      "explanation": "State Bank figures released in June 2026 showed workers' remittances of $4.251 billion in May 2026, Pakistan's highest-ever monthly inflow, up 20.2 per cent on the month and 15.4 per cent year-on-year, taking July-May FY26 inflows to $38.1 billion.",
+      "summary": "State Bank figures released in June 2026 showed workers' remittances of $4.251 billion in May 2026, Pakistan's highest-ever monthly inflow, up 20.2 per cent on the month and 15.4 per cent year-on-year, taking July-May FY26 inflows to $38.1 billion.",
+      "category": "pakistan-economy",
+      "subcategory": "Fiscal and External Sector",
+      "event_date": "2026-06-10",
+      "publication_date": "2026-06-10",
+      "month": 6,
+      "year": 2026,
+      "key_facts": [
+        "May 2026 remittances: $4.251 billion, a record monthly inflow",
+        "Up 20.2 per cent month-on-month and 15.4 per cent year-on-year",
+        "July-May FY26 cumulative inflows: $38.1 billion, up 9.2 per cent",
+        "Saudi Arabia largest source in May with $1.025 billion",
+        "UAE sent $1.006 billion; UK $645.5 million; US $349.8 million"
+      ],
+      "exam_relevance": "Remittance levels, their main source countries and their role in Pakistan's external account are regularly tested in economy sections.",
+      "source_links": [
+        {
+          "title": "Record remittances report",
+          "url": "https://tribune.com.pk/story/2612414/pakistan-records-highest-ever-monthly-remittances-at-43b-sbp"
+        },
+        {
+          "title": "Remittances all-time high report",
+          "url": "https://www.thenews.pk/print/1419895-remittances-hit-all-time-high-of-4-3bn-in-may"
+        }
+      ],
+      "source_url": "https://tribune.com.pk/story/2612414/pakistan-records-highest-ever-monthly-remittances-at-43b-sbp",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "record-remittances-may-2026",
+      "topic": "record-remittances-may-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Data released by the State Bank in June 2026 put workers' remittances for May 2026 at $4.251 billion, roughly $4.3 billion and the largest monthly inflow Pakistan had ever recorded. The figure was 20.2 per cent higher than the previous month and 15.4 per cent higher than a year earlier, helped by Eidul Azha-related transfers. Cumulative inflows for July to May of FY26 reached $38.1 billion, up 9.2 per cent."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Saudi Arabia remained the biggest source, sending $1.025 billion in May, followed by the UAE at $1.006 billion, the United Kingdom at $645.5 million and the United States at $349.8 million. Remittances are a central support for Pakistan's external account, financing imports and cushioning the current account without adding to external debt."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Key figures to retain: $4.251 billion in May 2026 as the record month, 15.4 per cent year-on-year growth, $38.1 billion for July-May FY26, and Saudi Arabia as the largest source country."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
+    },
+    {
+      "id": "ca-2026-06-001",
+      "record_type": "article",
+      "headline": "FIFA World Cup 2026 opens with Mexico beating South Africa 2-0 in a three-red-card match",
+      "explanation": "The 2026 FIFA World Cup opened on 11 June 2026 at the Estadio Azteca in Mexico City, where co-hosts Mexico beat South Africa 2-0 in front of more than 80,000 fans. Julian Quinones scored the tournament's first goal in the 9th minute and Raul Jimenez added the second in the 67th minute, his 50th goal for Mexico. The match produced three red cards - South Africa's Sphephelo Sithole and Themba Zwane, and Mexico captain Cesar Montes in stoppage time - leaving South Africa with nine men and Mexico with ten. Later the same day South Korea came from behind to beat Czechia 2-1 in Guadalajara. The expanded 48-team tournament, hosted by Mexico, the United States and Canada, runs 104 matches with the final on 19 July at MetLife Stadium in New Jersey.",
+      "summary": "The 2026 FIFA World Cup opened on 11 June 2026 at the Estadio Azteca in Mexico City, where co-hosts Mexico beat South Africa 2-0 in front of more than 80,000 fans. Julian Quinones scored the tournament's first goal in the 9th minute and Raul Jimenez added the second in the 67th minute, his 50th goal for Mexico. The match produced three red cards - South Africa's Sphephelo Sithole and Themba Zwane, and Mexico captain Cesar Montes in stoppage time - leaving South Africa with nine men and Mexico with ten. Later the same day South Korea came from behind to beat Czechia 2-1 in Guadalajara. The expanded 48-team tournament, hosted by Mexico, the United States and Canada, runs 104 matches with the final on 19 July at MetLife Stadium in New Jersey.",
+      "category": "sports-current-affairs",
+      "subcategory": "Football - World Cup",
+      "event_date": "2026-06-11",
+      "publication_date": "2026-06-11",
+      "month": 6,
+      "year": 2026,
+      "key_facts": [
+        "Opening match 11 June 2026 (12 June in Pakistan), Estadio Azteca, Mexico City",
+        "Mexico 2-0 South Africa; goals by Julian Quinones (9th minute) and Raul Jimenez (67th minute)",
+        "Jimenez's goal was his 50th for Mexico",
+        "Three red cards: Sithole (49th), Zwane (84th) for South Africa; Montes (90+2) for Mexico",
+        "South Korea 2-1 Czechia in Guadalajara; goals by Hwang In-beom and Oh Hyeon-gyu",
+        "48 teams, 104 matches; hosts Mexico, United States and Canada; final 19 July 2026, MetLife Stadium"
+      ],
+      "exam_relevance": "A landmark sporting event: opener, scorers, red cards and tournament scale.",
+      "source_links": [
+        {
+          "title": "VAVEL match report, 12 June 2026",
+          "url": "https://www.vavel.com/en/football/2026/06/12/1263297-world-cup-2026-3-reds-jimenez-47-korea-s-third.html"
+        }
+      ],
+      "source_url": "https://www.vavel.com/en/football/2026/06/12/1263297-world-cup-2026-3-reds-jimenez-47-korea-s-third.html",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "fifa-world-cup-2026-opener",
+      "topic": "fifa-world-cup-2026-opener",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Mexico, hosting a World Cup opener for the third time at the Azteca, took the lead early through Quinones after a South African error, then doubled it when Jimenez headed in. South Africa lost Sithole to a straight red card in the 49th minute for denying a goalscoring chance, Zwane in the 84th after a VAR review, and Mexico's Montes was sent off in added time."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "It was Mexico's first ever win in a World Cup opening match, and the three dismissals made it the most ill-disciplined opener in the tournament's history. The 2026 edition is the biggest World Cup yet, expanded to 48 teams and 104 matches across three host nations."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Opener 11 June 2026; Mexico 2-0 South Africa; first scorer Quinones (9th minute); three red cards; final 19 July at MetLife Stadium."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
+    },
+    {
+      "id": "ca-2026-06-002",
+      "record_type": "article",
+      "headline": "Finance Minister Aurangzeb presents a Rs18.77 trillion federal budget for 2026-27",
+      "explanation": "On 12 June 2026 Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2026-27 in the National Assembly, with a total outlay of Rs18,771 billion. The budget targeted GDP growth of 4 percent, average inflation of 8.2 percent, a fiscal deficit of 3.6 percent of GDP and a primary surplus of 2 percent. The largest single item was Rs8,054 billion for mark-up payments on debt, followed by Rs3 trillion for defence and about Rs1 trillion for the federal development programme. Salaries and pensions of government employees rose 7 percent, the minimum wage rose 10 percent, and the salaried class received tax relief, including a cut in the rate for incomes between Rs2.2 million and Rs3.2 million from 23 percent to 20 percent. The National Assembly passed the Finance Bill on 23 June 2026.",
+      "summary": "On 12 June 2026 Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2026-27 in the National Assembly, with a total outlay of Rs18,771 billion. The budget targeted GDP growth of 4 percent, average inflation of 8.2 percent, a fiscal deficit of 3.6 percent of GDP and a primary surplus of 2 percent. The largest single item was Rs8,054 billion for mark-up payments on debt, followed by Rs3 trillion for defence and about Rs1 trillion for the federal development programme. Salaries and pensions of government employees rose 7 percent, the minimum wage rose 10 percent, and the salaried class received tax relief, including a cut in the rate for incomes between Rs2.2 million and Rs3.2 million from 23 percent to 20 percent. The National Assembly passed the Finance Bill on 23 June 2026.",
+      "category": "pakistan-economy",
+      "subcategory": "Federal Budget",
+      "event_date": "2026-06-12",
+      "publication_date": "2026-06-12",
+      "month": 6,
+      "year": 2026,
+      "key_facts": [
+        "Presented 12 June 2026 by Finance Minister Muhammad Aurangzeb",
+        "Total outlay Rs18,771 billion (Rs18.77 trillion), up 6.8% on the outgoing year",
+        "Growth target 4%; inflation 8.2%; fiscal deficit 3.6% of GDP; primary surplus 2% of GDP",
+        "Mark-up payments Rs8,054 billion; defence Rs3 trillion; federal development programme about Rs1 trillion",
+        "Salaries and pensions up 7%; minimum wage up 10%; super tax abolished on incomes up to Rs500 million",
+        "FBR tax collection target Rs15.264 trillion; BISP allocation Rs838 billion, up 17%",
+        "Finance Bill passed by the National Assembly on 23 June 2026"
+      ],
+      "exam_relevance": "The single most important economy topic of the half year; every headline figure is exam material.",
+      "source_links": [
+        {
+          "title": "Radio Pakistan report, 12 June 2026",
+          "url": "https://www.radio.gov.pk/12-06-2026/govt-unveils-rs187-trillion-federal-budget-focused-on-growth-tax-relief"
+        }
+      ],
+      "source_url": "https://www.radio.gov.pk/12-06-2026/govt-unveils-rs187-trillion-federal-budget-focused-on-growth-tax-relief",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "federal-budget-2026-27",
+      "topic": "federal-budget-2026-27",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Presenting his third budget under the IMF's Extended Fund Facility, the Finance Minister described the plan as anchored in stabilisation, reform and growth. Gross federal revenue was estimated at Rs20,600 billion, and the National Economic Council had approved a national development programme of Rs3,675 billion on 10 June."
+        },
+        {
+          "heading": "Relief measures",
+          "body": "The budget cut income tax rates for several salaried slabs, abolished the 10 percent surcharge on the salaried class, halved withholding tax on property transactions for filers, cut the tax on export proceeds from 2 percent to 1.25 percent, and proposed a fixed 1 percent tax on sales for small shopkeepers with annual sales below Rs200 million."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Outlay Rs18,771 billion; growth 4 percent; inflation 8.2 percent; deficit 3.6 percent; defence Rs3 trillion; mark-up Rs8,054 billion; FBR target Rs15.264 trillion."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
+    },
+    {
+      "id": "ca-2026-06-502",
+      "record_type": "article",
+      "headline": "G7 leaders back Ukraine and welcome preliminary US-Iran agreement at Evian",
+      "summary": "Leaders of the Group of Seven met at Evian-les-Bains in France from 15 to 17 June 2026, with Ukraine's war and the preliminary US-Iran agreement dominating the agenda. They pledged stronger support for Ukraine and increased sanctions pressure on Russia while endorsing the Iran deal and action on critical minerals.",
+      "explanation": "The summit brought G7 members together with invited partners including Ukraine, India, Brazil, South Korea, Egypt, Qatar and the United Arab Emirates. Its statements signalled an effort to restore a common transatlantic line after disagreement over the Iran war and support for Kyiv.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "At the 52nd G7 summit, leaders announced military support for Ukraine, including air-defence and long-range strike capabilities, and said pressure on Russia would rise through sanctions. They also endorsed the preliminary agreement between the United States and Iran to end hostilities and reopen the Strait of Hormuz. A separate critical-minerals initiative aimed to reduce dependence on a dominant supplier."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Evian tested whether the G7 could still act collectively on security and economic coercion. Support for Ukraine, implementation of the Iran memorandum and supply-chain resilience each required follow-through beyond summit language, making the commitments a useful marker for later diplomacy in 2026."
+        }
+      ],
+      "key_facts": [
+        "The 52nd G7 summit met in Evian-les-Bains, France, on 15-17 June 2026.",
+        "Leaders pledged stronger military support for Ukraine and more sanctions pressure on Russia.",
+        "The G7 endorsed the preliminary US-Iran agreement and reopening of the Strait of Hormuz.",
+        "A critical minerals resilience and production alliance was announced."
+      ],
+      "exam_relevance": "The summit is relevant to questions on the G7's membership, Ukraine diplomacy, energy chokepoints and critical-minerals competition.",
+      "category": "summits-and-conferences",
+      "subcategory": "International Summits",
+      "topic": "52nd G7 summit at Evian",
+      "event_date": "2026-06-15",
+      "publication_date": "2026-06-18",
+      "month": 6,
+      "year": 2026,
+      "source_url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece",
+      "source_links": [
+        {
+          "title": "G7 leaders open summit talks on Ukraine and West Asia",
+          "url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece"
+        },
+        {
+          "title": "G7 summit in France: support for Ukraine and stability in the Middle East",
+          "url": "http://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2034-2026.pdf"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Emmanuel Macron",
+        "Volodymyr Zelenskyy",
+        "Donald Trump"
+      ]
+    },
+    {
+      "id": "ca-2026-06-503",
+      "record_type": "article",
+      "headline": "Punjab presents Rs5.903 trillion budget for FY2026-27",
+      "summary": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised.",
+      "explanation": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised.\n\nTotal outlay: Rs5.903 trillion ADP: Rs752 billion Education: Rs750 billion Estimated surplus: Rs910 billion.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Total outlay: Rs5.903 trillion",
+        "ADP: Rs752 billion",
+        "Education: Rs750 billion",
+        "Estimated surplus: Rs910 billion"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Total outlay: Rs5.903 trillion ADP: Rs752 billion Education: Rs750 billion Estimated surplus: Rs910 billion"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Federal Budget",
+      "topic": "Punjab budget 2026-27",
+      "topic_slug": "punjab-budget-2026-27",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-06-16",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 6,
+      "year": 2026,
+      "source_url": "https://www.geo.tv/latest/669001-punjab-unveils-people-friendly-fy27-budget-with-total-outlay-of-rs59tr",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.geo.tv/latest/669001-punjab-unveils-people-friendly-fy27-budget-with-total-outlay-of-rs59tr"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
+    },
+    {
+      "id": "ca-2026-06-003",
+      "record_type": "article",
+      "headline": "Islamabad Memorandum ends US-Iran war and reopens Hormuz",
+      "explanation": "On 17 June 2026 the United States and Iran signed a 14-point memorandum, mediated by Pakistan, providing for a permanent end to military operations on all fronts including Lebanon, a 60-day window to negotiate a final deal, toll-free commercial passage through the Strait of Hormuz and at least $300 billion for Iran's reconstruction.",
+      "summary": "On 17 June 2026 the United States and Iran signed a 14-point memorandum, mediated by Pakistan, providing for a permanent end to military operations on all fronts including Lebanon, a 60-day window to negotiate a final deal, toll-free commercial passage through the Strait of Hormuz and at least $300 billion for Iran's reconstruction.",
+      "category": "foreign-policy",
+      "subcategory": "Pakistan Foreign Policy",
+      "event_date": "2026-06-17",
+      "publication_date": "2026-06-17",
+      "month": 6,
+      "year": 2026,
+      "key_facts": [
+        "14-point memorandum signed on 17 June 2026",
+        "Permanent termination of military operations on all fronts, including Lebanon",
+        "Initial 60-day negotiation period, extendable by mutual consent",
+        "US blockade of Iranian ports to end fully within 30 days",
+        "Safe, toll-free Hormuz passage for commercial vessels for 60 days",
+        "At least $300 billion envisaged for Iran's reconstruction and development",
+        "Iran reaffirmed it would not have or develop nuclear weapons"
+      ],
+      "exam_relevance": "Pakistan's mediation role, the Strait of Hormuz, and the terms of the US-Iran settlement are high-yield current-affairs topics for CSS, PMS and one-paper tests.",
+      "source_links": [
+        {
+          "title": "UK Parliament research briefing",
+          "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10637/CBP-10637.pdf"
+        },
+        {
+          "title": "US-Iran Islamabad MoU analysis",
+          "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-iran-sign-islamabad-mou-and-its-implications"
+        }
+      ],
+      "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-10637/CBP-10637.pdf",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "islamabad-memorandum-us-iran",
+      "topic": "islamabad-memorandum-us-iran",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "After months of war that had choked shipping through the Strait of Hormuz, Washington and Tehran signed a 14-point memorandum of understanding on 17 June 2026. Reports said President Donald Trump signed remotely from Versailles after the G7 summit and Iranian President Masoud Pezeshkian signed in Tehran, with Pakistan acting as mediator. The text provided for a permanent termination of military operations on all fronts, including Lebanon."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The memorandum set an initial 60-day period, extendable by mutual consent, to negotiate a final agreement covering sanctions termination and the disposal and inspection of enriched material. The US was to begin lifting its blockade of Iranian ports immediately and end it within 30 days, while Iran was to arrange safe, toll-free commercial passage through Hormuz for 60 days and restore traffic within 30 days. It also envisaged at least $300 billion for Iran's reconstruction and economic development with regional partners, and Iran reaffirmed it would not have or develop nuclear weapons."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Remember the date (17 June 2026), the 14 points, the 60-day negotiation window, the 30-day blockade and traffic-restoration deadlines, the $300 billion reconstruction figure and Pakistan's mediating role, which gave the deal its Islamabad Memorandum name."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [
+        "Donald Trump",
+        "Masoud Pezeshkian"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
+    },
+    {
+      "id": "ca-2026-06-504",
+      "record_type": "article",
+      "headline": "Khyber Pakhtunkhwa presents Rs2.17 trillion budget with Rs48 billion deficit",
+      "summary": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000.",
+      "explanation": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000.\n\nTotal outlay: Rs2.17 trillion Deficit: Rs48 billion ADP: Rs524 billion Education: Rs468 billion; health: Rs334 billion Minimum wage: Rs45,000.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Total outlay: Rs2.17 trillion",
+        "Deficit: Rs48 billion",
+        "ADP: Rs524 billion",
+        "Education: Rs468 billion; health: Rs334 billion",
+        "Minimum wage: Rs45,000"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Total outlay: Rs2.17 trillion Deficit: Rs48 billion ADP: Rs524 billion Education: Rs468 billion; health: Rs334 billion Minimum wage: Rs45,000"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Federal Budget",
+      "topic": "KP budget 2026-27",
+      "topic_slug": "kp-budget-2026-27",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-06-19",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 6,
+      "year": 2026,
+      "source_url": "https://www.dawn.com/news/2009164",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.dawn.com/news/2009164"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
+    },
+    {
+      "id": "ca-2026-06-505",
+      "record_type": "article",
+      "headline": "FY2025-26 external account: record remittances against a four-year-high trade gap",
+      "summary": "Pakistan closed FY2025-26 with a merchandise trade deficit of $39.471 billion, the widest in four years, as exports fell 5.97 percent to $30.126 billion and June imports jumped to $6.767 billion. Record remittances, including $4.25 billion in May alone, and a May current account surplus of $459 million cushioned the external position, though FDI fell 28.4 percent in July-May.",
+      "explanation": "Pakistan closed FY2025-26 with a merchandise trade deficit of $39.471 billion, the widest in four years, as exports fell 5.97 percent to $30.126 billion and June imports jumped to $6.767 billion. Record remittances, including $4.25 billion in May alone, and a May current account surplus of $459 million cushioned the external position, though FDI fell 28.4 percent in July-May.\n\nFY26 trade deficit $39.471 billion, up 21.57 percent Exports $30.126 billion, down 5.97 percent May remittances a record $4.25 billion May current account surplus $459 million FDI down 28.4 percent in July-May FY26\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "FY26 trade deficit $39.471 billion, up 21.57 percent",
+        "Exports $30.126 billion, down 5.97 percent",
+        "May remittances a record $4.25 billion",
+        "May current account surplus $459 million",
+        "FDI down 28.4 percent in July-May FY26"
+      ],
+      "sections": [
+        {
+          "heading": "Trade",
+          "body": "Exports of $30.126 billion could not keep pace with imports; the June deficit alone was $4.53 billion, pushing the annual gap up 21.57 percent."
+        },
+        {
+          "heading": "Remittances and reserves",
+          "body": "May remittances hit a record $4.25 billion, led by Saudi Arabia's $1.025 billion, helping the current account to a $459 million May surplus and reserves above $22 billion in mid-June."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The year showed Pakistan's familiar split: strong worker inflows financing a widening goods gap, the central tension for FY2026-27 external policy."
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Fiscal and External Sector",
+      "topic": "FY26 external account review",
+      "topic_slug": "fy26-external-account-review",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-06-30",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 6,
+      "year": 2026,
+      "source_url": "https://www.brecorder.com/news/40428230",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.brecorder.com/news/40428230"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.dawn.com/news/2008684"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.pakistantoday.com.pk/2026/06/11/remittances-climb-to-record-dollar425bn-in-may"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original record based on the cited source and corroborating reports of the same development."
     }
-   ],
-   "key_facts": [
-    "JAAC was proscribed on 5 June 2026 under section 12 of the AJK Anti-Terrorism Act 2014.",
-    "Its central demand was abolition of 12 reserved Legislative Assembly seats.",
-    "A shutter-down, wheel-jam strike and marches were planned from 9 June 2026.",
-    "AJK authorities issued a travel advisory covering 5-20 June 2026."
-   ],
-   "exam_relevance": "The case links AJK's constitutional arrangements, reserved seats and anti-terrorism proscription powers in one current-affairs topic.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Provinces",
-   "topic": "JAAC proscription in Azad Kashmir",
-   "event_date": "2026-06-05",
-   "publication_date": "2026-06-06",
-   "month": 6,
-   "year": 2026,
-   "source_url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call",
-   "source_links": [
-    {
-     "title": "AJK outlaws JAAC following protest call",
-     "url": "https://tribune.com.pk/story/2611723/ajk-outlaws-jaac-following-protest-call"
-    },
-    {
-     "title": "AJK govt declares JAAC banned outfit under anti-terrorism law",
-     "url": "https://www.geo.tv/latest/667453-ajk-govt-advises-tourists-to-leave-region-amid-jaac-protest-call-for-june-9"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2026-06-004",
-   "record_type": "article",
-   "headline": "Record $4.3 billion remittances lift Pakistan's external account",
-   "explanation": "State Bank figures released in June 2026 showed workers' remittances of $4.251 billion in May 2026, Pakistan's highest-ever monthly inflow, up 20.2 per cent on the month and 15.4 per cent year-on-year, taking July-May FY26 inflows to $38.1 billion.",
-   "summary": "State Bank figures released in June 2026 showed workers' remittances of $4.251 billion in May 2026, Pakistan's highest-ever monthly inflow, up 20.2 per cent on the month and 15.4 per cent year-on-year, taking July-May FY26 inflows to $38.1 billion.",
-   "category": "pakistan-economy",
-   "subcategory": "Fiscal and External Sector",
-   "event_date": "2026-06-10",
-   "publication_date": "2026-06-10",
-   "month": 6,
-   "year": 2026,
-   "key_facts": [
-    "May 2026 remittances: $4.251 billion, a record monthly inflow",
-    "Up 20.2 per cent month-on-month and 15.4 per cent year-on-year",
-    "July-May FY26 cumulative inflows: $38.1 billion, up 9.2 per cent",
-    "Saudi Arabia largest source in May with $1.025 billion",
-    "UAE sent $1.006 billion; UK $645.5 million; US $349.8 million"
-   ],
-   "exam_relevance": "Remittance levels, their main source countries and their role in Pakistan's external account are regularly tested in economy sections.",
-   "source_links": [
-    {
-     "title": "Record remittances report",
-     "url": "https://tribune.com.pk/story/2612414/pakistan-records-highest-ever-monthly-remittances-at-43b-sbp"
-    },
-    {
-     "title": "Remittances all-time high report",
-     "url": "https://www.thenews.pk/print/1419895-remittances-hit-all-time-high-of-4-3bn-in-may"
-    }
-   ],
-   "source_url": "https://tribune.com.pk/story/2612414/pakistan-records-highest-ever-monthly-remittances-at-43b-sbp",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "record-remittances-may-2026",
-   "topic": "record-remittances-may-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Data released by the State Bank in June 2026 put workers' remittances for May 2026 at $4.251 billion, roughly $4.3 billion and the largest monthly inflow Pakistan had ever recorded. The figure was 20.2 per cent higher than the previous month and 15.4 per cent higher than a year earlier, helped by Eidul Azha-related transfers. Cumulative inflows for July to May of FY26 reached $38.1 billion, up 9.2 per cent."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Saudi Arabia remained the biggest source, sending $1.025 billion in May, followed by the UAE at $1.006 billion, the United Kingdom at $645.5 million and the United States at $349.8 million. Remittances are a central support for Pakistan's external account, financing imports and cushioning the current account without adding to external debt."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Key figures to retain: $4.251 billion in May 2026 as the record month, 15.4 per cent year-on-year growth, $38.1 billion for July-May FY26, and Saudi Arabia as the largest source country."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  },
-  {
-   "id": "ca-2026-06-001",
-   "record_type": "article",
-   "headline": "FIFA World Cup 2026 opens with Mexico beating South Africa 2-0 in a three-red-card match",
-   "explanation": "The 2026 FIFA World Cup opened on 11 June 2026 at the Estadio Azteca in Mexico City, where co-hosts Mexico beat South Africa 2-0 in front of more than 80,000 fans. Julian Quinones scored the tournament's first goal in the 9th minute and Raul Jimenez added the second in the 67th minute, his 50th goal for Mexico. The match produced three red cards - South Africa's Sphephelo Sithole and Themba Zwane, and Mexico captain Cesar Montes in stoppage time - leaving South Africa with nine men and Mexico with ten. Later the same day South Korea came from behind to beat Czechia 2-1 in Guadalajara. The expanded 48-team tournament, hosted by Mexico, the United States and Canada, runs 104 matches with the final on 19 July at MetLife Stadium in New Jersey.",
-   "summary": "The 2026 FIFA World Cup opened on 11 June 2026 at the Estadio Azteca in Mexico City, where co-hosts Mexico beat South Africa 2-0 in front of more than 80,000 fans. Julian Quinones scored the tournament's first goal in the 9th minute and Raul Jimenez added the second in the 67th minute, his 50th goal for Mexico. The match produced three red cards - South Africa's Sphephelo Sithole and Themba Zwane, and Mexico captain Cesar Montes in stoppage time - leaving South Africa with nine men and Mexico with ten. Later the same day South Korea came from behind to beat Czechia 2-1 in Guadalajara. The expanded 48-team tournament, hosted by Mexico, the United States and Canada, runs 104 matches with the final on 19 July at MetLife Stadium in New Jersey.",
-   "category": "sports-current-affairs",
-   "subcategory": "Football - World Cup",
-   "event_date": "2026-06-11",
-   "publication_date": "2026-06-11",
-   "month": 6,
-   "year": 2026,
-   "key_facts": [
-    "Opening match 11 June 2026 (12 June in Pakistan), Estadio Azteca, Mexico City",
-    "Mexico 2-0 South Africa; goals by Julian Quinones (9th minute) and Raul Jimenez (67th minute)",
-    "Jimenez's goal was his 50th for Mexico",
-    "Three red cards: Sithole (49th), Zwane (84th) for South Africa; Montes (90+2) for Mexico",
-    "South Korea 2-1 Czechia in Guadalajara; goals by Hwang In-beom and Oh Hyeon-gyu",
-    "48 teams, 104 matches; hosts Mexico, United States and Canada; final 19 July 2026, MetLife Stadium"
-   ],
-   "exam_relevance": "A landmark sporting event: opener, scorers, red cards and tournament scale.",
-   "source_links": [
-    {
-     "title": "VAVEL match report, 12 June 2026",
-     "url": "https://www.vavel.com/en/football/2026/06/12/1263297-world-cup-2026-3-reds-jimenez-47-korea-s-third.html"
-    }
-   ],
-   "source_url": "https://www.vavel.com/en/football/2026/06/12/1263297-world-cup-2026-3-reds-jimenez-47-korea-s-third.html",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "fifa-world-cup-2026-opener",
-   "topic": "fifa-world-cup-2026-opener",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Mexico, hosting a World Cup opener for the third time at the Azteca, took the lead early through Quinones after a South African error, then doubled it when Jimenez headed in. South Africa lost Sithole to a straight red card in the 49th minute for denying a goalscoring chance, Zwane in the 84th after a VAR review, and Mexico's Montes was sent off in added time."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "It was Mexico's first ever win in a World Cup opening match, and the three dismissals made it the most ill-disciplined opener in the tournament's history. The 2026 edition is the biggest World Cup yet, expanded to 48 teams and 104 matches across three host nations."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Opener 11 June 2026; Mexico 2-0 South Africa; first scorer Quinones (9th minute); three red cards; final 19 July at MetLife Stadium."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-06-002",
-   "record_type": "article",
-   "headline": "Finance Minister Aurangzeb presents a Rs18.77 trillion federal budget for 2026-27",
-   "explanation": "On 12 June 2026 Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2026-27 in the National Assembly, with a total outlay of Rs18,771 billion. The budget targeted GDP growth of 4 percent, average inflation of 8.2 percent, a fiscal deficit of 3.6 percent of GDP and a primary surplus of 2 percent. The largest single item was Rs8,054 billion for mark-up payments on debt, followed by Rs3 trillion for defence and about Rs1 trillion for the federal development programme. Salaries and pensions of government employees rose 7 percent, the minimum wage rose 10 percent, and the salaried class received tax relief, including a cut in the rate for incomes between Rs2.2 million and Rs3.2 million from 23 percent to 20 percent. The National Assembly passed the Finance Bill on 23 June 2026.",
-   "summary": "On 12 June 2026 Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2026-27 in the National Assembly, with a total outlay of Rs18,771 billion. The budget targeted GDP growth of 4 percent, average inflation of 8.2 percent, a fiscal deficit of 3.6 percent of GDP and a primary surplus of 2 percent. The largest single item was Rs8,054 billion for mark-up payments on debt, followed by Rs3 trillion for defence and about Rs1 trillion for the federal development programme. Salaries and pensions of government employees rose 7 percent, the minimum wage rose 10 percent, and the salaried class received tax relief, including a cut in the rate for incomes between Rs2.2 million and Rs3.2 million from 23 percent to 20 percent. The National Assembly passed the Finance Bill on 23 June 2026.",
-   "category": "pakistan-economy",
-   "subcategory": "Federal Budget",
-   "event_date": "2026-06-12",
-   "publication_date": "2026-06-12",
-   "month": 6,
-   "year": 2026,
-   "key_facts": [
-    "Presented 12 June 2026 by Finance Minister Muhammad Aurangzeb",
-    "Total outlay Rs18,771 billion (Rs18.77 trillion), up 6.8% on the outgoing year",
-    "Growth target 4%; inflation 8.2%; fiscal deficit 3.6% of GDP; primary surplus 2% of GDP",
-    "Mark-up payments Rs8,054 billion; defence Rs3 trillion; federal development programme about Rs1 trillion",
-    "Salaries and pensions up 7%; minimum wage up 10%; super tax abolished on incomes up to Rs500 million",
-    "FBR tax collection target Rs15.264 trillion; BISP allocation Rs838 billion, up 17%",
-    "Finance Bill passed by the National Assembly on 23 June 2026"
-   ],
-   "exam_relevance": "The single most important economy topic of the half year; every headline figure is exam material.",
-   "source_links": [
-    {
-     "title": "Radio Pakistan report, 12 June 2026",
-     "url": "https://www.radio.gov.pk/12-06-2026/govt-unveils-rs187-trillion-federal-budget-focused-on-growth-tax-relief"
-    }
-   ],
-   "source_url": "https://www.radio.gov.pk/12-06-2026/govt-unveils-rs187-trillion-federal-budget-focused-on-growth-tax-relief",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "federal-budget-2026-27",
-   "topic": "federal-budget-2026-27",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Presenting his third budget under the IMF's Extended Fund Facility, the Finance Minister described the plan as anchored in stabilisation, reform and growth. Gross federal revenue was estimated at Rs20,600 billion, and the National Economic Council had approved a national development programme of Rs3,675 billion on 10 June."
-    },
-    {
-     "heading": "Relief measures",
-     "body": "The budget cut income tax rates for several salaried slabs, abolished the 10 percent surcharge on the salaried class, halved withholding tax on property transactions for filers, cut the tax on export proceeds from 2 percent to 1.25 percent, and proposed a fixed 1 percent tax on sales for small shopkeepers with annual sales below Rs200 million."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Outlay Rs18,771 billion; growth 4 percent; inflation 8.2 percent; deficit 3.6 percent; defence Rs3 trillion; mark-up Rs8,054 billion; FBR target Rs15.264 trillion."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-06-502",
-   "record_type": "article",
-   "headline": "G7 leaders back Ukraine and welcome preliminary US-Iran agreement at Evian",
-   "summary": "Leaders of the Group of Seven met at Evian-les-Bains in France from 15 to 17 June 2026, with Ukraine's war and the preliminary US-Iran agreement dominating the agenda. They pledged stronger support for Ukraine and increased sanctions pressure on Russia while endorsing the Iran deal and action on critical minerals.",
-   "explanation": "The summit brought G7 members together with invited partners including Ukraine, India, Brazil, South Korea, Egypt, Qatar and the United Arab Emirates. Its statements signalled an effort to restore a common transatlantic line after disagreement over the Iran war and support for Kyiv.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "At the 52nd G7 summit, leaders announced military support for Ukraine, including air-defence and long-range strike capabilities, and said pressure on Russia would rise through sanctions. They also endorsed the preliminary agreement between the United States and Iran to end hostilities and reopen the Strait of Hormuz. A separate critical-minerals initiative aimed to reduce dependence on a dominant supplier."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Evian tested whether the G7 could still act collectively on security and economic coercion. Support for Ukraine, implementation of the Iran memorandum and supply-chain resilience each required follow-through beyond summit language, making the commitments a useful marker for later diplomacy in 2026."
-    }
-   ],
-   "key_facts": [
-    "The 52nd G7 summit met in Evian-les-Bains, France, on 15-17 June 2026.",
-    "Leaders pledged stronger military support for Ukraine and more sanctions pressure on Russia.",
-    "The G7 endorsed the preliminary US-Iran agreement and reopening of the Strait of Hormuz.",
-    "A critical minerals resilience and production alliance was announced."
-   ],
-   "exam_relevance": "The summit is relevant to questions on the G7's membership, Ukraine diplomacy, energy chokepoints and critical-minerals competition.",
-   "category": "summits-and-conferences",
-   "subcategory": "International Summits",
-   "topic": "52nd G7 summit at Evian",
-   "event_date": "2026-06-15",
-   "publication_date": "2026-06-18",
-   "month": 6,
-   "year": 2026,
-   "source_url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece",
-   "source_links": [
-    {
-     "title": "G7 leaders open summit talks on Ukraine and West Asia",
-     "url": "https://www.thehindu.com/news/international/g7-summit-france-evian-ukraine-west-asia-june-16-2026/article71107723.ece"
-    },
-    {
-     "title": "G7 summit in France: support for Ukraine and stability in the Middle East",
-     "url": "http://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2034-2026.pdf"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Emmanuel Macron",
-    "Volodymyr Zelenskyy",
-    "Donald Trump"
-   ]
-  },
-  {
-   "id": "ca-2026-06-503",
-   "record_type": "article",
-   "headline": "Punjab presents Rs5.903 trillion budget for FY2026-27",
-   "summary": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised.",
-   "explanation": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised.\n\nTotal outlay: Rs5.903 trillion ADP: Rs752 billion Education: Rs750 billion Estimated surplus: Rs910 billion.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Total outlay: Rs5.903 trillion",
-    "ADP: Rs752 billion",
-    "Education: Rs750 billion",
-    "Estimated surplus: Rs910 billion"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Punjab Finance Minister Mian Mujtaba Shuja-ur-Rehman presented a Rs5.903 trillion provincial budget for FY2026-27 on 16 June 2026, 10.7 percent higher than the previous year. The Annual Development Programme was set at Rs752 billion, education received Rs750 billion and an estimated cash surplus of Rs910 billion was promised."
-    },
-    {
-     "heading": "Key facts",
-     "body": "Total outlay: Rs5.903 trillion ADP: Rs752 billion Education: Rs750 billion Estimated surplus: Rs910 billion"
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-    }
-   ],
-   "category": "pakistan-economy",
-   "subcategory": "Federal Budget",
-   "topic": "Punjab budget 2026-27",
-   "topic_slug": "punjab-budget-2026-27",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-06-16",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 6,
-   "year": 2026,
-   "source_url": "https://www.geo.tv/latest/669001-punjab-unveils-people-friendly-fy27-budget-with-total-outlay-of-rs59tr",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.geo.tv/latest/669001-punjab-unveils-people-friendly-fy27-budget-with-total-outlay-of-rs59tr"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  },
-  {
-   "id": "ca-2026-06-003",
-   "record_type": "article",
-   "headline": "Islamabad Memorandum ends US-Iran war and reopens Hormuz",
-   "explanation": "On 17 June 2026 the United States and Iran signed a 14-point memorandum, mediated by Pakistan, providing for a permanent end to military operations on all fronts including Lebanon, a 60-day window to negotiate a final deal, toll-free commercial passage through the Strait of Hormuz and at least $300 billion for Iran's reconstruction.",
-   "summary": "On 17 June 2026 the United States and Iran signed a 14-point memorandum, mediated by Pakistan, providing for a permanent end to military operations on all fronts including Lebanon, a 60-day window to negotiate a final deal, toll-free commercial passage through the Strait of Hormuz and at least $300 billion for Iran's reconstruction.",
-   "category": "foreign-policy",
-   "subcategory": "Pakistan Foreign Policy",
-   "event_date": "2026-06-17",
-   "publication_date": "2026-06-17",
-   "month": 6,
-   "year": 2026,
-   "key_facts": [
-    "14-point memorandum signed on 17 June 2026",
-    "Permanent termination of military operations on all fronts, including Lebanon",
-    "Initial 60-day negotiation period, extendable by mutual consent",
-    "US blockade of Iranian ports to end fully within 30 days",
-    "Safe, toll-free Hormuz passage for commercial vessels for 60 days",
-    "At least $300 billion envisaged for Iran's reconstruction and development",
-    "Iran reaffirmed it would not have or develop nuclear weapons"
-   ],
-   "exam_relevance": "Pakistan's mediation role, the Strait of Hormuz, and the terms of the US-Iran settlement are high-yield current-affairs topics for CSS, PMS and one-paper tests.",
-   "source_links": [
-    {
-     "title": "UK Parliament research briefing",
-     "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10637/CBP-10637.pdf"
-    },
-    {
-     "title": "US-Iran Islamabad MoU analysis",
-     "url": "https://www.drishtiias.com/daily-updates/daily-news-analysis/us-iran-sign-islamabad-mou-and-its-implications"
-    }
-   ],
-   "source_url": "https://researchbriefings.files.parliament.uk/documents/CBP-10637/CBP-10637.pdf",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "islamabad-memorandum-us-iran",
-   "topic": "islamabad-memorandum-us-iran",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "After months of war that had choked shipping through the Strait of Hormuz, Washington and Tehran signed a 14-point memorandum of understanding on 17 June 2026. Reports said President Donald Trump signed remotely from Versailles after the G7 summit and Iranian President Masoud Pezeshkian signed in Tehran, with Pakistan acting as mediator. The text provided for a permanent termination of military operations on all fronts, including Lebanon."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The memorandum set an initial 60-day period, extendable by mutual consent, to negotiate a final agreement covering sanctions termination and the disposal and inspection of enriched material. The US was to begin lifting its blockade of Iranian ports immediately and end it within 30 days, while Iran was to arrange safe, toll-free commercial passage through Hormuz for 60 days and restore traffic within 30 days. It also envisaged at least $300 billion for Iran's reconstruction and economic development with regional partners, and Iran reaffirmed it would not have or develop nuclear weapons."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Remember the date (17 June 2026), the 14 points, the 60-day negotiation window, the 30-day blockade and traffic-restoration deadlines, the $300 billion reconstruction figure and Pakistan's mediating role, which gave the deal its Islamabad Memorandum name."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [
-    "Donald Trump",
-    "Masoud Pezeshkian"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  },
-  {
-   "id": "ca-2026-06-504",
-   "record_type": "article",
-   "headline": "Khyber Pakhtunkhwa presents Rs2.17 trillion budget with Rs48 billion deficit",
-   "summary": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000.",
-   "explanation": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000.\n\nTotal outlay: Rs2.17 trillion Deficit: Rs48 billion ADP: Rs524 billion Education: Rs468 billion; health: Rs334 billion Minimum wage: Rs45,000.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Total outlay: Rs2.17 trillion",
-    "Deficit: Rs48 billion",
-    "ADP: Rs524 billion",
-    "Education: Rs468 billion; health: Rs334 billion",
-    "Minimum wage: Rs45,000"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Khyber Pakhtunkhwa Chief Minister Sohail Afridi presented a Rs2.17 trillion budget for FY2026-27 on 19 June 2026 with a projected deficit of Rs48 billion to be covered from provincial savings. Development spending was set at Rs524 billion, education received Rs468 billion and the minimum wage rose to Rs45,000."
-    },
-    {
-     "heading": "Key facts",
-     "body": "Total outlay: Rs2.17 trillion Deficit: Rs48 billion ADP: Rs524 billion Education: Rs468 billion; health: Rs334 billion Minimum wage: Rs45,000"
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-    }
-   ],
-   "category": "pakistan-economy",
-   "subcategory": "Federal Budget",
-   "topic": "KP budget 2026-27",
-   "topic_slug": "kp-budget-2026-27",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-06-19",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 6,
-   "year": 2026,
-   "source_url": "https://www.dawn.com/news/2009164",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.dawn.com/news/2009164"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  }
- ]
+  ]
 }

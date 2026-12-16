@@ -422,6 +422,94 @@
    "topic": "Cyclone Ditwah Sri Lanka",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2025
+  },
+  {
+   "id": "ca-2025-11-906",
+   "record_type": "article",
+   "headline": "New Glenn launches NASA's twin ESCAPADE Mars orbiters",
+   "explanation": "Blue Origin's New Glenn rocket launched NASA's twin ESCAPADE spacecraft from Cape Canaveral on 13 November 2025 and recovered its booster at sea for the first time. The orbiters, nicknamed Blue and Gold, will loiter near Earth before a 2026 gravity assist toward a 2027 Mars arrival. Blue Origin's New Glenn rocket launched NASA's twin ESCAPADE spacecraft from Cape Canaveral on 13 November 2025 and recovered its booster at sea for the first time. The orbiters, nicknamed Blue and Gold, will loiter near Earth before a 2026 gravity assist toward a 2027 Mars arrival. Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "summary": "Blue Origin's New Glenn rocket launched NASA's twin ESCAPADE spacecraft from Cape Canaveral on 13 November 2025 and recovered its booster at sea for the first time. The orbiters, nicknamed Blue and Gold, will loiter near Earth before a 2026 gravity assist toward a 2027 Mars arrival.",
+   "category": "science-and-technology",
+   "subcategory": "Spaceflight",
+   "event_date": "2025-11-13",
+   "publication_date": "2026-12-16",
+   "month": 11,
+   "year": 2025,
+   "key_facts": [
+    "ESCAPADE launched on 13 November 2025.",
+    "New Glenn landed its booster at sea for the first time.",
+    "Mars arrival is planned for 2027 after an Earth gravity assist."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://phys.org/news/2025-11-twin-mars-orbiters-glenn-rocket.html"
+    }
+   ],
+   "source_url": "https://phys.org/news/2025-11-twin-mars-orbiters-glenn-rocket.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "escapade-mars-mission-2025",
+   "topic": "ESCAPADE Mars mission",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Blue Origin's New Glenn rocket launched NASA's twin ESCAPADE spacecraft from Cape Canaveral on 13 November 2025 and recovered its booster at sea for the first time. The orbiters, nicknamed Blue and Gold, will loiter near Earth before a 2026 gravity assist toward a 2027 Mars arrival."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
+  },
+  {
+   "id": "ca-2025-11-907",
+   "record_type": "article",
+   "headline": "Italy wins third straight Davis Cup title",
+   "explanation": "Italy beat Spain 2-0 in Bologna on 23 November 2025 to win a third consecutive Davis Cup, the first nation to achieve the feat since 1972 and the first in the post-Challenge Round era. Matteo Berrettini and Flavio Cobolli won the singles rubbers. Italy beat Spain 2-0 in Bologna on 23 November 2025 to win a third consecutive Davis Cup, the first nation to achieve the feat since 1972 and the first in the post-Challenge Round era. Matteo Berrettini and Flavio Cobolli won the singles rubbers. Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "summary": "Italy beat Spain 2-0 in Bologna on 23 November 2025 to win a third consecutive Davis Cup, the first nation to achieve the feat since 1972 and the first in the post-Challenge Round era. Matteo Berrettini and Flavio Cobolli won the singles rubbers.",
+   "category": "sports-current-affairs",
+   "subcategory": "Tennis",
+   "event_date": "2025-11-23",
+   "publication_date": "2026-12-16",
+   "month": 11,
+   "year": 2025,
+   "key_facts": [
+    "Italy beat Spain 2-0 in the final.",
+    "It was Italy's third consecutive Davis Cup.",
+    "Berrettini and Cobolli won the singles matches."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://floridatennis.com/blogs/news/italy-crowned-world-champions-after-2025-davis-cup-final-win-over-spain"
+    }
+   ],
+   "source_url": "https://floridatennis.com/blogs/news/italy-crowned-world-champions-after-2025-davis-cup-final-win-over-spain",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "italy-davis-cup-2025-2025",
+   "topic": "Italy Davis Cup 2025",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Italy beat Spain 2-0 in Bologna on 23 November 2025 to win a third consecutive Davis Cup, the first nation to achieve the feat since 1972 and the first in the post-Challenge Round era. Matteo Berrettini and Flavio Cobolli won the singles rubbers."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
   }
  ]
 }

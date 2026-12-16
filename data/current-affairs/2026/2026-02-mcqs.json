@@ -397,11 +397,11 @@
    "year": 2026,
    "event_date": "2026-02-09",
    "publication_date": "2026-02-09",
-   "source_url": "https://pkportals.pk/new-psl-teams/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1978171",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": ""
+   "source_note": "Verified 2026-12-16: Dawn reported Walee Technologies bought the Multan Sultans franchise for Rs2.45 billion on 9 Feb 2026."
   },
   {
    "id": "ca-mcq-2026-02-926",
@@ -421,11 +421,11 @@
    "publication_date": "2026-12-14",
    "month": 2,
    "year": 2026,
-   "source_url": "https://pildat.org/inter-institutional-relations/update-on-the-performance-of-democratic-institutions-february-2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1972468",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn and PILDAT February 2026 update confirm KP Chief Minister Sohail Afridi headed the KP-federal coordination subcommittee formed 10 Feb 2026."
   },
   {
    "id": "ca-mcq-2026-02-907",
@@ -758,15 +758,15 @@
    "explanation": "Hilary Knight had forced overtime with her 15th Olympic goal. The correct answer is: Megan Keller.",
    "category": "sports-current-affairs",
    "topic": "Winter Olympics women's ice hockey",
-   "event_date": "2026-02-21",
+   "event_date": "2026-02-19",
    "publication_date": "2026-12-14",
    "month": 2,
    "year": 2026,
-   "source_url": "https://thatsallsports.substack.com/p/february-2026-in-sports-global-edition",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-2026-usa-defeat-canada-2-1-overtime-win-womens-ice-hockey-gold",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Olympics.com official report confirms Megan Keller scored the overtime winner in USA 2-1 Canada on 19 Feb 2026; event date corrected from 21 Feb."
   },
   {
    "id": "ca-mcq-2026-02-510",
@@ -912,13 +912,13 @@
    "year": 2026,
    "event_date": "2026-02-22",
    "publication_date": "2026-02-22",
-   "source_url": "https://www.scribd.com/document/1052795682/Current-Affairs-Jan-April-2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.olympics.com/en/athletes/muhammad-karim",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [
     "Muhammad Karim"
    ],
-   "source_note": "Checked against the source linked in source_url and corroborating reports."
+   "source_note": "Verified 2026-12-16: Olympics.com athlete profile confirms Muhammad Karim was Pakistan lone athlete at Milano Cortina 2026."
   },
   {
    "id": "ca-mcq-2026-02-922",
@@ -1084,11 +1084,11 @@
    "publication_date": "2026-12-14",
    "month": 2,
    "year": 2026,
-   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/february-2026-bulletin",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.brecorder.com/news/40409226",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Business Recorder reported Ali Hassan Zehri re-notified winner of PB-21 Hub after recount on 26 Feb 2026."
   },
   {
    "id": "ca-mcq-2026-02-919",
@@ -1108,11 +1108,11 @@
    "publication_date": "2026-12-14",
    "month": 2,
    "year": 2026,
-   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/february-2026-bulletin",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.mofa.gov.pk/press-releases/curtain-raiser-deputy-prime-ministerforeign-minister-to-attend-the-open-ended-extraordinary-ministerial-session-of-the-oic-executive-committee",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Ministry of Foreign Affairs official curtain-raiser confirms Ishaq Dar attended the OIC Executive Committee session in Jeddah on Israel West Bank annexation decisions."
   },
   {
    "id": "ca-mcq-2026-02-910",
@@ -1228,11 +1228,271 @@
    "publication_date": "2026-12-14",
    "month": 2,
    "year": 2026,
-   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/february-2026-bulletin",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.dawn.com/news/1976324",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Verified 2026-12-16: Dawn reported the Balochistan High Court suspended the Balochistan Mines and Minerals Act in late February 2026."
+  },
+  {
+   "id": "ca-mcq-2026-02-927",
+   "record_type": "mcq",
+   "question": "Carlos Alcaraz completed the career Grand Slam in February 2026 at what age?",
+   "options": [
+    "21 years 40 days",
+    "23 years 15 days",
+    "24 years 300 days",
+    "22 years 272 days"
+   ],
+   "answer_index": 3,
+   "explanation": "At 22 years and 272 days he undercut Don Budge's 1938 mark as the youngest man to win all four majors. The correct answer is: 22 years 272 days.",
+   "difficulty": "hard",
+   "category": "sports-current-affairs",
+   "topic": "Alcaraz age record",
+   "event_date": "2026-02-01",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-02-928",
+   "record_type": "mcq",
+   "question": "The 2026 Australian Open title was which Grand Slam crown of Carlos Alcaraz's career?",
+   "options": [
+    "His seventh",
+    "His fifth",
+    "His sixth",
+    "His eighth"
+   ],
+   "answer_index": 0,
+   "explanation": "Melbourne gave Alcaraz his seventh major singles title and completed his set of all four. The correct answer is: His seventh.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Alcaraz major titles",
+   "event_date": "2026-02-01",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Carlos Alcaraz"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-02-929",
+   "record_type": "mcq",
+   "question": "Novak Djokovic was denied which milestone in the 2026 Australian Open final?",
+   "options": [
+    "His 100th career title",
+    "His 25th Grand Slam title",
+    "His 40th Masters title",
+    "His 500th hard-court win"
+   ],
+   "answer_index": 1,
+   "explanation": "Victory would have given Djokovic a record-extending 25th major singles crown. The correct answer is: His 25th Grand Slam title.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Djokovic 25th major bid",
+   "event_date": "2026-02-01",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.atptour.com/en/news/alcaraz-djokovic-australian-open-2026-final",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Novak Djokovic"
+   ],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-02-930",
+   "record_type": "mcq",
+   "question": "Hilary Knight's gold at Milano Cortina 2026 came at which Olympic appearance of her career?",
+   "options": [
+    "Her third Games",
+    "Her fourth Games",
+    "Her fifth Games",
+    "Her sixth Games"
+   ],
+   "answer_index": 2,
+   "explanation": "Knight won her second Olympic gold at her fifth Winter Games, captaining the US women. The correct answer is: Her fifth Games.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Knight fifth Olympics",
+   "event_date": "2026-02-19",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-ice-hockey-women-usa-hilary-knight-goal-record-gold-medal",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Hilary Knight"
+   ],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-02-931",
+   "record_type": "mcq",
+   "question": "The United States women's hockey team beat Canada in the Milano Cortina 2026 final by:",
+   "options": [
+    "3-1 in regulation",
+    "1-0 in a shootout",
+    "4-2 in regulation",
+    "2-1 in overtime"
+   ],
+   "answer_index": 3,
+   "explanation": "Megan Keller scored the overtime winner in a 2-1 victory on 19 February 2026. The correct answer is: 2-1 in overtime.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Women's hockey final score",
+   "event_date": "2026-02-19",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.olympics.com/en/milano-cortina-2026/news/winter-olympics-2026-usa-defeat-canada-2-1-overtime-win-womens-ice-hockey-gold",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-02-932",
+   "record_type": "mcq",
+   "question": "How many medals did the United States win in total at Milano Cortina 2026?",
+   "options": [
+    "33",
+    "28",
+    "31",
+    "37"
+   ],
+   "answer_index": 0,
+   "explanation": "Twelve golds headed a 33-medal American haul, the country's best Winter Games return. The correct answer is: 33.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "USA total medals 2026",
+   "event_date": "2026-02-22",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://duquesneduke.org/u-s-hockey-tops-the-world-as-olympics-close/sports/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-02-933",
+   "record_type": "mcq",
+   "question": "Pakistan's core inflation in February 2026 was about:",
+   "options": [
+    "5.9 percent",
+    "7.6 percent",
+    "6.8 percent",
+    "8.9 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Core inflation near 7.6 percent ran above the 7.0 percent headline CPI rate. The correct answer is: 7.6 percent.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "February core inflation",
+   "event_date": "2026-02-28",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.sbp.org.pk/assets/document/publications/MPS-Mar-2026-Eng.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-02-935",
+   "record_type": "mcq",
+   "question": "Muhammad Karim's appearance at Milano Cortina 2026 was his which Winter Olympics?",
+   "options": [
+    "Second",
+    "Third",
+    "Fifth",
+    "Fourth"
+   ],
+   "answer_index": 3,
+   "explanation": "Karim became a four-time Olympian and was Pakistan's only athlete at the Games. The correct answer is: Fourth.",
+   "difficulty": "medium",
+   "category": "sports-current-affairs",
+   "topic": "Karim Olympic appearances",
+   "event_date": "2026-02-06",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.olympics.com/en/athletes/muhammad-karim",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Muhammad Karim"
+   ],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-02-936",
+   "record_type": "mcq",
+   "question": "Pakistan's large-scale manufacturing output in December 2025 rose month on month by:",
+   "options": [
+    "9.3 percent",
+    "2.1 percent",
+    "5.4 percent",
+    "12.6 percent"
+   ],
+   "answer_index": 0,
+   "explanation": "Factory output jumped 9.3 percent over November, though the annual gain was only 0.4 percent. The correct answer is: 9.3 percent.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "LSM monthly growth",
+   "event_date": "2026-02-28",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.sbp.org.pk/assets/document/publications/MPS-Mar-2026-Eng.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-mcq-2026-02-937",
+   "record_type": "mcq",
+   "question": "Which body approved raising the Mera Ghar Mera Aashiana loan ceiling to Rs10 million in February 2026?",
+   "options": [
+    "The State Bank's board",
+    "The Economic Coordination Committee",
+    "The Council of Common Interests",
+    "The National Assembly"
+   ],
+   "answer_index": 1,
+   "explanation": "The cabinet's Economic Coordination Committee approved the higher subsidised housing-loan limit. The correct answer is: The Economic Coordination Committee.",
+   "difficulty": "medium",
+   "category": "pakistan-economy",
+   "topic": "ECC housing loan decision",
+   "event_date": "2026-02-28",
+   "publication_date": "2026-12-16",
+   "month": 2,
+   "year": 2026,
+   "source_url": "https://www.brecorder.com/news/amp/40409407",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
   }
  ]
 }

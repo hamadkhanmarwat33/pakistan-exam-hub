@@ -470,6 +470,104 @@
    "personalities": [
     "Wang Yi"
    ]
+  },
+  {
+   "id": "ca-2024-07-906",
+   "record_type": "article",
+   "headline": "US Supreme Court Grants Former Presidents Broad Immunity for Official Acts",
+   "explanation": "On 1 July 2024 the US Supreme Court ruled 6-3 in Trump v. United States that a former president has absolute immunity from criminal prosecution for actions within conclusive and preclusive constitutional authority, at least presumptive immunity for other official acts, and no immunity for unofficial acts. The court vacated the appellate decision and sent the election-interference case back to lower courts to apply the framework.",
+   "summary": "On 1 July 2024 the US Supreme Court ruled 6-3 in Trump v. United States that a former president has absolute immunity from criminal prosecution for actions within conclusive and preclusive constitutional authority, at least presumptive immunity for other official acts, and no immunity for unofficial acts. The court vacated the appellate decision and sent the election-interference case back to lower courts to apply the framework.",
+   "category": "international-current-affairs",
+   "subcategory": "US Supreme Court presidential immunity",
+   "event_date": "2024-07-01",
+   "publication_date": "2026-12-16",
+   "month": 7,
+   "year": 2024,
+   "key_facts": [
+    "Decided 1 July 2024 by 6-3",
+    "Chief Justice John Roberts wrote the majority",
+    "No immunity for unofficial acts",
+    "Case vacated and remanded — a key detail of US Supreme Court presidential immunity"
+   ],
+   "exam_relevance": "A landmark separation-of-powers ruling frequently tested in comparative constitutional and US politics questions.",
+   "source_links": [
+    {
+     "title": "Supreme Court opinion",
+     "url": "https://www.supremecourt.gov/opinions/23pdf/603us1r57_2dp3.pdf"
+    },
+    {
+     "title": "Ballotpedia case summary",
+     "url": "https://ballotpedia.org/Trump_v._United_States"
+    }
+   ],
+   "source_url": "https://www.supremecourt.gov/opinions/23pdf/603us1r57_2dp3.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "us-supreme-court-grants-former-presidents-broad-immunity-for",
+   "topic": "US Supreme Court presidential immunity",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 1 July 2024 the US Supreme Court ruled 6-3 in Trump v. United States that a former president has absolute immunity from criminal prosecution for actions within conclusive and preclusive constitutional authority, at least presumptive immunity for other official acts, and no immunity for unofficial acts. The court vacated the appellate decision and sent the election-interference case back to lower courts to apply the framework."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "A landmark separation-of-powers ruling frequently tested in comparative constitutional and US politics questions."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-07-907",
+   "record_type": "article",
+   "headline": "Kagame Wins Fourth Term in Rwanda With Over 99 Percent of Vote",
+   "explanation": "Rwanda held presidential and legislative elections together on 15 July 2024. Official results gave President Paul Kagame, in office since 2000, 99.18 percent against Frank Habineza and Philippe Mpayimana, with reported turnout of 98.20 percent. The ruling RPF coalition won 37 Chamber of Deputies seats. Critics said serious opposition figures had been barred, making the contest uncompetitive.",
+   "summary": "Rwanda held presidential and legislative elections together on 15 July 2024. Official results gave President Paul Kagame, in office since 2000, 99.18 percent against Frank Habineza and Philippe Mpayimana, with reported turnout of 98.20 percent. The ruling RPF coalition won 37 Chamber of Deputies seats. Critics said serious opposition figures had been barred, making the contest uncompetitive.",
+   "category": "international-current-affairs",
+   "subcategory": "Rwanda 2024 general election",
+   "event_date": "2024-07-15",
+   "publication_date": "2026-12-16",
+   "month": 7,
+   "year": 2024,
+   "key_facts": [
+    "Elections held 15 July 2024",
+    "Kagame official share 99.18% — a key detail of Rwanda 2024 general election",
+    "Turnout reported at 98.20% — a key detail of Rwanda 2024 general election",
+    "RPF coalition won 37 seats"
+   ],
+   "exam_relevance": "Tests knowledge of African elections, incumbency and democratic-competition debates.",
+   "source_links": [
+    {
+     "title": "International IDEA tracker",
+     "url": "https://www.idea.int/democracytracker/report/rwanda/july-2024"
+    },
+    {
+     "title": "Election results summary",
+     "url": "https://en.wikipedia.org/wiki/2024_Rwandan_presidential_election"
+    }
+   ],
+   "source_url": "https://www.idea.int/democracytracker/report/rwanda/july-2024",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "kagame-wins-fourth-term-in-rwanda-with-over-99-percent-of-vo",
+   "topic": "Rwanda 2024 general election",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Rwanda held presidential and legislative elections together on 15 July 2024. Official results gave President Paul Kagame, in office since 2000, 99.18 percent against Frank Habineza and Philippe Mpayimana, with reported turnout of 98.20 percent. The ruling RPF coalition won 37 Chamber of Deputies seats. Critics said serious opposition figures had been barred, making the contest uncompetitive."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Tests knowledge of African elections, incumbency and democratic-competition debates."
+    }
+   ]
   }
  ]
 }

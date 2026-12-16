@@ -49,12 +49,12 @@
      "url": "https://tribune.com.pk/story/2627004/leaders-back-a-just-multipolar-world-order"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
+   "source_note": "Tribune: 26th SCO summit Bishkek 31 Aug-1 Sep 2026; Lahore SCO Tourism and Cultural Capital 2026-27; Pakistan chairmanship theme Turning Vision into Action."
   },
   {
    "id": "ca-2026-09-901",
@@ -244,18 +244,18 @@
    "source_links": [
     {
      "title": "Source",
-     "url": "https://darlingsir.in/monthly-current-affairs/september-2026/headlines/"
+     "url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/09/PGA81-Sea-Level-Rise-High-Level-Meeting-24-September-2026.pdf"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://darlingsir.in/monthly-current-affairs/september-2026/headlines/",
+   "source_note": "UN PGA: first Declaration on Sea Level Rise adopted 24 September 2026, affirming continuity of statehood and maritime zones.",
+   "source_url": "https://www.un.org/pga/wp-content/uploads/sites/111/2026/09/PGA81-Sea-Level-Rise-High-Level-Meeting-24-September-2026.pdf",
    "subcategory": "United Nations",
    "subject_slug": "current-affairs",
    "summary": "The General Assembly adopted its first-ever sea-level rise declaration on 24 September 2026.",
    "topic": "UN sea-level rise declaration",
    "topic_slug": "un-sea-level-rise-declaration",
    "updated_date": "2026-12-13",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -461,6 +461,106 @@
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
    "source_note": "Original summary based on the cited source."
+  },
+  {
+   "category": "international-organizations",
+   "event_date": "2026-09-04",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "On 4 September 2026 the UN General Assembly adopted the African Group's Correct the Map resolution, introduced by Togo and backed by the African Union, encouraging use of the Equal Earth and other equal-area projections. The vote was 164-1 with six abstentions; the United States cast the sole vote against. The non-binding resolution does not ban the Mercator projection.",
+   "headline": "UN General Assembly backs Equal Earth map projection",
+   "id": "ca-2026-09-906",
+   "key_facts": [
+    "Vote: 164-1, six abstentions — a key detail of Equal Earth map resolution",
+    "Sponsor: Togo for African Group",
+    "Sole vote against: United States",
+    "Non-binding; Mercator not banned — a key detail of Equal Earth map resolution"
+   ],
+   "month": 9,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 4 September 2026 the UN General Assembly adopted the African Group's Correct the Map resolution, introduced by Togo and backed by the African Union, encouraging use of the Equal Earth and other equal-area projections. The vote was 164-1 with six abstentions; the United States cast the sole vote against. The non-binding resolution does not ban the Mercator projection."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Vote: 164-1, six abstentions; Sponsor: Togo for African Group; Sole vote against: United States; Non-binding; Mercator not banned."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.asahi.com/ajw/articles/16892217"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.asahi.com/ajw/articles/16892217",
+   "subcategory": "Cartography",
+   "subject_slug": "current-affairs",
+   "summary": "The General Assembly adopted the Correct the Map resolution on 4 September 2026 by 164 votes to one, with six abstentions.",
+   "topic": "Equal Earth map resolution",
+   "topic_slug": "equal-earth-map-resolution",
+   "updated_date": "2026-12-16",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2026-09-22",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Donald Trump, Mette Frederiksen and Jens-Frederik Nielsen signed a US-Denmark-Greenland security pact in New York on 22 September 2026 on the UN General Assembly sidelines. It expands Pituffik Space Base, envisages new defence areas at Narsarsuaq and Mestersvig, grants US overflight, landing and undersea access, bars non-NATO military installations without agreement, and retains Danish sovereignty, updating the 1951 defence agreement.",
+   "headline": "US, Denmark and Greenland sign Arctic security pact",
+   "id": "ca-2026-09-907",
+   "key_facts": [
+    "Signed: 22 September 2026, New York",
+    "New defence areas: Narsarsuaq, Mestersvig",
+    "Updates 1951 defence agreement — a key detail of Greenland security pact 2026",
+    "Danish sovereignty retained — a key detail of Greenland security pact 2026"
+   ],
+   "month": 9,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Donald Trump, Mette Frederiksen and Jens-Frederik Nielsen signed a US-Denmark-Greenland security pact in New York on 22 September 2026 on the UN General Assembly sidelines. It expands Pituffik Space Base, envisages new defence areas at Narsarsuaq and Mestersvig, grants US overflight, landing and undersea access, bars non-NATO military installations without agreement, and retains Danish sovereignty, updating the 1951 defence agreement."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Signed: 22 September 2026, New York; New defence areas: Narsarsuaq, Mestersvig; Updates 1951 defence agreement; Danish sovereignty retained."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://english.news.cn/20260923/5c546028090a4d219d94bd327a88bad9/c.html"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://english.news.cn/20260923/5c546028090a4d219d94bd327a88bad9/c.html",
+   "subcategory": "Arctic security",
+   "subject_slug": "current-affairs",
+   "summary": "The three parties signed a Greenland security pact in New York on 22 September 2026, updating the 1951 defence agreement.",
+   "topic": "Greenland security pact 2026",
+   "topic_slug": "greenland-security-pact-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

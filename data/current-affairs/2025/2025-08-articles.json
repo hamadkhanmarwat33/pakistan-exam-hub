@@ -441,6 +441,116 @@
    ],
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-2025-08-906",
+   "record_type": "article",
+   "headline": "Alaska summit, then Washington: a week of Ukraine diplomacy without a ceasefire",
+   "summary": "Trump met Putin in Anchorage on 15 August 2025 without reaching a ceasefire, then hosted Zelenskyy and seven European leaders in Washington on 18 August, backing European-led security guarantees and promising a Putin-Zelenskyy meeting.",
+   "explanation": "President Donald Trump welcomed President Vladimir Putin with a red carpet at Joint Base Elmendorf-Richardson in Anchorage on 15 August 2025, their first meeting since 2019. After nearly three hours of talks, the leaders claimed progress on unspecified points but announced no ceasefire or pause in Russia's war on Ukraine; Trump said there was 'no deal until there's a deal' and took no questions. Three days later, on 18 August, Trump hosted Ukrainian President Volodymyr Zelenskyy at the White House alongside the leaders of Britain, France, Germany, Italy and Finland, the European Commission president and the NATO secretary general. Trump ruled out Ukrainian NATO membership but said the United States would help European countries provide security guarantees for Ukraine. During the meeting he phoned Putin and afterwards said he would arrange a bilateral Putin-Zelenskyy summit, followed by trilateral talks including himself. European leaders welcomed the security-guarantee signal while stressing that hard questions, including territory, remained unresolved.",
+   "key_facts": [
+    "15 August 2025: Trump-Putin summit in Anchorage, Alaska; first meeting since 2019.",
+    "No ceasefire agreed; Trump said 'there's no deal until there's a deal'.",
+    "18 August 2025: Zelenskyy and seven European leaders met Trump at the White House.",
+    "Trump ruled out Ukraine joining NATO but backed European-led security guarantees with US help.",
+    "Trump phoned Putin during the Washington meeting and promised a Putin-Zelenskyy summit.",
+    "Territory and guarantee details remained unresolved."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A red-carpet Alaska summit produced no ceasefire, and a hurried Washington gathering three days later focused on security guarantees for Ukraine and a possible Putin-Zelenskyy meeting."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The sequence showed US diplomacy shifting from demanding a ceasefire to negotiating a settlement framework, with European security guarantees at its centre."
+    }
+   ],
+   "category": "international-relations",
+   "subcategory": "Ukraine war",
+   "topic": "Alaska and Washington Ukraine diplomacy",
+   "topic_slug": "alaska-washington-ukraine-diplomacy-august-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Ukraine war diplomacy, NATO and security guarantees are central international-relations current affairs.",
+   "event_date": "2025-08-15",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 8,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/news/2025/8/16/trump-putin-end-short-summit-without-ceasefire-deal-in-ukraine",
+   "source_links": [
+    {
+     "title": "Al Jazeera on the Alaska summit",
+     "url": "https://www.aljazeera.com/news/2025/8/16/trump-putin-end-short-summit-without-ceasefire-deal-in-ukraine"
+    },
+    {
+     "title": "AP on the Washington meeting",
+     "url": "https://japannews.yomiuri.co.jp/news-services/ap/20250819-275981/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Donald Trump",
+    "Vladimir Putin",
+    "Volodymyr Zelenskyy"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on Al Jazeera and Associated Press reporting of the 15 and 18 August 2025 meetings."
+  },
+  {
+   "id": "ca-2025-08-907",
+   "record_type": "article",
+   "headline": "Israel approves plan to take control of Gaza City",
+   "summary": "Israel's security cabinet approved on 8 August 2025 a plan to take control of Gaza City, adopting five principles for ending the war including disarming Hamas and an alternative civil administration.",
+   "explanation": "After a marathon overnight meeting, Israel's security cabinet approved early on 8 August 2025 Prime Minister Benjamin Netanyahu's proposal for the military to take control of Gaza City, the largest city in the enclave and one of the last areas not under full military occupation. Netanyahu's office said the army would prepare to take the city while distributing humanitarian assistance outside combat zones. An Israeli official said Palestinian civilians would be evacuated to central camps and other areas by 7 October 2025, after which a siege and ground offensive would follow. The cabinet adopted five principles for concluding the war: disarming Hamas, returning all hostages living and dead, demilitarising Gaza, Israeli security control, and an alternative civil administration that is neither Hamas nor the Palestinian Authority. Netanyahu said Israel intended to take military control of the whole Strip but hand governance to Arab forces. The plan drew warnings from Israel's own military chief about repercussions and intensified international criticism amid famine conditions in Gaza.",
+   "key_facts": [
+    "Approved by Israel's security cabinet early on 8 August 2025 after an overnight meeting.",
+    "Plan: military takeover of Gaza City, aid distributed outside combat zones.",
+    "Civilians to be evacuated by 7 October 2025 before siege and ground offensive.",
+    "Five principles include disarming Hamas and returning all hostages.",
+    "Civil administration to be neither Hamas nor the Palestinian Authority.",
+    "Netanyahu said governance would be handed to Arab forces, not annexed."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Israel's security cabinet approved taking control of Gaza City on 8 August 2025, with evacuation of residents envisaged by 7 October and five stated war-ending principles."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The decision escalated the Gaza war, raised mass-displacement and famine concerns, and shaped international pressure on Israel through August 2025."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Gaza war",
+   "topic": "Gaza City takeover plan",
+   "topic_slug": "israel-gaza-city-takeover-plan-august-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "The Gaza war's major decisions, dates and stated principles are heavily tested international current affairs.",
+   "event_date": "2025-08-08",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 8,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/news/2025/8/8/israeli-security-cabinet-approves-plan-to-occupy-gaza-city-report",
+   "source_links": [
+    {
+     "title": "Al Jazeera report on the cabinet decision",
+     "url": "https://www.aljazeera.com/news/2025/8/8/israeli-security-cabinet-approves-plan-to-occupy-gaza-city-report"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Benjamin Netanyahu"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on Al Jazeera reporting of the 8 August 2025 security cabinet decision."
   }
  ]
 }

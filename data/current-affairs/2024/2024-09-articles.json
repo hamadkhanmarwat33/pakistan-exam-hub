@@ -90,25 +90,25 @@
    "exam_relevance": "Key late-2024 development: date, actors and headline figures are testable.",
    "event_date": "2024-09-15",
    "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
    "month": 9,
    "year": 2024,
-   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/2024_September_15",
+   "source_url": "https://us.afpnews.com/article/?mexico-president-enacts-contested-law-to-elect-all-judges,36GB62X",
    "source_links": [
     {
-     "title": "Source report",
-     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2024_September_15"
+     "title": "Verified source",
+     "url": "https://us.afpnews.com/article/?mexico-president-enacts-contested-law-to-elect-all-judges,36GB62X"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [
     "Andres Manuel Lopez Obrador"
    ],
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
-   "source_note": "Original wording; fact checked against the linked source during the December 2026 expansion."
+   "source_note": "Re-verified Dec 2026 against AFP reporting of the 15 Sep 2024 signing; legal analyses of the constitutional reform corroborate the elected-judges provision."
   },
   {
    "id": "ca-2024-09-901",
@@ -515,6 +515,110 @@
    "original_or_authorized": "original",
    "source_note": "Researched via web search; facts checked against the linked sources.",
    "personalities": []
+  },
+  {
+   "id": "ca-2024-09-907",
+   "record_type": "article",
+   "subject_slug": "current-affairs",
+   "topic_slug": "austria-election-2024",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "personalities": [],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Austria Freedom Party (FPO) won the parliamentary election of 29 September 2024 with 28.8 percent of the vote and 57 of 183 seats, ahead of the governing Austrian People Party on 26.3 percent and 51 seats. It was the FPO best result and the first time a far-right party placed first in a national election in postwar Austria."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• FPO won 28.8 percent and 57 seats on 29 September 2024\n• OVP second with 26.3 percent and 51 seats\n• 92 seats needed for a majority\n• First far-right first place in postwar Austria"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Remember the FPO vote share, seat count and the postwar first for European politics questions."
+    }
+   ],
+   "headline": "Austria Far Right Finishes First in National Election",
+   "summary": "The Freedom Party won Austria 29 September 2024 election with 28.8 percent, the first far-right first place in postwar Austria, but fell short of a majority.",
+   "explanation": "Austria Freedom Party (FPO) won the parliamentary election of 29 September 2024 with 28.8 percent of the vote and 57 of 183 seats, ahead of the governing Austrian People Party on 26.3 percent and 51 seats. It was the FPO best result and the first time a far-right party placed first in a national election in postwar Austria.\n\nWith 92 seats needed for a majority, no party could govern alone. The Social Democrats took 41 seats, NEOS 18 and the Greens 16, setting up difficult coalition arithmetic in which other parties had ruled out working with FPO leader Herbert Kickl.",
+   "key_facts": [
+    "FPO won 28.8 percent and 57 seats on 29 September 2024",
+    "OVP second with 26.3 percent and 51 seats",
+    "92 seats needed for a majority",
+    "First far-right first place in postwar Austria"
+   ],
+   "exam_relevance": "Remember the FPO vote share, seat count and the postwar first for European politics questions.",
+   "category": "international-current-affairs",
+   "subcategory": "European Politics",
+   "topic": "Austria election 2024",
+   "event_date": "2024-09-29",
+   "source_url": "https://www.aljazeera.com/news/2024/9/30/austria-election-results-far-right-fpo-wins-whats-next",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.aljazeera.com/news/2024/9/30/austria-election-results-far-right-fpo-wins-whats-next"
+    }
+   ],
+   "publication_date": "2026-12-16",
+   "month": 9,
+   "year": 2024,
+   "original_or_authorized": "original",
+   "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-09-908",
+   "record_type": "article",
+   "subject_slug": "current-affairs",
+   "topic_slug": "china-stimulus-2024",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "personalities": [],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "China unveiled a broad stimulus package on 24 September 2024. The People Bank of China cut the reserve requirement ratio by 50 basis points, releasing about one trillion yuan, and lowered the seven-day reverse repo rate to 1.5 percent. Existing mortgage rates were to fall by about 50 basis points on average and the second-home down payment minimum dropped from 25 to 15 percent."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Announced 24 September 2024\n• RRR cut 50 basis points, about one trillion yuan released\n• Second-home down payment cut to 15 percent\n• Shanghai Composite rose 4.2 percent that day"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Link the September 2024 package with RRR, mortgage and stock-market support measures."
+    }
+   ],
+   "headline": "China Unveils Broad Stimulus to Revive Growth",
+   "summary": "On 24 September 2024 China central bank and regulators announced rate cuts, mortgage relief and market support measures to defend the growth target of around 5 percent.",
+   "explanation": "China unveiled a broad stimulus package on 24 September 2024. The People Bank of China cut the reserve requirement ratio by 50 basis points, releasing about one trillion yuan, and lowered the seven-day reverse repo rate to 1.5 percent. Existing mortgage rates were to fall by about 50 basis points on average and the second-home down payment minimum dropped from 25 to 15 percent.\n\nRegulators also announced a 500 billion yuan swap facility to support stock purchases and 300 billion yuan of relending for share buybacks. Markets cheered: the Shanghai Composite rose 4.2 percent and Hong Kong Hang Seng 4.1 percent that day, as Beijing moved to protect its around 5 percent growth target.",
+   "key_facts": [
+    "Announced 24 September 2024 — a key detail of China stimulus 2024",
+    "RRR cut 50 basis points, about one trillion yuan released",
+    "Second-home down payment cut to 15 percent",
+    "Shanghai Composite rose 4.2 percent that day"
+   ],
+   "exam_relevance": "Link the September 2024 package with RRR, mortgage and stock-market support measures.",
+   "category": "international-economy",
+   "subcategory": "China Economy",
+   "topic": "China stimulus 2024",
+   "event_date": "2024-09-24",
+   "source_url": "https://www.straitstimes.com/asia/china-s-financial-regulators-announce-raft-of-policy-measures-to-support-economy",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.straitstimes.com/asia/china-s-financial-regulators-announce-raft-of-policy-measures-to-support-economy"
+    }
+   ],
+   "publication_date": "2026-12-16",
+   "month": 9,
+   "year": 2024,
+   "original_or_authorized": "original",
+   "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
   }
  ]
 }

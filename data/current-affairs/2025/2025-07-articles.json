@@ -442,6 +442,112 @@
    ],
    "original_or_authorized": "original",
    "source_note": ""
+  },
+  {
+   "id": "ca-2025-07-906",
+   "record_type": "article",
+   "headline": "Ukraine reverses anti-corruption law after the war's biggest protests",
+   "summary": "Ukraine's parliament voted 331 to 0 on 31 July 2025 to restore the independence of the NABU and SAPO anti-corruption agencies, nine days after a law subordinating them to the prosecutor general triggered mass protests.",
+   "explanation": "On 22 July 2025 Ukraine's parliament rushed through amendments giving the president's hand-picked prosecutor general power to transfer cases away from the National Anti-Corruption Bureau (NABU) and the Specialized Anti-Corruption Prosecutor's Office (SAPO) and to reassign prosecutors. President Volodymyr Zelenskyy justified the move as removing Russian influence after two agency employees were arrested on suspicion of working for Russian services. Instead, thousands protested in Kyiv and other cities in the largest anti-government demonstrations since Russia's full-scale invasion in February 2022, and European officials warned the law threatened Ukraine's EU accession path and donor confidence. Zelenskyy reversed course within days, submitting a corrective bill. On 31 July parliament passed it 331 to 0 and he signed it the same day, restoring the agencies' independence while adding polygraph checks for law-enforcement personnel with access to state secrets or relatives in Russia.",
+   "key_facts": [
+    "22 July 2025: law subordinated NABU and SAPO to the prosecutor general.",
+    "Protests in Kyiv and other cities were the biggest since the 2022 invasion.",
+    "European officials warned the law endangered EU accession and donor trust.",
+    "31 July 2025: parliament restored agency independence by 331 votes to 0.",
+    "President Zelenskyy signed the restoration law the same day.",
+    "New law adds polygraph checks for officials with access to state secrets."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A law curbing NABU and SAPO independence on 22 July 2025 provoked mass protests and Western criticism; parliament reversed it unanimously on 31 July."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Anti-corruption institutions are central to Ukraine's EU accession and Western support, and the episode showed civil society's power even under martial law."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Ukraine",
+   "topic": "Ukraine anti-corruption law reversal",
+   "topic_slug": "ukraine-anti-corruption-law-reversal-july-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Ukraine's governance, EU accession conditions and wartime politics are recurring international current-affairs themes.",
+   "event_date": "2025-07-31",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 7,
+   "year": 2025,
+   "source_url": "https://www.aljazeera.com/amp/news/2025/7/31/ukraine-parliament-votes-to-restore-anti-corruption-agencies-after-protests",
+   "source_links": [
+    {
+     "title": "Al Jazeera report on the 31 July vote",
+     "url": "https://www.aljazeera.com/amp/news/2025/7/31/ukraine-parliament-votes-to-restore-anti-corruption-agencies-after-protests"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Volodymyr Zelenskyy"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on Al Jazeera reporting of the protests and the 31 July 2025 vote."
+  },
+  {
+   "id": "ca-2025-07-907",
+   "record_type": "article",
+   "headline": "Sweida violence draws Israeli strikes on Damascus and a US-brokered truce",
+   "summary": "Clashes between Druze fighters and Bedouin tribes in Syria's Sweida province from 13 July 2025 killed over 700 people within a week, prompted Israeli strikes on Damascus, and ended in a US-announced ceasefire on 19 July.",
+   "explanation": "Violence erupted in Syria's southern Sweida province around 13 July 2025 between Druze armed groups and Sunni Bedouin tribes. Government forces deployed to restore order were accused by Druze leaders of siding with the Bedouin and attacking Druze civilians. Israel intervened, striking Syrian military targets in the south and, on 16 July, the defence ministry headquarters in Damascus and an area near the presidential palace, saying it was protecting the Druze and demanding government forces withdraw. Ceasefires announced on 15 and 16 July failed to hold. By 19 July a war monitor counted at least 718 dead, including 245 Druze civilians, and the UN migration agency reported nearly 80,000 displaced. That day US envoy Tom Barrack announced a ceasefire between Israel and Syria's government, embraced by Turkey, Jordan and other neighbours, and President Ahmed al-Sharaa announced an immediate ceasefire in Sweida.",
+   "key_facts": [
+    "Clashes began around 13 July 2025 between Druze fighters and Bedouin tribes in Sweida.",
+    "Government forces were accused of attacking Druze civilians alongside Bedouin fighters.",
+    "16 July 2025: Israel struck Syria's defence ministry headquarters in Damascus.",
+    "Death toll reached at least 718 by 19 July 2025, per a war monitor.",
+    "Nearly 80,000 people displaced, according to the UN migration agency.",
+    "19 July 2025: US envoy Tom Barrack announced an Israel-Syria ceasefire."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Sectarian fighting in Sweida escalated into Israeli airstrikes on the Syrian capital before a US-brokered ceasefire was announced on 19 July 2025."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The crisis tested Syria's transitional government, minority protection after Assad's fall, and Israel's demands for a demilitarised southern Syria."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Syria",
+   "topic": "Sweida violence July 2025",
+   "topic_slug": "sweida-violence-july-2025",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Syria's transition, the Druze minority and Israel-Syria tensions are important Middle East current-affairs topics.",
+   "event_date": "2025-07-13",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 7,
+   "year": 2025,
+   "source_url": "https://www.thehindu.com/news/international/us-announces-syria-israel-truce-as-new-clashes-rock-druze-heartland/article69830303.ece",
+   "source_links": [
+    {
+     "title": "The Hindu report on the truce",
+     "url": "https://www.thehindu.com/news/international/us-announces-syria-israel-truce-as-new-clashes-rock-druze-heartland/article69830303.ece"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ahmed al-Sharaa",
+    "Tom Barrack",
+    "Benjamin Netanyahu"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Based on The Hindu reporting of the violence and the 19 July 2025 ceasefire announcement; tolls are monitor-reported."
   }
  ]
 }

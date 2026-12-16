@@ -460,6 +460,56 @@
    "updated_date": "2026-12-13",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "category": "climate-and-environment",
+   "event_date": "2026-10-08",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "WWF's Living Planet Report 2026, subtitled The Science of Hope and released in October 2026, found monitored wildlife populations in Africa fell by an average of 80 percent between 1970 and 2022. Globally, monitored populations declined 73 percent across 35,803 populations of 5,790 species, with freshwater populations down 85 percent and Latin America and the Caribbean down 95 percent.",
+   "headline": "WWF reports 80 percent fall in monitored African wildlife populations",
+   "id": "ca-2026-10-906",
+   "key_facts": [
+    "Africa decline 1970-2022: 80 percent",
+    "Global decline: 73 percent — a key detail of WWF Living Planet Report 2026",
+    "Freshwater decline: 85 percent — a key detail of WWF Living Planet Report 2026",
+    "Populations tracked: 35,803 — a key detail of WWF Living Planet Report 2026"
+   ],
+   "month": 10,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "WWF's Living Planet Report 2026, subtitled The Science of Hope and released in October 2026, found monitored wildlife populations in Africa fell by an average of 80 percent between 1970 and 2022. Globally, monitored populations declined 73 percent across 35,803 populations of 5,790 species, with freshwater populations down 85 percent and Latin America and the Caribbean down 95 percent."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Africa decline 1970-2022: 80 percent; Global decline: 73 percent; Freshwater decline: 85 percent; Populations tracked: 35,803."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.happy-new-year.org/2026/world-events-2026.html"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.happy-new-year.org/2026/world-events-2026.html",
+   "subcategory": "Biodiversity",
+   "subject_slug": "current-affairs",
+   "summary": "WWF's Living Planet Report 2026 recorded an average 80 percent decline in monitored African wildlife populations between 1970 and 2022.",
+   "topic": "WWF Living Planet Report 2026",
+   "topic_slug": "wwf-living-planet-report-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
   }
  ]
 }

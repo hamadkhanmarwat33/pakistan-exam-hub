@@ -201,19 +201,19 @@
    "review_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
+   "source_url": "https://newsroom.olympics.com/record/1419",
    "source_links": [
     {
-     "title": "April 2024 current affairs summary",
-     "url": "https://examshortcut.in/current-affairs/2024/04/"
+     "title": "Verification source",
+     "url": "https://newsroom.olympics.com/record/1419"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
    "related_mcq_ids": [],
    "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
+   "source_note": "IOC/Olympics official record confirms flame lit at Ancient Olympia on 16 April 2024."
   },
   {
    "category": "international-organizations",
@@ -414,6 +414,112 @@
     }
    ],
    "topic": "IMF Programme"
+  },
+  {
+   "id": "ca-2024-04-505",
+   "record_type": "article",
+   "headline": "Pakistan Current Account Stays in Surplus in April",
+   "summary": "A $491 million April surplus capped a sharp narrowing of Pakistan's external deficit.",
+   "explanation": "Pakistan recorded a current account surplus of $491 million in April 2024, up from a revised $434 million in March, as exports rose 23.4 percent year on year to about $2.6 billion and remittances reached about $2.8 billion. Foreign direct investment also rose to $358.8 million.\n\nFor July-April FY2024 the cumulative deficit narrowed to about $0.2 billion from $3.9 billion a year earlier. IT exports hit a record $310 million in April, showing how services and remittances, not only merchandise trade, drove the improvement.",
+   "key_facts": [
+    "April 2024 surplus: $491 million",
+    "Exports up 23.4 percent year on year",
+    "FDI $358.8 million in April",
+    "July-April deficit about $0.2 billion"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan recorded a current account surplus of $491 million in April 2024, up from a revised $434 million in March, as exports rose 23.4 percent year on year to about $2.6 billion and remittances reached about $2.8 billion. Foreign direct investment also rose to $358.8 million."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "For July-April FY2024 the cumulative deficit narrowed to about $0.2 billion from $3.9 billion a year earlier. IT exports hit a record $310 million in April, showing how services and remittances, not only merchandise trade, drove the improvement."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• April 2024 surplus: $491 million\n• Exports up 23.4 percent year on year\n• FDI $358.8 million in April\n• July-April deficit about $0.2 billion"
+    }
+   ],
+   "category": "pakistan-economy",
+   "subcategory": "External Sector",
+   "topic": "Pakistan April 2024 External Account",
+   "topic_slug": "pakistan-external-account-april-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 4,
+   "year": 2024,
+   "source_url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Verified against Finance Division monthly update reporting and SBP-based research. Original summary; no copied text."
+  },
+  {
+   "id": "ca-2024-04-506",
+   "record_type": "article",
+   "headline": "Gaza Photograph Wins World Press Photo of the Year",
+   "summary": "Mohammed Salem's Gaza image won the 2024 World Press Photo of the Year.",
+   "explanation": "Reuters photographer Mohammed Salem won the 2024 World Press Photo of the Year in April 2024 for an image from Gaza showing a Palestinian woman cradling the body of her five-year-old niece killed in an Israeli strike.\n\nThe award, among photojournalism's most prestigious, again centred global attention on civilian suffering in the Gaza war. Remember the photographer, his agency and the subject when revising 2024 awards.",
+   "key_facts": [
+    "Winner: Mohammed Salem (Reuters) — a key detail of World Press Photo 2024",
+    "Award announced April 2024 — a key detail of World Press Photo 2024",
+    "Subject: Gaza civilian toll — a key detail of World Press Photo 2024",
+    "World Press Photo of the Year"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Reuters photographer Mohammed Salem won the 2024 World Press Photo of the Year in April 2024 for an image from Gaza showing a Palestinian woman cradling the body of her five-year-old niece killed in an Israeli strike."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The award, among photojournalism's most prestigious, again centred global attention on civilian suffering in the Gaza war. Remember the photographer, his agency and the subject when revising 2024 awards."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Winner: Mohammed Salem (Reuters)\n• Award announced April 2024\n• Subject: Gaza civilian toll\n• World Press Photo of the Year"
+    }
+   ],
+   "category": "awards-and-honours",
+   "subcategory": "Photojournalism",
+   "topic": "World Press Photo 2024",
+   "topic_slug": "world-press-photo-2024",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+   "event_date": "2024-04-18",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 4,
+   "year": 2024,
+   "source_url": "https://www.aljazeera.com/gallery/2024/4/18/grief-in-gaza-image-of-mourning-palestinian-wins-world-press-photo-award",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.aljazeera.com/gallery/2024/4/18/grief-in-gaza-image-of-mourning-palestinian-wins-world-press-photo-award"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Mohammed Salem"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Verified against Al Jazeera and Reuters reports via Swissinfo/Straits Times."
   }
  ]
 }

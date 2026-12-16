@@ -428,6 +428,138 @@
    "original_or_authorized": "original",
    "source_note": "Researched via web search; facts checked against the linked sources.",
    "personalities": []
+  },
+  {
+   "id": "ca-2025-09-906",
+   "record_type": "article",
+   "headline": "Europe switches on Jupiter, its first exascale supercomputer",
+   "explanation": "Germany inaugurated Jupiter at Julich on 5 September 2025, a system able to perform at least one quintillion calculations per second with about 24,000 Nvidia chips. A partial-system test reached 793.4 petaflops, fourth in the Top500 behind three United States Department of Energy machines. Germany inaugurated Jupiter at Julich on 5 September 2025, a system able to perform at least one quintillion calculations per second with about 24,000 Nvidia chips. A partial-system test reached 793.4 petaflops, fourth in the Top500 behind three United States Department of Energy machines. Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "summary": "Germany inaugurated Jupiter at Julich on 5 September 2025, a system able to perform at least one quintillion calculations per second with about 24,000 Nvidia chips. A partial-system test reached 793.4 petaflops, fourth in the Top500 behind three United States Department of Energy machines.",
+   "category": "science-and-technology",
+   "subcategory": "Supercomputing",
+   "event_date": "2025-09-05",
+   "publication_date": "2026-12-16",
+   "month": 9,
+   "year": 2025,
+   "key_facts": [
+    "Jupiter was inaugurated at Julich on 5 September 2025.",
+    "It uses about 24,000 Nvidia chips.",
+    "A partial test reached 793.4 petaflops, fourth in the Top500."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_5"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_5",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "jupiter-supercomputer-2025",
+   "topic": "Jupiter supercomputer",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Germany inaugurated Jupiter at Julich on 5 September 2025, a system able to perform at least one quintillion calculations per second with about 24,000 Nvidia chips. A partial-system test reached 793.4 petaflops, fourth in the Top500 behind three United States Department of Energy machines."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
+  },
+  {
+   "id": "ca-2025-09-907",
+   "record_type": "article",
+   "headline": "China opens the world's highest bridge over Huajiang Canyon",
+   "explanation": "The 625-metre-high Huajiang Canyon Bridge in Guizhou opened to the public on 28 September 2025, becoming the world's highest bridge and a landmark of Chinese civil engineering in mountainous terrain. The 625-metre-high Huajiang Canyon Bridge in Guizhou opened to the public on 28 September 2025, becoming the world's highest bridge and a landmark of Chinese civil engineering in mountainous terrain. Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "summary": "The 625-metre-high Huajiang Canyon Bridge in Guizhou opened to the public on 28 September 2025, becoming the world's highest bridge and a landmark of Chinese civil engineering in mountainous terrain.",
+   "category": "science-and-technology",
+   "subcategory": "Infrastructure",
+   "event_date": "2025-09-28",
+   "publication_date": "2026-12-16",
+   "month": 9,
+   "year": 2025,
+   "key_facts": [
+    "The bridge deck stands 625 metres above the canyon.",
+    "It is located in Guizhou province.",
+    "It opened to the public on 28 September 2025."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_28"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_28",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "huajiang-canyon-bridge-2025",
+   "topic": "Huajiang Canyon Bridge",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 625-metre-high Huajiang Canyon Bridge in Guizhou opened to the public on 28 September 2025, becoming the world's highest bridge and a landmark of Chinese civil engineering in mountainous terrain."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
+  },
+  {
+   "id": "ca-2025-09-908",
+   "record_type": "article",
+   "headline": "WHO declares mpox no longer a global health emergency",
+   "explanation": "WHO director-general Tedros Adhanom Ghebreyesus announced on 5 September 2025 that mpox was no longer a public health emergency of international concern, citing a consistent decline in cases across Africa after the 2023-2025 epidemic. WHO director-general Tedros Adhanom Ghebreyesus announced on 5 September 2025 that mpox was no longer a public health emergency of international concern, citing a consistent decline in cases across Africa after the 2023-2025 epidemic. Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "summary": "WHO director-general Tedros Adhanom Ghebreyesus announced on 5 September 2025 that mpox was no longer a public health emergency of international concern, citing a consistent decline in cases across Africa after the 2023-2025 epidemic.",
+   "category": "international-organizations",
+   "subcategory": "WHO",
+   "event_date": "2025-09-05",
+   "publication_date": "2026-12-16",
+   "month": 9,
+   "year": 2025,
+   "key_facts": [
+    "WHO ended the mpox emergency declaration on 5 September 2025.",
+    "The decision cited declining cases in Africa.",
+    "Tedros Adhanom Ghebreyesus announced the change."
+   ],
+   "exam_relevance": "Useful for current-affairs papers: dates, institutions and the main figures involved.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_5"
+    }
+   ],
+   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/2025_September_5",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "who-mpox-emergency-end-2025",
+   "topic": "WHO mpox emergency end",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "WHO director-general Tedros Adhanom Ghebreyesus announced on 5 September 2025 that mpox was no longer a public health emergency of international concern, citing a consistent decline in cases across Africa after the 2023-2025 epidemic."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Examiners often ask the date, the institutions involved and the headline figure from this development."
+    }
+   ],
+   "original_or_authorized": "original",
+   "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
   }
  ]
 }

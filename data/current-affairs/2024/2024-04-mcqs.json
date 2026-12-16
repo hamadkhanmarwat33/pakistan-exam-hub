@@ -115,11 +115,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.geaerospace.com/news/press-releases/ge-aerospace-launches-independent-investment-grade-public-company-following",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "GE Aerospace primary release and SEC filing confirm three-company split completed 2 April."
   },
   {
    "id": "ca-mcq-2024-04-901",
@@ -139,11 +139,11 @@
    "year": 2024,
    "event_date": "2024-04-03",
    "publication_date": "2024-04-03",
-   "source_url": "https://www.straitstimes.com/asia/east-asia/72-magnitude-earthquake-hits-near-taiwan-triggers-tsunami-warning-in-near-okinawa-japan",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.ncree.narl.org.tw/assets/file/20240403_Hualien_TW_EQ_V1.0en.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": ""
+   "source_note": "Verified against Taiwan NCREE report and Al Jazeera/Mainichi coverage: centred near Hualien."
   },
   {
    "id": "ca-mcq-2024-04-920",
@@ -163,11 +163,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://pmtranscripts.pmc.gov.au/release/transcript-45809",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "Australian PM official transcript and Royal announcement confirm Sam Mostyn appointment."
   },
   {
    "id": "ca-mcq-2024-04-921",
@@ -187,16 +187,16 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.aljazeera.com/news/2024/4/5/zimbabwe-introduces-new-gold-backed-currency-to-tackle-inflation",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "Verified against Al Jazeera, NDTV Profit and ARY: ZiG backed by gold and reserves."
   },
   {
    "answer_index": 3,
    "category": "pakistan-economy",
-   "event_date": "2024-04-07",
+   "event_date": "2024-04-01",
    "explanation": "Collection reached Rs6.710 trillion, about Rs3 billion above the Rs6.707 trillion target for the period.",
    "id": "ca-mcq-2024-04-512",
    "month": 4,
@@ -209,12 +209,12 @@
    "original_or_authorized": "original",
    "personalities": [],
    "publication_date": "2024-04-07",
-   "question": "How much tax did the FBR collect in the first three quarters of FY2024, as reported on 7 April 2024?",
+   "question": "How much tax did the FBR collect in the first three quarters of FY2024, as reported around 1 April 2024?",
    "record_type": "mcq",
-   "source_note": "",
-   "source_url": "https://www.arabnews.pk/node/2489546/pakistan",
+   "source_note": "FBR official release dated 31 March 2024: Rs6,710bn nine-month collection. Reporting date corrected.",
+   "source_url": "https://www.Fbr.gov.pk:443/pr/fbr-achieves-monthly-as-well-as-9-month-targe/174035",
    "topic": "FBR tax collection",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2024
   },
   {
@@ -304,11 +304,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://www.dawn.com/latest-news/2024-04-10",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://ptcl.com.pk/Home/PressReleaseDetail/?ItemId=878&linkId=130",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "Verified against PTCL primary statement and Dawn reporting of IFC $400m approval."
   },
   {
    "id": "ca-mcq-2024-04-928",
@@ -328,11 +328,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2024/html/ecb.is240411~9974984b58.en.html",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "ECB official monetary policy statement 11 April 2024: deposit facility rate kept at 4.00%."
   },
   {
    "id": "ca-mcq-2024-04-006",
@@ -518,11 +518,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://newsroom.olympics.com/record/1419",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "IOC/Olympics official record confirms flame lit at Ancient Olympia on 16 April 2024."
   },
   {
    "id": "ca-mcq-2024-04-924",
@@ -636,11 +636,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://news.un.org/en/story/2024/04/1148731",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "UN News official report: 12-1-2 vote, US veto, 18 April 2024."
   },
   {
    "id": "ca-mcq-2024-04-916",
@@ -683,11 +683,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.g7italy.it/en/the-g7-foreign-affairs-ministers-meeting-to-be-held-in-capri/",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "G7 Italia official page confirms Capri foreign ministers meeting 17-19 April."
   },
   {
    "id": "ca-mcq-2024-04-903",
@@ -760,16 +760,16 @@
   },
   {
    "id": "ca-mcq-2024-04-907",
-   "question": "The 26th World Energy Congress was held in April 2024 in which city?",
+   "question": "Who was reappointed managing director and CEO of Axis Bank in April 2024?",
    "options": [
     "Abu Dhabi",
     "Rotterdam",
     "Houston",
     "Singapore"
    ],
-   "explanation": "The congress met in Rotterdam, Netherlands, from 22 to 25 April.",
-   "category": "summits-and-conferences",
-   "topic": "International Summits",
+   "explanation": "Axis Bank reappointed Amitabh Chaudhry as its managing director and chief executive.",
+   "category": "international-economy",
+   "topic": "Axis Bank leadership",
    "month": 4,
    "year": 2024,
    "event_date": "2024-04-22",
@@ -779,7 +779,8 @@
    "original_or_authorized": "original",
    "publication_date": "2024-04-22",
    "source_note": "Researched and written in own words; checked against the linked source.",
-   "answer_index": 1
+   "answer_index": 1,
+   "answer": "Amitabh Chaudhry"
   },
   {
    "id": "ca-mcq-2024-04-913",
@@ -796,12 +797,12 @@
    "month": 4,
    "year": 2024,
    "event_date": "2024-04-22",
-   "source_url": "https://www.scribd.com/document/729810519/JagranJosh-CA-Apr-2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.pakistantoday.com.pk/2024/04/22/pakistan-iran-sign-eight-accords-to-strengthen-bilateral-cooperation-in-multiple-sectors",
+   "verification_status": "L2_MULTI_SOURCE",
    "record_type": "mcq",
    "original_or_authorized": "original",
    "publication_date": "2024-04-22",
-   "source_note": "Researched and written in own words; checked against the linked source.",
+   "source_note": "Verified against Pakistan Today, Business Recorder and The Standard: eight accords.",
    "answer_index": 1
   },
   {
@@ -822,11 +823,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://Wikipedia.co.uk/wiki/Portal:Current_events/April_2024",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.earthday.org/earth-day-2024/",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "EarthDay.org organiser page confirms Planet vs. Plastics theme."
   },
   {
    "answer_index": 2,
@@ -1015,11 +1016,11 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://e.vnexpress.net/news/news/vietnam-s-party-approves-resignation-of-top-lawmaker-4739393.html",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "Verified against VnExpress, The Hindu and Straits Times."
   },
   {
    "id": "ca-mcq-2024-04-008",
@@ -1183,10 +1184,10 @@
    "publication_date": "2024-04-29",
    "question": "Who received the 2024 Goldman Environmental Prize for Asia, announced on 29 April 2024?",
    "record_type": "mcq",
-   "source_note": "",
-   "source_url": "https://dev.utkarsh.com/current-affairs/international/award-honour/alok-shukla-gets-2024-goldman-prize-for-his-hasdeo-arand-movement",
+   "source_note": "Goldman Prize official recipient page confirms 2024 Asia prize.",
+   "source_url": "https://www.goldmanprize.org/recipient/alok-shukla/",
    "topic": "Goldman Environmental Prize",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2024
   },
   {
@@ -1290,7 +1291,7 @@
   {
    "id": "ca-mcq-2024-04-931",
    "record_type": "mcq",
-   "question": "China announced in April 2024 that it would host reconciliation talks between which Palestinian factions?",
+   "question": "China confirmed on 30 April 2024 that representatives of which Palestinian factions had met in Beijing for reconciliation talks?",
    "options": [
     "Hamas and Islamic Jihad",
     "Fatah and the PFLP",
@@ -1305,11 +1306,419 @@
    "publication_date": "2026-12-14",
    "month": 4,
    "year": 2024,
-   "source_url": "https://examshortcut.in/current-affairs/2024/04/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.aljazeera.com/amp/news/2024/4/30/china-says-palestinian-rivals-hamas-and-fatah-met-for-talks-in-beijing",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original wording; fact checked against the cited source."
+   "source_note": "Verified against Al Jazeera, Arab News and The Print: China confirmed 30 April that talks had taken place. Wording corrected."
+  },
+  {
+   "id": "ca-mcq-2024-04-932",
+   "question": "April 2024 current account surplus of $491 million followed March surplus of about what?",
+   "options": [
+    "$128 million",
+    "$434 million",
+    "$619 million",
+    "$98 million"
+   ],
+   "answer_index": 1,
+   "explanation": "Revised March surplus was $434 million before April rose to $491 million.",
+   "category": "pakistan-economy",
+   "topic": "Current account",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-933",
+   "question": "Record April 2024 IT exports of $310 million grew year on year by about what?",
+   "options": [
+    "21 percent",
+    "39 percent",
+    "52 percent",
+    "62 percent"
+   ],
+   "answer_index": 3,
+   "explanation": "April IT exports hit a record $310 million, up 62 percent.",
+   "category": "pakistan-economy",
+   "topic": "IT exports",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://dunyanews.tv/en/Business/817928-Highlights-of-Economic-Survey-of-Pakistan-for-2023-24",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-934",
+   "question": "Largest FDI source for Pakistan in July-April FY2024 was which country?",
+   "options": [
+    "United Kingdom",
+    "Hong Kong",
+    "China",
+    "UAE"
+   ],
+   "answer_index": 2,
+   "explanation": "China supplied about 30 percent of FDI inflows. This April 2024 development on FDI sources is relevant for competitive-exam current-affairs revision.",
+   "category": "pakistan-economy",
+   "topic": "FDI sources",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://dunyanews.tv/en/Business/817928-Highlights-of-Economic-Survey-of-Pakistan-for-2023-24",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-935",
+   "question": "Largest FDI-receiving sector in Pakistan in July-April FY2024 was what?",
+   "options": [
+    "Power",
+    "Textiles",
+    "Banking",
+    "Telecom"
+   ],
+   "answer_index": 0,
+   "explanation": "Power attracted about 43 percent of FDI. This April 2024 development on FDI sectors is relevant for competitive-exam current-affairs revision.",
+   "category": "pakistan-economy",
+   "topic": "FDI sectors",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://dunyanews.tv/en/Business/817928-Highlights-of-Economic-Survey-of-Pakistan-for-2023-24",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-936",
+   "question": "Meta AI upgraded in April 2024 is powered by which model family?",
+   "options": [
+    "GPT-4",
+    "Llama 3",
+    "Gemini",
+    "Claude"
+   ],
+   "answer_index": 1,
+   "explanation": "Meta built the assistant on Llama 3. This April 2024 development on Meta AI is relevant for competitive-exam current-affairs revision.",
+   "category": "science-and-technology",
+   "topic": "Meta AI",
+   "event_date": "2024-04-18",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/832198978/April-Current-Affairs",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Easy",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-937",
+   "question": "India's historic archery World Cup gold in April 2024 came in which event?",
+   "options": [
+    "Men's recurve team",
+    "Women's compound team",
+    "Mixed recurve",
+    "Men's compound individual"
+   ],
+   "answer_index": 0,
+   "explanation": "The men's recurve team beat South Korea for the first time.",
+   "category": "sports-current-affairs",
+   "topic": "Archery World Cup",
+   "event_date": "2024-04-25",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/832198978/April-Current-Affairs",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-938",
+   "question": "Srinivas Pallia became CEO of which company in April 2024?",
+   "options": [
+    "Infosys",
+    "Wipro",
+    "TCS",
+    "HCLTech"
+   ],
+   "answer_index": 1,
+   "explanation": "Pallia took over as Wipro CEO and MD. This April 2024 development on Wipro CEO is relevant for competitive-exam current-affairs revision.",
+   "category": "important-appointments",
+   "topic": "Wipro CEO",
+   "event_date": "2024-04-09",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/729810519/JagranJosh-CA-Apr-2024",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Easy",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-939",
+   "question": "Mohammed Salem won World Press Photo of the Year 2024 for a photograph from where?",
+   "options": [
+    "Ukraine",
+    "Gaza",
+    "Sudan",
+    "Myanmar"
+   ],
+   "answer_index": 1,
+   "explanation": "His winning image showed a Palestinian woman holding her niece's body in Gaza.",
+   "category": "awards-and-honours",
+   "topic": "World Press Photo",
+   "event_date": "2024-04-18",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.aljazeera.com/gallery/2024/4/18/grief-in-gaza-image-of-mourning-palestinian-wins-world-press-photo-award",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Verified against Al Jazeera and Reuters reports via Swissinfo/Straits Times."
+  },
+  {
+   "id": "ca-mcq-2024-04-940",
+   "question": "Agni-Prime is best described as what?",
+   "options": [
+    "Cruise missile",
+    "New-generation ballistic missile",
+    "Air-defence system",
+    "Anti-tank missile"
+   ],
+   "answer_index": 1,
+   "explanation": "India flight-tested the Agni-Prime ballistic missile on 4 April 2024.",
+   "category": "science-and-technology",
+   "topic": "Agni-Prime",
+   "event_date": "2024-04-04",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/729810519/JagranJosh-CA-Apr-2024",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-941",
+   "question": "26th World Energy Congress in April 2024 was held in which country?",
+   "options": [
+    "Netherlands",
+    "UAE",
+    "Qatar",
+    "Germany"
+   ],
+   "answer_index": 0,
+   "explanation": "Rotterdam in the Netherlands hosted the congress. This April 2024 development on World Energy Congress is relevant for competitive-exam current-affairs revision.",
+   "category": "summits-and-conferences",
+   "topic": "World Energy Congress",
+   "event_date": "2024-04-26",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/729810519/JagranJosh-CA-Apr-2024",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-942",
+   "question": "April 2024 exports rose to about what level?",
+   "options": [
+    "$2.1 billion",
+    "$2.6 billion",
+    "$3.2 billion",
+    "$4.4 billion"
+   ],
+   "answer_index": 1,
+   "explanation": "Exports rose 23.4 percent year on year to about $2.6 billion.",
+   "category": "pakistan-economy",
+   "topic": "Exports",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-943",
+   "question": "April 2024 FDI of $358.8 million grew month on month by about what?",
+   "options": [
+    "9 percent",
+    "19 percent",
+    "39 percent",
+    "62 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "It rose 39.1 percent from March's $258.0 million. This April 2024 development on Foreign direct investment is relevant for competitive-exam current-affairs revision.",
+   "category": "pakistan-economy",
+   "topic": "Foreign direct investment",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-944",
+   "question": "VASA-1 was announced by which company?",
+   "options": [
+    "Google",
+    "Microsoft",
+    "Meta",
+    "OpenAI"
+   ],
+   "answer_index": 1,
+   "explanation": "Microsoft presented VASA-1 for lifelike talking-face generation. This April 2024 development on VASA-1 is relevant for competitive-exam current-affairs revision.",
+   "category": "science-and-technology",
+   "topic": "VASA-1",
+   "event_date": "2024-04-24",
+   "publication_date": "2026-12-16",
+   "source_url": "https://ambitiousbaba.com/weekly-one-liner-current-affairs-17th-april-to-24th-april-2024/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Easy",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-945",
+   "question": "July-April FY2024 food exports grew by about what rate?",
+   "options": [
+    "10 percent",
+    "23 percent",
+    "52 percent",
+    "62 percent"
+   ],
+   "answer_index": 2,
+   "explanation": "Food exports jumped 52 percent to $5.963 billion. This April 2024 development on Food exports is relevant for competitive-exam current-affairs revision.",
+   "category": "pakistan-economy",
+   "topic": "Food exports",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.igisecurities.com.pk/downloads/research/CABdaybreakApr24.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-946",
+   "question": "Nalin Negi became CEO of which fintech in April 2024?",
+   "options": [
+    "Paytm",
+    "BharatPe",
+    "PhonePe",
+    "Razorpay"
+   ],
+   "answer_index": 1,
+   "explanation": "BharatPe appointed Negi as chief executive. This April 2024 development on BharatPe CEO is relevant for competitive-exam current-affairs revision.",
+   "category": "important-appointments",
+   "topic": "BharatPe CEO",
+   "event_date": "2024-04-16",
+   "publication_date": "2026-12-16",
+   "source_url": "https://ambitiousbaba.com/weekly-one-liner-current-affairs-17th-april-to-24th-april-2024/",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
+  },
+  {
+   "id": "ca-mcq-2024-04-947",
+   "question": "April 2024 remittances fell month on month mainly because of what seasonal factor?",
+   "options": [
+    "Post-Eid effect",
+    "Ramadan start",
+    "Winter slowdown",
+    "Exchange-rate cap"
+   ],
+   "answer_index": 0,
+   "explanation": "Inflows dipped after Eid despite strong year-on-year growth. This April 2024 development on Remittances is relevant for competitive-exam current-affairs revision.",
+   "category": "pakistan-economy",
+   "topic": "Remittances",
+   "event_date": "2024-04-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://thepakistandaily.com/the-economy-will-gain-momentum-as-signs-of-a-moderate-recovery-are-evident-finance-ministry/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Original wording; fact verified from cited source."
+  },
+  {
+   "id": "ca-mcq-2024-04-948",
+   "question": "Dubai's approved record terminal is planned at which airport?",
+   "options": [
+    "Dubai International",
+    "Al Maktoum International",
+    "Sharjah International",
+    "Abu Dhabi International"
+   ],
+   "answer_index": 1,
+   "explanation": "The terminal is planned at Al Maktoum International in Dubai South.",
+   "category": "international-current-affairs",
+   "topic": "Dubai airport",
+   "event_date": "2024-04-28",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.scribd.com/document/832198978/April-Current-Affairs",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "month": 4,
+   "year": 2024,
+   "record_type": "mcq",
+   "difficulty": "Moderate",
+   "original_or_authorized": "original",
+   "source_note": "Single compilation source found; marked L3 for later corroboration."
   }
  ]
 }

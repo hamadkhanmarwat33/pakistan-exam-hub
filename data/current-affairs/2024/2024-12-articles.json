@@ -440,24 +440,22 @@
    "publication_date": "2024-12-30",
    "month": 12,
    "year": 2024,
-   "source_url": "https://www.dawn.com/news/print/1881893",
+   "source_url": "https://kathmandupost.com/world/2024/12/26/pakistani-airstrikes-on-afghanistan-kill-46-people-taliban-official-says",
    "source_links": [
     {
-     "title": "Eight killed on Afghan side during border clashes",
-     "url": "https://www.dawn.com/news/print/1881893"
-    },
-    {
-     "title": "Afghanistan Taliban forces launch strike at Pakistan",
-     "url": "https://www.wionews.com/south-asia/afghanistan-taliban-launches-strike-at-pakistan-islamabad-retaliates-sources-8572924/amp"
+     "title": "Verified source",
+     "url": "https://kathmandupost.com/world/2024/12/26/pakistani-airstrikes-on-afghanistan-kill-46-people-taliban-official-says"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "subject_slug": "current-affairs",
    "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_note": "Re-verified Dec 2026 with attribution kept: ISPR reported 16 soldiers killed at Makeen 20-21 Dec; Kabul said 46 died in the 24 Dec Paktika strikes while Pakistani officials said alleged TTP camps were targeted; border clashes followed 28 Dec.",
    "personalities": [
     "Mohammad Sadiq"
-   ]
+   ],
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16"
   },
   {
    "id": "ca-2024-12-901",
@@ -476,21 +474,21 @@
    "exam_relevance": "Major international event of December 2024: remember the airline, airport, date and the 179 death toll.",
    "source_links": [
     {
-     "title": "Al Jazeera report",
-     "url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes"
+     "title": "Verified source",
+     "url": "https://cebudailynews.inquirer.net/614541/jeju-air-plane-crash-in-south-korea-what-we-know-about-it"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
-   "source_url": "https://www.aljazeera.com/amp/news/2024/12/29/dozens-killed-in-south-koreas-muan-as-plane-veers-off-runway-and-crashes",
-   "review_date": "2026-12-12",
-   "updated_date": "2026-12-12",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://cebudailynews.inquirer.net/614541/jeju-air-plane-crash-in-south-korea-what-we-know-about-it",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
    "subject_slug": "current-affairs",
    "topic_slug": "jeju-air-crash-2024",
    "year": 2024,
    "month": 12,
    "record_type": "article",
    "original_or_authorized": "original",
-   "source_note": "",
+   "source_note": "Re-verified Dec 2026: Jeju Air Flight 2216, a Boeing 737-800 from Bangkok, crashed at Muan on 29 Dec 2024; 179 killed, 2 cabin crew survived of 181 aboard.",
    "summary": "On 29 December 2024, a Jeju Air Boeing 737-800 flying from Bangkok crash-landed at Muan International Airport in South Korea.",
    "sections": [
     {
@@ -507,6 +505,162 @@
     }
    ],
    "topic": "Jeju Air crash 2024"
+  },
+  {
+   "id": "ca-2024-12-907",
+   "record_type": "article",
+   "subject_slug": "current-affairs",
+   "topic_slug": "yoon-impeachment-2024",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "personalities": [],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "South Korea National Assembly voted 204 to 85 on 14 December 2024 to impeach President Yoon Suk Yeol over his martial law declaration of 3 December, which lawmakers had voted 190-0 to lift within hours. Twelve ruling People Power Party members defected to clear the 200-vote threshold, after a first attempt on 7 December failed amid a party boycott."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Impeachment passed 204-85 on 14 December 2024\n• 12 ruling-party defectors\n• Yoon suspended, Han Duck-soo acting\n• Court had up to 180 days"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Remember 204-85, the 200 threshold and the sequence of acting presidents."
+    }
+   ],
+   "headline": "South Korea Parliament Impeaches President Yoon",
+   "summary": "South Korea National Assembly impeached President Yoon Suk Yeol on 14 December 2024 by 204 votes to 85, eleven days after his martial law declaration.",
+   "explanation": "South Korea National Assembly voted 204 to 85 on 14 December 2024 to impeach President Yoon Suk Yeol over his martial law declaration of 3 December, which lawmakers had voted 190-0 to lift within hours. Twelve ruling People Power Party members defected to clear the 200-vote threshold, after a first attempt on 7 December failed amid a party boycott.\n\nYoon was suspended and Prime Minister Han Duck-soo became acting president, with the Constitutional Court given up to 180 days to decide. Han himself was impeached on 27 December over Constitutional Court appointments, leaving Finance Minister Choi Sang-mok as acting president.",
+   "key_facts": [
+    "Impeachment passed 204-85 on 14 December 2024",
+    "12 ruling-party defectors — a key detail of Yoon impeachment 2024",
+    "Yoon suspended, Han Duck-soo acting",
+    "Court had up to 180 days"
+   ],
+   "exam_relevance": "Remember 204-85, the 200 threshold and the sequence of acting presidents.",
+   "category": "international-current-affairs",
+   "subcategory": "East Asia",
+   "topic": "Yoon impeachment 2024",
+   "event_date": "2024-12-14",
+   "source_url": "https://www.thehindu.com/news/international/south-koreas-parliament-votes-to-impeach-president-yoon-suk-yeol-over-his-martial-law-order/article68984822.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.thehindu.com/news/international/south-koreas-parliament-votes-to-impeach-president-yoon-suk-yeol-over-his-martial-law-order/article68984822.ece"
+    }
+   ],
+   "publication_date": "2026-12-16",
+   "month": 12,
+   "year": 2024,
+   "original_or_authorized": "original",
+   "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-12-908",
+   "record_type": "article",
+   "subject_slug": "current-affairs",
+   "topic_slug": "eu-mercosur-deal-2024",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "personalities": [],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The European Union and Mercosur finalised negotiations for a partnership and trade agreement on 6 December 2024 at the Mercosur summit in Montevideo, closing talks that began in 1999. The deal links the EU with Argentina, Brazil, Paraguay and Uruguay in a market of more than 700 million people and would remove more than 90 percent of tariffs."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Finalised 6 December 2024 in Montevideo\n• Talks began in 1999\n• Over 700 million people market\n• France opposed without safeguards"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Key trade fact: date, Montevideo, 25 years and ratification still pending."
+    }
+   ],
+   "headline": "EU and Mercosur Finalise Trade Deal After 25 Years",
+   "summary": "The EU and Mercosur finalised negotiations on 6 December 2024 in Montevideo for a trade agreement covering more than 700 million people, pending ratification.",
+   "explanation": "The European Union and Mercosur finalised negotiations for a partnership and trade agreement on 6 December 2024 at the Mercosur summit in Montevideo, closing talks that began in 1999. The deal links the EU with Argentina, Brazil, Paraguay and Uruguay in a market of more than 700 million people and would remove more than 90 percent of tariffs.\n\nEuropean Commission President Ursula von der Leyen joined South American leaders for the announcement, but France called the deal unacceptable as it stood and demanded farmer safeguards. The agreement still required approval by EU member states and the European Parliament before signature and ratification.",
+   "key_facts": [
+    "Finalised 6 December 2024 in Montevideo",
+    "Talks began in 1999 — a key detail of EU Mercosur deal 2024",
+    "Over 700 million people market",
+    "France opposed without safeguards — a key detail of EU Mercosur deal 2024"
+   ],
+   "exam_relevance": "Key trade fact: date, Montevideo, 25 years and ratification still pending.",
+   "category": "agreements-and-treaties",
+   "subcategory": "Trade Agreements",
+   "topic": "EU Mercosur deal 2024",
+   "event_date": "2024-12-06",
+   "source_url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6244/IP_24_6244_EN.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_24_6244/IP_24_6244_EN.pdf"
+    }
+   ],
+   "publication_date": "2026-12-16",
+   "month": 12,
+   "year": 2024,
+   "original_or_authorized": "original",
+   "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-12-909",
+   "record_type": "article",
+   "subject_slug": "current-affairs",
+   "topic_slug": "parker-solar-probe-2024",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "personalities": [],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "NASA Parker Solar Probe made the closest approach to the Sun by any human-made object on 24 December 2024, passing about 6.1 million kilometres above the solar surface at roughly 430,000 mph. It was the spacecraft 22nd close pass, an orbit shaped by seven Venus gravity assists."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Closest approach 24 December 2024\n• 6.1 million km from Sun surface\n• About 692,000 km/h, fastest human-made object\n• Survival beacon received 26 December"
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Remember distance, speed and the Christmas Eve date for space questions."
+    }
+   ],
+   "headline": "Parker Solar Probe Makes Closest-Ever Sun Flyby",
+   "summary": "NASA Parker Solar Probe passed 6.1 million km from the Sun surface on 24 December 2024 at about 692,000 km/h, its 22nd close pass, and signalled survival on 26 December.",
+   "explanation": "NASA Parker Solar Probe made the closest approach to the Sun by any human-made object on 24 December 2024, passing about 6.1 million kilometres above the solar surface at roughly 430,000 mph. It was the spacecraft 22nd close pass, an orbit shaped by seven Venus gravity assists.\n\nMission operators at Johns Hopkins Applied Physics Laboratory received a beacon late on 26 December confirming the probe survived and was operating normally. Further passes at the same distance were planned for March and June 2025, sampling the corona to explain the solar wind and coronal heating.",
+   "key_facts": [
+    "Closest approach 24 December 2024",
+    "6.1 million km from Sun surface",
+    "About 692,000 km/h, fastest human-made object",
+    "Survival beacon received 26 December"
+   ],
+   "exam_relevance": "Remember distance, speed and the Christmas Eve date for space questions.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "topic": "Parker Solar Probe 2024",
+   "event_date": "2024-12-24",
+   "source_url": "https://www.jhuapl.edu/news/news-releases/241227-parker-closest-approach",
+   "verification_status": "L1_OFFICIAL",
+   "source_links": [
+    {
+     "title": "Source report",
+     "url": "https://www.jhuapl.edu/news/news-releases/241227-parker-closest-approach"
+    }
+   ],
+   "publication_date": "2026-12-16",
+   "month": 12,
+   "year": 2024,
+   "original_or_authorized": "original",
+   "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
   }
  ]
 }

@@ -348,18 +348,18 @@
    "source_links": [
     {
      "title": "Source",
-     "url": "https://currentaffairspulse.com/current-affairs/august-2026/international"
+     "url": "https://english.aaj.tv/news/330484927"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://currentaffairspulse.com/current-affairs/august-2026/international",
+   "source_note": "Aaj News: Hague Court of Arbitration ruled 31 August 2026 that the 1960 Indus Waters Treaty remains in force, with Ratle construction restrictions.",
+   "source_url": "https://english.aaj.tv/news/330484927",
    "subcategory": "Pakistan-India",
    "subject_slug": "current-affairs",
    "summary": "A Court of Arbitration at The Hague ruled on 31 August 2026 that the 1960 Indus Waters Treaty remains binding.",
    "topic": "Indus Waters Treaty Hague award",
    "topic_slug": "indus-waters-treaty-hague",
    "updated_date": "2026-12-13",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -409,6 +409,56 @@
    "topic": "SCO Summit Bishkek 2026",
    "topic_slug": "sco-summit-bishkek-2026",
    "updated_date": "2026-12-13",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2026-08-13",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "The Saudi-led Multinational Maritime Defense Alliance, launched on 30 July 2026 in Riyadh with representatives from 43 countries, had 15 signatories to its joint statement by the 13 August Jeddah meeting, of whom 13 had completed national procedures and formally joined. Rear Admiral Abdullah bin Salem Al-Shehri was named commander, with the first deputy commander to come from Pakistan. The alliance protects shipping through Bab el-Mandeb, the Red Sea and the Gulf of Aden.",
+   "headline": "Saudi-led Red Sea defence alliance takes shape with 15 signatories",
+   "id": "ca-2026-08-505",
+   "key_facts": [
+    "Launched: 30 July 2026, Riyadh",
+    "Signatories by 13 August: 15",
+    "Formally joined: 13 — a key detail of Red Sea defence alliance 2026",
+    "Commander: Rear Admiral Al-Shehri — a key detail of Red Sea defence alliance 2026"
+   ],
+   "month": 8,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Saudi-led Multinational Maritime Defense Alliance, launched on 30 July 2026 in Riyadh with representatives from 43 countries, had 15 signatories to its joint statement by the 13 August Jeddah meeting, of whom 13 had completed national procedures and formally joined. Rear Admiral Abdullah bin Salem Al-Shehri was named commander, with the first deputy commander to come from Pakistan. The alliance protects shipping through Bab el-Mandeb, the Red Sea and the Gulf of Aden."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Launched: 30 July 2026, Riyadh; Signatories by 13 August: 15; Formally joined: 13; Commander: Rear Admiral Al-Shehri."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.aljazeera.com/news/2026/8/14/saudi-arabia-announces-start-of-red-sea-defence-alliance-will-it-work"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.aljazeera.com/news/2026/8/14/saudi-arabia-announces-start-of-red-sea-defence-alliance-will-it-work",
+   "subcategory": "Maritime security",
+   "subject_slug": "current-affairs",
+   "summary": "By 13 August 2026, 15 countries had signed the Red Sea maritime defence alliance joint statement and 13 had formally joined.",
+   "topic": "Red Sea defence alliance 2026",
+   "topic_slug": "red-sea-defence-alliance-2026",
+   "updated_date": "2026-12-16",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   }

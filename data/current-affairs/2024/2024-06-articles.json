@@ -439,6 +439,96 @@
     }
    ],
    "topic": "Cricket"
+  },
+  {
+   "id": "ca-2024-06-505",
+   "record_type": "article",
+   "headline": "Chang'e-6 Returns First Samples From the Far Side of the Moon",
+   "explanation": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
+   "summary": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
+   "category": "science-and-technology",
+   "subcategory": "Chang'e-6 lunar mission",
+   "event_date": "2024-06-25",
+   "publication_date": "2026-12-16",
+   "month": 6,
+   "year": 2024,
+   "key_facts": [
+    "Capsule landed 25 June 2024 in Inner Mongolia",
+    "First far-side lunar samples in history",
+    "Sample mass 1,935.3 grams — a key detail of Chang'e-6 lunar mission",
+    "Landing site in Apollo Basin, South Pole-Aitken Basin"
+   ],
+   "exam_relevance": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters.",
+   "source_links": [
+    {
+     "title": "CNSA announcement",
+     "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html"
+    }
+   ],
+   "source_url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "chang-e-6-returns-first-samples-from-the-far-side-of-the-moo",
+   "topic": "Chang'e-6 lunar mission",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-06-506",
+   "record_type": "article",
+   "headline": "EU Announces Extra Tariffs of up to 38 Percent on Chinese Electric Cars",
+   "explanation": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
+   "summary": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
+   "category": "international-economy",
+   "subcategory": "EU-China EV tariffs",
+   "event_date": "2024-06-12",
+   "publication_date": "2026-12-16",
+   "month": 6,
+   "year": 2024,
+   "key_facts": [
+    "Announced 12 June 2024, applying from 4 July",
+    "Maximum rate 38.1 percent plus existing 10 percent",
+    "BYD 17.4 percent, Geely 20 percent, SAIC 38.1 percent",
+    "Anti-subsidy investigation into Chinese EV support"
+   ],
+   "exam_relevance": "Core trade-war topic linking industrial policy, subsidies and EU-China relations.",
+   "source_links": [
+    {
+     "title": "Daily Star report",
+     "url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371"
+    }
+   ],
+   "source_url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "subject_slug": "current-affairs",
+   "topic_slug": "eu-announces-extra-tariffs-of-up-to-38-percent-on-chinese-el",
+   "topic": "EU-China EV tariffs",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Core trade-war topic linking industrial policy, subsidies and EU-China relations."
+    }
+   ]
   }
  ]
 }

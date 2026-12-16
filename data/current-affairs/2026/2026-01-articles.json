@@ -1,430 +1,552 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2026,
- "month": 1,
- "items": [
-  {
-   "id": "ca-2026-01-503",
-   "record_type": "article",
-   "headline": "OGDCL announces oil and gas discovery at Nashpa Block well in Kohat",
-   "summary": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day.",
-   "explanation": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day.\n\nWell: Baragzai X-01 (Slant), Nashpa Block, Kohat Oil flow: 4,100 barrels per day Gas flow: 10.5 MMSCFD OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Well: Baragzai X-01 (Slant), Nashpa Block, Kohat",
-    "Oil flow: 4,100 barrels per day",
-    "Gas flow: 10.5 MMSCFD",
-    "OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent"
-   ],
-   "sections": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2026,
+  "month": 1,
+  "items": [
     {
-     "heading": "What happened",
-     "body": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day."
+      "id": "ca-2026-01-503",
+      "record_type": "article",
+      "headline": "OGDCL announces oil and gas discovery at Nashpa Block well in Kohat",
+      "summary": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day.",
+      "explanation": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day.\n\nWell: Baragzai X-01 (Slant), Nashpa Block, Kohat Oil flow: 4,100 barrels per day Gas flow: 10.5 MMSCFD OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Well: Baragzai X-01 (Slant), Nashpa Block, Kohat",
+        "Oil flow: 4,100 barrels per day",
+        "Gas flow: 10.5 MMSCFD",
+        "OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 1 January 2026 OGDCL announced an oil and gas discovery at the Baragzai X-01 (Slant) exploratory well in the Nashpa Block of Kohat district, Khyber Pakhtunkhwa. Testing in the Datta Formation flowed 4,100 barrels of oil and 10.5 million standard cubic feet of gas per day."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Well: Baragzai X-01 (Slant), Nashpa Block, Kohat Oil flow: 4,100 barrels per day Gas flow: 10.5 MMSCFD OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Energy",
+      "topic": "Nashpa oil and gas discovery",
+      "topic_slug": "nashpa-oil-and-gas-discovery",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-01-01",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://ogdcl.com/sites/default/files/Nashpa%20Datta%20Formation%20Discovery%2001-01-26%20psx.pdf",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://ogdcl.com/sites/default/files/Nashpa%20Datta%20Formation%20Discovery%2001-01-26%20psx.pdf"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
     },
     {
-     "heading": "Key facts",
-     "body": "Well: Baragzai X-01 (Slant), Nashpa Block, Kohat Oil flow: 4,100 barrels per day Gas flow: 10.5 MMSCFD OGDCL holds 65 percent working interest; PPL 30 percent; GHPL 5 percent"
+      "id": "ca-2026-01-003",
+      "record_type": "article",
+      "headline": "US forces capture Venezuela's President Maduro in a night raid on Caracas",
+      "explanation": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
+      "summary": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
+      "category": "international-current-affairs",
+      "subcategory": "Global Politics",
+      "event_date": "2026-01-03",
+      "publication_date": "2026-01-03",
+      "month": 1,
+      "year": 2026,
+      "key_facts": [
+        "Capture in Caracas on 3 January 2026; codename Operation Absolute Resolve",
+        "About 150 aircraft took part, launched from 20 bases",
+        "Maduro and Cilia Flores flown to New York to face charges",
+        "Delcy Rodriguez sworn in as interim president on 5 January 2026"
+      ],
+      "exam_relevance": "A major world event for international relations papers: dates, codename, charges and the interim successor are all testable.",
+      "source_links": [
+        {
+          "title": "Source report",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452"
+        }
+      ],
+      "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "maduro-capture-2026",
+      "topic": "maduro-capture-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "US forces disabled Venezuelan air defences and landed helicopters at Maduro's compound at about 2 a.m. local time. President Donald Trump said the United States would 'run' Venezuela until a transition of power, a claim that drew strong reactions across Latin America and legal questions at home, since Congress had not authorised the action."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "It was the most assertive US regime-change action since the 2003 invasion of Iraq and came exactly 36 years after Panama's Manuel Noriega surrendered to US forces. Cuba said 32 of its personnel died during the operation."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Remember the chain: 3 January capture, Absolute Resolve, USS Iwo Jima, New York charges, and Delcy Rodriguez as interim president from 5 January."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [
+        "Nicolas Maduro",
+        "Cilia Flores",
+        "Delcy Rodriguez"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
     },
     {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+      "id": "ca-2026-01-004",
+      "record_type": "article",
+      "headline": "Pakistan and China launch CPEC 2.0 and 75th anniversary celebrations in Beijing",
+      "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
+      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
+      "category": "foreign-policy",
+      "subcategory": "Pakistan-China Relations",
+      "event_date": "2026-01-04",
+      "publication_date": "2026-01-04",
+      "month": 1,
+      "year": 2026,
+      "key_facts": [
+        "Seventh strategic dialogue held in Beijing on 4 January 2026",
+        "Dar was the first foreign minister received by China in 2026",
+        "75th anniversary of diplomatic relations marked in 2026",
+        "CPEC 2.0 to focus on industry, agriculture and mining",
+        "Next round to be held in Islamabad"
+      ],
+      "exam_relevance": "Core Pakistan-China material for CSS/PMS: round number, anniversary, CPEC 2.0 sectors and the next venue.",
+      "source_links": [
+        {
+          "title": "Source report",
+          "url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm"
+        }
+      ],
+      "source_url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-china-dialogue-jan-2026",
+      "topic": "pakistan-china-dialogue-jan-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The joint communique covered political, defence, economic and people-to-people cooperation. Both sides pressed the Afghan Taliban for verifiable action against terrorism and reaffirmed an action plan for a closer community with a shared future for 2025-2029."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Starting China's diplomatic year with Pakistan signalled the weight Beijing gives the partnership, while CPEC 2.0 shifts the corridor from infrastructure toward production sectors."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Pair the facts: seventh round, Beijing, 4 January, 75th anniversary, CPEC 2.0, next round Islamabad."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [
+        "Ishaq Dar",
+        "Wang Yi"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Written in own words from the linked source(s)."
+    },
+    {
+      "id": "ca-2026-01-001",
+      "record_type": "article",
+      "headline": "PSL expands to eight teams as Hyderabad and Sialkot franchises sell for a record Rs3.6 billion",
+      "explanation": "On 8 January 2026 the Pakistan Cricket Board auctioned two new Pakistan Super League franchises at the Jinnah Convention Centre in Islamabad, taking the league from six teams to eight. The United States-based FKS Group won the Hyderabad franchise for Rs1.75 billion a year, and OZ Developers won Sialkot for Rs1.85 billion a year, the highest price ever paid for a PSL team. Both deals run for ten years, so the board stands to receive about Rs36 billion in total. The two new sides were due to make their debut in the 11th PSL season, scheduled from 26 March to 3 May 2026.",
+      "summary": "On 8 January 2026 the Pakistan Cricket Board auctioned two new Pakistan Super League franchises at the Jinnah Convention Centre in Islamabad, taking the league from six teams to eight. The United States-based FKS Group won the Hyderabad franchise for Rs1.75 billion a year, and OZ Developers won Sialkot for Rs1.85 billion a year, the highest price ever paid for a PSL team. Both deals run for ten years, so the board stands to receive about Rs36 billion in total. The two new sides were due to make their debut in the 11th PSL season, scheduled from 26 March to 3 May 2026.",
+      "category": "sports-current-affairs",
+      "subcategory": "Cricket - PSL",
+      "event_date": "2026-01-08",
+      "publication_date": "2026-01-08",
+      "month": 1,
+      "year": 2026,
+      "key_facts": [
+        "Auction held 8 January 2026 at Jinnah Convention Centre, Islamabad",
+        "Hyderabad: FKS Group, Rs1.75 billion per year; Sialkot: OZ Developers, Rs1.85 billion per year",
+        "Combined annual value Rs3.6 billion; ten-year value about Rs36 billion",
+        "PSL expands from six teams to eight for its 11th edition",
+        "11th edition scheduled 26 March to 3 May 2026; six existing teams are Lahore Qalandars, Islamabad United, Peshawar Zalmi, Quetta Gladiators, Karachi Kings and Multan Sultans"
+      ],
+      "exam_relevance": "Classic exam material: franchise prices, owners, new cities and the expansion from six to eight teams.",
+      "source_links": [
+        {
+          "title": "PCB / PSL official announcement",
+          "url": "https://psl-t20.com/hbl-psl-expands-with-successful-auction-and-induction-of-two-new-franchises/"
+        }
+      ],
+      "source_url": "https://psl-t20.com/hbl-psl-expands-with-successful-auction-and-induction-of-two-new-franchises/",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "psl-expansion-2026",
+      "topic": "psl-expansion-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The PCB auctioned two new PSL franchises in Islamabad on 8 January 2026. Nine bidders took part in the live auction, moderated by former fast bowler Wasim Akram with PSL chief executive Salman Naseer. FKS Group, led by Fawad Sarwar, outbid i2c to take Hyderabad at Rs1.75 billion a year, while OZ Developers, led by Hamza Majeed, beat i2c to take Sialkot at Rs1.85 billion a year. The shortlist of cities had been Faisalabad, Gilgit, Hyderabad, Muzaffarabad, Rawalpindi and Sialkot."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The auction set new commercial records for Pakistani cricket: Sialkot became the most expensive PSL franchise ever sold, and the ten-year value of the two deals, about Rs36 billion, showed how far the league's worth had risen since it began with five teams in 2016. Adding Hyderabad and Sialkot also widened the league's footprint in Sindh and Punjab."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Remember the pairing: Hyderabad goes with FKS Group at Rs1.75 billion and Sialkot with OZ Developers at Rs1.85 billion. The league grows to eight teams for PSL 11, running 26 March to 3 May 2026."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
+    },
+    {
+      "id": "ca-2026-01-502",
+      "record_type": "article",
+      "headline": "Iran imposes nationwide internet shutdown amid protest crackdown",
+      "summary": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January.",
+      "explanation": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January, with many more cases under investigation.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Protests began on 28 December 2025 in Tehran's markets as merchants closed shops over inflation and the plummeting rial, then spread nationwide with huge demonstrations from 8 January. That day the authorities blocked the internet and telephone lines, and rights groups accused security forces of shooting directly at protesters under cover of the shutdown."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The blackout obstructed documentation of the crackdown, leaving the true toll uncertain and drawing international condemnation. Iran also warned the United States against intervening, raising regional tensions weeks before later escalation."
+        }
+      ],
+      "key_facts": [
+        "Protests began 28 December 2025 over inflation and the rial",
+        "Nationwide internet shutdown imposed 8 January 2026",
+        "Iranian authorities reported 3,117 deaths on 21 January",
+        "HRANA had confirmed 5,848 deaths by 26 January, with 17,091 under investigation"
+      ],
+      "exam_relevance": "Tests understanding of Middle East politics and the regional impact of unrest in Iran.",
+      "category": "international-current-affairs",
+      "subcategory": "Middle East",
+      "topic": "Iran protests",
+      "event_date": "2026-01-08",
+      "publication_date": "2026-01-26",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece",
+      "source_links": [
+        {
+          "title": "The Hindu: Rights group says Iran protest toll nears 6,000 dead",
+          "url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece"
+        },
+        {
+          "title": "GOV.UK country bulletin: Iran protests December 2025 to January 2026",
+          "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-protests-of-december-2025-to-january-2026-accessible"
+        },
+        {
+          "title": "Amnesty International: militarized clampdown in Iran",
+          "url": "https://www.amnestyusa.org/press-releases/iran-authorities-unleash-heavily-militarized-clampdown-to-hide-protest-massacres/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2026-01-002",
+      "record_type": "article",
+      "headline": "Prime Minister Shehbaz Sharif attends the World Economic Forum at Davos and Pakistan joins the Board of Peace",
+      "explanation": "Prime Minister Muhammad Shehbaz Sharif led Pakistan's delegation to the 56th annual meeting of the World Economic Forum in Davos-Klosters, Switzerland, from 20 to 22 January 2026. He took part in the Informal Gathering of World Economic Leaders on restoring dialogue in a divided world, met IMF Managing Director Kristalina Georgieva, and addressed the Pakistan Breakfast at the Pakistan Pavilion. On the sidelines, Pakistan joined seven Arab-Islamic countries - Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE - on the Board of Peace, a body set up to support the Gaza peace plan under United Nations Security Council Resolution 2803.",
+      "summary": "Prime Minister Muhammad Shehbaz Sharif led Pakistan's delegation to the 56th annual meeting of the World Economic Forum in Davos-Klosters, Switzerland, from 20 to 22 January 2026. He took part in the Informal Gathering of World Economic Leaders on restoring dialogue in a divided world, met IMF Managing Director Kristalina Georgieva, and addressed the Pakistan Breakfast at the Pakistan Pavilion. On the sidelines, Pakistan joined seven Arab-Islamic countries - Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE - on the Board of Peace, a body set up to support the Gaza peace plan under United Nations Security Council Resolution 2803.",
+      "category": "foreign-policy",
+      "subcategory": "Diplomacy - WEF",
+      "event_date": "2026-01-20",
+      "publication_date": "2026-01-20",
+      "month": 1,
+      "year": 2026,
+      "key_facts": [
+        "56th WEF annual meeting, Davos-Klosters, 20-22 January 2026",
+        "PM Shehbaz Sharif led the Pakistani delegation; DPM/FM Ishaq Dar accompanied him",
+        "PM met IMF Managing Director Kristalina Georgieva and addressed Pakistan Breakfast at the Pakistan Pavilion",
+        "Pakistan joined the Board of Peace with Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE",
+        "Board of Peace supports the Gaza peace plan under UNSC Resolution 2803"
+      ],
+      "exam_relevance": "Links foreign policy, the IMF relationship and Pakistan's Middle East diplomacy in one event.",
+      "source_links": [
+        {
+          "title": "MOFA press briefing transcript, 29 January 2026",
+          "url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-thursday-29th-january-2026"
+        }
+      ],
+      "source_url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-thursday-29th-january-2026",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": null,
+      "updated_date": null,
+      "subject_slug": "current-affairs",
+      "topic_slug": "wef-davos-2026",
+      "topic": "wef-davos-2026",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The Prime Minister spent three days at Davos, joining world economic leaders in a session on restoring a spirit of dialogue in a divided world. Deputy Prime Minister and Foreign Minister Ishaq Dar, who travelled with him, met the foreign ministers of Canada, Finland and Thailand and opened the Pathfinder Group's Pakistan Pavilion."
+        },
+        {
+          "heading": "The Board of Peace",
+          "body": "While at Davos, Pakistan and seven Arab-Islamic states joined the Board of Peace and issued a joint statement. The body is tied to carrying out the Gaza peace plan under Security Council Resolution 2803, so the move placed Pakistan inside a multilateral effort on Gaza rather than acting only through bilateral statements."
+        },
+        {
+          "heading": "Exam angle",
+          "body": "Note the numbers: the 56th WEF meeting, 20-22 January 2026, Resolution 2803, and the seven partner countries alongside Pakistan."
+        }
+      ],
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": ""
+    },
+    {
+      "id": "ca-2026-01-504",
+      "record_type": "article",
+      "headline": "EU agrees to list Iran's Revolutionary Guard as a terrorist organisation",
+      "summary": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations.",
+      "explanation": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations.\n\nDecision: 29 January 2026, unanimous among EU foreign ministers Target: Islamic Revolutionary Guard Corps (IRGC) Additional sanctions: 15 individuals and six entities.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Decision: 29 January 2026, unanimous among EU foreign ministers",
+        "Target: Islamic Revolutionary Guard Corps (IRGC)",
+        "Additional sanctions: 15 individuals and six entities"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Decision: 29 January 2026, unanimous among EU foreign ministers Target: Islamic Revolutionary Guard Corps (IRGC) Additional sanctions: 15 individuals and six entities"
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+        }
+      ],
+      "category": "international-relations",
+      "subcategory": "Diplomacy",
+      "topic": "EU IRGC terrorist designation",
+      "topic_slug": "eu-irgc-terrorist-designation",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-01-29",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://www.businessday.co.za/world/2026-01-29-eu-designates-irans-revolutionary-guards-a-terrorist-organisation/",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.businessday.co.za/world/2026-01-29-eu-designates-irans-revolutionary-guards-a-terrorist-organisation/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary based on the cited source."
+    },
+    {
+      "id": "ca-2026-01-501",
+      "record_type": "article",
+      "headline": "Coordinated BLA attacks strike about 12 locations across Balochistan",
+      "summary": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing.",
+      "explanation": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing. The BLA said it had launched the second phase of what it called Operation Herof.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Attacks involving gunfire and suicide operations were reported from Quetta, coastal Gwadar, Pasni, Mastung, Nushki and other areas, prompting the army, police and counter-terrorism units to respond. Balochistan Chief Minister Sarfaraz Bugti said about 70 militants had been killed while clearance operations were still under way, and Interior Minister Mohsin Naqvi confirmed 10 police and Frontier Corps personnel among the dead."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The scale and simultaneity of the attacks made it one of the deadliest days of Balochistan's insurgency in recent years. It followed counter-terrorism operations in Panjgur and Harnai earlier that week in which 41 militants were reported killed."
+        }
+      ],
+      "key_facts": [
+        "Attacks reported at about 12 locations on 31 January 2026",
+        "BLA claimed the second phase of Operation Herof",
+        "More than 70 people reported killed in early official counts",
+        "At least 10 security personnel confirmed dead by the interior minister"
+      ],
+      "exam_relevance": "Tests knowledge of Pakistan's internal security challenges and Balochistan militancy.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Security",
+      "topic": "Balochistan attacks",
+      "event_date": "2026-01-31",
+      "publication_date": "2026-01-31",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026",
+      "source_links": [
+        {
+          "title": "Qatar News Agency: Over 70 killed in armed attacks in Balochistan",
+          "url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026"
+        },
+        {
+          "title": "The Tribune: 80 killed as Baloch militants strike 12 locations",
+          "url": "https://www.thetribuneonline.com/foreign-archives163.html"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Sarfaraz Bugti",
+        "Mohsin Naqvi"
+      ]
+    },
+    {
+      "id": "ca-2026-01-505",
+      "record_type": "article",
+      "headline": "Pakistan's first fully digital household survey maps literacy, schooling and connectivity",
+      "summary": "Pakistan launched the Household Integrated Economic Survey 2024-25 on 1 January 2026, its first fully digital round, covering 32,000 households. The results showed literacy rising to 63 percent and individual internet use jumping to 57 percent, while about 20 million children remained out of school and only 12 percent of people held a bank account.",
+      "explanation": "Pakistan launched the Household Integrated Economic Survey 2024-25 on 1 January 2026, its first fully digital round, covering 32,000 households. The results showed literacy rising to 63 percent and individual internet use jumping to 57 percent, while about 20 million children remained out of school and only 12 percent of people held a bank account.\n\nLaunched 1 January 2026; first fully digital HIES; 32,000 households Literacy 63 percent, up from 60 percent Out-of-school children 28 percent, about 20 million Individual internet use 57 percent; household mobile ownership 96 percent Bank account ownership 12 percent; mobile money use 9 percent\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Launched 1 January 2026; first fully digital HIES; 32,000 households",
+        "Literacy 63 percent, up from 60 percent",
+        "Out-of-school children 28 percent, about 20 million",
+        "Individual internet use 57 percent; household mobile ownership 96 percent",
+        "Bank account ownership 12 percent; mobile money use 9 percent"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The Pakistan Bureau of Statistics rolled out the HIES 2024-25 as a fully digital exercise, replacing paper questionnaires across a sample of 32,000 households. Headline findings put literacy at 63 percent, up from 60 percent, and household mobile or smartphone ownership at 96 percent."
+        },
+        {
+          "heading": "Social indicators",
+          "body": "Full child immunisation improved to 73 percent from 68 percent, and clean cooking fuel use rose to 38 percent of households. The out-of-school share fell to 28 percent, yet that still meant roughly 20 million children outside classrooms."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The survey is the benchmark source for poverty, education, health and digital-access policy. Its mix of rapid connectivity gains and stubborn gaps in schooling and banking frames the development debate for FY2026-27 budgeting."
+        }
+      ],
+      "category": "pakistan-current-affairs",
+      "subcategory": "Social Indicators",
+      "topic": "HIES 2024-25 digital survey",
+      "topic_slug": "hies-2024-25-digital-survey",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-01-01",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://www.dawn.com/news/1964481",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.dawn.com/news/1964481"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.brecorder.com/news/40400307/govt-unveils-first-ever-digital-household-integrated-economic-survey"
+        },
+        {
+          "title": "Source",
+          "url": "https://propakistani.pk/2026/01/02/20-million-children-still-remain-out-of-school/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original record based on the cited source and corroborating reports of the same development."
+    },
+    {
+      "id": "ca-2026-01-506",
+      "record_type": "article",
+      "headline": "Gold and silver smash records as investors flee to safe havens",
+      "summary": "Precious metals rewrote their record books in January 2026: silver traded above $100 an ounce for the first time on 23 January, gold passed $5,000 days later and peaked at $5,602 on 29 January, and platinum reached about $2,933. A sharp selloff at month-end then dragged gold back below $5,000.",
+      "explanation": "Precious metals rewrote their record books in January 2026: silver traded above $100 an ounce for the first time on 23 January, gold passed $5,000 days later and peaked at $5,602 on 29 January, and platinum reached about $2,933. A sharp selloff at month-end then dragged gold back below $5,000.\n\nSilver first above $100 an ounce on 23 January 2026 Gold first above $5,000 on 25-26 January 2026 Gold record $5,602 an ounce on 29 January 2026 Platinum record about $2,933 an ounce Sharp selloff on 29-30 January took gold back below $5,000\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+      "key_facts": [
+        "Silver first above $100 an ounce on 23 January 2026",
+        "Gold first above $5,000 on 25-26 January 2026",
+        "Gold record $5,602 an ounce on 29 January 2026",
+        "Platinum record about $2,933 an ounce",
+        "Sharp selloff on 29-30 January took gold back below $5,000"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Silver broke $100 an ounce on 23 January after rising 147 percent during 2025. Gold followed through $5,000 on 25-26 January and touched $5,602 on 29 January, a gain of about 29.5 percent for the month, while silver's intraday record reached about $121.62."
+        },
+        {
+          "heading": "Drivers",
+          "body": "Analysts linked the rush to geopolitical uncertainty, tariff threats, questions over central-bank independence and a weaker dollar. Gold had already crossed $3,000 in March 2025 and $4,000 that October."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Record bullion prices raise import costs for jewellery markets such as Pakistan's and signal deep investor anxiety about currencies and sovereign debt, themes examiners link to global economic instability."
+        }
+      ],
+      "category": "international-economy",
+      "subcategory": "Commodities",
+      "topic": "Precious metals record rally",
+      "topic_slug": "precious-metals-record-rally",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+      "event_date": "2026-01-29",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 1,
+      "year": 2026,
+      "source_url": "https://www.nasdaq.com/articles/new-world-disorder-gold-smashes-us-5000-and-silver-soars-above-us-100",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.nasdaq.com/articles/new-world-disorder-gold-smashes-us-5000-and-silver-soars-above-us-100"
+        },
+        {
+          "title": "Source",
+          "url": "https://www.brecorder.com/news/40403857"
+        },
+        {
+          "title": "Source",
+          "url": "https://bulliontradingllc.com/blog/gold-price-5000-record-high-2026-drivers/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original record based on the cited source and corroborating reports of the same development."
     }
-   ],
-   "category": "pakistan-economy",
-   "subcategory": "Energy",
-   "topic": "Nashpa oil and gas discovery",
-   "topic_slug": "nashpa-oil-and-gas-discovery",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-01-01",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 1,
-   "year": 2026,
-   "source_url": "https://ogdcl.com/sites/default/files/Nashpa%20Datta%20Formation%20Discovery%2001-01-26%20psx.pdf",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://ogdcl.com/sites/default/files/Nashpa%20Datta%20Formation%20Discovery%2001-01-26%20psx.pdf"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  },
-  {
-   "id": "ca-2026-01-003",
-   "record_type": "article",
-   "headline": "US forces capture Venezuela's President Maduro in a night raid on Caracas",
-   "explanation": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
-   "summary": "In the early hours of 3 January 2026, United States special forces seized Venezuelan President Nicolas Maduro and his wife Cilia Flores at their home inside a Caracas military base and flew them out of the country. The operation, codenamed Absolute Resolve, used about 150 aircraft and strikes on Venezuelan military infrastructure. The couple were taken first to the warship USS Iwo Jima and then to New York, where they faced charges including narco-terrorism conspiracy. Vice President Delcy Rodriguez was sworn in as interim president on 5 January.",
-   "category": "international-current-affairs",
-   "subcategory": "Global Politics",
-   "event_date": "2026-01-03",
-   "publication_date": "2026-01-03",
-   "month": 1,
-   "year": 2026,
-   "key_facts": [
-    "Capture in Caracas on 3 January 2026; codename Operation Absolute Resolve",
-    "About 150 aircraft took part, launched from 20 bases",
-    "Maduro and Cilia Flores flown to New York to face charges",
-    "Delcy Rodriguez sworn in as interim president on 5 January 2026"
-   ],
-   "exam_relevance": "A major world event for international relations papers: dates, codename, charges and the interim successor are all testable.",
-   "source_links": [
-    {
-     "title": "Source report",
-     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452"
-    }
-   ],
-   "source_url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10452",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "maduro-capture-2026",
-   "topic": "maduro-capture-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "US forces disabled Venezuelan air defences and landed helicopters at Maduro's compound at about 2 a.m. local time. President Donald Trump said the United States would 'run' Venezuela until a transition of power, a claim that drew strong reactions across Latin America and legal questions at home, since Congress had not authorised the action."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "It was the most assertive US regime-change action since the 2003 invasion of Iraq and came exactly 36 years after Panama's Manuel Noriega surrendered to US forces. Cuba said 32 of its personnel died during the operation."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Remember the chain: 3 January capture, Absolute Resolve, USS Iwo Jima, New York charges, and Delcy Rodriguez as interim president from 5 January."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [
-    "Nicolas Maduro",
-    "Cilia Flores",
-    "Delcy Rodriguez"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  },
-  {
-   "id": "ca-2026-01-004",
-   "record_type": "article",
-   "headline": "Pakistan and China launch CPEC 2.0 and 75th anniversary celebrations in Beijing",
-   "explanation": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
-   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar visited China from 3 to 5 January 2026 and co-chaired the seventh Pakistan-China Foreign Ministers' Strategic Dialogue with Wang Yi in Beijing on 4 January. Dar was the first foreign minister China received in 2026. The two sides launched celebrations for 75 years of diplomatic relations, agreed to build an upgraded CPEC 2.0 focused on industry, agriculture and mining, and decided the next dialogue round would be held in Islamabad.",
-   "category": "foreign-policy",
-   "subcategory": "Pakistan-China Relations",
-   "event_date": "2026-01-04",
-   "publication_date": "2026-01-04",
-   "month": 1,
-   "year": 2026,
-   "key_facts": [
-    "Seventh strategic dialogue held in Beijing on 4 January 2026",
-    "Dar was the first foreign minister received by China in 2026",
-    "75th anniversary of diplomatic relations marked in 2026",
-    "CPEC 2.0 to focus on industry, agriculture and mining",
-    "Next round to be held in Islamabad"
-   ],
-   "exam_relevance": "Core Pakistan-China material for CSS/PMS: round number, anniversary, CPEC 2.0 sectors and the next venue.",
-   "source_links": [
-    {
-     "title": "Source report",
-     "url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm"
-    }
-   ],
-   "source_url": "https://kr.china-embassy.gov.cn/kor/zgwj/202601/t20260105_11806613.htm",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-china-dialogue-jan-2026",
-   "topic": "pakistan-china-dialogue-jan-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The joint communique covered political, defence, economic and people-to-people cooperation. Both sides pressed the Afghan Taliban for verifiable action against terrorism and reaffirmed an action plan for a closer community with a shared future for 2025-2029."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Starting China's diplomatic year with Pakistan signalled the weight Beijing gives the partnership, while CPEC 2.0 shifts the corridor from infrastructure toward production sectors."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Pair the facts: seventh round, Beijing, 4 January, 75th anniversary, CPEC 2.0, next round Islamabad."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [
-    "Ishaq Dar",
-    "Wang Yi"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Written in own words from the linked source(s)."
-  },
-  {
-   "id": "ca-2026-01-001",
-   "record_type": "article",
-   "headline": "PSL expands to eight teams as Hyderabad and Sialkot franchises sell for a record Rs3.6 billion",
-   "explanation": "On 8 January 2026 the Pakistan Cricket Board auctioned two new Pakistan Super League franchises at the Jinnah Convention Centre in Islamabad, taking the league from six teams to eight. The United States-based FKS Group won the Hyderabad franchise for Rs1.75 billion a year, and OZ Developers won Sialkot for Rs1.85 billion a year, the highest price ever paid for a PSL team. Both deals run for ten years, so the board stands to receive about Rs36 billion in total. The two new sides were due to make their debut in the 11th PSL season, scheduled from 26 March to 3 May 2026.",
-   "summary": "On 8 January 2026 the Pakistan Cricket Board auctioned two new Pakistan Super League franchises at the Jinnah Convention Centre in Islamabad, taking the league from six teams to eight. The United States-based FKS Group won the Hyderabad franchise for Rs1.75 billion a year, and OZ Developers won Sialkot for Rs1.85 billion a year, the highest price ever paid for a PSL team. Both deals run for ten years, so the board stands to receive about Rs36 billion in total. The two new sides were due to make their debut in the 11th PSL season, scheduled from 26 March to 3 May 2026.",
-   "category": "sports-current-affairs",
-   "subcategory": "Cricket - PSL",
-   "event_date": "2026-01-08",
-   "publication_date": "2026-01-08",
-   "month": 1,
-   "year": 2026,
-   "key_facts": [
-    "Auction held 8 January 2026 at Jinnah Convention Centre, Islamabad",
-    "Hyderabad: FKS Group, Rs1.75 billion per year; Sialkot: OZ Developers, Rs1.85 billion per year",
-    "Combined annual value Rs3.6 billion; ten-year value about Rs36 billion",
-    "PSL expands from six teams to eight for its 11th edition",
-    "11th edition scheduled 26 March to 3 May 2026; six existing teams are Lahore Qalandars, Islamabad United, Peshawar Zalmi, Quetta Gladiators, Karachi Kings and Multan Sultans"
-   ],
-   "exam_relevance": "Classic exam material: franchise prices, owners, new cities and the expansion from six to eight teams.",
-   "source_links": [
-    {
-     "title": "PCB / PSL official announcement",
-     "url": "https://psl-t20.com/hbl-psl-expands-with-successful-auction-and-induction-of-two-new-franchises/"
-    }
-   ],
-   "source_url": "https://psl-t20.com/hbl-psl-expands-with-successful-auction-and-induction-of-two-new-franchises/",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "psl-expansion-2026",
-   "topic": "psl-expansion-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The PCB auctioned two new PSL franchises in Islamabad on 8 January 2026. Nine bidders took part in the live auction, moderated by former fast bowler Wasim Akram with PSL chief executive Salman Naseer. FKS Group, led by Fawad Sarwar, outbid i2c to take Hyderabad at Rs1.75 billion a year, while OZ Developers, led by Hamza Majeed, beat i2c to take Sialkot at Rs1.85 billion a year. The shortlist of cities had been Faisalabad, Gilgit, Hyderabad, Muzaffarabad, Rawalpindi and Sialkot."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The auction set new commercial records for Pakistani cricket: Sialkot became the most expensive PSL franchise ever sold, and the ten-year value of the two deals, about Rs36 billion, showed how far the league's worth had risen since it began with five teams in 2016. Adding Hyderabad and Sialkot also widened the league's footprint in Sindh and Punjab."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Remember the pairing: Hyderabad goes with FKS Group at Rs1.75 billion and Sialkot with OZ Developers at Rs1.85 billion. The league grows to eight teams for PSL 11, running 26 March to 3 May 2026."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-01-502",
-   "record_type": "article",
-   "headline": "Iran imposes nationwide internet shutdown amid protest crackdown",
-   "summary": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January.",
-   "explanation": "Iran imposed a near-total communications blackout from 8 January 2026 as nationwide protests that began over inflation and the falling rial turned into a mass movement. Security forces carried out a violent crackdown, and casualty figures remained disputed, with authorities reporting 3,117 deaths while a rights group had confirmed 5,848 by 26 January, with many more cases under investigation.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Protests began on 28 December 2025 in Tehran's markets as merchants closed shops over inflation and the plummeting rial, then spread nationwide with huge demonstrations from 8 January. That day the authorities blocked the internet and telephone lines, and rights groups accused security forces of shooting directly at protesters under cover of the shutdown."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The blackout obstructed documentation of the crackdown, leaving the true toll uncertain and drawing international condemnation. Iran also warned the United States against intervening, raising regional tensions weeks before later escalation."
-    }
-   ],
-   "key_facts": [
-    "Protests began 28 December 2025 over inflation and the rial",
-    "Nationwide internet shutdown imposed 8 January 2026",
-    "Iranian authorities reported 3,117 deaths on 21 January",
-    "HRANA had confirmed 5,848 deaths by 26 January, with 17,091 under investigation"
-   ],
-   "exam_relevance": "Tests understanding of Middle East politics and the regional impact of unrest in Iran.",
-   "category": "international-current-affairs",
-   "subcategory": "Middle East",
-   "topic": "Iran protests",
-   "event_date": "2026-01-08",
-   "publication_date": "2026-01-26",
-   "month": 1,
-   "year": 2026,
-   "source_url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece",
-   "source_links": [
-    {
-     "title": "The Hindu: Rights group says Iran protest toll nears 6,000 dead",
-     "url": "https://www.thehindu.com/news/international/rights-group-says-iran-protest-toll-nears-6000-dead/article70553010.ece"
-    },
-    {
-     "title": "GOV.UK country bulletin: Iran protests December 2025 to January 2026",
-     "url": "https://www.gov.uk/government/publications/iran-country-policy-and-information-notes/country-bulletin-iran-protests-of-december-2025-to-january-2026-accessible"
-    },
-    {
-     "title": "Amnesty International: militarized clampdown in Iran",
-     "url": "https://www.amnestyusa.org/press-releases/iran-authorities-unleash-heavily-militarized-clampdown-to-hide-protest-massacres/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2026-01-002",
-   "record_type": "article",
-   "headline": "Prime Minister Shehbaz Sharif attends the World Economic Forum at Davos and Pakistan joins the Board of Peace",
-   "explanation": "Prime Minister Muhammad Shehbaz Sharif led Pakistan's delegation to the 56th annual meeting of the World Economic Forum in Davos-Klosters, Switzerland, from 20 to 22 January 2026. He took part in the Informal Gathering of World Economic Leaders on restoring dialogue in a divided world, met IMF Managing Director Kristalina Georgieva, and addressed the Pakistan Breakfast at the Pakistan Pavilion. On the sidelines, Pakistan joined seven Arab-Islamic countries - Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE - on the Board of Peace, a body set up to support the Gaza peace plan under United Nations Security Council Resolution 2803.",
-   "summary": "Prime Minister Muhammad Shehbaz Sharif led Pakistan's delegation to the 56th annual meeting of the World Economic Forum in Davos-Klosters, Switzerland, from 20 to 22 January 2026. He took part in the Informal Gathering of World Economic Leaders on restoring dialogue in a divided world, met IMF Managing Director Kristalina Georgieva, and addressed the Pakistan Breakfast at the Pakistan Pavilion. On the sidelines, Pakistan joined seven Arab-Islamic countries - Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE - on the Board of Peace, a body set up to support the Gaza peace plan under United Nations Security Council Resolution 2803.",
-   "category": "foreign-policy",
-   "subcategory": "Diplomacy - WEF",
-   "event_date": "2026-01-20",
-   "publication_date": "2026-01-20",
-   "month": 1,
-   "year": 2026,
-   "key_facts": [
-    "56th WEF annual meeting, Davos-Klosters, 20-22 January 2026",
-    "PM Shehbaz Sharif led the Pakistani delegation; DPM/FM Ishaq Dar accompanied him",
-    "PM met IMF Managing Director Kristalina Georgieva and addressed Pakistan Breakfast at the Pakistan Pavilion",
-    "Pakistan joined the Board of Peace with Egypt, Indonesia, Jordan, Qatar, Saudi Arabia, Turkiye and the UAE",
-    "Board of Peace supports the Gaza peace plan under UNSC Resolution 2803"
-   ],
-   "exam_relevance": "Links foreign policy, the IMF relationship and Pakistan's Middle East diplomacy in one event.",
-   "source_links": [
-    {
-     "title": "MOFA press briefing transcript, 29 January 2026",
-     "url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-thursday-29th-january-2026"
-    }
-   ],
-   "source_url": "https://mofa.gov.pk/press-releases/transcript-of-the-press-briefing-by-the-spokesperson-on-thursday-29th-january-2026",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": null,
-   "updated_date": null,
-   "subject_slug": "current-affairs",
-   "topic_slug": "wef-davos-2026",
-   "topic": "wef-davos-2026",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The Prime Minister spent three days at Davos, joining world economic leaders in a session on restoring a spirit of dialogue in a divided world. Deputy Prime Minister and Foreign Minister Ishaq Dar, who travelled with him, met the foreign ministers of Canada, Finland and Thailand and opened the Pathfinder Group's Pakistan Pavilion."
-    },
-    {
-     "heading": "The Board of Peace",
-     "body": "While at Davos, Pakistan and seven Arab-Islamic states joined the Board of Peace and issued a joint statement. The body is tied to carrying out the Gaza peace plan under Security Council Resolution 2803, so the move placed Pakistan inside a multilateral effort on Gaza rather than acting only through bilateral statements."
-    },
-    {
-     "heading": "Exam angle",
-     "body": "Note the numbers: the 56th WEF meeting, 20-22 January 2026, Resolution 2803, and the seven partner countries alongside Pakistan."
-    }
-   ],
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": ""
-  },
-  {
-   "id": "ca-2026-01-504",
-   "record_type": "article",
-   "headline": "EU agrees to list Iran's Revolutionary Guard as a terrorist organisation",
-   "summary": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations.",
-   "explanation": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations.\n\nDecision: 29 January 2026, unanimous among EU foreign ministers Target: Islamic Revolutionary Guard Corps (IRGC) Additional sanctions: 15 individuals and six entities.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-   "key_facts": [
-    "Decision: 29 January 2026, unanimous among EU foreign ministers",
-    "Target: Islamic Revolutionary Guard Corps (IRGC)",
-    "Additional sanctions: 15 individuals and six entities"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "European Union foreign ministers agreed unanimously on 29 January 2026 to list Iran's Islamic Revolutionary Guard Corps as a terrorist organisation after Tehran's crackdown on nationwide protests. The bloc also sanctioned 15 Iranian individuals and six entities over human rights violations."
-    },
-    {
-     "heading": "Key facts",
-     "body": "Decision: 29 January 2026, unanimous among EU foreign ministers Target: Islamic Revolutionary Guard Corps (IRGC) Additional sanctions: 15 individuals and six entities"
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-    }
-   ],
-   "category": "international-relations",
-   "subcategory": "Diplomacy",
-   "topic": "EU IRGC terrorist designation",
-   "topic_slug": "eu-irgc-terrorist-designation",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-   "event_date": "2026-01-29",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 1,
-   "year": 2026,
-   "source_url": "https://www.businessday.co.za/world/2026-01-29-eu-designates-irans-revolutionary-guards-a-terrorist-organisation/",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.businessday.co.za/world/2026-01-29-eu-designates-irans-revolutionary-guards-a-terrorist-organisation/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary based on the cited source."
-  },
-  {
-   "id": "ca-2026-01-501",
-   "record_type": "article",
-   "headline": "Coordinated BLA attacks strike about 12 locations across Balochistan",
-   "summary": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing.",
-   "explanation": "On 31 January 2026, Balochistan Liberation Army fighters launched coordinated attacks at about 12 locations across Balochistan, including Quetta, Gwadar, Mastung and Nushki. Early official reporting put the dead at more than 70, including at least 10 security personnel and dozens of militants, with clearance operations continuing. The BLA said it had launched the second phase of what it called Operation Herof.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Attacks involving gunfire and suicide operations were reported from Quetta, coastal Gwadar, Pasni, Mastung, Nushki and other areas, prompting the army, police and counter-terrorism units to respond. Balochistan Chief Minister Sarfaraz Bugti said about 70 militants had been killed while clearance operations were still under way, and Interior Minister Mohsin Naqvi confirmed 10 police and Frontier Corps personnel among the dead."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The scale and simultaneity of the attacks made it one of the deadliest days of Balochistan's insurgency in recent years. It followed counter-terrorism operations in Panjgur and Harnai earlier that week in which 41 militants were reported killed."
-    }
-   ],
-   "key_facts": [
-    "Attacks reported at about 12 locations on 31 January 2026",
-    "BLA claimed the second phase of Operation Herof",
-    "More than 70 people reported killed in early official counts",
-    "At least 10 security personnel confirmed dead by the interior minister"
-   ],
-   "exam_relevance": "Tests knowledge of Pakistan's internal security challenges and Balochistan militancy.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Security",
-   "topic": "Balochistan attacks",
-   "event_date": "2026-01-31",
-   "publication_date": "2026-01-31",
-   "month": 1,
-   "year": 2026,
-   "source_url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026",
-   "source_links": [
-    {
-     "title": "Qatar News Agency: Over 70 killed in armed attacks in Balochistan",
-     "url": "https://qna.org.qa/en/news-bulletins-details?id=0043-over-70-killed-in-armed-attacks-in-pakistans-balochistan-province&date=31/01/2026"
-    },
-    {
-     "title": "The Tribune: 80 killed as Baloch militants strike 12 locations",
-     "url": "https://www.thetribuneonline.com/foreign-archives163.html"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Sarfaraz Bugti",
-    "Mohsin Naqvi"
-   ]
-  }
- ]
+  ]
 }

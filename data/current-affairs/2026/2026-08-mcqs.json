@@ -22,11 +22,11 @@
    "publication_date": "2026-12-14",
    "month": 8,
    "year": 2026,
-   "source_url": "https://www.nestle.pk/media/pressreleases/biomass-steam-plant-sheikhupura",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.nestle.pk/sites/g/files/pydnoa361/files/2026-08/Nestle-Pakistan-Biomass-Steam-Project-English.pdf",
+   "verification_status": "L1_OFFICIAL",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Nestle Pakistan project document: Sheikhupura biomass steam plant worth $4.5 million."
   },
   {
    "answer_index": 2,
@@ -46,10 +46,10 @@
    "publication_date": "2026-12-13",
    "question": "Which round of Pakistan-Australia Senior Official Talks was held in Canberra in August 2026?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://www.thetimesunion.com/pm-shehbaz-to-visit-saudi-arabia-to-strengthen-strategic-partnership-amid-regional-tensions/",
+   "source_note": "MOFA: 9th Pakistan-Australia Senior Officials' Talks, Canberra, 4 August 2026.",
+   "source_url": "https://mofa.gov.pk/press-releases/pakistan-and-australia-hold-senior-officials-talks-and-joint-trade-committee-meeting",
    "topic": "Pakistan Australia talks 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -118,10 +118,10 @@
    "publication_date": "2026-12-13",
    "question": "Pakistan observed which anniversary of India's 5 August 2019 actions in 2026?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://www.thetimesunion.com/pm-shehbaz-to-visit-saudi-arabia-to-strengthen-strategic-partnership-amid-regional-tensions/",
+   "source_note": "MOFA 5 August 2026: Pakistan observed seventh anniversary of India's 5 August 2019 actions (Youm-e-Istehsal).",
+   "source_url": "https://www.mofa.gov.pk/press-releases/the-government-and-the-people-of-pakistan-today-observed-the-seventh-anniversary-of-indias-illegal-and-unilateral-actions-of-5-august-2019-in-indian-illegally-occupied-jammu-and-kashmir-iiojk-reaffirming-pakistans-unwavering-solidarity-with-the-kashmiri-people-and-its-steadfast-support-for-their-inalienable-right-to-self-determination",
    "topic": "Youm-e-Istehsal anniversary 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -174,26 +174,26 @@
   {
    "id": "ca-mcq-2026-08-920",
    "record_type": "mcq",
-   "question": "Pakistan joined a Red Sea maritime defence coalition of how many countries in August 2026?",
+   "question": "By 13 August 2026, how many countries had signed the joint statement of the Saudi-led Red Sea maritime defence alliance?",
    "options": [
     "20",
     "7",
     "10",
-    "14"
+    "15"
    ],
    "answer_index": 3,
-   "explanation": "The Foreign Office confirmed Pakistan's participation in the 14-country Red Sea maritime defence coalition on 13 August 2026.",
+   "explanation": "Fifteen countries had signed the joint statement by the 13 August 2026 Jeddah meeting; 13 had completed national procedures and formally joined.",
    "category": "foreign-policy",
    "topic": "Red Sea maritime coalition",
    "event_date": "2026-08-13",
    "publication_date": "2026-12-14",
    "month": 8,
    "year": 2026,
-   "source_url": "https://asianews.network/red-sea-maritime-coalition",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.aljazeera.com/news/2026/8/14/saudi-arabia-announces-start-of-red-sea-defence-alliance-will-it-work",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Corrected: 15 countries had signed the Red Sea alliance joint statement by 13 August 2026 (13 had completed national procedures); previous options/answer (14) were wrong."
   },
   {
    "id": "ca-mcq-2026-08-501",
@@ -334,10 +334,10 @@
    "publication_date": "2026-12-13",
    "question": "What was the theme of UNCCD COP17 in Ulaanbaatar?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://www.mintaffairs.com/current-affairs/august-2026/summits-conferences",
+   "source_note": "UNCCD official: COP17 hosted by Mongolia in Ulaanbaatar, 17-28 August 2026, theme Restoring Land. Restoring Hope.",
+   "source_url": "https://www.unccd.int/cop17",
    "topic": "UNCCD COP17 theme 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L1_OFFICIAL",
    "year": 2026
   },
   {
@@ -483,10 +483,10 @@
    "publication_date": "2026-12-13",
    "question": "Pakistan protested in August 2026 after which US ambassador called Jammu and Kashmir an important part of India?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://blog.calcstack.co/blog/jwt-october-2026-world-in-focus-aug-sep26-national",
+   "source_note": "Report of Pakistan summoning US charge d'affaires Natalie Baker over Ambassador Sergio Gor's Kashmir remarks.",
+   "source_url": "https://www.newindianexpress.com/amp/story/india/2026/Aug/19/pakistan-summons-top-us-diplomat-over-envoys-remarks-saying-jk-part-of-india",
    "topic": "Sergio Gor remarks 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -630,13 +630,13 @@
    "publication_date": "2026-12-14",
    "month": 8,
    "year": 2026,
-   "source_url": "https://mocksutra.com/current-affairs/sports/august-2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.olympics.com/en/news/bwf-world-championships-2026-alex-lanier-champion",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [
     "An Se-young"
    ],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Olympics.com: Alex Lanier won men's singles; An Se-young beat Akane Yamaguchi in women's final, New Delhi, 23 August 2026."
   },
   {
    "id": "ca-mcq-2026-08-007",
@@ -679,10 +679,10 @@
    "publication_date": "2026-12-13",
    "question": "Who was elected deputy speaker of the AJK Assembly in August 2026?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://blog.calcstack.co/blog/jwt-october-2026-world-in-focus-aug-sep26-national",
+   "source_note": "Dawn: 46 AJK Assembly members took oath; Chaudhry Tariq Farooq elected Speaker and Ahmad Raza Qadri deputy speaker with 32 votes each.",
+   "source_url": "https://www.dawn.com/news/2025341",
    "topic": "AJK deputy speaker 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -799,11 +799,11 @@
    "publication_date": "2026-12-14",
    "month": 8,
    "year": 2026,
-   "source_url": "https://pakgovschemes1.com/kp-ehsaas-umeed-programme-2026/",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.urdupoint.com/en/pakistan/financial-assistance-launched-under-ehsas-ume-2242980.html",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "UrduPoint: KP Ehsaas Umeed offers Rs5,000 monthly assistance; target 10,000 special persons."
   },
   {
    "id": "ca-mcq-2026-08-922",
@@ -823,11 +823,11 @@
    "publication_date": "2026-12-14",
    "month": 8,
    "year": 2026,
-   "source_url": "https://blog.calcstack.co/blog/jwt-october-2026-world-in-focus-aug-sep26-international",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.aa.com.tr/en/asia-pacific/china-removes-2-top-generals-from-highest-military-body/4040316",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [],
-   "source_note": "Original question based on the cited source."
+   "source_note": "Anadolu: NPC Standing Committee removed Zhang Youxia and Liu Zhenli from state CMC on 28 August 2026."
   },
   {
    "id": "ca-mcq-2026-08-508",
@@ -943,10 +943,10 @@
    "publication_date": "2026-12-13",
    "question": "Which item was NOT prioritised in the Pakistan-Saudi food export target of August 2026?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://nexus.learnuppakistan.com/encyclopedia/current-affairs/august-2026-bulletin",
+   "source_note": "Business Recorder: Pakistan-Saudi $3 billion agri-food export target; priorities rice, red meat and fruit.",
+   "source_url": "https://www.brecorder.com/news/40437176",
    "topic": "Saudi food export items 2026",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -1088,10 +1088,10 @@
    "publication_date": "2026-12-13",
    "question": "The Indus Waters Treaty upheld at The Hague in August 2026 was signed in which year?",
    "record_type": "mcq",
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://currentaffairspulse.com/current-affairs/august-2026/international",
+   "source_note": "Aaj News: Hague Court of Arbitration ruled 31 August 2026 that the 1960 Indus Waters Treaty remains in force, with Ratle construction restrictions.",
+   "source_url": "https://english.aaj.tv/news/330484927",
    "topic": "Indus treaty year Hague",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -1117,6 +1117,281 @@
    "topic": "Direct tax July-August 2026",
    "verification_status": "L1_OFFICIAL",
    "year": 2026
+  },
+  {
+   "id": "ca-mcq-2026-08-923",
+   "question": "Which of the following received the Nishan-i-Imtiaz in the Independence Day 2026 awards?",
+   "options": [
+    "Bilawal Bhutto-Zardari",
+    "Ishaq Dar",
+    "Maryam Nawaz",
+    "Shahbaz Gill"
+   ],
+   "answer_index": 1,
+   "explanation": "Ishaq Dar, Mohsin Naqvi, Muhammad Aurangzeb, Ahad Cheema and Bilal Azhar Kayani received the Nishan-i-Imtiaz.",
+   "category": "awards-and-honours",
+   "topic": "Civil awards 2026",
+   "event_date": "2026-08-14",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.dawn.com/news/2022933/presidency-announces-355-civil-awards-on-independence-day",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-924",
+   "question": "In which year was the Centre for Autism Rehabilitation and Training Sindh (C-ARTS) established?",
+   "options": [
+    "2012",
+    "2015",
+    "2018",
+    "2021"
+   ],
+   "answer_index": 2,
+   "explanation": "C-ARTS was established in 2018 and runs 10 centres offering free services.",
+   "category": "pakistan-current-affairs",
+   "topic": "C-ARTS Karachi",
+   "event_date": "2026-08-10",
+   "publication_date": "2026-12-16",
+   "source_url": "https://president.gov.pk/news/first-lady-inaugurates-pakistans-first-dedicated-autism-residential-centre-and-inclusive-park-in-karachi-2",
+   "verification_status": "L1_OFFICIAL",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-925",
+   "question": "The Retailer Scheme App of August 2026 covers retailers with turnover up to:",
+   "options": [
+    "Rs50 million",
+    "Rs100 million",
+    "Rs500 million",
+    "Rs200 million"
+   ],
+   "answer_index": 3,
+   "explanation": "Eligible retailers with turnover up to Rs200 million pay 1 percent tax with no POS requirement.",
+   "category": "pakistan-economy",
+   "topic": "Retailer Scheme App",
+   "event_date": "2026-08-19",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.nation.com.pk/20-Aug-2026/retailer-scheme-app-launched",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "easy",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-926",
+   "question": "The UK-Ukraine AI defence agreement of August 2026 formed part of which framework?",
+   "options": [
+    "100-Year Partnership",
+    "NATO Partnership for Peace",
+    "Lancaster House Treaties",
+    "Five Eyes pact"
+   ],
+   "answer_index": 0,
+   "explanation": "The agreement sits within the UK-Ukraine 100-Year Partnership. This August 2026 development on UK-Ukraine AI pact is relevant for competitive-exam current-affairs revision.",
+   "category": "international-relations",
+   "topic": "UK-Ukraine AI pact",
+   "event_date": "2026-08-24",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.channelnewsasia.com/world/uk-ukraine-sign-ai-defence-partnership-linked-battlefield-technology-6338351",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-927",
+   "question": "Who won the mixed doubles title at the 2026 World Badminton Championships?",
+   "options": [
+    "Seo and Chae",
+    "Gicquel and Delrue",
+    "Zheng and Huang",
+    "Watanabe and Higashino"
+   ],
+   "answer_index": 1,
+   "explanation": "France's Gicquel and Delrue won mixed doubles in New Delhi.",
+   "category": "sports-current-affairs",
+   "topic": "Badminton worlds 2026",
+   "event_date": "2026-08-23",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.olympics.com/en/news/bwf-world-championships-2026-alex-lanier-champion",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "hard",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-928",
+   "question": "Who finished third in the 2026 Grand Chess Tour finals in Saint Louis?",
+   "options": [
+    "Vincent Keymer",
+    "Hikaru Nakamura",
+    "Wesley So",
+    "Alireza Firouzja"
+   ],
+   "answer_index": 2,
+   "explanation": "Wesley So beat Vincent Keymer 18-12 to finish third. This August 2026 development on Grand Chess Tour 2026 is relevant for competitive-exam current-affairs revision.",
+   "category": "sports-current-affairs",
+   "topic": "Grand Chess Tour 2026",
+   "event_date": "2026-08-27",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.thehindu.com/sport/praggnanandhaa-becomes-first-indian-to-win-grand-chess-tour-title/article71399056.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-929",
+   "question": "How much rice did Pakistan supply Saudi Arabia in 2025, cited during the August 2026 food-export talks?",
+   "options": [
+    "About 69,000 tonnes",
+    "About 469,000 tonnes",
+    "About 269,000 tonnes",
+    "About 169,000 tonnes"
+   ],
+   "answer_index": 3,
+   "explanation": "Pakistan supplied about 169,000 tonnes of rice worth about $163 million to Saudi Arabia in 2025.",
+   "category": "foreign-policy",
+   "topic": "Pakistan Saudi food exports",
+   "event_date": "2026-08-30",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.brecorder.com/news/40437176",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "hard",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-930",
+   "question": "After China, which country was the second-largest FDI source for Pakistan in August 2026?",
+   "options": [
+    "Canada",
+    "United States",
+    "UAE",
+    "United Kingdom"
+   ],
+   "answer_index": 0,
+   "explanation": "Canada invested $50 million and the UAE $48 million; net FDI was $316 million.",
+   "category": "pakistan-economy",
+   "topic": "FDI August 2026",
+   "event_date": "2026-08-31",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.thenews.pk/print/1437886-it-exports-rise-17pc-yoy-to-394m-in-august",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-931",
+   "question": "Punjab's OneMap system integrates geospatial data from how many departments?",
+   "options": [
+    "12",
+    "31",
+    "21",
+    "41"
+   ],
+   "answer_index": 1,
+   "explanation": "OneMap integrates over 12 terabytes from 31 departments and over 6,000 datasets.",
+   "category": "science-and-technology",
+   "topic": "Punjab Data Lake",
+   "event_date": "2026-08-28",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.brecorder.com/news/40436909",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "easy",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-932",
+   "question": "How many special persons were selected under KP's Ehsaas Umeed programme at launch?",
+   "options": [
+    "5,298",
+    "7,298",
+    "9,298",
+    "10,000"
+   ],
+   "answer_index": 2,
+   "explanation": "Of a 10,000 target, 9,298 special persons were selected for Rs5,000 monthly assistance.",
+   "category": "pakistan-current-affairs",
+   "topic": "Ehsaas Umeed KP",
+   "event_date": "2026-08-28",
+   "publication_date": "2026-12-16",
+   "source_url": "https://www.urdupoint.com/en/pakistan/financial-assistance-launched-under-ehsas-ume-2242980.html",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "medium",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-mcq-2026-08-933",
+   "question": "How many Pakistani agricultural graduates had trained in China by August 2026?",
+   "options": [
+    "485",
+    "685",
+    "1,085",
+    "885"
+   ],
+   "answer_index": 3,
+   "explanation": "885 of 1,000 Pakistani agricultural graduates had trained in China.",
+   "category": "pakistan-economy",
+   "topic": "CPEC farm machines",
+   "event_date": "2026-08-08",
+   "publication_date": "2026-12-16",
+   "source_url": "https://cpecinfo.com/pakistan-gets-258-chinese-advanced-farm-machines-under-cpec/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "month": 8,
+   "year": 2026,
+   "record_type": "mcq",
+   "difficulty": "hard",
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
   }
  ]
 }

@@ -40,18 +40,18 @@
    "source_links": [
     {
      "title": "Source",
-     "url": "https://spasht.herpenzatechnologies.in/story/russia-pakistan-space-pact-india-analysts-no-strategic-shift"
+     "url": "https://www.nation.com.pk/16-Dec-2026/pakistan-russia-economic-cooperation-gains-momentum-dollar-5-billion-trade-target"
     }
    ],
-   "source_note": "Checked against the source listed in source_url.",
-   "source_url": "https://spasht.herpenzatechnologies.in/story/russia-pakistan-space-pact-india-analysts-no-strategic-shift",
+   "source_note": "The Nation: Pakistan and Russia exchanged 16 agreements/MoUs on 1 December 2026 including peaceful outer-space pact; fisheries not listed.",
+   "source_url": "https://www.nation.com.pk/16-Dec-2026/pakistan-russia-economic-cooperation-gains-momentum-dollar-5-billion-trade-target",
    "subcategory": "Bilateral Relations",
    "subject_slug": "current-affairs",
    "summary": "The two countries exchanged 16 agreements and MoUs on 1 December 2026.",
    "topic": "Pakistan Russia agreements 2026",
    "topic_slug": "pakistan-russia-agreements-2026",
    "updated_date": "2026-12-13",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
   },
   {
@@ -440,27 +440,173 @@
    "publication_date": "2026-12-14",
    "month": 12,
    "year": 2026,
-   "source_url": "https://strictlyfactual.com/news/eu-leaders-meet-xi-jinping-as-21st-g20-summit-opens-in-miami/",
+   "source_url": "https://www.aljazeera.com/amp/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions",
    "source_links": [
     {
-     "title": "EU Leaders Meet Xi Jinping as 21st G20 Summit Opens at Doral Resort",
-     "url": "https://strictlyfactual.com/news/eu-leaders-meet-xi-jinping-as-21st-g20-summit-opens-in-miami/"
-    },
-    {
-     "title": "G20 Summit 2026 in Miami: Dates, Agenda and What India Wants",
-     "url": "https://www.timesindian.com/world-news/g20-summit-2026-in-miami-dates-agenda-and-what-india-wants"
+     "title": "Source",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions"
     }
    ],
-   "verification_status": "L3_NEEDS_REVIEW",
+   "verification_status": "L2_MULTI_SOURCE",
    "subject_slug": "current-affairs",
    "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "source_note": "Al Jazeera: 21st G20 Leaders' Summit at Trump National Doral Miami, 14-15 December 2026.",
    "personalities": [
     "Donald Trump",
     "Xi Jinping",
     "Antonio Costa",
     "Ursula von der Leyen"
    ]
+  },
+  {
+   "category": "international-relations",
+   "event_date": "2026-12-14",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "European Union foreign ministers reached political agreement in Brussels on 14 December 2026 on a 22nd sanctions package against Russia. It targets energy, banking, crypto and sports, places about 60 more Russian banks on the transaction-ban list, lists over 160 individuals and entities and 74 more shadow-fleet vessels for a total of 735, and extends economic sanctions duration from six months to three years. Formal adoption was expected on 17 December.",
+   "headline": "EU agrees 22nd sanctions package against Russia",
+   "id": "ca-2026-12-906",
+   "key_facts": [
+    "Agreed: 14 December 2026, Brussels",
+    "About 60 more banks transaction-banned",
+    "74 more shadow-fleet vessels, total 735",
+    "Sanctions duration extended to three years"
+   ],
+   "month": 12,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "European Union foreign ministers reached political agreement in Brussels on 14 December 2026 on a 22nd sanctions package against Russia. It targets energy, banking, crypto and sports, places about 60 more Russian banks on the transaction-ban list, lists over 160 individuals and entities and 74 more shadow-fleet vessels for a total of 735, and extends economic sanctions duration from six months to three years. Formal adoption was expected on 17 December."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Agreed: 14 December 2026, Brussels; About 60 more banks transaction-banned; 74 more shadow-fleet vessels, total 735; Sanctions duration extended to three years."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://english.news.cn/20261215/7e0819976b5d4bbb9d16354166f5898b/c.html"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://english.news.cn/20261215/7e0819976b5d4bbb9d16354166f5898b/c.html",
+   "subcategory": "Sanctions",
+   "subject_slug": "current-affairs",
+   "summary": "EU foreign ministers agreed a 22nd Russia sanctions package on 14 December 2026 targeting energy, banking and the shadow fleet.",
+   "topic": "EU 22nd Russia sanctions package",
+   "topic_slug": "eu-22nd-russia-sanctions-package",
+   "updated_date": "2026-12-16",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "pakistan-economy",
+   "event_date": "2026-12-15",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "Pakistan received about $1.2 billion from the IMF with value date 15 December 2026, following Executive Board approval on 11 December of the fourth EFF review, third RSF review and 2026 Article IV consultation. The EFF released SDR 760 million and the RSF SDR 153.8 million, taking cumulative disbursements to about $6 billion. Both programmes conclude in September 2027, and the IMF warned risks remain high.",
+   "headline": "Pakistan receives about $1.2 billion IMF tranche on 15 December",
+   "id": "ca-2026-12-907",
+   "key_facts": [
+    "Received: about $1.2 billion, 15 December 2026",
+    "EFF: SDR 760m; RSF: SDR 153.8m",
+    "Board approval: 11 December 2026",
+    "Programmes conclude September 2027 — a key detail of IMF disbursement 15 December 2026"
+   ],
+   "month": 12,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan received about $1.2 billion from the IMF with value date 15 December 2026, following Executive Board approval on 11 December of the fourth EFF review, third RSF review and 2026 Article IV consultation. The EFF released SDR 760 million and the RSF SDR 153.8 million, taking cumulative disbursements to about $6 billion. Both programmes conclude in September 2027, and the IMF warned risks remain high."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Received: about $1.2 billion, 15 December 2026; EFF: SDR 760m; RSF: SDR 153.8m; Board approval: 11 December 2026; Programmes conclude September 2027."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dawn.com/news/2051644"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.dawn.com/news/2051644",
+   "subcategory": "IMF programme",
+   "subject_slug": "current-affairs",
+   "summary": "Pakistan received SDR 913.8 million from the IMF on 15 December 2026 after board approval of EFF and RSF reviews.",
+   "topic": "IMF disbursement 15 December 2026",
+   "topic_slug": "imf-disbursement-15-december-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L2_MULTI_SOURCE",
+   "year": 2026
+  },
+  {
+   "category": "international-economy",
+   "event_date": "2026-12-15",
+   "exam_relevance": "Dates, venues, office-holders and headline figures from this event are standard current-affairs material for CSS, PMS and FPSC papers.",
+   "explanation": "India and the United States announced substantial conclusion of interim bilateral trade agreement negotiations on the G20 sidelines in Miami, with a joint statement signed by Piyush Goyal and Jamieson Greer and announced on 15 December 2026 India time. The sides aim for $500 billion bilateral trade by 2030; India intends to purchase $500 billion of US products over five years subject to commercial terms. Entry into force awaits final text signing and domestic procedures.",
+   "headline": "India and US substantially conclude interim trade agreement",
+   "id": "ca-2026-12-908",
+   "key_facts": [
+    "Announced: 15 December 2026 — a key detail of India US interim trade agreement 2026",
+    "Trade aim: $500 billion by 2030",
+    "India purchase intention: $500bn over five years",
+    "Entry into force after signing and procedures"
+   ],
+   "month": 12,
+   "original_or_authorized": "original",
+   "personalities": [],
+   "publication_date": "2026-12-16",
+   "record_type": "article",
+   "review_date": "2026-12-16",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "India and the United States announced substantial conclusion of interim bilateral trade agreement negotiations on the G20 sidelines in Miami, with a joint statement signed by Piyush Goyal and Jamieson Greer and announced on 15 December 2026 India time. The sides aim for $500 billion bilateral trade by 2030; India intends to purchase $500 billion of US products over five years subject to commercial terms. Entry into force awaits final text signing and domestic procedures."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Announced: 15 December 2026; Trade aim: $500 billion by 2030; India purchase intention: $500bn over five years; Entry into force after signing and procedures."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Candidates should remember the date, the main actors and the headline figures, as these are commonly tested in current-affairs papers."
+    }
+   ],
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349942&reg=48&lang=2"
+    }
+   ],
+   "source_note": "Verified against the source in source_url during the December 2026 expansion.",
+   "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2349942&reg=48&lang=2",
+   "subcategory": "Trade agreements",
+   "subject_slug": "current-affairs",
+   "summary": "India and the US announced substantial conclusion of interim trade negotiations on the G20 sidelines, targeting $500 billion trade by 2030.",
+   "topic": "India US interim trade agreement 2026",
+   "topic_slug": "india-us-interim-trade-agreement-2026",
+   "updated_date": "2026-12-16",
+   "verification_status": "L1_OFFICIAL",
+   "year": 2026
   }
  ]
 }

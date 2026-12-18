@@ -1,522 +1,636 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2024,
- "month": 2,
- "items": [
-  {
-   "id": "ca-2024-02-503",
-   "record_type": "article",
-   "headline": "EU Leaders Unlock 50 Billion Euros for Ukraine",
-   "summary": "After weeks of Hungarian resistance, all 27 EU leaders agreed a four-year support package for Ukraine in February 2024.",
-   "explanation": "On 1 February 2024 the leaders of the 27 European Union member states agreed an additional 50 billion euros of support for Ukraine within the EU budget. The Ukraine Facility, covering 2024 to 2027, combines 17 billion euros in grants with 33 billion euros in loans. Hungary's Prime Minister Viktor Orban, who had blocked the package in December 2023, dropped his veto at the special European Council summit in Brussels.\n\nThe facility was designed to give Kyiv predictable financing for recovery, reconstruction and public services while it fought Russia's invasion, rather than relying on repeated short-term pledges. It also tied disbursement to reforms linked to Ukraine's EU accession path. For current-affairs purposes, remember the structure of the package and that unanimity among all 27 members was required because it sat inside the EU budget.",
-   "key_facts": [
-    "Agreed on 1 February 2024 by all 27 EU leaders",
-    "Total: 50 billion euros for 2024-2027",
-    "Composition: 17 billion euros grants and 33 billion euros loans",
-    "Hungary had blocked the package in December 2023 before dropping its veto"
-   ],
-   "sections": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2024,
+  "month": 2,
+  "items": [
     {
-     "heading": "What happened",
-     "body": "On 1 February 2024 the leaders of the 27 European Union member states agreed an additional 50 billion euros of support for Ukraine within the EU budget. The Ukraine Facility, covering 2024 to 2027, combines 17 billion euros in grants with 33 billion euros in loans. Hungary's Prime Minister Viktor Orban, who had blocked the package in December 2023, dropped his veto at the special European Council summit in Brussels."
+      "id": "ca-2024-02-503",
+      "record_type": "article",
+      "headline": "EU Leaders Unlock 50 Billion Euros for Ukraine",
+      "summary": "After weeks of Hungarian resistance, all 27 EU leaders agreed a four-year support package for Ukraine in February 2024.",
+      "explanation": "On 1 February 2024 the leaders of the 27 European Union member states agreed an additional 50 billion euros of support for Ukraine within the EU budget. The Ukraine Facility, covering 2024 to 2027, combines 17 billion euros in grants with 33 billion euros in loans. Hungary's Prime Minister Viktor Orban, who had blocked the package in December 2023, dropped his veto at the special European Council summit in Brussels.\n\nThe facility was designed to give Kyiv predictable financing for recovery, reconstruction and public services while it fought Russia's invasion, rather than relying on repeated short-term pledges. It also tied disbursement to reforms linked to Ukraine's EU accession path. For current-affairs purposes, remember the structure of the package and that unanimity among all 27 members was required because it sat inside the EU budget.",
+      "key_facts": [
+        "Agreed on 1 February 2024 by all 27 EU leaders",
+        "Total: 50 billion euros for 2024-2027",
+        "Composition: 17 billion euros grants and 33 billion euros loans",
+        "Hungary had blocked the package in December 2023 before dropping its veto"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 1 February 2024 the leaders of the 27 European Union member states agreed an additional 50 billion euros of support for Ukraine within the EU budget. The Ukraine Facility, covering 2024 to 2027, combines 17 billion euros in grants with 33 billion euros in loans. Hungary's Prime Minister Viktor Orban, who had blocked the package in December 2023, dropped his veto at the special European Council summit in Brussels."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The facility was designed to give Kyiv predictable financing for recovery, reconstruction and public services while it fought Russia's invasion, rather than relying on repeated short-term pledges. It also tied disbursement to reforms linked to Ukraine's EU accession path. For current-affairs purposes, remember the structure of the package and that unanimity among all 27 members was required because it sat inside the EU budget."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Agreed on 1 February 2024 by all 27 EU leaders\n• Total: 50 billion euros for 2024-2027\n• Composition: 17 billion euros grants and 33 billion euros loans\n• Hungary had blocked the package in December 2023 before dropping its veto"
+        }
+      ],
+      "category": "international-relations",
+      "subcategory": "Multilateral Relations",
+      "topic": "EU Ukraine Facility",
+      "topic_slug": "eu-ukraine-facility-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-02-01",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://enlargement.ec.europa.eu:443/news/eu-leaders-agree-eu50-billion-reliable-financial-support-ukraine-until-2027-2024-02-02_en",
+      "source_links": [
+        {
+          "title": "European Commission announcement",
+          "url": "https://enlargement.ec.europa.eu:443/news/eu-leaders-agree-eu50-billion-reliable-financial-support-ukraine-until-2027-2024-02-02_en"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     },
     {
-     "heading": "Why it matters",
-     "body": "The facility was designed to give Kyiv predictable financing for recovery, reconstruction and public services while it fought Russia's invasion, rather than relying on repeated short-term pledges. It also tied disbursement to reforms linked to Ukraine's EU accession path. For current-affairs purposes, remember the structure of the package and that unanimity among all 27 members was required because it sat inside the EU budget."
+      "id": "ca-2024-02-504",
+      "record_type": "article",
+      "headline": "India's Davis Cup Team Plays in Pakistan After 60 Years",
+      "summary": "India blanked Pakistan 4-0 in Islamabad in a rare sporting visit between the two neighbours.",
+      "explanation": "India's Davis Cup team visited Pakistan for the first time in 60 years for a World Group I play-off tie on the grass courts of the Pakistan Sports Complex in Islamabad on 3-4 February 2024. India won both opening singles, sealed the tie through Yuki Bhambri and Saketh Myneni's doubles win over Aqeel Khan and Muzammil Murtaza, and completed a 4-0 victory when debutant Niki Poonacha won the dead rubber.\n\nThe tie drew attention beyond tennis because sporting contact between India and Pakistan is rare and usually staged at neutral venues. Heavy security surrounded the visiting team, whose attempts to move the tie abroad had been rejected. The result kept India in World Group I and Pakistan in Group II, but the visit itself was the headline: a small example of sport continuing despite frozen bilateral politics.",
+      "key_facts": [
+        "Tie played in Islamabad on 3-4 February 2024",
+        "India won 4-0, its eighth Davis Cup win over Pakistan in eight meetings",
+        "First Indian Davis Cup visit to Pakistan in 60 years",
+        "Bhambri and Myneni won the decisive doubles rubber"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "India's Davis Cup team visited Pakistan for the first time in 60 years for a World Group I play-off tie on the grass courts of the Pakistan Sports Complex in Islamabad on 3-4 February 2024. India won both opening singles, sealed the tie through Yuki Bhambri and Saketh Myneni's doubles win over Aqeel Khan and Muzammil Murtaza, and completed a 4-0 victory when debutant Niki Poonacha won the dead rubber."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The tie drew attention beyond tennis because sporting contact between India and Pakistan is rare and usually staged at neutral venues. Heavy security surrounded the visiting team, whose attempts to move the tie abroad had been rejected. The result kept India in World Group I and Pakistan in Group II, but the visit itself was the headline: a small example of sport continuing despite frozen bilateral politics."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Tie played in Islamabad on 3-4 February 2024\n• India won 4-0, its eighth Davis Cup win over Pakistan in eight meetings\n• First Indian Davis Cup visit to Pakistan in 60 years\n• Bhambri and Myneni won the decisive doubles rubber"
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Pakistan Sports",
+      "topic": "Davis Cup Pakistan vs India 2024",
+      "topic_slug": "davis-cup-pakistan-india-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-02-04",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1811177",
+      "source_links": [
+        {
+          "title": "Dawn match report",
+          "url": "https://www.dawn.com/news/1811177"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     },
     {
-     "heading": "Key facts",
-     "body": "• Agreed on 1 February 2024 by all 27 EU leaders\n• Total: 50 billion euros for 2024-2027\n• Composition: 17 billion euros grants and 33 billion euros loans\n• Hungary had blocked the package in December 2023 before dropping its veto"
+      "id": "ca-2024-02-003",
+      "headline": "Mohsin Naqvi Elected Chairman of the Pakistan Cricket Board",
+      "explanation": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab, had been nominated to the PCB Board of Governors by caretaker Prime Minister Anwaar-ul-Haq Kakar after Zaka Ashraf resigned in January. His election ended more than a year of interim arrangements at the board, and his first major task was overseeing PSL 9, which began later that month.",
+      "category": "sports-current-affairs",
+      "subcategory": "Cricket",
+      "event_date": "2024-02-06",
+      "publication_date": "2024-02-06",
+      "key_facts": [
+        "Mohsin Naqvi was elected PCB chairman on 6 February 2024",
+        "He is the board's 37th chairman, elected for three years",
+        "He was nominated by caretaker PM Anwaar-ul-Haq Kakar",
+        "He succeeded the interim setup led by Zaka Ashraf"
+      ],
+      "exam_relevance": "Pakistan sports appointments are frequently asked. Remember the date, the three-year term and that Naqvi was simultaneously caretaker Punjab chief minister.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://www.dawn.com/news/1811642"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://www.dawn.com/news/1811642",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "sports",
+      "year": 2024,
+      "month": 2,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab, had been nominated to the PCB Board of Governors by caretaker Prime Minister Anwaar-ul-Haq Kakar after Zaka Ashraf resigned in January. His election ended more than a year of interim arrangements at the board, and his first major task was overseeing PSL 9, which began later that month."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Mohsin Naqvi was elected PCB chairman on 6 February 2024\n• He is the board's 37th chairman, elected for three years\n• He was nominated by caretaker PM Anwaar-ul-Haq Kakar\n• He succeeded the interim setup led by Zaka Ashraf"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Pakistan sports appointments are frequently asked. Remember the date, the three-year term and that Naqvi was simultaneously caretaker Punjab chief minister."
+        }
+      ],
+      "topic": "Mohsin Naqvi Elected Chairman of the Pakistan Cricket Board"
+    },
+    {
+      "id": "ca-2024-02-001",
+      "headline": "Pakistan General Election 2024: PTI-Backed Independents Win Most Seats in a Fractured Verdict",
+      "explanation": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after the Supreme Court upheld the Election Commission's decision stripping it of its electoral symbol, the bat, on 13 January 2024, so its candidates ran as independents. With 128.58 million registered voters and turnout of 47.8 percent, PTI-backed independents won 93 National Assembly seats, the largest bloc, followed by the PML-N with 75 and the PPP with 54. No party won the 169 seats needed for a majority. The Election Commission announced complete results on 11 February, and the PML-N and PPP agreed on 20 February to form a coalition government.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Elections",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-11",
+      "key_facts": [
+        "General election held on 8 February 2024 for the National Assembly and four provincial assemblies",
+        "Registered voters: 128.58 million; turnout: 47.8 percent",
+        "PTI-backed independents won 93 seats; PML-N 75; PPP 54; MQM-P 17",
+        "No party reached the 169-seat majority in the 336-member National Assembly",
+        "PTI lost its bat symbol on 13 January 2024 and its candidates contested as independents",
+        "ECP announced final results on 11 February 2024; PML-N and PPP agreed a coalition on 20 February 2024"
+      ],
+      "exam_relevance": "The most important Pakistan current affairs event of 2024. Exam questions focus on the date, seat tallies, turnout, the bat symbol decision and the coalition outcome. Keep the framing neutral and factual.",
+      "source_links": [
+        {
+          "title": "2024 Pakistani general election (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election"
+        },
+        {
+          "title": "House of Commons Library: Pakistan 2024 general election",
+          "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10028"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics",
+      "year": 2024,
+      "month": 2,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after ",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after the Supreme Court upheld the Election Commission's decision stripping it of its electoral symbol, the bat, on 13 January 2024, so its candidates ran as independents. With 128.58 million registered voters and turnout of 47.8 percent, PTI-backed independents won 93 National Assembly seats, the largest bloc, followed by the PML-N with 75 and the PPP with 54. No party won the 169 seats needed for a majority. The Election Commission announced complete results on 11 February, and the PML-N and PPP agreed on 20 February to form a coalition government."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• General election held on 8 February 2024 for the National Assembly and four provincial assemblies\n• Registered voters: 128.58 million; turnout: 47.8 percent\n• PTI-backed independents won 93 seats; PML-N 75; PPP 54; MQM-P 17\n• No party reached the 169-seat majority in the 336-member National Assembly\n• PTI lost its bat symbol on 13 January 2024 and its candidates contested as independents\n• ECP announced final results on 11 February 2024; PML-N and PPP agreed a coalition on 20 February 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "The most important Pakistan current affairs event of 2024. Exam questions focus on the date, seat tallies, turnout, the bat symbol decision and the coalition outcome. Keep the framing neutral and factual."
+        }
+      ],
+      "topic": "Elections"
+    },
+    {
+      "id": "ca-2024-02-501",
+      "record_type": "article",
+      "headline": "Warmest January on Record Completes a Year Above 1.5 Degrees of Warming",
+      "summary": "The EU's Copernicus Climate Change Service reported on 8 February 2024 that January 2024 was the warmest January in its records. The preceding twelve months averaged 1.52 degrees Celsius above the pre-industrial level, the first year-long period above the Paris Agreement's 1.5-degree threshold.",
+      "explanation": "Copernicus said January 2024 averaged 13.14 degrees Celsius, beating the previous January record set in 2020, and that every month since June 2023 had been the warmest on record for that month. Scientists stressed that a single year above 1.5 degrees does not by itself breach the Paris target, which is measured over decades, but warned that rapid emissions cuts are needed to halt further warming.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 8 February 2024 the Copernicus Climate Change Service announced that January 2024 was the warmest January globally in records going back to 1950, surpassing January 2020. It was the eighth consecutive month to set a record for that calendar month, and average sea-surface temperatures were also the highest recorded for any January."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The twelve months from February 2023 to January 2024 averaged 1.52 degrees Celsius above the 1850-1900 pre-industrial average. That made it the first year-long span above the 1.5-degree limit countries aim to hold warming to under the 2015 Paris Agreement, underlining the pace of human-caused warming amplified by El Nino."
+        }
+      ],
+      "key_facts": [
+        "January 2024 was the warmest January on record, averaging 13.14 degrees Celsius",
+        "It beat the previous January record, set in 2020, by 0.12 degrees Celsius",
+        "February 2023 to January 2024 averaged 1.52 degrees Celsius above pre-industrial levels",
+        "Eight consecutive months had each been the warmest on record for that month"
+      ],
+      "exam_relevance": "Useful for climate-change questions on the Paris Agreement threshold and the role of the Copernicus Climate Change Service.",
+      "category": "climate-and-environment",
+      "subcategory": "Climate Change",
+      "topic": "Global temperature records",
+      "event_date": "2024-02-08",
+      "publication_date": "2024-02-08",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/",
+      "source_links": [
+        {
+          "title": "January was world's warmest on record, say EU scientists",
+          "url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/"
+        },
+        {
+          "title": "January 2024 was world's warmest on record, says EU climate service",
+          "url": "https://www.thecable.ng/january-2024-was-worlds-warmest-on-record-says-eu-climate-service/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2024-02-004",
+      "headline": "Odysseus: First Commercial Spacecraft to Land on the Moon",
+      "explanation": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and the first American lander to reach the surface since Apollo 17 in 1972. The lander tipped onto its side after touchdown but continued sending data. It carried NASA instruments under a programme that buys lunar delivery services from private companies.",
+      "category": "science-and-technology",
+      "subcategory": "Space",
+      "event_date": "2024-02-22",
+      "publication_date": "2024-02-22",
+      "key_facts": [
+        "Odysseus landed on the Moon on 22 February 2024",
+        "It was built by Intuitive Machines, a private US company",
+        "It was the first commercial soft landing on the Moon",
+        "It was the first US lunar landing since Apollo 17 in 1972"
+      ],
+      "exam_relevance": "Space milestones are common in one-paper exams. Remember Odysseus, Intuitive Machines, and the February 2024 landing date.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://examshortcut.in/current-affairs/2024/02/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://examshortcut.in/current-affairs/2024/02/",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "science-and-technology",
+      "year": 2024,
+      "month": 2,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and the first American lander to reach the surface since Apollo 17 in 1972. The lander tipped onto its side after touchdown but continued sending data. It carried NASA instruments under a programme that buys lunar delivery services from private companies."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Odysseus landed on the Moon on 22 February 2024\n• It was built by Intuitive Machines, a private US company\n• It was the first commercial soft landing on the Moon\n• It was the first US lunar landing since Apollo 17 in 1972"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Space milestones are common in one-paper exams. Remember Odysseus, Intuitive Machines, and the February 2024 landing date."
+        }
+      ],
+      "topic": "Odysseus: First Commercial Spacecraft to Land on the Moon"
+    },
+    {
+      "id": "ca-2024-02-002",
+      "headline": "Provincial Governments Formed After the 2024 Election: Maryam Nawaz Becomes Punjab's First Woman Chief Minister",
+      "explanation": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history. On the same day, the Sindh Assembly elected Syed Murad Ali Shah of the PPP as chief minister for a third consecutive term, with 112 votes against 36 for the MQM-P candidate. On 1 March, Ali Amin Gandapur was elected chief minister of Khyber Pakhtunkhwa with 90 votes, leading a PTI-backed government, and on 2 March Mir Sarfraz Bugti of the PPP was elected chief minister of Balochistan. The results left the PML-N in charge in Punjab, the PPP in Sindh and Balochistan, and the PTI in Khyber Pakhtunkhwa.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Provincial Governments",
+      "event_date": "2024-02-26",
+      "publication_date": "2024-02-26",
+      "key_facts": [
+        "Maryam Nawaz elected first woman Chief Minister of Punjab on 26 February 2024 with 220 votes",
+        "Syed Murad Ali Shah elected Chief Minister of Sindh for a third consecutive term on 26 February 2024 with 112 votes",
+        "Ali Amin Gandapur elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes",
+        "Mir Sarfraz Bugti elected Chief Minister of Balochistan on 2 March 2024"
+      ],
+      "exam_relevance": "High-yield for provincial politics questions: first woman CM of Punjab, Murad Ali Shah's third term, and which party formed the government in each province after the 2024 election.",
+      "source_links": [
+        {
+          "title": "Express Tribune: Maryam, Murad seal top slots",
+          "url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences"
+        },
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics",
+      "year": 2024,
+      "month": 2,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history. On the same day, the Sindh Assembly elected Syed Murad Ali Shah of the PPP as chief minister for a third consecutive term, with 112 votes against 36 for the MQM-P candidate. On 1 March, Ali Amin Gandapur was elected chief minister of Khyber Pakhtunkhwa with 90 votes, leading a PTI-backed government, and on 2 March Mir Sarfraz Bugti of the PPP was elected chief minister of Balochistan. The results left the PML-N in charge in Punjab, the PPP in Sindh and Balochistan, and the PTI in Khyber Pakhtunkhwa."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Maryam Nawaz elected first woman Chief Minister of Punjab on 26 February 2024 with 220 votes\n• Syed Murad Ali Shah elected Chief Minister of Sindh for a third consecutive term on 26 February 2024 with 112 votes\n• Ali Amin Gandapur elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes\n• Mir Sarfraz Bugti elected Chief Minister of Balochistan on 2 March 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "High-yield for provincial politics questions: first woman CM of Punjab, Murad Ali Shah's third term, and which party formed the government in each province after the 2024 election."
+        }
+      ],
+      "topic": "Provincial Governments"
+    },
+    {
+      "id": "ca-2024-02-502",
+      "record_type": "article",
+      "headline": "More Than 100 Palestinians Killed Around Gaza Aid Trucks on 29 February",
+      "summary": "More than 100 Palestinians were killed and hundreds wounded on 29 February 2024 as crowds gathered around food aid trucks in northern Gaza. Gaza health officials put the toll at at least 112, while Israel said its troops fired after feeling threatened and that many deaths came from a stampede.",
+      "explanation": "The incident on al-Rashid Street in Gaza City happened as aid trucks carrying flour reached the north, where aid agencies had warned of famine risk. Witnesses said Israeli troops opened fire on people collecting food; the Israeli military acknowledged firing, saying soldiers responded to a threatening crowd, and attributed many casualties to pushing, trampling and trucks. The deaths pushed the reported overall Palestinian toll in the war past 30,000, according to Gaza health officials.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "In the early hours of 29 February 2024, large crowds surrounded aid trucks delivering flour in south-west Gaza City. Gaza's health ministry said at least 112 people were killed and more than 750 wounded. Israel said its forces fired warning shots and then at people it considered a threat, and that dozens died in the ensuing crush."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The killings drew international condemnation and highlighted the desperate food situation in northern Gaza, where deliveries had been scarce for weeks. The incident became widely known as the flour massacre and intensified pressure for a ceasefire and unimpeded humanitarian access."
+        }
+      ],
+      "key_facts": [
+        "The incident occurred on 29 February 2024 near al-Rashid Street in Gaza City",
+        "Gaza health officials reported at least 112 people killed and more than 750 wounded",
+        "Trucks were delivering flour to northern Gaza, where famine risk was acute",
+        "Israel said troops fired after feeling threatened and blamed many deaths on a stampede"
+      ],
+      "exam_relevance": "Important for questions on the Gaza war, humanitarian access and international humanitarian law.",
+      "category": "international-current-affairs",
+      "subcategory": "Middle East",
+      "topic": "Gaza aid convoy killings",
+      "event_date": "2024-02-29",
+      "publication_date": "2024-02-29",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid",
+      "source_links": [
+        {
+          "title": "Dozens killed by Israeli fire in Gaza while collecting food aid",
+          "url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid"
+        },
+        {
+          "title": "Scores killed trying to get food from an aid convoy in Gaza",
+          "url": "https://www.khsu.org/2024-02-29/scores-killed-trying-to-get-food-from-an-aid-convoy-during-a-chaotic-scene-in-gaza"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2024-02-505",
+      "record_type": "article",
+      "headline": "Taylor Swift Sets Album of the Year Record at Grammys",
+      "summary": "Midnights gave Taylor Swift a record fourth Album of the Year Grammy in February 2024.",
+      "explanation": "At the 66th Grammy Awards in Los Angeles on 4 February 2024, Taylor Swift won Album of the Year for Midnights, her fourth win in the category after Fearless, 1989 and Folklore. No artist had previously won the award four times; Frank Sinatra, Paul Simon and Stevie Wonder each had three.\n\nMidnights also won Best Pop Vocal Album, and Swift used that acceptance to announce her next album, The Tortured Poets Department. Miley Cyrus won Record of the Year for Flowers. The night is a standard awards-season marker: edition, album, record and the previous three-win holders.",
+      "key_facts": [
+        "66th Grammy Awards: 4 February 2024",
+        "Album of the Year: Midnights",
+        "Swift first artist with four Album of the Year wins",
+        "Record of the Year: Flowers by Miley Cyrus"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "At the 66th Grammy Awards in Los Angeles on 4 February 2024, Taylor Swift won Album of the Year for Midnights, her fourth win in the category after Fearless, 1989 and Folklore. No artist had previously won the award four times; Frank Sinatra, Paul Simon and Stevie Wonder each had three."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Midnights also won Best Pop Vocal Album, and Swift used that acceptance to announce her next album, The Tortured Poets Department. Miley Cyrus won Record of the Year for Flowers. The night is a standard awards-season marker: edition, album, record and the previous three-win holders."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• 66th Grammy Awards: 4 February 2024\n• Album of the Year: Midnights\n• Swift first artist with four Album of the Year wins\n• Record of the Year: Flowers by Miley Cyrus"
+        }
+      ],
+      "category": "awards-and-honours",
+      "subcategory": "Music Awards",
+      "topic": "Grammy Awards 2024",
+      "topic_slug": "grammy-awards-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-02-04",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://live.grammy.com/news/taylor-swift-album-of-the-year-2024-grammys-speech",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://live.grammy.com/news/taylor-swift-album-of-the-year-2024-grammys-speech"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Taylor Swift",
+        "Miley Cyrus"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Recording Academy official Grammy report. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-02-506",
+      "record_type": "article",
+      "headline": "Five Bharat Ratnas Announced in Record Year",
+      "summary": "India announced five Bharat Ratna recipients in early 2024, the most in a single year.",
+      "explanation": "India announced five Bharat Ratna awards between 23 January and 9 February 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Four were posthumous, while Advani, aged 96, was the only living recipient.\n\nThe tally beat the previous single-year high of four in 1999. The list spans socialist politics, the BJP's rise, the 1991 economic reforms, farmers' politics and the Green Revolution, making it a compact test of modern Indian political and agricultural history.",
+      "key_facts": [
+        "Five recipients announced in 2024, a record",
+        "Only living recipient: L. K. Advani",
+        "Others: Thakur, Rao, Charan Singh, Swaminathan",
+        "Bharat Ratna is India's highest civilian honour"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "India announced five Bharat Ratna awards between 23 January and 9 February 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Four were posthumous, while Advani, aged 96, was the only living recipient."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The tally beat the previous single-year high of four in 1999. The list spans socialist politics, the BJP's rise, the 1991 economic reforms, farmers' politics and the Green Revolution, making it a compact test of modern Indian political and agricultural history."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Five recipients announced in 2024, a record\n• Only living recipient: L. K. Advani\n• Others: Thakur, Rao, Charan Singh, Swaminathan\n• Bharat Ratna is India's highest civilian honour"
+        }
+      ],
+      "category": "awards-and-honours",
+      "subcategory": "Civilian Honours",
+      "topic": "Bharat Ratna 2024",
+      "topic_slug": "bharat-ratna-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-02-09",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://www.thehindu.com/news/national/bharat-ratna-for-pv-narasimha-rao-ms-swaminathan/article67828381.ece",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.thehindu.com/news/national/bharat-ratna-for-pv-narasimha-rao-ms-swaminathan/article67828381.ece"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "L. K. Advani",
+        "M. S. Swaminathan"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Verified against The Hindu and Hindustan Times reports. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-02-507",
+      "record_type": "article",
+      "headline": "Navalny Dies in Arctic Penal Colony at 47",
+      "summary": "Alexei Navalny's death in the IK-3 Polar Wolf colony in February 2024 removed Russia's best-known opposition figure.",
+      "explanation": "Alexei Navalny died on 16 February 2024 at the age of 47 in the IK-3 penal colony at Kharp in Russia's Yamalo-Nenets region. The prison service said he felt unwell after a walk and lost consciousness; the colony, nicknamed Polar Wolf, lies far northeast of Moscow.\n\nNavalny had survived a poisoning in 2020 and returned to Russia in 2021, after which he was imprisoned. His death drew international condemnation and is central to questions on Russian politics, political prisoners and opposition movements.",
+      "key_facts": [
+        "Died 16 February 2024, aged 47",
+        "Held at IK-3 Polar Wolf colony, Kharp",
+        "Prison service said he collapsed after a walk",
+        "He had returned to Russia in 2021 after poisoning treatment"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Alexei Navalny died on 16 February 2024 at the age of 47 in the IK-3 penal colony at Kharp in Russia's Yamalo-Nenets region. The prison service said he felt unwell after a walk and lost consciousness; the colony, nicknamed Polar Wolf, lies far northeast of Moscow."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Navalny had survived a poisoning in 2020 and returned to Russia in 2021, after which he was imprisoned. His death drew international condemnation and is central to questions on Russian politics, political prisoners and opposition movements."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Died 16 February 2024, aged 47 Held at IK-3 Polar Wolf colony, Kharp Prison service said he collapsed after a walk He had returned to Russia in 2021 after poisoning treatment"
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Russian politics",
+      "topic": "Alexei Navalny death 2024",
+      "topic_slug": "alexei-navalny-death-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-02-16",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://www.aljazeera.com/news/2024/2/16/russian-opposition-leader-alexey-navalny-has-died-in-prison-state-media",
+      "source_links": [
+        {
+          "title": "Al Jazeera report",
+          "url": "https://www.aljazeera.com/news/2024/2/16/russian-opposition-leader-alexey-navalny-has-died-in-prison-state-media"
+        },
+        {
+          "title": "The Hindu report",
+          "url": "https://www.thehindu.com/news/international/jailed-russian-opposition-leader-navalny-dead/article67853306.ece"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Alexei Navalny"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-02-508",
+      "record_type": "article",
+      "headline": "More Registered Voters, Lower Turnout in Pakistan's 2024 Election",
+      "summary": "FAFEN's February 2024 analysis found a larger electorate but a lower turnout rate than in 2018.",
+      "explanation": "FAFEN reported after the 8 February 2024 election that registered voters had risen from about 106 million in 2018 to 128.6 million, while about 60.6 million people voted. Its Form-47 analysis put turnout at 47.6 percent, down from 52.1 percent in 2018.\n\nThe combination is important for electoral analysis: participation rose in absolute numbers because the electorate grew, even as the turnout percentage fell. Attribute the precise figures to FAFEN when revising them.",
+      "key_facts": [
+        "Registered voters: 128.6 million",
+        "Votes cast: about 60.6 million",
+        "FAFEN turnout estimate: 47.6 percent",
+        "2018 comparison turnout: 52.1 percent"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "FAFEN reported after the 8 February 2024 election that registered voters had risen from about 106 million in 2018 to 128.6 million, while about 60.6 million people voted. Its Form-47 analysis put turnout at 47.6 percent, down from 52.1 percent in 2018."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The combination is important for electoral analysis: participation rose in absolute numbers because the electorate grew, even as the turnout percentage fell. Attribute the precise figures to FAFEN when revising them."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Registered voters: 128.6 million Votes cast: about 60.6 million FAFEN turnout estimate: 47.6 percent 2018 comparison turnout: 52.1 percent"
+        }
+      ],
+      "category": "pakistan-current-affairs",
+      "subcategory": "Elections",
+      "topic": "Pakistan election turnout 2024",
+      "topic_slug": "pakistan-election-turnout-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-02-14",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 2,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1814195",
+      "source_links": [
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1814195"
+        },
+        {
+          "title": "Geo News report",
+          "url": "https://www.geo.tv/latest/531194-fafen-reports-increase-in-voters-but-drop-in-turnout-for-feb-8-polls"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     }
-   ],
-   "category": "international-relations",
-   "subcategory": "Multilateral Relations",
-   "topic": "EU Ukraine Facility",
-   "topic_slug": "eu-ukraine-facility-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-02-01",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://enlargement.ec.europa.eu:443/news/eu-leaders-agree-eu50-billion-reliable-financial-support-ukraine-until-2027-2024-02-02_en",
-   "source_links": [
-    {
-     "title": "European Commission announcement",
-     "url": "https://enlargement.ec.europa.eu:443/news/eu-leaders-agree-eu50-billion-reliable-financial-support-ukraine-until-2027-2024-02-02_en"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
-  },
-  {
-   "id": "ca-2024-02-504",
-   "record_type": "article",
-   "headline": "India's Davis Cup Team Plays in Pakistan After 60 Years",
-   "summary": "India blanked Pakistan 4-0 in Islamabad in a rare sporting visit between the two neighbours.",
-   "explanation": "India's Davis Cup team visited Pakistan for the first time in 60 years for a World Group I play-off tie on the grass courts of the Pakistan Sports Complex in Islamabad on 3-4 February 2024. India won both opening singles, sealed the tie through Yuki Bhambri and Saketh Myneni's doubles win over Aqeel Khan and Muzammil Murtaza, and completed a 4-0 victory when debutant Niki Poonacha won the dead rubber.\n\nThe tie drew attention beyond tennis because sporting contact between India and Pakistan is rare and usually staged at neutral venues. Heavy security surrounded the visiting team, whose attempts to move the tie abroad had been rejected. The result kept India in World Group I and Pakistan in Group II, but the visit itself was the headline: a small example of sport continuing despite frozen bilateral politics.",
-   "key_facts": [
-    "Tie played in Islamabad on 3-4 February 2024",
-    "India won 4-0, its eighth Davis Cup win over Pakistan in eight meetings",
-    "First Indian Davis Cup visit to Pakistan in 60 years",
-    "Bhambri and Myneni won the decisive doubles rubber"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "India's Davis Cup team visited Pakistan for the first time in 60 years for a World Group I play-off tie on the grass courts of the Pakistan Sports Complex in Islamabad on 3-4 February 2024. India won both opening singles, sealed the tie through Yuki Bhambri and Saketh Myneni's doubles win over Aqeel Khan and Muzammil Murtaza, and completed a 4-0 victory when debutant Niki Poonacha won the dead rubber."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The tie drew attention beyond tennis because sporting contact between India and Pakistan is rare and usually staged at neutral venues. Heavy security surrounded the visiting team, whose attempts to move the tie abroad had been rejected. The result kept India in World Group I and Pakistan in Group II, but the visit itself was the headline: a small example of sport continuing despite frozen bilateral politics."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Tie played in Islamabad on 3-4 February 2024\n• India won 4-0, its eighth Davis Cup win over Pakistan in eight meetings\n• First Indian Davis Cup visit to Pakistan in 60 years\n• Bhambri and Myneni won the decisive doubles rubber"
-    }
-   ],
-   "category": "sports-current-affairs",
-   "subcategory": "Pakistan Sports",
-   "topic": "Davis Cup Pakistan vs India 2024",
-   "topic_slug": "davis-cup-pakistan-india-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-02-04",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://www.dawn.com/news/1811177",
-   "source_links": [
-    {
-     "title": "Dawn match report",
-     "url": "https://www.dawn.com/news/1811177"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
-  },
-  {
-   "id": "ca-2024-02-003",
-   "headline": "Mohsin Naqvi Elected Chairman of the Pakistan Cricket Board",
-   "explanation": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab, had been nominated to the PCB Board of Governors by caretaker Prime Minister Anwaar-ul-Haq Kakar after Zaka Ashraf resigned in January. His election ended more than a year of interim arrangements at the board, and his first major task was overseeing PSL 9, which began later that month.",
-   "category": "sports-current-affairs",
-   "subcategory": "Cricket",
-   "event_date": "2024-02-06",
-   "publication_date": "2024-02-06",
-   "key_facts": [
-    "Mohsin Naqvi was elected PCB chairman on 6 February 2024",
-    "He is the board's 37th chairman, elected for three years",
-    "He was nominated by caretaker PM Anwaar-ul-Haq Kakar",
-    "He succeeded the interim setup led by Zaka Ashraf"
-   ],
-   "exam_relevance": "Pakistan sports appointments are frequently asked. Remember the date, the three-year term and that Naqvi was simultaneously caretaker Punjab chief minister.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://www.dawn.com/news/1811642"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.dawn.com/news/1811642",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "sports",
-   "year": 2024,
-   "month": 2,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 6 February 2024, Mohsin Naqvi was elected unopposed as the 37th chairman of the Pakistan Cricket Board for a three-year term. Naqvi, a media owner then serving as caretaker chief minister of Punjab, had been nominated to the PCB Board of Governors by caretaker Prime Minister Anwaar-ul-Haq Kakar after Zaka Ashraf resigned in January. His election ended more than a year of interim arrangements at the board, and his first major task was overseeing PSL 9, which began later that month."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Mohsin Naqvi was elected PCB chairman on 6 February 2024\n• He is the board's 37th chairman, elected for three years\n• He was nominated by caretaker PM Anwaar-ul-Haq Kakar\n• He succeeded the interim setup led by Zaka Ashraf"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Pakistan sports appointments are frequently asked. Remember the date, the three-year term and that Naqvi was simultaneously caretaker Punjab chief minister."
-    }
-   ],
-   "topic": "Mohsin Naqvi Elected Chairman of the Pakistan Cricket Board"
-  },
-  {
-   "id": "ca-2024-02-001",
-   "headline": "Pakistan General Election 2024: PTI-Backed Independents Win Most Seats in a Fractured Verdict",
-   "explanation": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after the Supreme Court upheld the Election Commission's decision stripping it of its electoral symbol, the bat, on 13 January 2024, so its candidates ran as independents. With 128.58 million registered voters and turnout of 47.8 percent, PTI-backed independents won 93 National Assembly seats, the largest bloc, followed by the PML-N with 75 and the PPP with 54. No party won the 169 seats needed for a majority. The Election Commission announced complete results on 11 February, and the PML-N and PPP agreed on 20 February to form a coalition government.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Elections",
-   "event_date": "2024-02-08",
-   "publication_date": "2024-02-11",
-   "key_facts": [
-    "General election held on 8 February 2024 for the National Assembly and four provincial assemblies",
-    "Registered voters: 128.58 million; turnout: 47.8 percent",
-    "PTI-backed independents won 93 seats; PML-N 75; PPP 54; MQM-P 17",
-    "No party reached the 169-seat majority in the 336-member National Assembly",
-    "PTI lost its bat symbol on 13 January 2024 and its candidates contested as independents",
-    "ECP announced final results on 11 February 2024; PML-N and PPP agreed a coalition on 20 February 2024"
-   ],
-   "exam_relevance": "The most important Pakistan current affairs event of 2024. Exam questions focus on the date, seat tallies, turnout, the bat symbol decision and the coalition outcome. Keep the framing neutral and factual.",
-   "source_links": [
-    {
-     "title": "2024 Pakistani general election (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election"
-    },
-    {
-     "title": "House of Commons Library: Pakistan 2024 general election",
-     "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10028"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_Pakistani_general_election",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-politics",
-   "year": 2024,
-   "month": 2,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after ",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Pakistan held general elections for the 16th National Assembly and the four provincial assemblies on 8 February 2024. The polls followed two years of political turmoil after former prime minister Imran Khan was removed through a no-confidence vote in 2022. The PTI could not contest as a party after the Supreme Court upheld the Election Commission's decision stripping it of its electoral symbol, the bat, on 13 January 2024, so its candidates ran as independents. With 128.58 million registered voters and turnout of 47.8 percent, PTI-backed independents won 93 National Assembly seats, the largest bloc, followed by the PML-N with 75 and the PPP with 54. No party won the 169 seats needed for a majority. The Election Commission announced complete results on 11 February, and the PML-N and PPP agreed on 20 February to form a coalition government."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• General election held on 8 February 2024 for the National Assembly and four provincial assemblies\n• Registered voters: 128.58 million; turnout: 47.8 percent\n• PTI-backed independents won 93 seats; PML-N 75; PPP 54; MQM-P 17\n• No party reached the 169-seat majority in the 336-member National Assembly\n• PTI lost its bat symbol on 13 January 2024 and its candidates contested as independents\n• ECP announced final results on 11 February 2024; PML-N and PPP agreed a coalition on 20 February 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "The most important Pakistan current affairs event of 2024. Exam questions focus on the date, seat tallies, turnout, the bat symbol decision and the coalition outcome. Keep the framing neutral and factual."
-    }
-   ],
-   "topic": "Elections"
-  },
-  {
-   "id": "ca-2024-02-501",
-   "record_type": "article",
-   "headline": "Warmest January on Record Completes a Year Above 1.5 Degrees of Warming",
-   "summary": "The EU's Copernicus Climate Change Service reported on 8 February 2024 that January 2024 was the warmest January in its records. The preceding twelve months averaged 1.52 degrees Celsius above the pre-industrial level, the first year-long period above the Paris Agreement's 1.5-degree threshold.",
-   "explanation": "Copernicus said January 2024 averaged 13.14 degrees Celsius, beating the previous January record set in 2020, and that every month since June 2023 had been the warmest on record for that month. Scientists stressed that a single year above 1.5 degrees does not by itself breach the Paris target, which is measured over decades, but warned that rapid emissions cuts are needed to halt further warming.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 8 February 2024 the Copernicus Climate Change Service announced that January 2024 was the warmest January globally in records going back to 1950, surpassing January 2020. It was the eighth consecutive month to set a record for that calendar month, and average sea-surface temperatures were also the highest recorded for any January."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The twelve months from February 2023 to January 2024 averaged 1.52 degrees Celsius above the 1850-1900 pre-industrial average. That made it the first year-long span above the 1.5-degree limit countries aim to hold warming to under the 2015 Paris Agreement, underlining the pace of human-caused warming amplified by El Nino."
-    }
-   ],
-   "key_facts": [
-    "January 2024 was the warmest January on record, averaging 13.14 degrees Celsius",
-    "It beat the previous January record, set in 2020, by 0.12 degrees Celsius",
-    "February 2023 to January 2024 averaged 1.52 degrees Celsius above pre-industrial levels",
-    "Eight consecutive months had each been the warmest on record for that month"
-   ],
-   "exam_relevance": "Useful for climate-change questions on the Paris Agreement threshold and the role of the Copernicus Climate Change Service.",
-   "category": "climate-and-environment",
-   "subcategory": "Climate Change",
-   "topic": "Global temperature records",
-   "event_date": "2024-02-08",
-   "publication_date": "2024-02-08",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/",
-   "source_links": [
-    {
-     "title": "January was world's warmest on record, say EU scientists",
-     "url": "https://indianexpress.com/article/world/climate-change/january-2024-warmest-on-record-9150117/"
-    },
-    {
-     "title": "January 2024 was world's warmest on record, says EU climate service",
-     "url": "https://www.thecable.ng/january-2024-was-worlds-warmest-on-record-says-eu-climate-service/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2024-02-004",
-   "headline": "Odysseus: First Commercial Spacecraft to Land on the Moon",
-   "explanation": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and the first American lander to reach the surface since Apollo 17 in 1972. The lander tipped onto its side after touchdown but continued sending data. It carried NASA instruments under a programme that buys lunar delivery services from private companies.",
-   "category": "science-and-technology",
-   "subcategory": "Space",
-   "event_date": "2024-02-22",
-   "publication_date": "2024-02-22",
-   "key_facts": [
-    "Odysseus landed on the Moon on 22 February 2024",
-    "It was built by Intuitive Machines, a private US company",
-    "It was the first commercial soft landing on the Moon",
-    "It was the first US lunar landing since Apollo 17 in 1972"
-   ],
-   "exam_relevance": "Space milestones are common in one-paper exams. Remember Odysseus, Intuitive Machines, and the February 2024 landing date.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://examshortcut.in/current-affairs/2024/02/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://examshortcut.in/current-affairs/2024/02/",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "science-and-technology",
-   "year": 2024,
-   "month": 2,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 22 February 2024, the Odysseus lander built by the American company Intuitive Machines touched down near the Moon's south pole, becoming the first commercial spacecraft to soft-land on the Moon and the first American lander to reach the surface since Apollo 17 in 1972. The lander tipped onto its side after touchdown but continued sending data. It carried NASA instruments under a programme that buys lunar delivery services from private companies."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Odysseus landed on the Moon on 22 February 2024\n• It was built by Intuitive Machines, a private US company\n• It was the first commercial soft landing on the Moon\n• It was the first US lunar landing since Apollo 17 in 1972"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Space milestones are common in one-paper exams. Remember Odysseus, Intuitive Machines, and the February 2024 landing date."
-    }
-   ],
-   "topic": "Odysseus: First Commercial Spacecraft to Land on the Moon"
-  },
-  {
-   "id": "ca-2024-02-002",
-   "headline": "Provincial Governments Formed After the 2024 Election: Maryam Nawaz Becomes Punjab's First Woman Chief Minister",
-   "explanation": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history. On the same day, the Sindh Assembly elected Syed Murad Ali Shah of the PPP as chief minister for a third consecutive term, with 112 votes against 36 for the MQM-P candidate. On 1 March, Ali Amin Gandapur was elected chief minister of Khyber Pakhtunkhwa with 90 votes, leading a PTI-backed government, and on 2 March Mir Sarfraz Bugti of the PPP was elected chief minister of Balochistan. The results left the PML-N in charge in Punjab, the PPP in Sindh and Balochistan, and the PTI in Khyber Pakhtunkhwa.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Provincial Governments",
-   "event_date": "2024-02-26",
-   "publication_date": "2024-02-26",
-   "key_facts": [
-    "Maryam Nawaz elected first woman Chief Minister of Punjab on 26 February 2024 with 220 votes",
-    "Syed Murad Ali Shah elected Chief Minister of Sindh for a third consecutive term on 26 February 2024 with 112 votes",
-    "Ali Amin Gandapur elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes",
-    "Mir Sarfraz Bugti elected Chief Minister of Balochistan on 2 March 2024"
-   ],
-   "exam_relevance": "High-yield for provincial politics questions: first woman CM of Punjab, Murad Ali Shah's third term, and which party formed the government in each province after the 2024 election.",
-   "source_links": [
-    {
-     "title": "Express Tribune: Maryam, Murad seal top slots",
-     "url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences"
-    },
-    {
-     "title": "2024 in Pakistan (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://tribune.com.pk/story/2457646/punjab-assembly-session-to-elect-chief-minister-commences",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-politics",
-   "year": 2024,
-   "month": 2,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "After the 8 February 2024 election, the four provincial assemblies formed their governments in late February and early March. On 26 February 2024, the Punjab Assembly elected Maryam Nawaz of the PML-N as chief minister with 220 votes, making her the first woman to hold the office in Punjab's history. On the same day, the Sindh Assembly elected Syed Murad Ali Shah of the PPP as chief minister for a third consecutive term, with 112 votes against 36 for the MQM-P candidate. On 1 March, Ali Amin Gandapur was elected chief minister of Khyber Pakhtunkhwa with 90 votes, leading a PTI-backed government, and on 2 March Mir Sarfraz Bugti of the PPP was elected chief minister of Balochistan. The results left the PML-N in charge in Punjab, the PPP in Sindh and Balochistan, and the PTI in Khyber Pakhtunkhwa."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Maryam Nawaz elected first woman Chief Minister of Punjab on 26 February 2024 with 220 votes\n• Syed Murad Ali Shah elected Chief Minister of Sindh for a third consecutive term on 26 February 2024 with 112 votes\n• Ali Amin Gandapur elected Chief Minister of Khyber Pakhtunkhwa on 1 March 2024 with 90 votes\n• Mir Sarfraz Bugti elected Chief Minister of Balochistan on 2 March 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "High-yield for provincial politics questions: first woman CM of Punjab, Murad Ali Shah's third term, and which party formed the government in each province after the 2024 election."
-    }
-   ],
-   "topic": "Provincial Governments"
-  },
-  {
-   "id": "ca-2024-02-502",
-   "record_type": "article",
-   "headline": "More Than 100 Palestinians Killed Around Gaza Aid Trucks on 29 February",
-   "summary": "More than 100 Palestinians were killed and hundreds wounded on 29 February 2024 as crowds gathered around food aid trucks in northern Gaza. Gaza health officials put the toll at at least 112, while Israel said its troops fired after feeling threatened and that many deaths came from a stampede.",
-   "explanation": "The incident on al-Rashid Street in Gaza City happened as aid trucks carrying flour reached the north, where aid agencies had warned of famine risk. Witnesses said Israeli troops opened fire on people collecting food; the Israeli military acknowledged firing, saying soldiers responded to a threatening crowd, and attributed many casualties to pushing, trampling and trucks. The deaths pushed the reported overall Palestinian toll in the war past 30,000, according to Gaza health officials.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "In the early hours of 29 February 2024, large crowds surrounded aid trucks delivering flour in south-west Gaza City. Gaza's health ministry said at least 112 people were killed and more than 750 wounded. Israel said its forces fired warning shots and then at people it considered a threat, and that dozens died in the ensuing crush."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The killings drew international condemnation and highlighted the desperate food situation in northern Gaza, where deliveries had been scarce for weeks. The incident became widely known as the flour massacre and intensified pressure for a ceasefire and unimpeded humanitarian access."
-    }
-   ],
-   "key_facts": [
-    "The incident occurred on 29 February 2024 near al-Rashid Street in Gaza City",
-    "Gaza health officials reported at least 112 people killed and more than 750 wounded",
-    "Trucks were delivering flour to northern Gaza, where famine risk was acute",
-    "Israel said troops fired after feeling threatened and blamed many deaths on a stampede"
-   ],
-   "exam_relevance": "Important for questions on the Gaza war, humanitarian access and international humanitarian law.",
-   "category": "international-current-affairs",
-   "subcategory": "Middle East",
-   "topic": "Gaza aid convoy killings",
-   "event_date": "2024-02-29",
-   "publication_date": "2024-02-29",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid",
-   "source_links": [
-    {
-     "title": "Dozens killed by Israeli fire in Gaza while collecting food aid",
-     "url": "https://www.aljazeera.com/news/2024/2/29/dozens-killed-injured-by-israeli-fire-in-gaza-while-collecting-food-aid"
-    },
-    {
-     "title": "Scores killed trying to get food from an aid convoy in Gaza",
-     "url": "https://www.khsu.org/2024-02-29/scores-killed-trying-to-get-food-from-an-aid-convoy-during-a-chaotic-scene-in-gaza"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2024-02-505",
-   "record_type": "article",
-   "headline": "Taylor Swift Sets Album of the Year Record at Grammys",
-   "summary": "Midnights gave Taylor Swift a record fourth Album of the Year Grammy in February 2024.",
-   "explanation": "At the 66th Grammy Awards in Los Angeles on 4 February 2024, Taylor Swift won Album of the Year for Midnights, her fourth win in the category after Fearless, 1989 and Folklore. No artist had previously won the award four times; Frank Sinatra, Paul Simon and Stevie Wonder each had three.\n\nMidnights also won Best Pop Vocal Album, and Swift used that acceptance to announce her next album, The Tortured Poets Department. Miley Cyrus won Record of the Year for Flowers. The night is a standard awards-season marker: edition, album, record and the previous three-win holders.",
-   "key_facts": [
-    "66th Grammy Awards: 4 February 2024",
-    "Album of the Year: Midnights",
-    "Swift first artist with four Album of the Year wins",
-    "Record of the Year: Flowers by Miley Cyrus"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "At the 66th Grammy Awards in Los Angeles on 4 February 2024, Taylor Swift won Album of the Year for Midnights, her fourth win in the category after Fearless, 1989 and Folklore. No artist had previously won the award four times; Frank Sinatra, Paul Simon and Stevie Wonder each had three."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Midnights also won Best Pop Vocal Album, and Swift used that acceptance to announce her next album, The Tortured Poets Department. Miley Cyrus won Record of the Year for Flowers. The night is a standard awards-season marker: edition, album, record and the previous three-win holders."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• 66th Grammy Awards: 4 February 2024\n• Album of the Year: Midnights\n• Swift first artist with four Album of the Year wins\n• Record of the Year: Flowers by Miley Cyrus"
-    }
-   ],
-   "category": "awards-and-honours",
-   "subcategory": "Music Awards",
-   "topic": "Grammy Awards 2024",
-   "topic_slug": "grammy-awards-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-02-04",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://live.grammy.com/news/taylor-swift-album-of-the-year-2024-grammys-speech",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://live.grammy.com/news/taylor-swift-album-of-the-year-2024-grammys-speech"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Taylor Swift",
-    "Miley Cyrus"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Recording Academy official Grammy report. Original summary; no copied text."
-  },
-  {
-   "id": "ca-2024-02-506",
-   "record_type": "article",
-   "headline": "Five Bharat Ratnas Announced in Record Year",
-   "summary": "India announced five Bharat Ratna recipients in early 2024, the most in a single year.",
-   "explanation": "India announced five Bharat Ratna awards between 23 January and 9 February 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Four were posthumous, while Advani, aged 96, was the only living recipient.\n\nThe tally beat the previous single-year high of four in 1999. The list spans socialist politics, the BJP's rise, the 1991 economic reforms, farmers' politics and the Green Revolution, making it a compact test of modern Indian political and agricultural history.",
-   "key_facts": [
-    "Five recipients announced in 2024, a record",
-    "Only living recipient: L. K. Advani",
-    "Others: Thakur, Rao, Charan Singh, Swaminathan",
-    "Bharat Ratna is India's highest civilian honour"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "India announced five Bharat Ratna awards between 23 January and 9 February 2024: Karpoori Thakur, L. K. Advani, P. V. Narasimha Rao, Chaudhary Charan Singh and M. S. Swaminathan. Four were posthumous, while Advani, aged 96, was the only living recipient."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The tally beat the previous single-year high of four in 1999. The list spans socialist politics, the BJP's rise, the 1991 economic reforms, farmers' politics and the Green Revolution, making it a compact test of modern Indian political and agricultural history."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Five recipients announced in 2024, a record\n• Only living recipient: L. K. Advani\n• Others: Thakur, Rao, Charan Singh, Swaminathan\n• Bharat Ratna is India's highest civilian honour"
-    }
-   ],
-   "category": "awards-and-honours",
-   "subcategory": "Civilian Honours",
-   "topic": "Bharat Ratna 2024",
-   "topic_slug": "bharat-ratna-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-02-09",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 2,
-   "year": 2024,
-   "source_url": "https://www.thehindu.com/news/national/bharat-ratna-for-pv-narasimha-rao-ms-swaminathan/article67828381.ece",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.thehindu.com/news/national/bharat-ratna-for-pv-narasimha-rao-ms-swaminathan/article67828381.ece"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [
-    "L. K. Advani",
-    "M. S. Swaminathan"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Verified against The Hindu and Hindustan Times reports. Original summary; no copied text."
-  }
- ]
+  ]
 }

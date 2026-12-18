@@ -843,19 +843,20 @@ def build_notes():
 def mcq_reading_html(q, p, num=None):
     letters = "ABCD"
     opts = "".join(
-        f'<li class="{"correct" if i == q["answer_index"] else ""}"><span class="opt-letter">{letters[i]}.</span> {esc(o)}'
-        + (' <strong>✓ Correct answer</strong>' if i == q["answer_index"] else '') + "</li>"
+        f'<li class="{"correct" if i == q["answer_index"] else ""}"><span class="opt-letter">{letters[i]}</span> {esc(o)}'
+        + (' <strong class="correct-tag">✓ Correct</strong>' if i == q["answer_index"] else '') + "</li>"
         for i, o in enumerate(q["options"]))
-    return (f'<article class="mcq"><p><span class="badge amber">{esc(q["label"])} question</span> '
+    return (f'<article class="qa-card mcq-card">' + (f'<span class="qa-num" aria-hidden="true">{num}</span>' if num else '')
+            + f'<div class="qa-main"><p><span class="badge amber">{esc(q["label"])} question</span> '
             f'<span class="badge grey">{esc(q.get("topic") or "")}</span> '
             f'<span class="badge grey">{esc(q["difficulty"])}</span></p>'
-            f'<p class="q">{(str(num) + ". ") if num else ""}{esc(q["question"])}</p>'
+            f'<p class="qa-q">{esc(q["question"])}</p>'
             f'<ul class="options-read">{opts}</ul>'
             f'<div class="explain show"><strong>Explanation:</strong> {esc(q["explanation"])}'
             f'<br><small>{esc(q.get("source_note") or "")}'
             + (f' · Source: <a href="{esc(q["source_url"])}" target="_blank" rel="noopener">{esc(q["source_url"])}</a>' if q.get("source_url") else '')
             + (f' · Verification: {esc(q["verification_status"])}' if q.get("verification_status") else '')
-            + f' · <a href="{p}topics/{esc(q["topic_slug"])}.html">Revise this topic</a></small></div></article>')
+            + f' · <a href="{p}topics/{esc(q["topic_slug"])}.html">Revise this topic</a></small></div></div></article>')
 
 def build_mcqs():
     p = "../"
@@ -913,7 +914,7 @@ def build_mcqs():
                 if topic_title != last_topic:
                     anchor = "t-" + re.sub(r"[^a-z0-9]+", "-", topic_title.lower()).strip("-")
                     label = topic_title + (" (continued)" if i > 1 and chunk[0][0] == topic_title and pages_[i-2][-1][0] == topic_title else "")
-                    content += f'<h2 id="{anchor}">{esc(label)}</h2>'
+                    content += f'<h2 class="topic-head" id="{anchor}"><span class="topic-bar" aria-hidden="true"></span>{esc(label)}</h2>'
                     toc.append((anchor, label)); last_topic = topic_title
                 content += mcq_reading_html(q, p, n)
             rendered.append((content, toc))
@@ -976,13 +977,9 @@ def build_oneliners():
         cslug, cname = CAT_OF[s_["slug"]]
         lis = []
         for a in auth:
-            lis.append(f'<li><strong>{esc(a["question"])}</strong> — <span class="answer">{esc(a["answer"])}</span> '
-                      f'<span class="meta">Authored one-liner · {date_line(a)}'
-                      + (f' · <a href="{esc(a["source_url"])}" target="_blank" rel="noopener">source</a>' if a.get("source_url") else '')
-                      + (f' · {esc(a["verification_status"])}' if a.get("verification_status") else '') + '</span></li>')
+            lis.append(('auth', a))
         for q in qs:
-            lis.append(f'<li><strong>{esc(q["question"])}</strong> — <span class="answer">{esc(q["options"][q["answer_index"]])}</span> '
-                      f'<span class="meta">{esc(q["label"])} · {esc(q.get("topic") or "")}</span></li>')
+            lis.append(('mcq', q))
         pages_ = chunks(lis, LINES_PER_PAGE); total_p = len(pages_)
         ol_base = f'one-liners/{s_["slug"]}'
         toc_all = []
@@ -994,9 +991,26 @@ def build_oneliners():
         next_res = (f'one-liners/{subj_with[pos+1]["slug"]}.html', subj_with[pos+1]["name"] + " one-liners") if pos < len(subj_with) - 1 else None
         for i, chunk in enumerate(pages_, 1):
             start_n = (i - 1) * LINES_PER_PAGE + 1
-            content = (f'<h2 id="one-liners">{esc(s_["name"])} one-liners {start_n}–{start_n + len(chunk) - 1}</h2>'
-                       f'<ol class="one-liners" start="{start_n}">' + "".join(chunk) + "</ol>"
-                       f'<p><a class="btn secondary" href="{p}mcqs/{s_["slug"]}.html">{esc(s_["name"])} MCQs with explanations</a> '
+            cards = ""
+            for j, (kind, it) in enumerate(chunk):
+                n = start_n + j
+                if kind == "auth":
+                    meta = ('Authored one-liner · ' + date_line(it)
+                            + (f' · <a href="{esc(it["source_url"])}" target="_blank" rel="noopener">source</a>' if it.get("source_url") else '')
+                            + (f' · {esc(it["verification_status"])}' if it.get("verification_status") else ''))
+                    cards += (f'<article class="qa-card"><span class="qa-num" aria-hidden="true">{n}</span>'
+                              f'<div class="qa-main"><p class="qa-q">{esc(it["question"])}</p>'
+                              f'<p class="qa-answer"><span class="qa-answer-label">Answer</span> <strong>{esc(it["answer"])}</strong></p>'
+                              f'<p class="qa-meta">{meta}</p></div></article>')
+                else:
+                    cards += (f'<article class="qa-card"><span class="qa-num" aria-hidden="true">{n}</span>'
+                              f'<div class="qa-main"><p class="qa-q">{esc(it["question"])}</p>'
+                              f'<p class="qa-answer"><span class="qa-answer-label">Answer</span> <strong>{esc(it["options"][it["answer_index"]])}</strong></p>'
+                              f'<p class="qa-meta"><span class="badge amber">{esc(it["label"])}</span> '
+                              f'<span class="badge grey">{esc(it.get("topic") or "")}</span></p></div></article>')
+            content = (f'<h2 class="topic-head" id="one-liners"><span class="topic-bar" aria-hidden="true"></span>{esc(s_["name"])} one-liners {start_n}–{start_n + len(chunk) - 1}</h2>'
+                       + cards
+                       + f'<p><a class="btn secondary" href="{p}mcqs/{s_["slug"]}.html">{esc(s_["name"])} MCQs with explanations</a> '
                        f'<a class="btn ghost" href="{p}subjects/{s_["slug"]}.html">{esc(s_["name"])} notes</a></p>')
             body = head_block(f'{s_["name"]} One-Liner Questions & Answers' + (f' — Page {i} of {total_p}' if total_p > 1 else ''),
                 f'{len(lis)} {esc(s_["name"])} one-liners for memorisation and last-day revision, {LINES_PER_PAGE} per reader page. Derived from our labelled MCQ bank; full explanations are on the MCQ reading page.')
@@ -1297,8 +1311,15 @@ def build_affairs():
         sources = "".join(f'<li><a href="{esc(x["url"])}" target="_blank" rel="noopener">{esc(x.get("title") or x["url"])}</a></li>'
                           for x in it.get("source_links") or [])
         def wc(*parts): return len(" ".join(parts).split())
-        sections = [("notes", "Notes", f'<p>{esc(it.get("explanation") or "")}</p>',
-                     wc(it.get("explanation") or ""))]
+        if it.get("sections"):
+            sections = []
+            for sec in it["sections"]:
+                anchor = re.sub(r"[^a-z0-9]+", "-", sec["heading"].lower()).strip("-")
+                paras = "".join(f"<p>{esc(par)}</p>" for par in sec["body"].split("\n\n") if par.strip())
+                sections.append((anchor, sec["heading"], paras, wc(sec["body"])))
+        else:
+            sections = [("notes", "Notes", f'<p>{esc(it.get("explanation") or "")}</p>',
+                         wc(it.get("explanation") or ""))]
         if it.get("verification_status") == "L3_NEEDS_REVIEW":
             # Light path: the notice is the FIRST reader section (top of the
             # page body and first TOC entry) — prominent, never buried — and
@@ -1358,29 +1379,32 @@ def ca_archive_grid_html(p):
     return out
 
 def ca_oneliner_html(it, p, num):
-    expl = (f'<p class="answer-expl">{esc(it["explanation"])}</p>'
+    expl = (f'<p class="qa-expl">{esc(it["explanation"])}</p>'
             if it.get("explanation") else "")
-    return (f'<article class="ca-oneliner"><p class="q">{num}. {esc(it["question"])}</p>'
-            f'<p><strong>Answer:</strong> <span class="answer">{esc(it["answer"])}</span></p>'
-            f'{expl}<p class="meta">{verification_badge(it)} '
+    return (f'<article class="qa-card"><span class="qa-num" aria-hidden="true">{num}</span>'
+            f'<div class="qa-main"><p class="qa-q">{esc(it["question"])}</p>'
+            f'<p class="qa-answer"><span class="qa-answer-label">Answer</span> '
+            f'<strong>{esc(it["answer"])}</strong></p>'
+            f'{expl}<p class="qa-meta">{verification_badge(it)} '
             f'<span class="badge grey">{esc(it.get("category") or "")}</span> '
-            f'{esc(it.get("event_date") or it.get("publication_date") or "")} · '
-            f'{ca_source_link(it)}</p></article>')
+            f'<span class="qa-date">{esc(it.get("event_date") or it.get("publication_date") or "")}</span> · '
+            f'{ca_source_link(it)}</p></div></article>')
 
 def ca_mcq_html(it, p, num):
     letters = "ABCD"
     opts = "".join(
-        f'<li class="{"correct" if i == it["answer_index"] else ""}"><span class="opt-letter">{letters[i]}.</span> {esc(o)}'
-        + (' <strong>✓ Correct answer</strong>' if i == it["answer_index"] else '') + "</li>"
+        f'<li class="{"correct" if i == it["answer_index"] else ""}"><span class="opt-letter">{letters[i]}</span> {esc(o)}'
+        + (' <strong class="correct-tag">✓ Correct</strong>' if i == it["answer_index"] else '') + "</li>"
         for i, o in enumerate(it["options"]))
-    return (f'<article class="mcq"><p class="q">{num}. {esc(it["question"])}</p>'
+    return (f'<article class="qa-card mcq-card"><span class="qa-num" aria-hidden="true">{num}</span>'
+            f'<div class="qa-main"><p class="qa-q">{esc(it["question"])}</p>'
             f'<ul class="options-read">{opts}</ul>'
             f'<div class="explain show"><strong>Explanation:</strong> {esc(it["explanation"])}</div>'
-            f'<p class="meta">{verification_badge(it)} '
+            f'<p class="qa-meta">{verification_badge(it)} '
             f'<span class="badge grey">{esc(it.get("category") or "")}</span> '
             f'<span class="badge grey">{esc(it.get("topic") or "")}</span> '
-            f'{esc(it.get("event_date") or it.get("publication_date") or "")} · '
-            f'{ca_source_link(it)}</p></article>')
+            f'<span class="qa-date">{esc(it.get("event_date") or it.get("publication_date") or "")}</span> · '
+            f'{ca_source_link(it)}</p></div></article>')
 
 def ca_month_page_url(key, n):
     """Page 1 of a month's one-liners IS the month hub (current-affairs/YYYY-MM.html);
@@ -1415,7 +1439,7 @@ def _ca_ol_page_content(chunk, start_n, page_no):
         if topic != last_topic:
             anchor = "t-" + re.sub(r"[^a-z0-9]+", "-", topic.lower()).strip("-")
             label = topic + (" (continued)" if page_no > 1 and i == 0 else "")
-            content += f'<h2 id="{anchor}">{esc(label)}</h2>'
+            content += f'<h2 class="topic-head" id="{anchor}"><span class="topic-bar" aria-hidden="true"></span>{esc(label)}</h2>'
             toc.append((anchor, label)); last_topic = topic
         content += ca_oneliner_html(it, "../", start_n + i)
     return content, toc
@@ -1467,11 +1491,13 @@ def build_ca_monthly():
         hub_ol, hub_toc = _ca_ol_page_content(ol_pages[0], 1, 1)
         art_html = ""
         if arts:
-            art_html = ('<h2 id="event-articles">Event articles</h2>'
-                        + "".join(affairs_card(a) for a in arts))
+            art_html = ('<h2 class="topic-head" id="event-articles"><span class="topic-bar" aria-hidden="true"></span>Event articles '
+                        f'<span class="topic-count">{len(arts)}</span></h2>'
+                        '<div class="grid wide">' + "".join(affairs_card(a) for a in arts) + '</div>')
         mcq_html = ""
         if mcqs:
-            mcq_html = ('<h2 id="mcqs">MCQs with answers &amp; explanations</h2>'
+            mcq_html = ('<h2 class="topic-head" id="mcqs"><span class="topic-bar" aria-hidden="true"></span>MCQs with answers &amp; explanations '
+                        f'<span class="topic-count">{len(mcqs)}</span></h2>'
                         '<p class="meta">Reading format — answers and explanations are visible, no timed test.</p>'
                         + "".join(ca_mcq_html(q, p, i + 1) for i, q in enumerate(mcqs)))
         l3_html = ""
@@ -1483,8 +1509,13 @@ def build_ca_monthly():
         toc += [(f"#{a}", t) for a, t in hub_toc]
         if mcqs:
             toc.append(("#mcqs", f"MCQs with answers ({len(mcqs)})"))
-        content = (l3_html + art_html
-                   + f'<h2 id="one-liners">One-liners — questions &amp; answers</h2>'
+        stats_html = (f'<div class="month-stats" role="list" aria-label="Month contents">'
+                      f'<span role="listitem"><b>{len(ols)}</b> one-liners</span>'
+                      f'<span role="listitem"><b>{len(mcqs)}</b> MCQs</span>'
+                      f'<span role="listitem"><b>{len(arts)}</b> event articles</span>'
+                      f'<span role="listitem"><b>{total_ol_pages}</b> reader page{"s" if total_ol_pages != 1 else ""}</span></div>')
+        content = (stats_html + l3_html + art_html
+                   + f'<h2 class="topic-head" id="one-liners"><span class="topic-bar" aria-hidden="true"></span>One-liners — questions &amp; answers <span class="topic-count">{len(ols)}</span></h2>'
                    f'<p class="meta">{len(ols)} one-liners for {label}, grouped by topic, '
                    f'{LINES_PER_PAGE} per reader page.</p>' + hub_ol + mcq_html)
         page_suffix = f" — Page 1 of {total_ol_pages}" if total_ol_pages > 1 else ""
@@ -1515,7 +1546,7 @@ def build_ca_monthly():
             chunk = ol_pages[i - 1]
             start_n = (i - 1) * LINES_PER_PAGE + 1
             content_i, toc_i = _ca_ol_page_content(chunk, start_n, i)
-            content_i = (f'<h2 id="one-liners">One-liners {start_n}–{start_n + len(chunk) - 1}</h2>' + content_i)
+            content_i = (f'<h2 class="topic-head" id="one-liners"><span class="topic-bar" aria-hidden="true"></span>One-liners {start_n}–{start_n + len(chunk) - 1}</h2>' + content_i)
             toc_i = [("#one-liners", f"One-liners {start_n}–{start_n + len(chunk) - 1}")] + [(f"#{a}", t) for a, t in toc_i]
             body_i = head_block(f"{label} Current Affairs — One-Liners, Page {i} of {total_ol_pages}",
                                 f"One-liners {start_n}–{start_n + len(chunk) - 1} of {len(ols)} for {label}, grouped by topic.")

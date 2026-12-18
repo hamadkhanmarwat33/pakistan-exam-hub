@@ -515,6 +515,149 @@
    "year": 2024,
    "original_or_authorized": "original",
    "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-11-507",
+   "record_type": "article",
+   "headline": "State Bank Cuts Policy Rate by 250 Basis Points to 15 Percent",
+   "explanation": "The State Bank of Pakistan cut its policy rate by 250 basis points to 15 percent on 4 November 2024, effective 5 November, as inflation fell faster than expected. Headline inflation had eased to 6.9 percent in September and 7.2 percent in October, close to the 5-7 percent target range.",
+   "summary": "The State Bank of Pakistan cut its policy rate by 250 basis points to 15 percent on 4 November 2024, effective 5 November, as inflation fell faster than expected. Headline inflation had eased to 6.9 percent in September and 7.2 percent in October, close to the 5-7 percent target range.",
+   "category": "pakistan-economy",
+   "subcategory": "SBP 250 bps cut November",
+   "event_date": "2024-11-04",
+   "publication_date": "2026-12-18",
+   "month": 11,
+   "year": 2024,
+   "key_facts": [
+    "Cut of 250 bps to 15 percent",
+    "Effective 5 November 2024",
+    "Inflation 6.9 percent in September, 7.2 percent in October",
+    "SBP reserves $11.2 billion on 25 October"
+   ],
+   "exam_relevance": "Monetary policy is a staple Pakistan-economy exam topic.",
+   "source_links": [
+    {
+     "title": "SBP Monetary Policy Statement",
+     "url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___Nov_4__2024__English_36_monetary-policy-statement.pdf"
+    }
+   ],
+   "source_url": "https://www.sbp.org.pk/assets/document/publications/Monetary_Policy_Statement___Nov_4__2024__English_36_monetary-policy-statement.pdf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "state-bank-cuts-policy-rate-by-250-basis-points-to-15-percen",
+   "topic": "SBP 250 bps cut November",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The State Bank of Pakistan cut its policy rate by 250 basis points to 15 percent on 4 November 2024, effective 5 November, as inflation fell faster than expected. Headline inflation had eased to 6.9 percent in September and 7.2 percent in October, close to the 5-7 percent target range."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Monetary policy is a staple Pakistan-economy exam topic."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-11-508",
+   "record_type": "article",
+   "headline": "Pakistan End 22-Year Wait With ODI Series Win in Australia",
+   "explanation": "Pakistan beat Australia by eight wickets in Perth on 10 November 2024 to clinch the ODI series 2-1, their first series win in Australia since 2002. Australia were bowled out for 140 and Pakistan chased 143 for 2, with Haris Rauf named player of the series for 10 wickets under new captain Mohammad Rizwan.",
+   "summary": "Pakistan beat Australia by eight wickets in Perth on 10 November 2024 to clinch the ODI series 2-1, their first series win in Australia since 2002. Australia were bowled out for 140 and Pakistan chased 143 for 2, with Haris Rauf named player of the series for 10 wickets under new captain Mohammad Rizwan.",
+   "category": "sports-current-affairs",
+   "subcategory": "Pakistan ODI triumph Australia",
+   "event_date": "2024-11-10",
+   "publication_date": "2026-12-18",
+   "month": 11,
+   "year": 2024,
+   "key_facts": [
+    "Series won 2-1, first in Australia since 2002",
+    "Australia 140 all out, Pakistan 143 for 2",
+    "Haris Rauf player of the series, 10 wickets",
+    "Rizwan's first series as captain"
+   ],
+   "exam_relevance": "Historic Pakistan cricket result for sports current affairs.",
+   "source_links": [
+    {
+     "title": "The News report",
+     "url": "https://www.thenews.com.pk/amp/1249434-third-odi-pakistan-opt-to-field-first-in-series-decider-against-australia"
+    },
+    {
+     "title": "Nation report",
+     "url": "https://www.nation.com.pk/11-Nov-2024/pakistan-end-22-year-wait-with-odi-series-triumph-over-australia"
+    }
+   ],
+   "source_url": "https://www.thenews.com.pk/amp/1249434-third-odi-pakistan-opt-to-field-first-in-series-decider-against-australia",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-end-22-year-wait-with-odi-series-win-in-australia",
+   "topic": "Pakistan ODI triumph Australia",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan beat Australia by eight wickets in Perth on 10 November 2024 to clinch the ODI series 2-1, their first series win in Australia since 2002. Australia were bowled out for 140 and Pakistan chased 143 for 2, with Haris Rauf named player of the series for 10 wickets under new captain Mohammad Rizwan."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Historic Pakistan cricket result for sports current affairs."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-11-509",
+   "record_type": "article",
+   "headline": "ICC Issues Arrest Warrants Over Gaza War",
+   "explanation": "The International Criminal Court issued arrest warrants on 21 November 2024 for Israeli Prime Minister Benjamin Netanyahu, former defence minister Yoav Gallant and Hamas commander Mohammed Deif over alleged war crimes and crimes against humanity. Israel rejected the court's jurisdiction, and the ICC relies on its 124 member states to make arrests.",
+   "summary": "The International Criminal Court issued arrest warrants on 21 November 2024 for Israeli Prime Minister Benjamin Netanyahu, former defence minister Yoav Gallant and Hamas commander Mohammed Deif over alleged war crimes and crimes against humanity. Israel rejected the court's jurisdiction, and the ICC relies on its 124 member states to make arrests.",
+   "category": "international-organizations",
+   "subcategory": "ICC arrest warrants Gaza",
+   "event_date": "2024-11-21",
+   "publication_date": "2026-12-18",
+   "month": 11,
+   "year": 2024,
+   "key_facts": [
+    "Warrants issued 21 November 2024",
+    "Netanyahu, Gallant and Deif named",
+    "Allegations include starvation as a weapon of war",
+    "ICC has no police; 124 member states enforce"
+   ],
+   "exam_relevance": "International law and Middle East questions.",
+   "source_links": [
+    {
+     "title": "Business Day report",
+     "url": "https://www.businessday.co.za/bd/world/middle-east/2024-11-21-icc-arrest-warrants-issued-for-israels-netanyahu-and-gallant-as-well-as-hamas-leader/"
+    },
+    {
+     "title": "UN News report",
+     "url": "https://news.un.org/en/audio/2024/11/1157291"
+    }
+   ],
+   "source_url": "https://www.businessday.co.za/bd/world/middle-east/2024-11-21-icc-arrest-warrants-issued-for-israels-netanyahu-and-gallant-as-well-as-hamas-leader/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "icc-issues-arrest-warrants-over-gaza-war",
+   "topic": "ICC arrest warrants Gaza",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The International Criminal Court issued arrest warrants on 21 November 2024 for Israeli Prime Minister Benjamin Netanyahu, former defence minister Yoav Gallant and Hamas commander Mohammed Deif over alleged war crimes and crimes against humanity. Israel rejected the court's jurisdiction, and the ICC relies on its 124 member states to make arrests."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "International law and Middle East questions."
+    }
+   ]
   }
  ]
 }

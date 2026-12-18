@@ -1537,6 +1537,176 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-03-939",
+   "record_type": "mcq",
+   "question": "In the March 2026 5G auction, how much spectrum did Jazz win in the 700 MHz band?",
+   "options": [
+    "10 MHz",
+    "20 MHz",
+    "30 MHz",
+    "50 MHz"
+   ],
+   "answer_index": 1,
+   "explanation": "Jazz’s 190 MHz included 20 MHz in the 700 band, alongside 50 at 2300, 70 at 2600 and 50 at 3500.",
+   "category": "science-and-technology",
+   "topic": "5G auction",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-10",
+   "publication_date": "2026-03-10",
+   "source_url": "https://www.dawn.com/news/1980473",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-940",
+   "record_type": "mcq",
+   "question": "Which of these is a cross-cutting theme of the ADB Pakistan strategy 2026-2030?",
+   "options": [
+    "Digital transformation",
+    "Military procurement",
+    "Space exploration",
+    "Film production"
+   ],
+   "answer_index": 0,
+   "explanation": "Cross-cutting themes include governance, gender and social inclusion, digital transformation and regional cooperation.",
+   "category": "pakistan-economy",
+   "topic": "ADB strategy",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-18",
+   "publication_date": "2026-03-18",
+   "source_url": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-pakistan-promote-sustainable-and-inclusive",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-941",
+   "record_type": "mcq",
+   "question": "Which foundation funded the LUMS National AI Hub announced in March 2026?",
+   "options": [
+    "Ford Foundation",
+    "Gates Foundation",
+    "Rockefeller Foundation",
+    "Aga Khan Foundation"
+   ],
+   "answer_index": 1,
+   "explanation": "A major multi-year Gates Foundation grant funds the hub, run by LUMS with Aga Khan University.",
+   "category": "science-and-technology",
+   "topic": "National AI Hub",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-18",
+   "publication_date": "2026-03-18",
+   "source_url": "https://www.dawn.com/news/1983565",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-942",
+   "record_type": "mcq",
+   "question": "The inaugural Best Casting Oscar in 2026 was won by which film?",
+   "options": [
+    "Sinners",
+    "Hamnet",
+    "One Battle After Another",
+    "Weapons"
+   ],
+   "answer_index": 2,
+   "explanation": "Best Casting, a new Academy category, was won at its first presentation by One Battle After Another.",
+   "category": "awards-and-honours",
+   "topic": "Oscars 2026",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-15",
+   "publication_date": "2026-03-15",
+   "source_url": "https://www.aljazeera.com/news/2026/3/16/oscars-2026-full-list-of-winners",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-943",
+   "record_type": "mcq",
+   "question": "Who won Best Original Screenplay at the 2026 Oscars?",
+   "options": [
+    "Paul Thomas Anderson",
+    "Ryan Coogler",
+    "Chloe Zhao",
+    "Kleber Mendonca Filho"
+   ],
+   "answer_index": 1,
+   "explanation": "Ryan Coogler won Best Original Screenplay for Sinners, one of the film’s four Oscars.",
+   "category": "awards-and-honours",
+   "topic": "Oscars 2026",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-15",
+   "publication_date": "2026-03-15",
+   "source_url": "https://www.aljazeera.com/news/2026/3/16/oscars-2026-full-list-of-winners",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Ryan Coogler"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-944",
+   "record_type": "mcq",
+   "question": "How much did the government disburse through the Raast platform between July 2025 and January 2026?",
+   "options": [
+    "Rs800 billion",
+    "Rs1.6 trillion",
+    "Rs2.4 trillion",
+    "Rs20 trillion"
+   ],
+   "answer_index": 1,
+   "explanation": "Salaries, pensions and vendor payments of Rs1.6 trillion were disbursed through Raast in July 2025-January 2026.",
+   "category": "pakistan-economy",
+   "topic": "Digital banking",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-03",
+   "publication_date": "2026-03-03",
+   "source_url": "https://www.arabnews.pk/node/2635109/pakistan",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-03-946",
+   "record_type": "mcq",
+   "question": "What was the approximate voter turnout in Nepal’s 5 March 2026 general election?",
+   "options": [
+    "About 45 percent",
+    "About 60 percent",
+    "About 72 percent",
+    "About 80 percent"
+   ],
+   "answer_index": 1,
+   "explanation": "Turnout in the 5 March 2026 House of Representatives election was about 60 percent.",
+   "category": "world-politics",
+   "topic": "Nepal election",
+   "month": 3,
+   "year": 2026,
+   "event_date": "2026-03-05",
+   "publication_date": "2026-03-05",
+   "source_url": "https://www.thehindu.com/news/international/balendra-shahs-rsp-makes-history-registers-landmark-victory-in-nepal-election/article70718163.ece",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
   }
  ]
 }

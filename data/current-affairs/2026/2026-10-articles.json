@@ -510,6 +510,159 @@
    "updated_date": "2026-12-16",
    "verification_status": "L2_MULTI_SOURCE",
    "year": 2026
+  },
+  {
+   "id": "ca-2026-10-907",
+   "headline": "Zardari in Berlin as Pakistan and Germany mark 75 years of ties",
+   "explanation": "President Asif Ali Zardari visited Berlin from 22 to 24 October 2026, the first trip to Germany by a Pakistani head of state in 23 years, coinciding with 75 years of diplomatic relations dating to October 1951. He met President Frank-Walter Steinmeier and pressed for a broader partnership spanning trade, climate and migration. Germany thanked Pakistan for verifying 500 Afghans for repatriation, and both sides signalled deeper economic cooperation.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-Germany relations",
+   "event_date": "2026-10-22",
+   "publication_date": "2026-12-18",
+   "key_facts": [
+    "Visit dates: 22-24 October 2026",
+    "First Pakistani head-of-state visit in 23 years",
+    "Diplomatic relations since October 1951: 75 years",
+    "German president: Frank-Walter Steinmeier",
+    "Afghans verified for repatriation: 500"
+   ],
+   "exam_relevance": "Anniversary diplomacy and first-visit milestones are regularly tested in foreign-policy current affairs.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.president.gov.pk/president-zardari-stresses-for-holistic-expansion-of-bilateral-cooperation-towards-robust-constructive-partnership-between-pakistan-and-germany-2"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.president.gov.pk/president-zardari-stresses-for-holistic-expansion-of-bilateral-cooperation-towards-robust-constructive-partnership-between-pakistan-and-germany-2",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic": "Zardari Germany visit October 2026",
+   "topic_slug": "zardari-germany-visit-october-2026",
+   "month": 10,
+   "year": 2026,
+   "record_type": "article",
+   "summary": "President Zardari visited Germany on 22-24 October 2026, the first Pakistani head-of-state visit in 23 years.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "President Asif Ali Zardari visited Berlin from 22 to 24 October 2026, the first trip to Germany by a Pakistani head of state in 23 years, coinciding with 75 years of diplomatic relations dating to October 1951. He met President Frank-Walter Steinmeier and pressed for a broader partnership spanning trade, climate and migration. Germany thanked Pakistan for verifying 500 Afghans for repatriation, and both sides signalled deeper economic cooperation."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Visit dates: 22-24 October 2026; First Pakistani head-of-state visit in 23 years; Diplomatic relations since October 1951: 75 years; German president: Frank-Walter Steinmeier; Afghans verified for repatriation: 500."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Anniversary diplomacy and first-visit milestones are regularly tested in foreign-policy current affairs."
+    }
+   ],
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2026-10-908",
+   "headline": "Solar overtakes nuclear in Pakistan's electricity mix",
+   "explanation": "Figures reported in October 2026 from the World Nuclear Industry Status Report estimated Pakistan's solar generation at 36.3 terawatt-hours in 2025, about 21.6 percent of all electricity and up roughly 85 percent in a year. That put solar ahead of nuclear output, itself a record 22.5TWh, for the first time. The surge followed imports of more than 58 gigawatts of Chinese solar panels between 2017 and mid-2026, much of it rooftop capacity outside the grid.",
+   "category": "climate-and-environment",
+   "subcategory": "Energy transition",
+   "event_date": "2026-10-05",
+   "publication_date": "2026-12-18",
+   "key_facts": [
+    "Solar generation 2025: about 36.3TWh",
+    "Share of generation: about 21.6 percent",
+    "Nuclear generation 2025: record 22.5TWh",
+    "Chinese panel imports 2017-mid-2026: over 58GW",
+    "Nuclear fleet: six reactors, about 3,262MW"
+   ],
+   "exam_relevance": "Energy-mix milestones and generation shares are common in environment and economy questions.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.dawn.com/news/2034850"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.dawn.com/news/2034850",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic": "Solar overtakes nuclear Pakistan 2025",
+   "topic_slug": "solar-overtakes-nuclear-pakistan-2025",
+   "month": 10,
+   "year": 2026,
+   "record_type": "article",
+   "summary": "Solar generated an estimated 36.3TWh in Pakistan in 2025, overtaking nuclear power for the first time.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Figures reported in October 2026 from the World Nuclear Industry Status Report estimated Pakistan's solar generation at 36.3 terawatt-hours in 2025, about 21.6 percent of all electricity and up roughly 85 percent in a year. That put solar ahead of nuclear output, itself a record 22.5TWh, for the first time. The surge followed imports of more than 58 gigawatts of Chinese solar panels between 2017 and mid-2026, much of it rooftop capacity outside the grid."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Solar generation 2025: about 36.3TWh; Share of generation: about 21.6 percent; Nuclear generation 2025: record 22.5TWh; Chinese panel imports 2017-mid-2026: over 58GW; Nuclear fleet: six reactors, about 3,262MW."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "Energy-mix milestones and generation shares are common in environment and economy questions."
+    }
+   ],
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
+  },
+  {
+   "id": "ca-2026-10-909",
+   "headline": "China-Pakistan Information Corridor launched in Islamabad",
+   "explanation": "Pakistan and China launched the China-Pakistan Information Corridor in Islamabad on 26-27 October 2026, in the 75th year of diplomatic relations. Built on four pillars - media, business, think tanks, and culture, tourism and youth - the corridor includes an eighteen-organisation news exchange group and a first regional enterprise office in Karachi. Chinese foreign ministry spokesperson Mao Ning and Ambassador Jiang Zaidong attended alongside some 600 representatives, and a Xinjiang-Gilgit-Baltistan tourism corridor was also planned.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan-China relations",
+   "event_date": "2026-10-26",
+   "publication_date": "2026-12-18",
+   "key_facts": [
+    "Launch: 26-27 October 2026, Islamabad",
+    "Four pillars: media, business, think tanks, culture and youth",
+    "News exchange group: 18 organisations",
+    "First regional office: Karachi",
+    "Attendance: about 600 representatives"
+   ],
+   "exam_relevance": "New Pakistan-China mechanisms and their structures are high-yield material for international-relations papers.",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://pk.china-embassy.gov.cn/eng/zbgx/202610/t20261028_12048572.htm"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://pk.china-embassy.gov.cn/eng/zbgx/202610/t20261028_12048572.htm",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic": "China-Pakistan Information Corridor launch 2026",
+   "topic_slug": "china-pakistan-information-corridor-launch-2026",
+   "month": 10,
+   "year": 2026,
+   "record_type": "article",
+   "summary": "The China-Pakistan Information Corridor was launched in Islamabad in late October 2026.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan and China launched the China-Pakistan Information Corridor in Islamabad on 26-27 October 2026, in the 75th year of diplomatic relations. Built on four pillars - media, business, think tanks, and culture, tourism and youth - the corridor includes an eighteen-organisation news exchange group and a first regional enterprise office in Karachi. Chinese foreign ministry spokesperson Mao Ning and Ambassador Jiang Zaidong attended alongside some 600 representatives, and a Xinjiang-Gilgit-Baltistan tourism corridor was also planned."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Launch: 26-27 October 2026, Islamabad; Four pillars: media, business, think tanks, culture and youth; News exchange group: 18 organisations; First regional office: Karachi; Attendance: about 600 representatives."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "New Pakistan-China mechanisms and their structures are high-yield material for international-relations papers."
+    }
+   ],
+   "personalities": [],
+   "original_or_authorized": "original",
+   "source_note": "Verified against the source in source_url during the December 2026 expansion."
   }
  ]
 }

@@ -518,6 +518,100 @@
    ],
    "original_or_authorized": "original",
    "source_note": "Researched and written originally for December 2026 expansion; fact checked against cited source."
+  },
+  {
+   "id": "ca-2025-12-908",
+   "record_type": "article",
+   "headline": "World Bank approves $700m for Pakistan",
+   "summary": "Of this, $600 million was for federal programmes and $100 million for Sindh.",
+   "explanation": "Of this, $600 million was for federal programmes and $100 million for Sindh. The development was reported on 2025-12-19 and is recorded here in original wording for examination revision.\n\nFor candidates, the key testable points are the date, the institutions or people involved, and the outcome stated in the cited source. Related one-liners and MCQs in this month's collection cover the same event from different angles.",
+   "key_facts": [
+    "Event date: 2025-12-19.",
+    "Answer point: $700 million.",
+    "Of this, $600 million was for federal programmes and $100 million for Sindh."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Of this, $600 million was for federal programmes and $100 million for Sindh. The development was reported on 2025-12-19 and is recorded here in original wording for examination revision."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "For candidates, the key testable points are the date, the institutions or people involved, and the outcome stated in the cited source. Related one-liners and MCQs in this month's collection cover the same event from different angles."
+    }
+   ],
+   "category": "international-economy",
+   "subcategory": "Global Trade",
+   "topic": "World Bank PRID-MPA approval",
+   "topic_slug": "world-bank-prid-mpa-approval-2025-12",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant to Pakistan competitive examinations covering current affairs, international relations and contemporary developments.",
+   "event_date": "2025-12-19",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 12,
+   "year": 2025,
+   "source_url": "https://www.reuters.com/world/asia-pacific/world-bank-approves-700-million-pakistans-economic-stability-2025-12-20/",
+   "source_links": [
+    {
+     "title": "World Bank approves $700m for Pakistan",
+     "url": "https://www.reuters.com/world/asia-pacific/world-bank-approves-700-million-pakistans-economic-stability-2025-12-20/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on cited sources."
+  },
+  {
+   "id": "ca-2025-12-909",
+   "record_type": "article",
+   "headline": "Pakistan's first PayPak-Mastercard card launched",
+   "summary": "SBP Governor Jameel Ahmad addressed the launch in Karachi on 2 December.",
+   "explanation": "SBP Governor Jameel Ahmad addressed the launch in Karachi on 2 December. The development was reported on 2025-12-02 and is recorded here in original wording for examination revision.\n\nFor candidates, the key testable points are the date, the institutions or people involved, and the outcome stated in the cited source. Related one-liners and MCQs in this month's collection cover the same event from different angles.",
+   "key_facts": [
+    "Event date: 2025-12-02.",
+    "Answer point: Faysal Bank.",
+    "SBP Governor Jameel Ahmad addressed the launch in Karachi on 2 December."
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "SBP Governor Jameel Ahmad addressed the launch in Karachi on 2 December. The development was reported on 2025-12-02 and is recorded here in original wording for examination revision."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "For candidates, the key testable points are the date, the institutions or people involved, and the outcome stated in the cited source. Related one-liners and MCQs in this month's collection cover the same event from different angles."
+    }
+   ],
+   "category": "pakistan-economy",
+   "subcategory": "Budget and Fiscal Policy",
+   "topic": "PayPak Mastercard co-badge card",
+   "topic_slug": "paypak-mastercard-co-badge-card-2025-12",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Relevant to Pakistan competitive examinations covering current affairs, international relations and contemporary developments.",
+   "event_date": "2025-12-02",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 12,
+   "year": 2025,
+   "source_url": "https://www.bis.org/speeches/20251211-strengthening-and-modernising-pakistans-domestic-payments-ecosystem",
+   "source_links": [
+    {
+     "title": "Pakistan's first PayPak-Mastercard card launched",
+     "url": "https://www.bis.org/speeches/20251211-strengthening-and-modernising-pakistans-domestic-payments-ecosystem"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on cited sources."
   }
  ]
 }

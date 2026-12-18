@@ -661,6 +661,104 @@
    "year": 2024,
    "original_or_authorized": "original",
    "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-12-910",
+   "record_type": "article",
+   "headline": "FIFA Confirms Saudi Arabia for 2034 and Three Hosts for 2030 World Cup",
+   "explanation": "FIFA's extraordinary congress on 11 December 2024 appointed Saudi Arabia to stage the 2034 World Cup and Morocco, Portugal and Spain to co-host in 2030, both by acclamation. Three centenary matches in 2030 will be played in Argentina, Paraguay and Uruguay, while 2034 will be the first 48-team tournament in a single host country.",
+   "summary": "FIFA's extraordinary congress on 11 December 2024 appointed Saudi Arabia to stage the 2034 World Cup and Morocco, Portugal and Spain to co-host in 2030, both by acclamation. Three centenary matches in 2030 will be played in Argentina, Paraguay and Uruguay, while 2034 will be the first 48-team tournament in a single host country.",
+   "category": "sports-current-affairs",
+   "subcategory": "FIFA World Cup hosts 2030 2034",
+   "event_date": "2024-12-11",
+   "publication_date": "2026-12-18",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Saudi Arabia hosts 2034",
+    "Morocco, Portugal and Spain co-host 2030",
+    "Centenary matches in Argentina, Paraguay, Uruguay",
+    "2034: 15 stadiums in five Saudi cities"
+   ],
+   "exam_relevance": "Global sports governance and Gulf soft-power questions.",
+   "source_links": [
+    {
+     "title": "FIFA release",
+     "url": "https://legal.fifa.com/organisation/congress/media-releases/extraordinary-congress-appoints-hosts-of-2030-and-2034-editions-of-fifa-world-cup"
+    },
+    {
+     "title": "Al Jazeera report",
+     "url": "https://www.aljazeera.com/sports/2024/12/11/saudi-arabia-named-fifa-world-cup-2034-host-morocco-to-co-stage-2030"
+    }
+   ],
+   "source_url": "https://legal.fifa.com/organisation/congress/media-releases/extraordinary-congress-appoints-hosts-of-2030-and-2034-editions-of-fifa-world-cup",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "fifa-confirms-saudi-arabia-for-2034-and-three-hosts-for-2030",
+   "topic": "FIFA World Cup hosts 2030 2034",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "FIFA's extraordinary congress on 11 December 2024 appointed Saudi Arabia to stage the 2034 World Cup and Morocco, Portugal and Spain to co-host in 2030, both by acclamation. Three centenary matches in 2030 will be played in Argentina, Paraguay and Uruguay, while 2034 will be the first 48-team tournament in a single host country."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Global sports governance and Gulf soft-power questions."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-12-911",
+   "record_type": "article",
+   "headline": "Pakistan Complete Historic ODI Whitewash in South Africa",
+   "explanation": "Pakistan beat South Africa by 36 runs at the Wanderers on 22 December 2024 to complete a 3-0 ODI series whitewash, the first time South Africa had lost every match of a home ODI series. Saim Ayub scored 101, his second century of the series, and debutant Sufiyan Muqeem took four wickets.",
+   "summary": "Pakistan beat South Africa by 36 runs at the Wanderers on 22 December 2024 to complete a 3-0 ODI series whitewash, the first time South Africa had lost every match of a home ODI series. Saim Ayub scored 101, his second century of the series, and debutant Sufiyan Muqeem took four wickets.",
+   "category": "sports-current-affairs",
+   "subcategory": "Pakistan whitewash South Africa",
+   "event_date": "2024-12-22",
+   "publication_date": "2026-12-18",
+   "month": 12,
+   "year": 2024,
+   "key_facts": [
+    "Series won 3-0, a first against South Africa at home",
+    "Pakistan 308 for 9, South Africa 271",
+    "Saim Ayub 101 and player of the series",
+    "Sufiyan Muqeem 4 for 52 on debut"
+   ],
+   "exam_relevance": "Historic Pakistan cricket achievement for sports current affairs.",
+   "source_links": [
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1880378"
+    },
+    {
+     "title": "Wisden report",
+     "url": "https://www.wisden.com/series/south-africa-vs-pakistan-m-2024-25/cricket-news/pakistan-create-history-with-first-ever-home-whitewash-of-south-africa"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1880378",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-complete-historic-odi-whitewash-in-south-africa",
+   "topic": "Pakistan whitewash South Africa",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan beat South Africa by 36 runs at the Wanderers on 22 December 2024 to complete a 3-0 ODI series whitewash, the first time South Africa had lost every match of a home ODI series. Saim Ayub scored 101, his second century of the series, and debutant Sufiyan Muqeem took four wickets."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Historic Pakistan cricket achievement for sports current affairs."
+    }
+   ]
   }
  ]
 }

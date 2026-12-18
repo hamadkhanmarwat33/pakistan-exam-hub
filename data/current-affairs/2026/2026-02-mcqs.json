@@ -1493,6 +1493,204 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-02-938",
+   "record_type": "mcq",
+   "question": "What was the first prize at Pakistan’s first national quantum hackathon in February 2026?",
+   "options": [
+    "Rs400,000",
+    "Rs600,000",
+    "Rs800,000",
+    "Rs1 million"
+   ],
+   "answer_index": 2,
+   "explanation": "The winning tuberculosis-detection team received Rs800,000; silver and bronze teams got Rs600,000 and Rs400,000.",
+   "category": "science-and-technology",
+   "topic": "Quantum hackathon",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-08",
+   "publication_date": "2026-02-08",
+   "source_url": "https://www.brecorder.com/news/40406619",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-939",
+   "record_type": "mcq",
+   "question": "Who inaugurated Pakistan’s first national quantum computing hackathon in February 2026?",
+   "options": [
+    "Dr Raja Ali Raza Anwar",
+    "Dr Atta-ur-Rahman",
+    "Dr Samar Mubarakmand",
+    "Dr Pervez Hoodbhoy"
+   ],
+   "answer_index": 0,
+   "explanation": "PAEC Chairman Dr Raja Ali Raza Anwar inaugurated the hackathon at the National Centre for Physics.",
+   "category": "science-and-technology",
+   "topic": "Quantum hackathon",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-06",
+   "publication_date": "2026-02-06",
+   "source_url": "https://www.brecorder.com/news/40406619",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Raja Ali Raza Anwar"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-940",
+   "record_type": "mcq",
+   "question": "Who won the Social Action category at the Study UK Alumni Awards Pakistan 2026?",
+   "options": [
+    "Aon Abbas Bukhari",
+    "Nadia Nawaz Qadri",
+    "Sauleha Kamal",
+    "Murtaza Najabat Ali"
+   ],
+   "answer_index": 0,
+   "explanation": "Chevening Scholar Aon Abbas Bukhari, a University of Surrey graduate, won Social Action.",
+   "category": "awards-and-honours",
+   "topic": "Study UK Alumni Awards",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-11",
+   "publication_date": "2026-02-11",
+   "source_url": "https://www.britishcouncil.pk/study-uk/alumni-awards-2026/meet-winners-2026",
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Aon Abbas Bukhari"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-941",
+   "record_type": "mcq",
+   "question": "Pakistan’s February 2026 AI curriculum plan covers federally run schools plus which regions?",
+   "options": [
+    "Punjab and Sindh",
+    "AJK, Gilgit-Baltistan and remote Balochistan",
+    "Khyber Pakhtunkhwa only",
+    "All provincial schools"
+   ],
+   "answer_index": 1,
+   "explanation": "The AI curriculum was announced for federally run schools and those in AJK, Gilgit-Baltistan and remote parts of Balochistan.",
+   "category": "science-and-technology",
+   "topic": "AI roadmap",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-09",
+   "publication_date": "2026-02-09",
+   "source_url": "https://www.dawn.com/news/1972056",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-942",
+   "record_type": "mcq",
+   "question": "Under the Virtual Assets Bill, an appeal to the Virtual Assets Appellate Tribunal must be filed within how many days?",
+   "options": [
+    "15 days",
+    "30 days",
+    "45 days",
+    "60 days"
+   ],
+   "answer_index": 1,
+   "explanation": "The bill creates a Virtual Assets Appellate Tribunal, with appeals to be filed within 30 days.",
+   "category": "pakistan-economy",
+   "topic": "Virtual Assets Bill",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-27",
+   "publication_date": "2026-02-27",
+   "source_url": "https://www.dawn.com/news/1976197",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-943",
+   "record_type": "mcq",
+   "question": "What mainly drove Pakistan’s bank profit growth in CY2025, reported in February 2026?",
+   "options": [
+    "A sharp fall in interest expenses lifting net interest income",
+    "Higher foreign-exchange gains",
+    "A surge in branch numbers",
+    "Lower corporate tax rates"
+   ],
+   "answer_index": 0,
+   "explanation": "Sector profit rose 11 percent year on year to Rs671 billion, driven by sharply lower interest expenses and higher net interest income.",
+   "category": "pakistan-economy",
+   "topic": "Bank profits",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-27",
+   "publication_date": "2026-02-27",
+   "source_url": "https://www.dawn.com/news/1976016",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-944",
+   "record_type": "mcq",
+   "question": "How many members, including the prime minister, were sworn into Bangladesh’s new cabinet on 17 February 2026?",
+   "options": [
+    "40",
+    "45",
+    "50",
+    "55"
+   ],
+   "answer_index": 2,
+   "explanation": "Prime Minister Tarique Rahman plus 25 ministers and 24 state ministers made a 50-member cabinet sworn in at the Jatiya Sangsad’s South Plaza.",
+   "category": "world-politics",
+   "topic": "Bangladesh cabinet",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-17",
+   "publication_date": "2026-02-17",
+   "source_url": "https://www.tbsnews.net/bangladesh/tarique-takes-oath-pm-1364096",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Tarique Rahman"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-02-945",
+   "record_type": "mcq",
+   "question": "Which country finished second in the Milano Cortina 2026 Winter Olympics medal table?",
+   "options": [
+    "Netherlands",
+    "Italy",
+    "United States",
+    "Germany"
+   ],
+   "answer_index": 2,
+   "explanation": "The United States was second with 12 gold and 33 medals overall, behind Norway’s record 18 gold and 41 total.",
+   "category": "sports-current-affairs",
+   "topic": "Winter Olympics 2026",
+   "month": 2,
+   "year": 2026,
+   "event_date": "2026-02-22",
+   "publication_date": "2026-02-22",
+   "source_url": "https://en.wikipedia.org/wiki/2026_Winter_Olympics_medal_table",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
   }
  ]
 }

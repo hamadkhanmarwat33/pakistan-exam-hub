@@ -37,9 +37,9 @@ import dedup_ca  # noqa: E402
 NEW_STATUS = {"L1_OFFICIAL", "L2_MULTI_SOURCE", "L3_NEEDS_REVIEW"}
 LEGACY_STATUS = {"verified", "to-verify", "unverified", "original"}
 ID_PATTERNS = {
-    "one-liner": re.compile(r"^ca-ol-\d{4}-\d{2}-\d{3}$"),
-    "mcq": re.compile(r"^ca-mcq-\d{4}-\d{2}-\d{3}$"),
-    "article": re.compile(r"^ca-\d{4}-\d{2}-\d{3}$"),
+    "one-liner": re.compile(r"^ca-ol-\d{4}-\d{2}-\d{3,4}$"),
+    "mcq": re.compile(r"^ca-mcq-\d{4}-\d{2}-\d{3,4}$"),
+    "article": re.compile(r"^ca-\d{4}-\d{2}-\d{3,4}$"),
     "collection": re.compile(r"^ca-collection-\d{4}-\d{2}$"),
 }
 LEGACY_ARTICLE_ID = re.compile(r"^ca-\d+$")

@@ -1,592 +1,777 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2024,
- "month": 5,
- "items": [
-  {
-   "id": "ca-2024-05-001",
-   "headline": "Pakistan's First Lunar Mission: ICUBE-Qamar Launches Aboard China's Chang'e-6",
-   "explanation": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's national space agency SUPARCO and Shanghai Jiao Tong University, and it carried two optical cameras to photograph the lunar surface. It separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending back its first images on 11 May. Chang'e-6 went on to become the first mission to collect samples from the far side of the Moon and return them to Earth. ICUBE-Qamar was Pakistan's first deep-space mission and a milestone for the country's space programme.",
-   "category": "science-and-technology",
-   "subcategory": "Space",
-   "event_date": "2024-05-03",
-   "publication_date": "2024-05-03",
-   "key_facts": [
-    "ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission on a Long March 5 rocket from Wenchang, China",
-    "Developed by the Institute of Space Technology with SUPARCO and Shanghai Jiao Tong University",
-    "Deployed in lunar orbit on 8 May 2024; first images transmitted on 11 May 2024",
-    "Carried two optical cameras to image the lunar surface",
-    "Pakistan's first lunar and deep-space mission"
-   ],
-   "exam_relevance": "A favourite exam topic: first lunar mission, launch date, partner mission (Chang'e-6), developing institutions (IST, SUPARCO, SJTU) and the two cameras. Also note PAKSAT-MM1, launched later the same month.",
-   "source_links": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2024,
+  "month": 5,
+  "items": [
     {
-     "title": "SUPARCO: ICUBE-Qamar",
-     "url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html"
+      "id": "ca-2024-05-001",
+      "headline": "Pakistan's First Lunar Mission: ICUBE-Qamar Launches Aboard China's Chang'e-6",
+      "explanation": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's national space agency SUPARCO and Shanghai Jiao Tong University, and it carried two optical cameras to photograph the lunar surface. It separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending back its first images on 11 May. Chang'e-6 went on to become the first mission to collect samples from the far side of the Moon and return them to Earth. ICUBE-Qamar was Pakistan's first deep-space mission and a milestone for the country's space programme.",
+      "category": "science-and-technology",
+      "subcategory": "Space",
+      "event_date": "2024-05-03",
+      "publication_date": "2024-05-03",
+      "key_facts": [
+        "ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission on a Long March 5 rocket from Wenchang, China",
+        "Developed by the Institute of Space Technology with SUPARCO and Shanghai Jiao Tong University",
+        "Deployed in lunar orbit on 8 May 2024; first images transmitted on 11 May 2024",
+        "Carried two optical cameras to image the lunar surface",
+        "Pakistan's first lunar and deep-space mission"
+      ],
+      "exam_relevance": "A favourite exam topic: first lunar mission, launch date, partner mission (Chang'e-6), developing institutions (IST, SUPARCO, SJTU) and the two cameras. Also note PAKSAT-MM1, launched later the same month.",
+      "source_links": [
+        {
+          "title": "SUPARCO: ICUBE-Qamar",
+          "url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html"
+        },
+        {
+          "title": "Dawn: Pakistani lunar payload launches",
+          "url": "https://www.dawn.com/news/1831199/pakistani-lunar-payload-launches-aboard-chinese-lunar-mission"
+        },
+        {
+          "title": "ICUBE-Q (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/ICUBE-Q"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "science-technology",
+      "year": 2024,
+      "month": 5,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's nati",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's national space agency SUPARCO and Shanghai Jiao Tong University, and it carried two optical cameras to photograph the lunar surface. It separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending back its first images on 11 May. Chang'e-6 went on to become the first mission to collect samples from the far side of the Moon and return them to Earth. ICUBE-Qamar was Pakistan's first deep-space mission and a milestone for the country's space programme."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission on a Long March 5 rocket from Wenchang, China\n• Developed by the Institute of Space Technology with SUPARCO and Shanghai Jiao Tong University\n• Deployed in lunar orbit on 8 May 2024; first images transmitted on 11 May 2024\n• Carried two optical cameras to image the lunar surface\n• Pakistan's first lunar and deep-space mission"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "A favourite exam topic: first lunar mission, launch date, partner mission (Chang'e-6), developing institutions (IST, SUPARCO, SJTU) and the two cameras. Also note PAKSAT-MM1, launched later the same month."
+        }
+      ],
+      "topic": "Space"
     },
     {
-     "title": "Dawn: Pakistani lunar payload launches",
-     "url": "https://www.dawn.com/news/1831199/pakistani-lunar-payload-launches-aboard-chinese-lunar-mission"
+      "id": "ca-2024-05-904",
+      "record_type": "article",
+      "headline": "India signs 10-year deal to run Iran's Chabahar port",
+      "summary": "India took over operation of the Shahid Beheshti terminal at Iran's Chabahar port under a 10-year contract signed in Tehran on 13 May 2024, its first overseas port management venture.",
+      "explanation": "India Ports Global Limited signed a 10-year contract with Iran's Ports and Maritime Organisation on 13 May 2024 to operate the Shahid Beheshti terminal at Chabahar, on the Gulf of Oman near Pakistan's Gwadar. Indian shipping minister Sarbananda Sonowal witnessed the signing in Tehran. The package combined about $120 million of Indian investment with a $250 million credit line for related infrastructure.\n\nFor India, Chabahar is the gateway of the International North-South Transport Corridor and a route to Afghanistan and Central Asia that bypasses Pakistan, with which it has no transit trade. For Pakistan, the deal sharpened the strategic competition between Chabahar and the Chinese-backed Gwadar port barely 170 kilometres away. The United States warned that entities doing business with Iran risked sanctions, underlining the diplomatic tightrope New Delhi was walking.",
+      "key_facts": [
+        "Contract signed in Tehran on 13 May 2024 between India Ports Global Limited and Iran's Ports and Maritime Organisation",
+        "Ten-year operating term for the Shahid Beheshti terminal at Chabahar",
+        "Package of about $370 million: $120 million investment plus $250 million credit line",
+        "Gives India access to Afghanistan and Central Asia bypassing Pakistan",
+        "First time India took over management of an overseas port"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 13 May 2024 India signed a 10-year contract to operate the Shahid Beheshti terminal at Chabahar port in Iran, committing roughly $120 million in investment and a $250 million credit line. It was the first time India assumed management of a port abroad."
+        },
+        {
+          "heading": "Why it matters for Pakistan",
+          "body": "Chabahar sits close to Gwadar, the centrepiece of the China-Pakistan Economic Corridor. India's presence there is aimed at trade with Afghanistan and Central Asia without Pakistani transit, and examiners frequently pair the two ports as rival gateways on the Arabian Sea."
+        },
+        {
+          "heading": "Reactions",
+          "body": "Washington reminded companies of sanctions risks from dealing with Iran, while Tehran presented the deal as proof its ports could attract long-term foreign partners despite sanctions."
+        }
+      ],
+      "category": "agreements-and-treaties",
+      "subcategory": "Bilateral Agreements",
+      "topic": "India-Iran Chabahar port deal",
+      "topic_slug": "india-iran-chabahar-port-deal-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "High-yield for CSS/PMS international relations: Chabahar versus Gwadar, the $370 million package, the 10-year term and the bypass-Pakistan rationale are all directly examinable.",
+      "event_date": "2024-05-13",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.arabnews.com/node/2509736/world",
+      "source_links": [
+        {
+          "title": "Arab News: India signs 10-year Chabahar deal",
+          "url": "https://www.arabnews.com/node/2509736/world"
+        },
+        {
+          "title": "Financial Express: India inks deal to operate Chabahar",
+          "url": "https://today.thefinancialexpress.com.bd/print/india-inks-10-yr-deal-to-operate-irans-chabahar-port-1715622356"
+        },
+        {
+          "title": "New Age: Chabahar contract",
+          "url": "https://www.newagebd.net/print/post/235130"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Terms reported consistently by Arab News, Financial Express and New Age."
     },
     {
-     "title": "ICUBE-Q (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/ICUBE-Q"
+      "id": "ca-2024-05-901",
+      "headline": "Azad Kashmir Protests and the Rs23 Billion Subsidy Package",
+      "explanation": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs. The unrest turned deadly, with four people reported killed, including a police officer. The federal government responded by approving a subsidy package of Rs23 billion, after which flour and power prices were reduced and the protest movement was called off around 14 May.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Provinces",
+      "event_date": "2024-05-14",
+      "publication_date": "2024-05-14",
+      "key_facts": [
+        "Protesters demanded subsidised wheat flour and cheaper electricity",
+        "Four deaths were reported during the unrest, including one police officer",
+        "The federal government approved a Rs23 billion subsidy package",
+        "Protests were called off around 14 May 2024 after price reductions"
+      ],
+      "exam_relevance": "Useful for Pakistan current affairs and federal-provincial relations questions: remember the Joint Awami Action Committee, the two core demands and the Rs23 billion package.",
+      "source_links": [
+        {
+          "title": "Arab News report",
+          "url": "https://www.arabnews.com/node/2509841/pakistan"
+        },
+        {
+          "title": "Express Tribune report",
+          "url": "https://tribune.com.pk/story/2466472/protest-continues-as-three-more-killed?amp=1"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://www.arabnews.com/node/2509841/pakistan",
+      "review_date": "2026-12-12",
+      "updated_date": "2026-12-12",
+      "subject_slug": "current-affairs",
+      "topic_slug": "azad-kashmir-protests-2024",
+      "year": 2024,
+      "month": 5,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs. The unrest turned deadly, with four people reported killed, including a police officer. The federal government responded by approving a subsidy package of Rs23 billion, after which flour and power prices were reduced and the protest movement was called off around 14 May."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Protesters demanded subsidised wheat flour and cheaper electricity\n• Four deaths were reported during the unrest, including one police officer\n• The federal government approved a Rs23 billion subsidy package\n• Protests were called off around 14 May 2024 after price reductions"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Useful for Pakistan current affairs and federal-provincial relations questions: remember the Joint Awami Action Committee, the two core demands and the Rs23 billion package."
+        }
+      ],
+      "topic": "Azad Kashmir protests 2024"
+    },
+    {
+      "id": "ca-2024-05-501",
+      "record_type": "article",
+      "headline": "Mob Violence Against Pakistani Students in Bishkek Forces Emergency Repatriation",
+      "summary": "On the night of 17 May 2024, mobs in Kyrgyzstan's capital Bishkek attacked hostels housing foreign students, including Pakistanis, injuring several and triggering emergency flights home. Islamabad protested to Bishkek, offered free travel to returning students and sent senior ministers to oversee their safety.",
+      "explanation": "The violence followed a 13 May brawl between Kyrgyz locals and foreign students whose videos spread online. Foreign Minister Ishaq Dar said four or five Pakistani students were injured and denied rumours of deaths, while hundreds of students rushed home in the first days. Pakistan summoned Kyrgyzstan's top diplomat in Islamabad to lodge a protest, and the government bore the travel costs of students who chose to return.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Late on 17 May 2024, hundreds of people targeted hostels of international students in Bishkek for more than six hours, leaving more than 30 people injured overall. The unrest had built since a fight on 13 May between local residents and a group of foreign students. Pakistan's embassy advised students to stay indoors, and by 18 May the Kyrgyz government said calm had returned and hostels were under police security."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Thousands of Pakistanis study medicine in Kyrgyzstan, so the attacks became a major diaspora-safety and consular issue for Islamabad. The episode tested Pakistan's crisis-response machinery, from protest notes and ministerial visits to special repatriation flights, and raised questions about the protection of foreign students in Central Asia."
+        }
+      ],
+      "key_facts": [
+        "Mob attacks on foreign-student hostels in Bishkek began late on 17 May 2024 and lasted over six hours",
+        "Foreign Minister Ishaq Dar confirmed four or five Pakistani students were injured and refuted reports of deaths",
+        "More than 300 Pakistani students rushed home in the first days after the violence",
+        "Pakistan summoned Kyrgyzstan's top diplomat in Islamabad and handed over a protest note",
+        "The federal government offered to bear travel expenses for stranded students returning to Pakistan"
+      ],
+      "exam_relevance": "A key Pakistan-diaspora and consular-affairs development of May 2024, relevant to foreign policy and Pakistan-and-the-world questions.",
+      "category": "foreign-policy",
+      "subcategory": "Diaspora",
+      "topic": "Bishkek violence against Pakistani students",
+      "event_date": "2024-05-17",
+      "publication_date": "2024-05-20",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.aljazeera.com/news/2024/5/20/panic-in-bishkek-why-were-pakistani-students-attacked-in-kyrgyzstan",
+      "source_links": [
+        {
+          "title": "Panic in Bishkek: Why were Pakistani students attacked in Kyrgyzstan?",
+          "url": "https://www.aljazeera.com/news/2024/5/20/panic-in-bishkek-why-were-pakistani-students-attacked-in-kyrgyzstan"
+        },
+        {
+          "title": "Plane carrying Pakistani students lands in Lahore after Bishkek mob violence",
+          "url": "https://www.geo.tv/amp/544678-govt-offers-free-travel-facility-for-pakistani-students-after-kyrgyzstans-bishkek-mob-attacks"
+        },
+        {
+          "title": "Outcry as Pakistani students face mob violence in Kyrgyzstan",
+          "url": "https://www.thenews.com.pk/print/1190600-outcry-as-pakistani-students-face-mob-violence-in-kyrgyzstan"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Ishaq Dar",
+        "Shehbaz Sharif"
+      ]
+    },
+    {
+      "id": "ca-2024-05-002",
+      "headline": "Iranian President Ebrahim Raisi Killed in Helicopter Crash",
+      "explanation": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz after inaugurating the Qiz Qalasi dam on the border with Azerbaijan earlier that day. Search teams located the wreckage on the morning of 20 May. Raisi, 63, had been president since August 2021 and was the second Iranian president to die in office, after Mohammad-Ali Rajai in 1981. First Vice-President Mohammad Mokhber became acting president under Article 131 of Iran's Constitution, and a presidential election was called to choose a successor.",
+      "category": "international-current-affairs",
+      "subcategory": "Deaths of Leaders",
+      "event_date": "2024-05-19",
+      "publication_date": "2024-05-20",
+      "key_facts": [
+        "President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian died in a helicopter crash on 19 May 2024",
+        "The crash site was in fog-covered mountains near Varzaqan, East Azerbaijan province",
+        "They were returning from inaugurating the Qiz Qalasi dam on the Azerbaijan border",
+        "First Vice-President Mohammad Mokhber became acting president under Article 131 of the Iranian Constitution",
+        "Raisi had been president since August 2021; he was the second Iranian president to die in office"
+      ],
+      "exam_relevance": "Major international event of 2024: date, place, who else died, the constitutional succession (Mokhber as acting president), and the fact that Raisi was the second Iranian president to die in office.",
+      "source_links": [
+        {
+          "title": "UN Secretary-General statement on Raisi's death",
+          "url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident"
+        },
+        {
+          "title": "Ebrahim Raisi (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/Ebrahim_Raisi"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "international-affairs",
+      "year": 2024,
+      "month": 5,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz aft",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz after inaugurating the Qiz Qalasi dam on the border with Azerbaijan earlier that day. Search teams located the wreckage on the morning of 20 May. Raisi, 63, had been president since August 2021 and was the second Iranian president to die in office, after Mohammad-Ali Rajai in 1981. First Vice-President Mohammad Mokhber became acting president under Article 131 of Iran's Constitution, and a presidential election was called to choose a successor."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian died in a helicopter crash on 19 May 2024\n• The crash site was in fog-covered mountains near Varzaqan, East Azerbaijan province\n• They were returning from inaugurating the Qiz Qalasi dam on the Azerbaijan border\n• First Vice-President Mohammad Mokhber became acting president under Article 131 of the Iranian Constitution\n• Raisi had been president since August 2021; he was the second Iranian president to die in office"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Major international event of 2024: date, place, who else died, the constitutional succession (Mokhber as acting president), and the fact that Raisi was the second Iranian president to die in office."
+        }
+      ],
+      "topic": "Deaths of Leaders"
+    },
+    {
+      "id": "ca-2024-05-905",
+      "record_type": "article",
+      "headline": "Punjab passes defamation law amid journalist protests",
+      "summary": "The Punjab Assembly passed the Defamation Bill 2024 on 20 May 2024 by voice vote, creating special tribunals and fines of up to Rs3 million, while journalists and civil society denounced it as a black law.",
+      "explanation": "The Punjab Assembly passed the Defamation Bill 2024 on 20 May 2024 after a voice vote in which opposition amendments were rejected. Opposition members tore copies of the bill and journalists boycotted the proceedings, calling the measure a black law. The bill had been tabled by information minister Mujtaba Shujaur Rehman only days earlier, and more than 80 civil society organisations protested against it the following day.\n\nThe law set up special tribunals required to decide defamation cases within six months, empowered to grant a preliminary decree and impose fines of up to Rs3 million, and it expressly covered social media and YouTube content. The provincial government argued the law would curb fake news and protect reputations; media bodies warned its vague wording and heavy penalties would chill reporting and free expression, and vowed to challenge it in court.",
+      "key_facts": [
+        "Passed by the Punjab Assembly on 20 May 2024 by voice vote",
+        "Special tribunals to decide defamation cases within six months",
+        "Preliminary decree and fine of up to Rs3 million",
+        "Applies to social media and YouTube content as well as mainstream media",
+        "Journalists boycotted and over 80 civil society bodies protested"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 20 May 2024 the Punjab Assembly passed the Defamation Bill 2024 amid opposition protests and a journalists' boycott, rejecting all opposition amendments in a voice vote."
+        },
+        {
+          "heading": "Key provisions",
+          "body": "Special tribunals must decide cases within six months and can award a preliminary decree and fine of up to Rs3 million. The law extends defamation liability to social media platforms and video-sharing sites."
+        },
+        {
+          "heading": "The debate",
+          "body": "The government said the law targeted fake news and character assassination. Journalist unions and rights groups called it a black law that would muzzle dissent and promised a court challenge."
+        }
+      ],
+      "category": "pakistan-current-affairs",
+      "subcategory": "Provinces",
+      "topic": "Punjab Defamation Act 2024",
+      "topic_slug": "punjab-defamation-act-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Relevant to Pakistan affairs and media-law questions: passage date, tribunal deadline, Rs3 million fine and the free-expression debate.",
+      "event_date": "2024-05-20",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1834776/amid-protests-punjab-assembly-passes-defamation-law",
+      "source_links": [
+        {
+          "title": "Dawn: Punjab Assembly passes defamation law amid protests",
+          "url": "https://www.dawn.com/news/1834776/amid-protests-punjab-assembly-passes-defamation-law"
+        },
+        {
+          "title": "Geo News: Punjab govt bulldozes defamation bill",
+          "url": "https://www.geo.tv/latest/545037-punjab-govt-bulldozes-controversial-defamation-bill-2024"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Reported by Dawn and Geo News."
+    },
+    {
+      "id": "ca-2024-05-902",
+      "record_type": "article",
+      "headline": "EU Gives Final Approval to Landmark AI Act",
+      "explanation": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
+      "summary": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
+      "category": "science-and-technology",
+      "subcategory": "Information Technology",
+      "event_date": "2024-05-21",
+      "publication_date": "2024-05-21",
+      "month": 5,
+      "year": 2024,
+      "key_facts": [
+        "Final approval by the Council of the EU on 21 May 2024",
+        "European Parliament had approved the text on 13 March 2024",
+        "Risk-based approach: unacceptable-risk uses such as social scoring are banned",
+        "High-risk AI systems face strict transparency and oversight duties",
+        "A European AI Office oversees implementation"
+      ],
+      "exam_relevance": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office.",
+      "source_links": [
+        {
+          "title": "TechCrunch: EU Council gives final nod to AI Act",
+          "url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/"
+        }
+      ],
+      "source_url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "eu-ai-act-2024",
+      "topic": "EU AI Act 2024",
+      "original_or_authorized": "original",
+      "source_note": "Checked against TechCrunch report quoting the EU Council decision.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Final approval by the Council of the EU on 21 May 2024\n• European Parliament had approved the text on 13 March 2024\n• Risk-based approach: unacceptable-risk uses such as social scoring are banned\n• High-risk AI systems face strict transparency and oversight duties\n• A European AI Office oversees implementation"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-05-502",
+      "record_type": "article",
+      "headline": "Cyclone Remal Batters Bangladesh and Eastern India After Bay of Bengal Landfall",
+      "summary": "Severe Cyclonic Storm Remal made landfall near Bangladesh's Mongla port and India's Sagar Islands on the evening of 26 May 2024, flooding cities, destroying homes and killing dozens across both countries. About 3.75 million people were affected in Bangladesh alone, where more than 800,000 people had moved to shelters.",
+      "explanation": "Remal was the first major cyclone of the 2024 North Indian Ocean season. It crossed the coast with winds up to about 135 kph, then moved slowly inland, causing floods and landslides as far as India's northeast. By 29 May, reported deaths had reached at least 65, including 17 in Bangladesh and 48 in India, with Mizoram among the worst-hit Indian states.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Remal formed over the northern Bay of Bengal, intensified into a severe cyclonic storm on 26 May and began landfall that evening near Mongla in Bangladesh and the adjoining Sagar Islands in West Bengal. Bangladesh evacuated over 800,000 people to around 9,500 shelters and India moved roughly 110,000 people. The storm then tracked inland over 27-28 May, bringing torrential rain, flooding and landslides."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Remal underlined the exposure of the low-lying Bengal delta and India's northeast to Bay of Bengal cyclones, where storm surge, river flooding and landslides compound each other. For exam purposes it is a major South Asian climate-disaster event of 2024, linking disaster preparedness, evacuation systems and climate vulnerability."
+        }
+      ],
+      "key_facts": [
+        "Remal made landfall on 26 May 2024 near Mongla, Bangladesh, and the Sagar Islands, India",
+        "Winds reached about 135 kph as the storm crossed the coast",
+        "About 3.75 million people were affected in Bangladesh, with tens of thousands of homes destroyed or damaged",
+        "More than 800,000 people were evacuated to shelters in Bangladesh",
+        "By 29 May at least 65 deaths were reported across Bangladesh and India"
+      ],
+      "exam_relevance": "A leading climate and natural-disasters event of May 2024 for South Asia-focused current affairs questions.",
+      "category": "climate-and-environment",
+      "subcategory": "Natural Disasters",
+      "topic": "Cyclone Remal, May 2024",
+      "event_date": "2024-05-26",
+      "publication_date": "2024-05-29",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.thehindu.com/news/international/deadly-bangladesh-cyclone-one-of-longest-seen/article68225430.ece",
+      "source_links": [
+        {
+          "title": "Cyclone Remal hits Bangladesh and India, leaving destruction and death",
+          "url": "https://www.thehindu.com/news/international/deadly-bangladesh-cyclone-one-of-longest-seen/article68225430.ece"
+        },
+        {
+          "title": "Tropical Cyclone Remal - May 2024",
+          "url": "https://reliefweb.int/disaster/tc-2024-000083-bgd"
+        },
+        {
+          "title": "Cyclone Remal toll in Bangladesh, India rises to 65",
+          "url": "https://en.prothomalo.com/amp/story/bangladesh/bangladesh-in-world-media/y2ibpt0rbw"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2024-05-903",
+      "record_type": "article",
+      "headline": "Biden Outlines Three-Phase Gaza Ceasefire Proposal",
+      "explanation": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
+      "summary": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
+      "category": "international-current-affairs",
+      "subcategory": "Middle East",
+      "event_date": "2024-05-31",
+      "publication_date": "2024-05-31",
+      "month": 5,
+      "year": 2024,
+      "key_facts": [
+        "Announced by President Joe Biden on 31 May 2024",
+        "Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day",
+        "Phase two: permanent end to hostilities and full Israeli withdrawal",
+        "Phase three: reconstruction of Gaza",
+        "Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
+      ],
+      "exam_relevance": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735.",
+      "source_links": [
+        {
+          "title": "US Congressional Research Service report on the Israel-Hamas war",
+          "url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf"
+        },
+        {
+          "title": "New Indian Express: Biden details three-phase hostage deal",
+          "url": "https://www.newindianexpress.com/world/2024/May/31/biden-details-a-3-phase-hostage-deal-aimed-at-winding-down-the-israel-hamas-war"
+        }
+      ],
+      "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "biden-gaza-ceasefire-proposal-2024",
+      "topic": "Biden Gaza ceasefire proposal 2024",
+      "original_or_authorized": "original",
+      "source_note": "US Congressional Research Service report, cross-checked with news coverage.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Announced by President Joe Biden on 31 May 2024\n• Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day\n• Phase two: permanent end to hostilities and full Israeli withdrawal\n• Phase three: reconstruction of Gaza\n• Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-05-906",
+      "record_type": "article",
+      "headline": "Georgia Overrides Presidential Veto to Adopt Foreign Influence Law",
+      "explanation": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials.",
+      "summary": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials.",
+      "category": "international-current-affairs",
+      "subcategory": "Georgia foreign influence law",
+      "event_date": "2024-05-28",
+      "publication_date": "2026-12-16",
+      "month": 5,
+      "year": 2024,
+      "key_facts": [
+        "Parliament overrode the veto 84-4 on 28 May 2024",
+        "Law covers groups receiving over 20 percent foreign funding",
+        "President Zourabichvili had vetoed the bill on 18 May",
+        "Weeks of protests preceded the vote"
+      ],
+      "exam_relevance": "A key test case on foreign-agent laws, EU enlargement and democratic backsliding in the Caucasus.",
+      "source_links": [
+        {
+          "title": "Al Jazeera report",
+          "url": "https://www.aljazeera.com/news/2024/5/28/georgian-parliament-overrides-presidential-veto-of-foreign-agent-bill"
+        }
+      ],
+      "source_url": "https://www.aljazeera.com/news/2024/5/28/georgian-parliament-overrides-presidential-veto-of-foreign-agent-bill",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "subject_slug": "current-affairs",
+      "topic_slug": "georgia-overrides-presidential-veto-to-adopt-foreign-influen",
+      "topic": "Georgia foreign influence law",
+      "original_or_authorized": "original",
+      "source_note": "Original summary written from cited sources found by web search.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "A key test case on foreign-agent laws, EU enlargement and democratic backsliding in the Caucasus."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-05-907",
+      "record_type": "article",
+      "headline": "Spain, Ireland and Norway Formally Recognise Palestinian State",
+      "explanation": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war.",
+      "summary": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war.",
+      "category": "foreign-policy",
+      "subcategory": "Palestinian state recognition",
+      "event_date": "2024-05-28",
+      "publication_date": "2026-12-16",
+      "month": 5,
+      "year": 2024,
+      "key_facts": [
+        "Recognition took effect on 28 May 2024",
+        "Spain backed pre-1967 borders unless changed by agreement",
+        "Ireland planned a full embassy in Ramallah",
+        "Israel condemned the coordinated move"
+      ],
+      "exam_relevance": "Important for questions on Palestinian statehood, the two-state solution and European foreign policy during the Gaza war.",
+      "source_links": [
+        {
+          "title": "Gulf News report",
+          "url": "https://gulfnews.com/world/europe/spain-ireland-and-norway-formally-recognise-palestinian-state-1.102845403"
+        }
+      ],
+      "source_url": "https://gulfnews.com/world/europe/spain-ireland-and-norway-formally-recognise-palestinian-state-1.102845403",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "subject_slug": "current-affairs",
+      "topic_slug": "spain-ireland-and-norway-formally-recognise-palestinian-stat",
+      "topic": "Palestinian state recognition",
+      "original_or_authorized": "original",
+      "source_note": "Original summary written from cited sources found by web search.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Important for questions on Palestinian statehood, the two-state solution and European foreign policy during the Gaza war."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-05-908",
+      "record_type": "article",
+      "headline": "UN Designates 11 July for Srebrenica Commemoration",
+      "summary": "The General Assembly adopted the Germany-Rwanda sponsored resolution by 84 votes to 19 in May 2024.",
+      "explanation": "The UN General Assembly adopted a resolution on 23 May 2024 designating 11 July as the International Day of Reflection and Commemoration of the 1995 Genocide in Srebrenica. The text, sponsored by Germany and Rwanda, passed by 84 votes to 19 with 68 abstentions; Pakistan voted in favour.\n\nThe vote was politically contested despite international court findings on Srebrenica. For examination purposes, remember the sponsors, vote split, date designated and Pakistan's position.",
+      "key_facts": [
+        "Adopted 23 May 2024",
+        "Vote: 84-19, with 68 abstentions",
+        "Sponsors: Germany and Rwanda",
+        "Commemoration date: 11 July"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The UN General Assembly adopted a resolution on 23 May 2024 designating 11 July as the International Day of Reflection and Commemoration of the 1995 Genocide in Srebrenica. The text, sponsored by Germany and Rwanda, passed by 84 votes to 19 with 68 abstentions; Pakistan voted in favour."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The vote was politically contested despite international court findings on Srebrenica. For examination purposes, remember the sponsors, vote split, date designated and Pakistan's position."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Adopted 23 May 2024 Vote: 84-19, with 68 abstentions Sponsors: Germany and Rwanda Commemoration date: 11 July"
+        }
+      ],
+      "category": "international-organizations",
+      "subcategory": "UN General Assembly",
+      "topic": "Srebrenica commemoration resolution",
+      "topic_slug": "srebrenica-commemoration-resolution",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-05-23",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://press.un.org/en/2024/ga12601.doc.htm",
+      "source_links": [
+        {
+          "title": "UN press release",
+          "url": "https://press.un.org/en/2024/ga12601.doc.htm"
+        },
+        {
+          "title": "Al Jazeera report",
+          "url": "https://www.aljazeera.com/news/2024/5/23/un-approves-resolution-to-commemorate-1995-srebrenica-genocide"
+        },
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1835368"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-05-909",
+      "record_type": "article",
+      "headline": "ICC Prosecutor Seeks Warrants Over Gaza War",
+      "summary": "Karim Khan applied in May 2024 for warrants against Israeli and Hamas leaders, leaving the decision to judges.",
+      "explanation": "ICC Prosecutor Karim Khan applied on 20 May 2024 for arrest warrants for Benjamin Netanyahu, Yoav Gallant, Yahya Sinwar, Mohammed Deif and Ismail Haniyeh. The applications alleged war crimes and crimes against humanity, with charges varying by suspect, but they were not issued warrants or findings of guilt; the Pre-Trial Chamber had to decide.\n\nThe distinction between a prosecutor's application and a judicial warrant is essential in international-law questions. The case also tested ICC jurisdiction and state cooperation during an ongoing war.",
+      "key_facts": [
+        "Applications filed 20 May 2024",
+        "Five leaders named",
+        "Pre-Trial Chamber decides on warrants",
+        "Application is not a finding of guilt"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "ICC Prosecutor Karim Khan applied on 20 May 2024 for arrest warrants for Benjamin Netanyahu, Yoav Gallant, Yahya Sinwar, Mohammed Deif and Ismail Haniyeh. The applications alleged war crimes and crimes against humanity, with charges varying by suspect, but they were not issued warrants or findings of guilt; the Pre-Trial Chamber had to decide."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The distinction between a prosecutor's application and a judicial warrant is essential in international-law questions. The case also tested ICC jurisdiction and state cooperation during an ongoing war."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Applications filed 20 May 2024 Five leaders named Pre-Trial Chamber decides on warrants Application is not a finding of guilt"
+        }
+      ],
+      "category": "international-organizations",
+      "subcategory": "International Criminal Court",
+      "topic": "ICC warrant applications May 2024",
+      "topic_slug": "icc-warrant-applications-may-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-05-20",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.rappler.com/world/global-affairs/icc-prosecutor-seeks-warrants-israel-netanyahu-gallant-hamas-leaders-may-2024/",
+      "source_links": [
+        {
+          "title": "Rappler report",
+          "url": "https://www.rappler.com/world/global-affairs/icc-prosecutor-seeks-warrants-israel-netanyahu-gallant-hamas-leaders-may-2024/"
+        },
+        {
+          "title": "Congressional Research Service brief",
+          "url": "https://www.congress.gov/crs_external_products/IN/PDF/IN12366/IN12366.1.pdf"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Karim Khan",
+        "Benjamin Netanyahu",
+        "Yahya Sinwar"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-05-910",
+      "record_type": "article",
+      "headline": "Three New Provincial Governors Approved Under Article 101",
+      "summary": "Punjab, Khyber Pakhtunkhwa and Balochistan received new governors in May 2024 while Sindh's governor stayed.",
+      "explanation": "President Asif Ali Zardari approved new governors for Punjab, Khyber Pakhtunkhwa and Balochistan on 4 May 2024 under Article 101(1) of the Constitution. Sardar Saleem Haider Khan became Punjab's reported 47th governor, Faisal Karim Kundi Khyber Pakhtunkhwa's 35th, and Jaffar Khan Mandokhail took oath in Balochistan on 6 May before Chief Justice Hashim Kakar. Sindh Governor Kamran Tessori remained in office.\n\nThe appointments reflected the post-election power-sharing arrangement between coalition partners. They are useful for questions linking constitutional appointment procedure with provincial politics.",
+      "key_facts": [
+        "Approved 4 May 2024 under Article 101(1)",
+        "Punjab: Sardar Saleem Haider Khan",
+        "KP: Faisal Karim Kundi",
+        "Balochistan: Jaffar Khan Mandokhail"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "President Asif Ali Zardari approved new governors for Punjab, Khyber Pakhtunkhwa and Balochistan on 4 May 2024 under Article 101(1) of the Constitution. Sardar Saleem Haider Khan became Punjab's reported 47th governor, Faisal Karim Kundi Khyber Pakhtunkhwa's 35th, and Jaffar Khan Mandokhail took oath in Balochistan on 6 May before Chief Justice Hashim Kakar. Sindh Governor Kamran Tessori remained in office."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The appointments reflected the post-election power-sharing arrangement between coalition partners. They are useful for questions linking constitutional appointment procedure with provincial politics."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Approved 4 May 2024 under Article 101(1) Punjab: Sardar Saleem Haider Khan KP: Faisal Karim Kundi Balochistan: Jaffar Khan Mandokhail"
+        }
+      ],
+      "category": "pakistan-current-affairs",
+      "subcategory": "Provincial governors",
+      "topic": "Pakistan governors May 2024",
+      "topic_slug": "pakistan-governors-may-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-05-04",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 5,
+      "year": 2024,
+      "source_url": "https://www.pakistantoday.com.pk/2024/05/04/president-zardari-thumbs-up-to-appointment-of-governors-of-punjab-balochistan-kp",
+      "source_links": [
+        {
+          "title": "Pakistan Today report",
+          "url": "https://www.pakistantoday.com.pk/2024/05/04/president-zardari-thumbs-up-to-appointment-of-governors-of-punjab-balochistan-kp"
+        },
+        {
+          "title": "The News report",
+          "url": "https://e.thenews.com.pk/detail?id=304251"
+        },
+        {
+          "title": "ARY News report",
+          "url": "https://arynews.tv/ppps-saleem-haider-takes-oath-as-punjab-governor"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Asif Ali Zardari",
+        "Sardar Saleem Haider Khan",
+        "Faisal Karim Kundi",
+        "Jaffar Khan Mandokhail"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://SUPARCO.gov.pk/major-programmes-satellite-programs/icube-qamar.html",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "science-technology",
-   "year": 2024,
-   "month": 5,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's nati",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 3 May 2024, Pakistan launched its first lunar mission when the ICUBE-Qamar nanosatellite lifted off aboard China's Chang'e-6 spacecraft on a Long March 5 rocket from Wenchang in Hainan province. The satellite was developed by the Institute of Space Technology in collaboration with Pakistan's national space agency SUPARCO and Shanghai Jiao Tong University, and it carried two optical cameras to photograph the lunar surface. It separated from the Chang'e-6 orbiter and entered lunar orbit on 8 May 2024, sending back its first images on 11 May. Chang'e-6 went on to become the first mission to collect samples from the far side of the Moon and return them to Earth. ICUBE-Qamar was Pakistan's first deep-space mission and a milestone for the country's space programme."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• ICUBE-Qamar launched on 3 May 2024 aboard China's Chang'e-6 mission on a Long March 5 rocket from Wenchang, China\n• Developed by the Institute of Space Technology with SUPARCO and Shanghai Jiao Tong University\n• Deployed in lunar orbit on 8 May 2024; first images transmitted on 11 May 2024\n• Carried two optical cameras to image the lunar surface\n• Pakistan's first lunar and deep-space mission"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "A favourite exam topic: first lunar mission, launch date, partner mission (Chang'e-6), developing institutions (IST, SUPARCO, SJTU) and the two cameras. Also note PAKSAT-MM1, launched later the same month."
-    }
-   ],
-   "topic": "Space"
-  },
-  {
-   "id": "ca-2024-05-904",
-   "record_type": "article",
-   "headline": "India signs 10-year deal to run Iran's Chabahar port",
-   "summary": "India took over operation of the Shahid Beheshti terminal at Iran's Chabahar port under a 10-year contract signed in Tehran on 13 May 2024, its first overseas port management venture.",
-   "explanation": "India Ports Global Limited signed a 10-year contract with Iran's Ports and Maritime Organisation on 13 May 2024 to operate the Shahid Beheshti terminal at Chabahar, on the Gulf of Oman near Pakistan's Gwadar. Indian shipping minister Sarbananda Sonowal witnessed the signing in Tehran. The package combined about $120 million of Indian investment with a $250 million credit line for related infrastructure.\n\nFor India, Chabahar is the gateway of the International North-South Transport Corridor and a route to Afghanistan and Central Asia that bypasses Pakistan, with which it has no transit trade. For Pakistan, the deal sharpened the strategic competition between Chabahar and the Chinese-backed Gwadar port barely 170 kilometres away. The United States warned that entities doing business with Iran risked sanctions, underlining the diplomatic tightrope New Delhi was walking.",
-   "key_facts": [
-    "Contract signed in Tehran on 13 May 2024 between India Ports Global Limited and Iran's Ports and Maritime Organisation",
-    "Ten-year operating term for the Shahid Beheshti terminal at Chabahar",
-    "Package of about $370 million: $120 million investment plus $250 million credit line",
-    "Gives India access to Afghanistan and Central Asia bypassing Pakistan",
-    "First time India took over management of an overseas port"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 13 May 2024 India signed a 10-year contract to operate the Shahid Beheshti terminal at Chabahar port in Iran, committing roughly $120 million in investment and a $250 million credit line. It was the first time India assumed management of a port abroad."
-    },
-    {
-     "heading": "Why it matters for Pakistan",
-     "body": "Chabahar sits close to Gwadar, the centrepiece of the China-Pakistan Economic Corridor. India's presence there is aimed at trade with Afghanistan and Central Asia without Pakistani transit, and examiners frequently pair the two ports as rival gateways on the Arabian Sea."
-    },
-    {
-     "heading": "Reactions",
-     "body": "Washington reminded companies of sanctions risks from dealing with Iran, while Tehran presented the deal as proof its ports could attract long-term foreign partners despite sanctions."
-    }
-   ],
-   "category": "agreements-and-treaties",
-   "subcategory": "Bilateral Agreements",
-   "topic": "India-Iran Chabahar port deal",
-   "topic_slug": "india-iran-chabahar-port-deal-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "High-yield for CSS/PMS international relations: Chabahar versus Gwadar, the $370 million package, the 10-year term and the bypass-Pakistan rationale are all directly examinable.",
-   "event_date": "2024-05-13",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 5,
-   "year": 2024,
-   "source_url": "https://www.arabnews.com/node/2509736/world",
-   "source_links": [
-    {
-     "title": "Arab News: India signs 10-year Chabahar deal",
-     "url": "https://www.arabnews.com/node/2509736/world"
-    },
-    {
-     "title": "Financial Express: India inks deal to operate Chabahar",
-     "url": "https://today.thefinancialexpress.com.bd/print/india-inks-10-yr-deal-to-operate-irans-chabahar-port-1715622356"
-    },
-    {
-     "title": "New Age: Chabahar contract",
-     "url": "https://www.newagebd.net/print/post/235130"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Terms reported consistently by Arab News, Financial Express and New Age."
-  },
-  {
-   "id": "ca-2024-05-901",
-   "headline": "Azad Kashmir Protests and the Rs23 Billion Subsidy Package",
-   "explanation": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs. The unrest turned deadly, with four people reported killed, including a police officer. The federal government responded by approving a subsidy package of Rs23 billion, after which flour and power prices were reduced and the protest movement was called off around 14 May.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Provinces",
-   "event_date": "2024-05-14",
-   "publication_date": "2024-05-14",
-   "key_facts": [
-    "Protesters demanded subsidised wheat flour and cheaper electricity",
-    "Four deaths were reported during the unrest, including one police officer",
-    "The federal government approved a Rs23 billion subsidy package",
-    "Protests were called off around 14 May 2024 after price reductions"
-   ],
-   "exam_relevance": "Useful for Pakistan current affairs and federal-provincial relations questions: remember the Joint Awami Action Committee, the two core demands and the Rs23 billion package.",
-   "source_links": [
-    {
-     "title": "Arab News report",
-     "url": "https://www.arabnews.com/node/2509841/pakistan"
-    },
-    {
-     "title": "Express Tribune report",
-     "url": "https://tribune.com.pk/story/2466472/protest-continues-as-three-more-killed?amp=1"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.arabnews.com/node/2509841/pakistan",
-   "review_date": "2026-12-12",
-   "updated_date": "2026-12-12",
-   "subject_slug": "current-affairs",
-   "topic_slug": "azad-kashmir-protests-2024",
-   "year": 2024,
-   "month": 5,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "In May 2024, protests led by the Joint Awami Action Committee spread across Azad Jammu and Kashmir over the price of wheat flour and electricity tariffs. The unrest turned deadly, with four people reported killed, including a police officer. The federal government responded by approving a subsidy package of Rs23 billion, after which flour and power prices were reduced and the protest movement was called off around 14 May."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Protesters demanded subsidised wheat flour and cheaper electricity\n• Four deaths were reported during the unrest, including one police officer\n• The federal government approved a Rs23 billion subsidy package\n• Protests were called off around 14 May 2024 after price reductions"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Useful for Pakistan current affairs and federal-provincial relations questions: remember the Joint Awami Action Committee, the two core demands and the Rs23 billion package."
-    }
-   ],
-   "topic": "Azad Kashmir protests 2024"
-  },
-  {
-   "id": "ca-2024-05-501",
-   "record_type": "article",
-   "headline": "Mob Violence Against Pakistani Students in Bishkek Forces Emergency Repatriation",
-   "summary": "On the night of 17 May 2024, mobs in Kyrgyzstan's capital Bishkek attacked hostels housing foreign students, including Pakistanis, injuring several and triggering emergency flights home. Islamabad protested to Bishkek, offered free travel to returning students and sent senior ministers to oversee their safety.",
-   "explanation": "The violence followed a 13 May brawl between Kyrgyz locals and foreign students whose videos spread online. Foreign Minister Ishaq Dar said four or five Pakistani students were injured and denied rumours of deaths, while hundreds of students rushed home in the first days. Pakistan summoned Kyrgyzstan's top diplomat in Islamabad to lodge a protest, and the government bore the travel costs of students who chose to return.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Late on 17 May 2024, hundreds of people targeted hostels of international students in Bishkek for more than six hours, leaving more than 30 people injured overall. The unrest had built since a fight on 13 May between local residents and a group of foreign students. Pakistan's embassy advised students to stay indoors, and by 18 May the Kyrgyz government said calm had returned and hostels were under police security."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Thousands of Pakistanis study medicine in Kyrgyzstan, so the attacks became a major diaspora-safety and consular issue for Islamabad. The episode tested Pakistan's crisis-response machinery, from protest notes and ministerial visits to special repatriation flights, and raised questions about the protection of foreign students in Central Asia."
-    }
-   ],
-   "key_facts": [
-    "Mob attacks on foreign-student hostels in Bishkek began late on 17 May 2024 and lasted over six hours",
-    "Foreign Minister Ishaq Dar confirmed four or five Pakistani students were injured and refuted reports of deaths",
-    "More than 300 Pakistani students rushed home in the first days after the violence",
-    "Pakistan summoned Kyrgyzstan's top diplomat in Islamabad and handed over a protest note",
-    "The federal government offered to bear travel expenses for stranded students returning to Pakistan"
-   ],
-   "exam_relevance": "A key Pakistan-diaspora and consular-affairs development of May 2024, relevant to foreign policy and Pakistan-and-the-world questions.",
-   "category": "foreign-policy",
-   "subcategory": "Diaspora",
-   "topic": "Bishkek violence against Pakistani students",
-   "event_date": "2024-05-17",
-   "publication_date": "2024-05-20",
-   "month": 5,
-   "year": 2024,
-   "source_url": "https://www.aljazeera.com/news/2024/5/20/panic-in-bishkek-why-were-pakistani-students-attacked-in-kyrgyzstan",
-   "source_links": [
-    {
-     "title": "Panic in Bishkek: Why were Pakistani students attacked in Kyrgyzstan?",
-     "url": "https://www.aljazeera.com/news/2024/5/20/panic-in-bishkek-why-were-pakistani-students-attacked-in-kyrgyzstan"
-    },
-    {
-     "title": "Plane carrying Pakistani students lands in Lahore after Bishkek mob violence",
-     "url": "https://www.geo.tv/amp/544678-govt-offers-free-travel-facility-for-pakistani-students-after-kyrgyzstans-bishkek-mob-attacks"
-    },
-    {
-     "title": "Outcry as Pakistani students face mob violence in Kyrgyzstan",
-     "url": "https://www.thenews.com.pk/print/1190600-outcry-as-pakistani-students-face-mob-violence-in-kyrgyzstan"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Ishaq Dar",
-    "Shehbaz Sharif"
-   ]
-  },
-  {
-   "id": "ca-2024-05-002",
-   "headline": "Iranian President Ebrahim Raisi Killed in Helicopter Crash",
-   "explanation": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz after inaugurating the Qiz Qalasi dam on the border with Azerbaijan earlier that day. Search teams located the wreckage on the morning of 20 May. Raisi, 63, had been president since August 2021 and was the second Iranian president to die in office, after Mohammad-Ali Rajai in 1981. First Vice-President Mohammad Mokhber became acting president under Article 131 of Iran's Constitution, and a presidential election was called to choose a successor.",
-   "category": "international-current-affairs",
-   "subcategory": "Deaths of Leaders",
-   "event_date": "2024-05-19",
-   "publication_date": "2024-05-20",
-   "key_facts": [
-    "President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian died in a helicopter crash on 19 May 2024",
-    "The crash site was in fog-covered mountains near Varzaqan, East Azerbaijan province",
-    "They were returning from inaugurating the Qiz Qalasi dam on the Azerbaijan border",
-    "First Vice-President Mohammad Mokhber became acting president under Article 131 of the Iranian Constitution",
-    "Raisi had been president since August 2021; he was the second Iranian president to die in office"
-   ],
-   "exam_relevance": "Major international event of 2024: date, place, who else died, the constitutional succession (Mokhber as acting president), and the fact that Raisi was the second Iranian president to die in office.",
-   "source_links": [
-    {
-     "title": "UN Secretary-General statement on Raisi's death",
-     "url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident"
-    },
-    {
-     "title": "Ebrahim Raisi (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/Ebrahim_Raisi"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://www.un.org/sg/en/content/sg/statement/2024-05-20/statement-attributable-the-spokesperson-for-the-secretary-general-the-death-of-president-raisi-of-the-islamic-republic-of-iran-helicopter-accident",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "international-affairs",
-   "year": 2024,
-   "month": 5,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz aft",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Iranian President Ebrahim Raisi died on 19 May 2024 when his helicopter crashed in fog-covered mountains near Varzaqan in East Azerbaijan province, in north-western Iran. Also killed were Foreign Minister Hossein Amir-Abdollahian and seven other people on board. The group was returning to Tabriz after inaugurating the Qiz Qalasi dam on the border with Azerbaijan earlier that day. Search teams located the wreckage on the morning of 20 May. Raisi, 63, had been president since August 2021 and was the second Iranian president to die in office, after Mohammad-Ali Rajai in 1981. First Vice-President Mohammad Mokhber became acting president under Article 131 of Iran's Constitution, and a presidential election was called to choose a successor."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• President Ebrahim Raisi and Foreign Minister Hossein Amir-Abdollahian died in a helicopter crash on 19 May 2024\n• The crash site was in fog-covered mountains near Varzaqan, East Azerbaijan province\n• They were returning from inaugurating the Qiz Qalasi dam on the Azerbaijan border\n• First Vice-President Mohammad Mokhber became acting president under Article 131 of the Iranian Constitution\n• Raisi had been president since August 2021; he was the second Iranian president to die in office"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Major international event of 2024: date, place, who else died, the constitutional succession (Mokhber as acting president), and the fact that Raisi was the second Iranian president to die in office."
-    }
-   ],
-   "topic": "Deaths of Leaders"
-  },
-  {
-   "id": "ca-2024-05-905",
-   "record_type": "article",
-   "headline": "Punjab passes defamation law amid journalist protests",
-   "summary": "The Punjab Assembly passed the Defamation Bill 2024 on 20 May 2024 by voice vote, creating special tribunals and fines of up to Rs3 million, while journalists and civil society denounced it as a black law.",
-   "explanation": "The Punjab Assembly passed the Defamation Bill 2024 on 20 May 2024 after a voice vote in which opposition amendments were rejected. Opposition members tore copies of the bill and journalists boycotted the proceedings, calling the measure a black law. The bill had been tabled by information minister Mujtaba Shujaur Rehman only days earlier, and more than 80 civil society organisations protested against it the following day.\n\nThe law set up special tribunals required to decide defamation cases within six months, empowered to grant a preliminary decree and impose fines of up to Rs3 million, and it expressly covered social media and YouTube content. The provincial government argued the law would curb fake news and protect reputations; media bodies warned its vague wording and heavy penalties would chill reporting and free expression, and vowed to challenge it in court.",
-   "key_facts": [
-    "Passed by the Punjab Assembly on 20 May 2024 by voice vote",
-    "Special tribunals to decide defamation cases within six months",
-    "Preliminary decree and fine of up to Rs3 million",
-    "Applies to social media and YouTube content as well as mainstream media",
-    "Journalists boycotted and over 80 civil society bodies protested"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 20 May 2024 the Punjab Assembly passed the Defamation Bill 2024 amid opposition protests and a journalists' boycott, rejecting all opposition amendments in a voice vote."
-    },
-    {
-     "heading": "Key provisions",
-     "body": "Special tribunals must decide cases within six months and can award a preliminary decree and fine of up to Rs3 million. The law extends defamation liability to social media platforms and video-sharing sites."
-    },
-    {
-     "heading": "The debate",
-     "body": "The government said the law targeted fake news and character assassination. Journalist unions and rights groups called it a black law that would muzzle dissent and promised a court challenge."
-    }
-   ],
-   "category": "pakistan-current-affairs",
-   "subcategory": "Provinces",
-   "topic": "Punjab Defamation Act 2024",
-   "topic_slug": "punjab-defamation-act-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Relevant to Pakistan affairs and media-law questions: passage date, tribunal deadline, Rs3 million fine and the free-expression debate.",
-   "event_date": "2024-05-20",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 5,
-   "year": 2024,
-   "source_url": "https://www.dawn.com/news/1834776/amid-protests-punjab-assembly-passes-defamation-law",
-   "source_links": [
-    {
-     "title": "Dawn: Punjab Assembly passes defamation law amid protests",
-     "url": "https://www.dawn.com/news/1834776/amid-protests-punjab-assembly-passes-defamation-law"
-    },
-    {
-     "title": "Geo News: Punjab govt bulldozes defamation bill",
-     "url": "https://www.geo.tv/latest/545037-punjab-govt-bulldozes-controversial-defamation-bill-2024"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Reported by Dawn and Geo News."
-  },
-  {
-   "id": "ca-2024-05-902",
-   "record_type": "article",
-   "headline": "EU Gives Final Approval to Landmark AI Act",
-   "explanation": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
-   "summary": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation. The law applies across the EU's 27 member states and was expected to influence regulation elsewhere, much as EU data-protection rules had done.",
-   "category": "science-and-technology",
-   "subcategory": "Information Technology",
-   "event_date": "2024-05-21",
-   "publication_date": "2024-05-21",
-   "month": 5,
-   "year": 2024,
-   "key_facts": [
-    "Final approval by the Council of the EU on 21 May 2024",
-    "European Parliament had approved the text on 13 March 2024",
-    "Risk-based approach: unacceptable-risk uses such as social scoring are banned",
-    "High-risk AI systems face strict transparency and oversight duties",
-    "A European AI Office oversees implementation"
-   ],
-   "exam_relevance": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office.",
-   "source_links": [
-    {
-     "title": "TechCrunch: EU Council gives final nod to AI Act",
-     "url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/"
-    }
-   ],
-   "source_url": "https://techcrunch.com/2024/05/21/eu-council-gives-final-nod-to-set-up-risk-based-regulations-for-ai/",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "eu-ai-act-2024",
-   "topic": "EU AI Act 2024",
-   "original_or_authorized": "original",
-   "source_note": "Checked against TechCrunch report quoting the EU Council decision.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 21 May 2024 the Council of the European Union gave final approval to the AI Act, completing the legislative process for what was described as the first comprehensive law of its kind in the world. The European Parliament had endorsed the text on 13 March 2024. The Act regulates artificial intelligence according to the risk each use poses: applications judged an unacceptable risk, such as social scoring of citizens, are banned, while high-risk systems face strict requirements on transparency, data quality and human oversight. A new European AI Office was created to oversee implementation."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Final approval by the Council of the EU on 21 May 2024\n• European Parliament had approved the text on 13 March 2024\n• Risk-based approach: unacceptable-risk uses such as social scoring are banned\n• High-risk AI systems face strict transparency and oversight duties\n• A European AI Office oversees implementation"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Key science-and-technology and international-regulation topic: remember the final approval date, the risk-based model, the social-scoring ban and the AI Office."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-05-502",
-   "record_type": "article",
-   "headline": "Cyclone Remal Batters Bangladesh and Eastern India After Bay of Bengal Landfall",
-   "summary": "Severe Cyclonic Storm Remal made landfall near Bangladesh's Mongla port and India's Sagar Islands on the evening of 26 May 2024, flooding cities, destroying homes and killing dozens across both countries. About 3.75 million people were affected in Bangladesh alone, where more than 800,000 people had moved to shelters.",
-   "explanation": "Remal was the first major cyclone of the 2024 North Indian Ocean season. It crossed the coast with winds up to about 135 kph, then moved slowly inland, causing floods and landslides as far as India's northeast. By 29 May, reported deaths had reached at least 65, including 17 in Bangladesh and 48 in India, with Mizoram among the worst-hit Indian states.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Remal formed over the northern Bay of Bengal, intensified into a severe cyclonic storm on 26 May and began landfall that evening near Mongla in Bangladesh and the adjoining Sagar Islands in West Bengal. Bangladesh evacuated over 800,000 people to around 9,500 shelters and India moved roughly 110,000 people. The storm then tracked inland over 27-28 May, bringing torrential rain, flooding and landslides."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Remal underlined the exposure of the low-lying Bengal delta and India's northeast to Bay of Bengal cyclones, where storm surge, river flooding and landslides compound each other. For exam purposes it is a major South Asian climate-disaster event of 2024, linking disaster preparedness, evacuation systems and climate vulnerability."
-    }
-   ],
-   "key_facts": [
-    "Remal made landfall on 26 May 2024 near Mongla, Bangladesh, and the Sagar Islands, India",
-    "Winds reached about 135 kph as the storm crossed the coast",
-    "About 3.75 million people were affected in Bangladesh, with tens of thousands of homes destroyed or damaged",
-    "More than 800,000 people were evacuated to shelters in Bangladesh",
-    "By 29 May at least 65 deaths were reported across Bangladesh and India"
-   ],
-   "exam_relevance": "A leading climate and natural-disasters event of May 2024 for South Asia-focused current affairs questions.",
-   "category": "climate-and-environment",
-   "subcategory": "Natural Disasters",
-   "topic": "Cyclone Remal, May 2024",
-   "event_date": "2024-05-26",
-   "publication_date": "2024-05-29",
-   "month": 5,
-   "year": 2024,
-   "source_url": "https://www.thehindu.com/news/international/deadly-bangladesh-cyclone-one-of-longest-seen/article68225430.ece",
-   "source_links": [
-    {
-     "title": "Cyclone Remal hits Bangladesh and India, leaving destruction and death",
-     "url": "https://www.thehindu.com/news/international/deadly-bangladesh-cyclone-one-of-longest-seen/article68225430.ece"
-    },
-    {
-     "title": "Tropical Cyclone Remal - May 2024",
-     "url": "https://reliefweb.int/disaster/tc-2024-000083-bgd"
-    },
-    {
-     "title": "Cyclone Remal toll in Bangladesh, India rises to 65",
-     "url": "https://en.prothomalo.com/amp/story/bangladesh/bangladesh-in-world-media/y2ibpt0rbw"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2024-05-903",
-   "record_type": "article",
-   "headline": "Biden Outlines Three-Phase Gaza Ceasefire Proposal",
-   "explanation": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
-   "summary": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal. The proposal later formed the basis of UN Security Council Resolution 2735, adopted on 10 June 2024.",
-   "category": "international-current-affairs",
-   "subcategory": "Middle East",
-   "event_date": "2024-05-31",
-   "publication_date": "2024-05-31",
-   "month": 5,
-   "year": 2024,
-   "key_facts": [
-    "Announced by President Joe Biden on 31 May 2024",
-    "Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day",
-    "Phase two: permanent end to hostilities and full Israeli withdrawal",
-    "Phase three: reconstruction of Gaza",
-    "Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
-   ],
-   "exam_relevance": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735.",
-   "source_links": [
-    {
-     "title": "US Congressional Research Service report on the Israel-Hamas war",
-     "url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf"
-    },
-    {
-     "title": "New Indian Express: Biden details three-phase hostage deal",
-     "url": "https://www.newindianexpress.com/world/2024/May/31/biden-details-a-3-phase-hostage-deal-aimed-at-winding-down-the-israel-hamas-war"
-    }
-   ],
-   "source_url": "https://www.congress.gov/crs_external_products/R/PDF/R47828/R47828.26.pdf",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "biden-gaza-ceasefire-proposal-2024",
-   "topic": "Biden Gaza ceasefire proposal 2024",
-   "original_or_authorized": "original",
-   "source_note": "US Congressional Research Service report, cross-checked with news coverage.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 31 May 2024 US President Joe Biden publicly outlined a three-phase Israeli proposal aimed at ending the war in Gaza and freeing hostages held by Hamas. The first phase envisaged a six-week ceasefire, exchanges of hostages and Palestinian prisoners, an Israeli withdrawal from populated areas of Gaza and a surge of humanitarian aid to about 600 trucks a day. The second phase envisaged a permanent end to hostilities and a full Israeli withdrawal, and the third a major reconstruction plan for Gaza. Biden urged both sides to accept the deal."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Announced by President Joe Biden on 31 May 2024\n• Phase one: six-week ceasefire, hostage-prisoner exchanges, aid surge to about 600 trucks a day\n• Phase two: permanent end to hostilities and full Israeli withdrawal\n• Phase three: reconstruction of Gaza\n• Later endorsed by UN Security Council Resolution 2735 on 10 June 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Central Middle East current-affairs topic for 2024: know the date, the three phases and the link to Resolution 2735."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-05-906",
-   "record_type": "article",
-   "headline": "Georgia Overrides Presidential Veto to Adopt Foreign Influence Law",
-   "explanation": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials.",
-   "summary": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials.",
-   "category": "international-current-affairs",
-   "subcategory": "Georgia foreign influence law",
-   "event_date": "2024-05-28",
-   "publication_date": "2026-12-16",
-   "month": 5,
-   "year": 2024,
-   "key_facts": [
-    "Parliament overrode the veto 84-4 on 28 May 2024",
-    "Law covers groups receiving over 20 percent foreign funding",
-    "President Zourabichvili had vetoed the bill on 18 May",
-    "Weeks of protests preceded the vote"
-   ],
-   "exam_relevance": "A key test case on foreign-agent laws, EU enlargement and democratic backsliding in the Caucasus.",
-   "source_links": [
-    {
-     "title": "Al Jazeera report",
-     "url": "https://www.aljazeera.com/news/2024/5/28/georgian-parliament-overrides-presidential-veto-of-foreign-agent-bill"
-    }
-   ],
-   "source_url": "https://www.aljazeera.com/news/2024/5/28/georgian-parliament-overrides-presidential-veto-of-foreign-agent-bill",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "subject_slug": "current-affairs",
-   "topic_slug": "georgia-overrides-presidential-veto-to-adopt-foreign-influen",
-   "topic": "Georgia foreign influence law",
-   "original_or_authorized": "original",
-   "source_note": "Original summary written from cited sources found by web search.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 28 May 2024 Georgia's parliament voted 84-4 to override President Salome Zourabichvili's veto and adopt the law on transparency of foreign influence. The measure requires media and non-profit organisations receiving more than 20 percent of their funding from abroad to register as pursuing the interests of a foreign power. Critics, who call it a Russian-style law, say it threatens media freedom and Georgia's European Union ambitions, while the ruling Georgian Dream party presents it as a transparency measure. The vote followed weeks of mass protests in Tbilisi and warnings from the United States and European officials."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "A key test case on foreign-agent laws, EU enlargement and democratic backsliding in the Caucasus."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-05-907",
-   "record_type": "article",
-   "headline": "Spain, Ireland and Norway Formally Recognise Palestinian State",
-   "explanation": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war.",
-   "summary": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war.",
-   "category": "foreign-policy",
-   "subcategory": "Palestinian state recognition",
-   "event_date": "2024-05-28",
-   "publication_date": "2026-12-16",
-   "month": 5,
-   "year": 2024,
-   "key_facts": [
-    "Recognition took effect on 28 May 2024",
-    "Spain backed pre-1967 borders unless changed by agreement",
-    "Ireland planned a full embassy in Ramallah",
-    "Israel condemned the coordinated move"
-   ],
-   "exam_relevance": "Important for questions on Palestinian statehood, the two-state solution and European foreign policy during the Gaza war.",
-   "source_links": [
-    {
-     "title": "Gulf News report",
-     "url": "https://gulfnews.com/world/europe/spain-ireland-and-norway-formally-recognise-palestinian-state-1.102845403"
-    }
-   ],
-   "source_url": "https://gulfnews.com/world/europe/spain-ireland-and-norway-formally-recognise-palestinian-state-1.102845403",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "subject_slug": "current-affairs",
-   "topic_slug": "spain-ireland-and-norway-formally-recognise-palestinian-stat",
-   "topic": "Palestinian state recognition",
-   "original_or_authorized": "original",
-   "source_note": "Original summary written from cited sources found by web search.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Spain, Ireland and Norway formally recognised a Palestinian state on 28 May 2024, putting into effect a coordinated announcement made the previous week. Spain said it recognised a unified Palestinian state comprising Gaza and the West Bank under the Palestinian National Authority, with East Jerusalem as its capital, and would not accept border changes from the pre-1967 lines unless both parties agreed. Ireland moved to open an embassy in Ramallah, and Norway upgraded its West Bank office. Israel condemned the step, while the three governments said recognition aimed to keep a two-state solution alive during the Gaza war."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Important for questions on Palestinian statehood, the two-state solution and European foreign policy during the Gaza war."
-    }
-   ]
-  }
- ]
+  ]
 }

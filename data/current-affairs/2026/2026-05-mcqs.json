@@ -1476,6 +1476,184 @@
    "original_or_authorized": "original",
    "personalities": [],
    "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-mcq-2026-05-938",
+   "record_type": "mcq",
+   "question": "Which film won the Un Certain Regard Prize at Cannes 2026?",
+   "options": [
+    "Everytime",
+    "Elephants in the Fog",
+    "Fjord",
+    "Minotaur"
+   ],
+   "answer_index": 0,
+   "explanation": "Sandra Wollner’s Everytime won the Un Certain Regard Prize; Elephants in the Fog took that section’s Jury Prize.",
+   "category": "awards-and-honours",
+   "topic": "Cannes 2026",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-23",
+   "publication_date": "2026-05-23",
+   "source_url": "https://thefilmstage.com/cristian-mungius-fjord-wins-palme-dor-see-full-list-of-cannes-2026-winners/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-939",
+   "record_type": "mcq",
+   "question": "How was Bulgaria’s winning 516 points at Eurovision 2026 split?",
+   "options": [
+    "204 jury and 312 televote",
+    "312 jury and 204 televote",
+    "258 jury and 258 televote",
+    "180 jury and 336 televote"
+   ],
+   "answer_index": 0,
+   "explanation": "Bangaranga earned 204 jury points and 312 televote points for a total of 516.",
+   "category": "awards-and-honours",
+   "topic": "Eurovision 2026",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-16",
+   "publication_date": "2026-05-16",
+   "source_url": "https://www.arabnews.com/entertainment/bulgarias-bangaranga-wins-eurovision-with-israel-second-2643873",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-940",
+   "record_type": "mcq",
+   "question": "Who began a second term as Assam chief minister in May 2026?",
+   "options": [
+    "Sarbananda Sonowal",
+    "Himanta Biswa Sarma",
+    "Gaurav Gogoi",
+    "Pema Khandu"
+   ],
+   "answer_index": 1,
+   "explanation": "Himanta Biswa Sarma was sworn in for a second term as Assam chief minister on 12 May 2026.",
+   "category": "world-politics",
+   "topic": "India state elections",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-12",
+   "publication_date": "2026-05-12",
+   "source_url": "https://www.moneylife.in/article/3-cms-out-new-power-centres-rise-bjp-sweeps-bengal-retains-assam-congress-finds-solace-in-kerala/80377.html",
+   "verification_status": "L3_NEEDS_REVIEW",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Himanta Biswa Sarma"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-941",
+   "record_type": "mcq",
+   "question": "Who was player of the match in Bangladesh’s Sylhet Test win over Pakistan in May 2026?",
+   "options": [
+    "Mushfiqur Rahim",
+    "Litton Das",
+    "Taijul Islam",
+    "Mohammad Rizwan"
+   ],
+   "answer_index": 1,
+   "explanation": "Litton Das scored 126 and 69 in the match and was named player of the match.",
+   "category": "sports-current-affairs",
+   "topic": "Bangladesh-Pakistan Tests",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-20",
+   "publication_date": "2026-05-20",
+   "source_url": "https://www.cricinfo.com/series/24326/report/1532487/bangladesh-vs-pakistan-2nd-test-24326",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Litton Das"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-942",
+   "record_type": "mcq",
+   "question": "Whose Pakistan ODI-debut bowling record did Arafat Minhas break in May 2026?",
+   "options": [
+    "Zakir Khan",
+    "Waqar Younis",
+    "Shoaib Akhtar",
+    "Abdul Qadir"
+   ],
+   "answer_index": 0,
+   "explanation": "Minhas’ 5 for 32 bettered Zakir Khan’s 4 for 19 against New Zealand in 1984 as Pakistan’s best ODI-debut figures.",
+   "category": "sports-current-affairs",
+   "topic": "Arafat Minhas debut",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-30",
+   "publication_date": "2026-05-30",
+   "source_url": "https://www.cricinfo.com/series/24379/report/1535645/pakistan-vs-australia-1st-odi-24379",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Arafat Minhas",
+    "Zakir Khan"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-943",
+   "record_type": "mcq",
+   "question": "Investor demand for Pakistan’s first Panda bond exceeded how much?",
+   "options": [
+    "RMB3.5 billion",
+    "RMB5.2 billion",
+    "RMB8.8 billion",
+    "RMB12 billion"
+   ],
+   "answer_index": 2,
+   "explanation": "Orders topped RMB8.8 billion for the RMB1.75 billion issue, an oversubscription of more than five times.",
+   "category": "pakistan-economy",
+   "topic": "Panda bond",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-14",
+   "publication_date": "2026-05-14",
+   "source_url": "https://www.dawn.com/news/2000383",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-mcq-2026-05-944",
+   "record_type": "mcq",
+   "question": "Who scored the two goals in normal time in the 2026 Champions League final?",
+   "options": [
+    "Kai Havertz and Ousmane Dembele",
+    "Bukayo Saka and Khvicha Kvaratskhelia",
+    "Viktor Gyokeres and Desire Doue",
+    "Declan Rice and Achraf Hakimi"
+   ],
+   "answer_index": 0,
+   "explanation": "Havertz put Arsenal ahead after six minutes and Dembele equalised from the penalty spot before PSG won the shoot-out 4-3.",
+   "category": "sports-current-affairs",
+   "topic": "Champions League final",
+   "month": 5,
+   "year": 2026,
+   "event_date": "2026-05-30",
+   "publication_date": "2026-05-30",
+   "source_url": "https://www.jamaicaobserver.com/2026/05/30/psg-edge-arsenal-penalties-retain-champions-league-title/",
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Kai Havertz",
+    "Ousmane Dembele"
+   ],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
   }
  ]
 }

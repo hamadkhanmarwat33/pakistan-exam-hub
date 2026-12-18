@@ -22,7 +22,11 @@
     "Politics and Security",
     "Constitution and Provinces",
     "Defence",
-    "Social Indicators"
+    "Social Indicators",
+    "Federal cabinet",
+    "Senate",
+    "Provincial governors",
+    "Legislation"
    ]
   },
   {
@@ -52,7 +56,11 @@
     "Ukraine",
     "Syria",
     "Gaza war",
-    "Africa"
+    "Africa",
+    "Demographics",
+    "Russian politics",
+    "Sri Lanka dissolves parliament",
+    "United States immigration policy"
    ]
   },
   {
@@ -70,7 +78,8 @@
     "Ukraine war",
     "Maritime security",
     "Arctic security",
-    "Sanctions"
+    "Sanctions",
+    "Middle East conflict"
    ]
   },
   {
@@ -97,7 +106,16 @@
     "Economic Survey",
     "External Sector",
     "Pakistan reserves 26-month high",
-    "IT exports"
+    "IT exports",
+    "FBR exceeds FY24 target",
+    "Pakistan inflation single digit",
+    "Pakistan current account surplus September",
+    "SBP 250 bps cut November",
+    "Cryptocurrency regulation",
+    "Development finance",
+    "Corporate sector",
+    "Energy infrastructure",
+    "Energy sector"
    ]
   },
   {
@@ -139,7 +157,13 @@
     "Defence Agreements",
     "United Nations",
     "Palestinian state recognition",
-    "Pakistan diplomacy"
+    "Pakistan diplomacy",
+    "Pakistan-Iran relations",
+    "Pakistan-Canada relations",
+    "Pakistan-Germany relations",
+    "Pakistan-China relations",
+    "Pakistan-Bangladesh relations",
+    "Pakistan-EU trade relations"
    ]
   },
   {
@@ -161,7 +185,12 @@
     "Mediation",
     "International Criminal Court",
     "WHO",
-    "Cartography"
+    "Cartography",
+    "Human development",
+    "UN General Assembly",
+    "ICC arrest warrants Gaza",
+    "Regional organisations",
+    "Shanghai Cooperation Organisation"
    ]
   },
   {
@@ -177,7 +206,8 @@
     "Defence",
     "Church of England",
     "D-8 Organization",
-    "Religious freedom"
+    "Religious freedom",
+    "Thailand youngest prime minister"
    ]
   },
   {
@@ -196,7 +226,9 @@
     "Photojournalism",
     "Music awards",
     "Film awards",
-    "Laureus Awards"
+    "Laureus Awards",
+    "Religious freedom",
+    "Film festivals"
    ]
   },
   {
@@ -211,7 +243,8 @@
     "COP and Climate Summits",
     "Multilateral Summits",
     "Artificial intelligence",
-    "Regional cooperation"
+    "Regional cooperation",
+    "BRICS Kazan partner category"
    ]
   },
   {
@@ -233,7 +266,11 @@
     "Supercomputing",
     "Infrastructure",
     "Spaceflight",
-    "Chang'e-6 lunar mission"
+    "Chang'e-6 lunar mission",
+    "Quantum computing",
+    "Artificial intelligence",
+    "Higher education",
+    "Space exploration"
    ]
   },
   {
@@ -251,7 +288,16 @@
     "Football - World Cup",
     "Kabaddi",
     "Tennis",
-    "Cricket - T20 World Cup"
+    "Cricket - T20 World Cup",
+    "Sri Lanka maiden Women Asia Cup",
+    "India chess double gold",
+    "Pakistan spin win Multan",
+    "Pakistan ODI triumph Australia",
+    "FIFA World Cup hosts 2030 2034",
+    "Pakistan whitewash South Africa",
+    "Snooker",
+    "Cricket records",
+    "Test cricket"
    ]
   },
   {
@@ -269,7 +315,10 @@
     "Floods and climate",
     "Climate summits",
     "Oceans",
-    "Biodiversity"
+    "Biodiversity",
+    "Hurricane Beryl earliest Category 5",
+    "Natural disasters",
+    "Energy transition"
    ]
   },
   {
@@ -309,7 +358,9 @@
    "subcategories": [
     "Elections",
     "Conflicts",
-    "Diplomacy"
+    "Diplomacy",
+    "South Asia",
+    "European elections"
    ]
   },
   {

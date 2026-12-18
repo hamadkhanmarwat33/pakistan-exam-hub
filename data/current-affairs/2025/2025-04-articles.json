@@ -512,6 +512,104 @@
     }
    ],
    "topic": "Blue Origin NS-31"
+  },
+  {
+   "id": "ca-2025-04-507",
+   "headline": "Iberian blackout blacks out Spain and Portugal",
+   "explanation": "At 12:33 on 28 April 2025 a total blackout hit continental Spain and Portugal, briefly disrupting southwest France. Investigation pointed to oscillations, voltage-control gaps, rapid generator disconnections and cascading failures.\n\nIt exposed how coupled renewable-heavy grids can fail together.\n\nFor exams, note 28 April, 12:33, Spain and Portugal, cascade.",
+   "category": "important-events",
+   "subcategory": "International Events",
+   "event_date": "2025-04-28",
+   "publication_date": "2026-12-18",
+   "key_facts": [
+    "Began 12:33 CEST, 28 April 2025.",
+    "Spain and Portugal lost power entirely.",
+    "Southwest France briefly disrupted.",
+    "Oscillations and disconnections drove cascade."
+   ],
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "source_links": [
+    {
+     "title": "Iberian Peninsula blackout source",
+     "url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "source_url": "https://www.entsoe.eu/publications/blackout/28-april-2025-iberian-blackout/",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "month": 4,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "iberian-blackout-blacks-out-spain-and-portugal",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "Original summary based on the cited sources.",
+   "summary": "At 12:33 on 28 April 2025 a total blackout hit continental Spain and Portugal, briefly disrupting southwest France. Investigation pointed to oscillations, voltage-control gaps, rapid generator disconnections and cascading failures.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "At 12:33 on 28 April 2025 a total blackout hit continental Spain and Portugal, briefly disrupting southwest France. Investigation pointed to oscillations, voltage-control gaps, rapid generator disconnections and cascading failures.\n\nIt exposed how coupled renewable-heavy grids can fail together."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Began 12:33 CEST, 28 April 2025.\n• Spain and Portugal lost power entirely.\n• Southwest France briefly disrupted.\n• Oscillations and disconnections drove cascade."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "For exams, note 28 April, 12:33, Spain and Portugal, cascade."
+    }
+   ],
+   "topic": "Iberian Peninsula blackout"
+  },
+  {
+   "id": "ca-2025-04-508",
+   "headline": "Magnitude 6.2 earthquake shakes Istanbul",
+   "explanation": "A magnitude 6.2 quake struck the Sea of Marmara off Silivri at 12:49 p.m. on 23 April 2025, shaking Istanbul. Over 100 aftershocks followed, strongest 5.9, with hundreds treated for panic injuries and no buildings collapsed.\n\nIt renewed anxiety about readiness for a larger Marmara quake.\n\nFor exams, remember 6.2, Sea of Marmara, 23 April, 5.9 aftershock.",
+   "category": "climate-and-environment",
+   "subcategory": "Natural Disasters",
+   "event_date": "2025-04-23",
+   "publication_date": "2026-12-18",
+   "key_facts": [
+    "Struck 23 April 2025, 12:49 p.m.",
+    "Magnitude 6.2, Sea of Marmara.",
+    "Strongest aftershock 5.9.",
+    "No collapses; panic injuries mainly."
+   ],
+   "exam_relevance": "Relevant for CSS, PMS and other competitive examinations covering 2025 current affairs.",
+   "source_links": [
+    {
+     "title": "Istanbul earthquake April 2025 source",
+     "url": "https://www.aljazeera.com/news/2025/4/23/powerful-6-2-magnitude-earthquake-shakes-turkiyes-istanbul"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "source_url": "https://www.aljazeera.com/news/2025/4/23/powerful-6-2-magnitude-earthquake-shakes-turkiyes-istanbul",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "month": 4,
+   "year": 2025,
+   "subject_slug": "current-affairs",
+   "topic_slug": "magnitude-6-2-earthquake-shakes-istanbul",
+   "record_type": "article",
+   "original_or_authorized": "original",
+   "source_note": "Original summary based on the cited sources.",
+   "summary": "A magnitude 6.2 quake struck the Sea of Marmara off Silivri at 12:49 p.m. on 23 April 2025, shaking Istanbul. Over 100 aftershocks followed, strongest 5.9, with hundreds treated for panic injuries and no buildings collapsed.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A magnitude 6.2 quake struck the Sea of Marmara off Silivri at 12:49 p.m. on 23 April 2025, shaking Istanbul. Over 100 aftershocks followed, strongest 5.9, with hundreds treated for panic injuries and no buildings collapsed.\n\nIt renewed anxiety about readiness for a larger Marmara quake."
+    },
+    {
+     "heading": "Key facts",
+     "body": "• Struck 23 April 2025, 12:49 p.m.\n• Magnitude 6.2, Sea of Marmara.\n• Strongest aftershock 5.9.\n• No collapses; panic injuries mainly."
+    },
+    {
+     "heading": "Why it matters for exams",
+     "body": "For exams, remember 6.2, Sea of Marmara, 23 April, 5.9 aftershock."
+    }
+   ],
+   "topic": "Istanbul earthquake April 2025"
   }
  ]
 }

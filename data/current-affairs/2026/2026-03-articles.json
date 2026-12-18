@@ -1,557 +1,733 @@
 {
-  "schema_version": 1,
-  "record_type": "article",
-  "year": 2026,
-  "month": 3,
-  "items": [
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 3,
+ "items": [
+  {
+   "id": "ca-2026-03-503",
+   "record_type": "article",
+   "headline": "Pakistan qualify for Hockey World Cup after eight years",
+   "summary": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions.",
+   "explanation": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions.\n\nSemi-final: Pakistan beat Japan 4-3 Venue: Ismailia, Egypt World Cup hosts: Belgium and the Netherlands Pakistan returned after eight years.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Semi-final: Pakistan beat Japan 4-3",
+    "Venue: Ismailia, Egypt",
+    "World Cup hosts: Belgium and the Netherlands",
+    "Pakistan returned after eight years"
+   ],
+   "sections": [
     {
-      "id": "ca-2026-03-503",
-      "record_type": "article",
-      "headline": "Pakistan qualify for Hockey World Cup after eight years",
-      "summary": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions.",
-      "explanation": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions.\n\nSemi-final: Pakistan beat Japan 4-3 Venue: Ismailia, Egypt World Cup hosts: Belgium and the Netherlands Pakistan returned after eight years.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Semi-final: Pakistan beat Japan 4-3",
-        "Venue: Ismailia, Egypt",
-        "World Cup hosts: Belgium and the Netherlands",
-        "Pakistan returned after eight years"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions."
-        },
-        {
-          "heading": "Key facts",
-          "body": "Semi-final: Pakistan beat Japan 4-3 Venue: Ismailia, Egypt World Cup hosts: Belgium and the Netherlands Pakistan returned after eight years"
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-        }
-      ],
-      "category": "sports-current-affairs",
-      "subcategory": "Hockey",
-      "topic": "Pakistan hockey World Cup qualification",
-      "topic_slug": "pakistan-hockey-world-cup-qualification",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-03-06",
-      "publication_date": "2026-12-14",
-      "updated_date": "2026-12-14",
-      "review_date": "2026-12-14",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://ipc.gov.pk/NewsDetail/OWMyNGJhYTItZWE4My00NmRhLThlOTItN2Q4OWYyZWY5ZjZi",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://ipc.gov.pk/NewsDetail/OWMyNGJhYTItZWE4My00NmRhLThlOTItN2Q4OWYyZWY5ZjZi"
-        }
-      ],
-      "verification_status": "L1_OFFICIAL",
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original summary based on the cited source."
+     "heading": "What happened",
+     "body": "Pakistan's men's hockey team beat Japan 4-3 in the World Cup qualifier semi-final in Ismailia, Egypt, in March 2026 to secure a place at the 2026 FIH Hockey World Cup. Qualification ended an eight-year wait for the four-time world champions."
     },
     {
-      "id": "ca-2026-03-004",
-      "record_type": "article",
-      "headline": "Fuel shock pushes Pakistan to four-day week and school closures",
-      "explanation": "A record Rs55 per litre fuel hike on 7 March 2026 was followed by sweeping austerity: a four-day workweek, half of staff at home and schools shut for two weeks.",
-      "summary": "A record Rs55 per litre fuel hike on 7 March 2026 was followed by sweeping austerity: a four-day workweek, half of staff at home and schools shut for two weeks.",
-      "category": "pakistan-economy",
-      "subcategory": "Energy",
-      "event_date": "2026-03-09",
-      "publication_date": "2026-03-09",
-      "month": 3,
-      "year": 2026,
-      "key_facts": [
-        "Petrol rose to Rs321.17 and diesel to Rs335.86 per litre on 7 March, the largest single hike on record",
-        "Fuel prices moved from fortnightly to weekly reviews",
-        "Offices opened four days a week with 50 percent work from home, banks and essential services exempt",
-        "Schools closed for two weeks from 16 March; universities shifted online",
-        "Cabinet members gave up two months' salaries and lawmakers took a 25 percent cut"
-      ],
-      "exam_relevance": "Energy security, austerity policy and the domestic impact of the Hormuz crisis are recurring exam themes.",
-      "source_links": [
-        {
-          "title": "Arab News austerity report",
-          "url": "https://www.arabnews.com/node/2635833/amp"
-        },
-        {
-          "title": "Al Jazeera austerity report",
-          "url": "https://www.aljazeera.com/amp/news/2026/3/10/pakistan-orders-sweeping-austerity-measures-as-iran-war-triggers-oil-crisis"
-        }
-      ],
-      "source_url": "https://www.arabnews.com/node/2635833/amp",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "pakistan-fuel-austerity-march-2026",
-      "topic": "pakistan-fuel-austerity-march-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "As the Iran war disrupted Gulf shipping and oil jumped above $100 a barrel, Pakistan raised petrol and diesel by Rs55 a litre on 7 March 2026. Two days later Prime Minister Shehbaz Sharif announced emergency conservation measures in a televised address: a four-day workweek, half of public and private staff working from home, a 50 percent cut in official vehicle fuel for two months, and a two-week school closure with universities moving online."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "Officials warned the monthly oil import bill could surge and said existing stocks covered about 28 days. The measures aimed to cut fuel consumption quickly while shielding the public from further price shocks, at the cost of disrupted education and office routines during Ramadan and Eid."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Key figures: Rs55 hike, petrol Rs321.17, diesel Rs335.86, weekly price reviews, four-day week, schools closed 16-31 March, 50 percent official fuel cut. Link the episode to the Strait of Hormuz closure and Qatar LNG force majeure."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [
-        "Shehbaz Sharif"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Written in own words from the linked source(s)."
+     "heading": "Key facts",
+     "body": "Semi-final: Pakistan beat Japan 4-3 Venue: Ismailia, Egypt World Cup hosts: Belgium and the Netherlands Pakistan returned after eight years"
     },
     {
-      "id": "ca-2026-03-001",
-      "record_type": "article",
-      "headline": "Pakistan sells 5G spectrum for $507 million as Jazz, Ufone and Zong share 480 MHz",
-      "explanation": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
-      "summary": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
-      "category": "science-and-technology",
-      "subcategory": "Telecom - 5G",
-      "event_date": "2026-03-10",
-      "publication_date": "2026-03-10",
-      "month": 3,
-      "year": 2026,
-      "key_facts": [
-        "Auction held 10 March 2026; assignment stage concluded 12 March 2026",
-        "480 MHz sold of 597.2 MHz offered, across the 700, 1800, 2100, 2300, 2600 and 3500 MHz bands",
-        "Total raised $509.6 million (about Rs142.6 billion); $507 million at the end of bidding",
-        "Jazz 190 MHz ($239.38m), Ufone 180 MHz ($156.75m), Zong 110 MHz ($113.47m)",
-        "Commercial 5G launched 19 March 2026 by Jazz and Zong",
-        "First spectrum auction in 12 years, since the 3G/4G auction"
-      ],
-      "exam_relevance": "A first for Pakistan's telecom sector: auction date, amounts, band shares and launch date.",
-      "source_links": [
-        {
-          "title": "PTA official announcement, 12 March 2026",
-          "url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14"
-        }
-      ],
-      "source_url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "5g-spectrum-auction-2026",
-      "topic": "5g-spectrum-auction-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Three operators - Jazz, Zong and Ufone - bid in a two-stage clock auction run by the PTA. The 2600 MHz band drew the fiercest contest and sold out completely, with Jazz taking 70 MHz and its rivals 60 MHz each. In the 3500 MHz band, the global standard for 5G, Ufone dominated with 120 MHz against 50 MHz each for Jazz and Zong. The 1800 and 2100 MHz bands found no buyers."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The sale had been held up for years while the Ufone-Telenor merger was settled, so its completion cleared the way for commercial 5G. The government set the rollout expectation at five major cities within five to six months, and the proceeds - payable after a one-year period under the terms reported - added a large one-off receipt to the exchequer."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Remember 10 March 2026, 480 MHz, $507-509.6 million, and the split 190-180-110 for Jazz, Ufone and Zong."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": ""
-    },
-    {
-      "id": "ca-2026-03-501",
-      "record_type": "article",
-      "headline": "Nepal's RSP wins landslide as Balendra Shah heads for premiership",
-      "summary": "Balendra Shah's Rastriya Swatantra Party won 182 of 275 lower-house seats in Nepal's March 2026 election. The result, confirmed on 12 March, left established parties far behind and put the former Kathmandu mayor on course to become prime minister.",
-      "explanation": "The election was Nepal's first since youth-led protests toppled the previous government in 2025. Voters backed a party founded only in 2022 over the Nepali Congress and the Marxist party of former prime minister K. P. Sharma Oli.",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "The 5 March vote elected a 275-member House of Representatives, with 165 seats chosen directly and 110 by proportional representation. The RSP won 125 direct seats and 57 proportional seats. Shah defeated Oli in Jhapa-5 by 49,614 votes."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The scale of the win showed a strong public rejection of established parties after the 2025 uprising. With a clear majority, the RSP could form a government without coalition partners, though it fell two seats short of a two-thirds majority."
-        }
-      ],
-      "key_facts": [
-        "RSP won 182 of 275 seats",
-        "125 seats were won directly and 57 through proportional representation",
-        "Nepali Congress finished second with 38 seats",
-        "Turnout was about 60 percent"
-      ],
-      "exam_relevance": "Useful for South Asia politics questions on Nepal's 2026 election and Balendra Shah's rise.",
-      "category": "international-current-affairs",
-      "subcategory": "South Asia",
-      "topic": "Nepal election 2026",
-      "event_date": "2026-03-12",
-      "publication_date": "2026-03-12",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory",
-      "source_links": [
-        {
-          "title": "Al Jazeera on Nepal landslide",
-          "url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory"
-        },
-        {
-          "title": "The Hindu on RSP majority",
-          "url": "https://www.thehindu.com/news/international/nepals-rsp-party-of-balendra-shah-wins-majority-election-commission/article70736058.ece"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "subject_slug": "current-affairs",
-      "original_or_authorized": "original",
-      "source_note": "Researched via web search; facts checked against the linked sources.",
-      "personalities": [
-        "Balendra Shah",
-        "K. P. Sharma Oli"
-      ]
-    },
-    {
-      "id": "ca-2026-03-504",
-      "record_type": "article",
-      "headline": "Frederiksen resigns after Danish election leaves no majority",
-      "summary": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority.",
-      "explanation": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority.\n\nSocial Democrats: 38 seats, worst since 1903 Left bloc 84 seats; right bloc 77 seats Majority threshold: 90 of 179 seats Moderates held 14 kingmaker seats.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Social Democrats: 38 seats, worst since 1903",
-        "Left bloc 84 seats; right bloc 77 seats",
-        "Majority threshold: 90 of 179 seats",
-        "Moderates held 14 kingmaker seats"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority."
-        },
-        {
-          "heading": "Key facts",
-          "body": "Social Democrats: 38 seats, worst since 1903 Left bloc 84 seats; right bloc 77 seats Majority threshold: 90 of 179 seats Moderates held 14 kingmaker seats"
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-        }
-      ],
-      "category": "international-current-affairs",
-      "subcategory": "Global Politics",
-      "topic": "Denmark general election 2026",
-      "topic_slug": "denmark-general-election-2026",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-03-25",
-      "publication_date": "2026-12-14",
-      "updated_date": "2026-12-14",
-      "review_date": "2026-12-14",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://www.aljazeera.com/news/2026/3/25/denmarks-pm-resigns-after-failing-to-secure-majority-in-general-election",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://www.aljazeera.com/news/2026/3/25/denmarks-pm-resigns-after-failing-to-secure-majority-in-general-election"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original summary based on the cited source."
-    },
-    {
-      "id": "ca-2026-03-003",
-      "record_type": "article",
-      "headline": "Pakistan brokers messages as US sends 15-point Iran peace plan via Islamabad",
-      "explanation": "In late March 2026 Pakistan emerged as the channel between Washington and Tehran, passing a 15-point US peace framework to Iran and offering to host talks.",
-      "summary": "In late March 2026 Pakistan emerged as the channel between Washington and Tehran, passing a 15-point US peace framework to Iran and offering to host talks.",
-      "category": "foreign-policy",
-      "subcategory": "Pakistan Foreign Policy",
-      "event_date": "2026-03-26",
-      "publication_date": "2026-03-26",
-      "month": 3,
-      "year": 2026,
-      "key_facts": [
-        "US envoy Steve Witkoff confirmed on 26 March that a 15-point action list was circulated through Pakistan as mediator",
-        "The plan reportedly covered Iran's nuclear and missile programmes, Hormuz shipping and sanctions relief",
-        "Prime Minister Shehbaz Sharif offered to host conclusive talks if both sides agreed",
-        "Ishaq Dar confirmed Pakistan was acting as intermediary"
-      ],
-      "exam_relevance": "Pakistan's mediator role in the 2026 Iran war is a high-value topic for foreign policy and current affairs papers.",
-      "source_links": [
-        {
-          "title": "Witkoff confirms 15-point plan via Pakistan",
-          "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260327-pdo02.htm"
-        },
-        {
-          "title": "Plan details via Pakistan",
-          "url": "https://www.moneycontrol.com/world/pakistan-hands-over-trump-s-15-point-ceasefire-proposal-to-iran-all-eyes-on-tehran-article-13870283.html"
-        }
-      ],
-      "source_url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260327-pdo02.htm",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "pakistan-mediates-iran-peace-plan",
-      "topic": "pakistan-mediates-iran-peace-plan",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "After the 28 February US-Israeli strikes on Iran and the closure of the Strait of Hormuz, Pakistan positioned itself as a go-between. Reports on 24-25 March said Washington had sent Tehran a 15-point plan through Pakistani intermediaries, touching on sanctions relief, civilian nuclear cooperation, rollback of Iran's nuclear programme, IAEA monitoring, missile limits and shipping access through Hormuz. On 26 March, US envoy Steve Witkoff publicly confirmed the plan had been circulated through the Pakistani government acting as mediator."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "Pakistan balanced ties with Washington, Tehran, Beijing and Gulf capitals at once. Days later, on 31 March, Ishaq Dar and Wang Yi unveiled a joint five-point initiative in Beijing, and Dar also hosted Saudi, Egyptian and Turkish counterparts in Islamabad. The diplomacy set up the April ceasefire track."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Remember the sequence: 15-point plan via Pakistan (24-26 March), quad foreign ministers in Islamabad (29-30 March), Pakistan-China five-point initiative (31 March). Key names: Steve Witkoff, Ishaq Dar, Asim Munir as a reported interlocutor."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [
-        "Steve Witkoff",
-        "Ishaq Dar",
-        "Shehbaz Sharif"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Written in own words from the linked source(s)."
-    },
-    {
-      "id": "ca-2026-03-002",
-      "record_type": "article",
-      "headline": "Pakistan and the IMF reach staff-level agreement on the third EFF review, unlocking about $1.2 billion",
-      "explanation": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
-      "summary": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
-      "category": "pakistan-economy",
-      "subcategory": "IMF Programme",
-      "event_date": "2026-03-27",
-      "publication_date": "2026-03-27",
-      "month": 3,
-      "year": 2026,
-      "key_facts": [
-        "Staff-level agreement reached 27 March 2026, announced 28 March 2026",
-        "Third review of the 37-month EFF; second review of the 28-month RSF",
-        "IMF mission led by Iva Petrova; talks 25 February to 2 March 2026",
-        "About $1.0 billion (SDR 760m) under the EFF and about $210 million (SDR 154m) under the RSF on Board approval",
-        "Total disbursements under both arrangements to reach about $4.5 billion",
-        "Budget outline agreed, including an FBR target of about Rs15.08 trillion for FY2026-27"
-      ],
-      "exam_relevance": "The bridge between the February mission and the May Board approval; know the date and the two amounts.",
-      "source_links": [
-        {
-          "title": "IMF press release No. 26/095, 28 March 2026",
-          "url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf"
-        }
-      ],
-      "source_url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf",
-      "verification_status": "L1_OFFICIAL",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "imf-staff-level-agreement-2026",
-      "topic": "imf-staff-level-agreement-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "The mission that had arrived on 25 February finished its work in early March and kept talking virtually until the agreement was struck on 27 March. IMF staff said Pakistan's economic programme was entrenching macroeconomic stability and rebuilding market confidence, while noting that the deal still needed Executive Board approval."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The agreement kept the $7 billion programme on track and, unusually, also locked in the shape of the next federal budget before it was presented in June. The final budget later set the FBR target slightly higher, at Rs15.264 trillion, so the March figure is the negotiation-stage number."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Date 27 March 2026; amounts $1.0 billion plus $210 million; total disbursements about $4.5 billion; mission chief Iva Petrova."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": ""
-    },
-    {
-      "id": "ca-2026-03-502",
-      "record_type": "article",
-      "headline": "Pakistan hosts four foreign ministers and offers Islamabad for US-Iran talks",
-      "summary": "Pakistan, Saudi Arabia, Turkiye and Egypt held their second quadrilateral foreign ministers' meeting in Islamabad on 29 March 2026. Ishaq Dar said both Iran and the United States had expressed confidence in Pakistan facilitating talks.",
-      "explanation": "The meeting came as the US-Israel war on Iran disrupted Gulf energy routes and pushed Pakistan into an active mediation role. The four ministers backed de-escalation and structured negotiations.",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Saudi foreign minister Prince Faisal bin Farhan, Turkiye's Hakan Fidan and Egypt's Badr Abdelatty joined Dar in Islamabad, following a first meeting in Riyadh on 19 March. Dar briefed them on prospects for US-Iran talks in Islamabad and said Pakistan would be honoured to host them."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The format showed Pakistan coordinating with key Muslim-majority states while keeping channels open to Washington and Tehran. It set the stage for Islamabad's later role as venue for US-Iran engagement."
-        }
-      ],
-      "key_facts": [
-        "Second quadrilateral meeting held in Islamabad on 29 March 2026",
-        "First meeting was in Riyadh on 19 March 2026",
-        "Ministers backed dialogue and de-escalation",
-        "Pakistan offered to host US-Iran talks"
-      ],
-      "exam_relevance": "Important for Pakistan foreign policy and Middle East mediation questions.",
-      "category": "foreign-policy",
-      "subcategory": "Pakistan Foreign Policy",
-      "topic": "Islamabad quadrilateral meeting",
-      "event_date": "2026-03-29",
-      "publication_date": "2026-03-29",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers",
-      "source_links": [
-        {
-          "title": "Pakistan Foreign Office statement",
-          "url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers"
-        },
-        {
-          "title": "We News on Islamabad talks",
-          "url": "https://wenewsenglish.com/pakistan-to-host-talks-on-iran-war-with-saudi-arabia-turkiye-and-egypt/"
-        }
-      ],
-      "verification_status": "L1_OFFICIAL",
-      "subject_slug": "current-affairs",
-      "original_or_authorized": "original",
-      "source_note": "Researched via web search; facts checked against the linked sources.",
-      "personalities": [
-        "Ishaq Dar",
-        "Faisal bin Farhan Al Saud",
-        "Hakan Fidan",
-        "Badr Abdelatty"
-      ]
-    },
-    {
-      "id": "ca-2026-03-505",
-      "record_type": "article",
-      "headline": "India defend T20 crown with record total as Samson and Bumrah star",
-      "summary": "India beat New Zealand by 96 runs in Ahmedabad on 8 March 2026 to retain the T20 World Cup, posting 255 for 5, the highest total in a final. Sanju Samson's 89 was a final record and earned him player of the tournament, while Jasprit Bumrah's 4 for 15 took player of the match.",
-      "explanation": "India beat New Zealand by 96 runs in Ahmedabad on 8 March 2026 to retain the T20 World Cup, posting 255 for 5, the highest total in a final. Sanju Samson's 89 was a final record and earned him player of the tournament, while Jasprit Bumrah's 4 for 15 took player of the match.\n\nFinal 8 March 2026, Ahmedabad India 255 for 5, highest total in a T20 World Cup final New Zealand 159; India won by 96 runs Sanju Samson 89 off 46; player of the tournament with 321 runs Jasprit Bumrah 4 for 15; player of the match\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Final 8 March 2026, Ahmedabad",
-        "India 255 for 5, highest total in a T20 World Cup final",
-        "New Zealand 159; India won by 96 runs",
-        "Sanju Samson 89 off 46; player of the tournament with 321 runs",
-        "Jasprit Bumrah 4 for 15; player of the match"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "India's batters produced a record final total of 255 for 5, and New Zealand folded for 159 in reply. The 96-run margin sealed a record third T20 world title."
-        },
-        {
-          "heading": "The stars",
-          "body": "Samson finished the tournament with 321 runs at 80.25, and Bumrah's four wickets broke the chase before it could build momentum."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "India became the first side to defend the T20 World Cup, underlining their depth in the shortest format ahead of the 2026 ODI cycle."
-        }
-      ],
-      "category": "sports-current-affairs",
-      "subcategory": "Cricket - T20 World Cup",
-      "topic": "India defend T20 World Cup",
-      "topic_slug": "india-defend-t20-world-cup",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-03-08",
-      "publication_date": "2026-12-16",
-      "updated_date": "2026-12-16",
-      "review_date": "2026-12-16",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://www.olympics.com/en/news/t20-world-cup-2026-india-vs-new-zealand-final-match-report",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://www.olympics.com/en/news/t20-world-cup-2026-india-vs-new-zealand-final-match-report"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "original_or_authorized": "original",
-      "personalities": [
-        "Sanju Samson",
-        "Jasprit Bumrah"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original record based on the cited source and corroborating reports of the same development."
-    },
-    {
-      "id": "ca-2026-03-506",
-      "record_type": "article",
-      "headline": "Rapper-turned-mayor Balendra Shah sworn in as Nepal's youngest prime minister",
-      "summary": "Balendra Shah, the 35-year-old former Kathmandu mayor, was sworn in as Nepal's prime minister on 27 March 2026 after his Rastriya Swatantra Party won 182 of 275 seats. The first Madhesi to lead the country, he named economist Swarnim Wagle finance minister in a lean 15-member cabinet.",
-      "explanation": "Balendra Shah, the 35-year-old former Kathmandu mayor, was sworn in as Nepal's prime minister on 27 March 2026 after his Rastriya Swatantra Party won 182 of 275 seats. The first Madhesi to lead the country, he named economist Swarnim Wagle finance minister in a lean 15-member cabinet.\n\nSworn in 27 March 2026 by President Ramchandra Paudel Aged 35; youngest Nepali prime minister in decades First Madhesi prime minister of Nepal RSP won 182 of 275 seats on 5 March 2026 Swarnim Wagle finance minister; 14 other ministers\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Sworn in 27 March 2026 by President Ramchandra Paudel",
-        "Aged 35; youngest Nepali prime minister in decades",
-        "First Madhesi prime minister of Nepal",
-        "RSP won 182 of 275 seats on 5 March 2026",
-        "Swarnim Wagle finance minister; 14 other ministers"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "President Ramchandra Paudel administered the oath at Sheetal Niwas, three weeks after Shah defeated former premier K. P. Sharma Oli in Jhapa-5 in the 5 March election."
-        },
-        {
-          "heading": "The cabinet",
-          "body": "Fourteen ministers joined Shah, including Swarnim Wagle at finance, Sudan Gurung at home and Shishir Khanal at foreign affairs, keeping a pledge of a small government."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The landslide, powered by the 2025 Gen Z anti-corruption protests, reset Nepal's politics; the Nepali Congress fell to 38 seats and the UML to 25."
-        }
-      ],
-      "category": "international-current-affairs",
-      "subcategory": "South Asia",
-      "topic": "Balendra Shah becomes Nepal PM",
-      "topic_slug": "balendra-shah-becomes-nepal-pm",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-03-27",
-      "publication_date": "2026-12-16",
-      "updated_date": "2026-12-16",
-      "review_date": "2026-12-16",
-      "month": 3,
-      "year": 2026,
-      "source_url": "https://kathmandupost.com/politics/2026/03/28/balendra-shah-becomes-40th-prime-minister-of-nepal",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://kathmandupost.com/politics/2026/03/28/balendra-shah-becomes-40th-prime-minister-of-nepal"
-        },
-        {
-          "title": "Source",
-          "url": "https://www.reuters.com/world/china/ex-rapper-shah-sworn-nepal-prime-minister-after-sweeping-election-win-2026-03-27/"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "original_or_authorized": "original",
-      "personalities": [
-        "Balendra Shah",
-        "Swarnim Wagle"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original record based on the cited source and corroborating reports of the same development."
+     "heading": "Why it matters",
+     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
     }
-  ]
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Hockey",
+   "topic": "Pakistan hockey World Cup qualification",
+   "topic_slug": "pakistan-hockey-world-cup-qualification",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-03-06",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://ipc.gov.pk/NewsDetail/OWMyNGJhYTItZWE4My00NmRhLThlOTItN2Q4OWYyZWY5ZjZi",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://ipc.gov.pk/NewsDetail/OWMyNGJhYTItZWE4My00NmRhLThlOTItN2Q4OWYyZWY5ZjZi"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "id": "ca-2026-03-004",
+   "record_type": "article",
+   "headline": "Fuel shock pushes Pakistan to four-day week and school closures",
+   "explanation": "A record Rs55 per litre fuel hike on 7 March 2026 was followed by sweeping austerity: a four-day workweek, half of staff at home and schools shut for two weeks.",
+   "summary": "A record Rs55 per litre fuel hike on 7 March 2026 was followed by sweeping austerity: a four-day workweek, half of staff at home and schools shut for two weeks.",
+   "category": "pakistan-economy",
+   "subcategory": "Energy",
+   "event_date": "2026-03-09",
+   "publication_date": "2026-03-09",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "Petrol rose to Rs321.17 and diesel to Rs335.86 per litre on 7 March, the largest single hike on record",
+    "Fuel prices moved from fortnightly to weekly reviews",
+    "Offices opened four days a week with 50 percent work from home, banks and essential services exempt",
+    "Schools closed for two weeks from 16 March; universities shifted online",
+    "Cabinet members gave up two months' salaries and lawmakers took a 25 percent cut"
+   ],
+   "exam_relevance": "Energy security, austerity policy and the domestic impact of the Hormuz crisis are recurring exam themes.",
+   "source_links": [
+    {
+     "title": "Arab News austerity report",
+     "url": "https://www.arabnews.com/node/2635833/amp"
+    },
+    {
+     "title": "Al Jazeera austerity report",
+     "url": "https://www.aljazeera.com/amp/news/2026/3/10/pakistan-orders-sweeping-austerity-measures-as-iran-war-triggers-oil-crisis"
+    }
+   ],
+   "source_url": "https://www.arabnews.com/node/2635833/amp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-fuel-austerity-march-2026",
+   "topic": "pakistan-fuel-austerity-march-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "As the Iran war disrupted Gulf shipping and oil jumped above $100 a barrel, Pakistan raised petrol and diesel by Rs55 a litre on 7 March 2026. Two days later Prime Minister Shehbaz Sharif announced emergency conservation measures in a televised address: a four-day workweek, half of public and private staff working from home, a 50 percent cut in official vehicle fuel for two months, and a two-week school closure with universities moving online."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Officials warned the monthly oil import bill could surge and said existing stocks covered about 28 days. The measures aimed to cut fuel consumption quickly while shielding the public from further price shocks, at the cost of disrupted education and office routines during Ramadan and Eid."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Key figures: Rs55 hike, petrol Rs321.17, diesel Rs335.86, weekly price reviews, four-day week, schools closed 16-31 March, 50 percent official fuel cut. Link the episode to the Strait of Hormuz closure and Qatar LNG force majeure."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Shehbaz Sharif"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-03-001",
+   "record_type": "article",
+   "headline": "Pakistan sells 5G spectrum for $507 million as Jazz, Ufone and Zong share 480 MHz",
+   "explanation": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
+   "summary": "On 10 March 2026 the Pakistan Telecommunication Authority completed the country's long-delayed 5G spectrum auction, selling 480 MHz of the 597.2 MHz on offer for about $507 million in the bidding round, rising to $509.6 million (about Rs142.6 billion) once the assignment stage finished on 12 March. Jazz took the largest share at 190 MHz, Ufone took 180 MHz and Zong took 110 MHz. Jazz and Zong switched on commercial 5G service on 19 March 2026. It was the first spectrum auction in Pakistan in 12 years, since the 3G/4G sale.",
+   "category": "science-and-technology",
+   "subcategory": "Telecom - 5G",
+   "event_date": "2026-03-10",
+   "publication_date": "2026-03-10",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "Auction held 10 March 2026; assignment stage concluded 12 March 2026",
+    "480 MHz sold of 597.2 MHz offered, across the 700, 1800, 2100, 2300, 2600 and 3500 MHz bands",
+    "Total raised $509.6 million (about Rs142.6 billion); $507 million at the end of bidding",
+    "Jazz 190 MHz ($239.38m), Ufone 180 MHz ($156.75m), Zong 110 MHz ($113.47m)",
+    "Commercial 5G launched 19 March 2026 by Jazz and Zong",
+    "First spectrum auction in 12 years, since the 3G/4G auction"
+   ],
+   "exam_relevance": "A first for Pakistan's telecom sector: auction date, amounts, band shares and launch date.",
+   "source_links": [
+    {
+     "title": "PTA official announcement, 12 March 2026",
+     "url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14"
+    }
+   ],
+   "source_url": "https://www.pta.gov.pk/index.php/category/pta-successfully-concludes-assignment-stage-of-ngms---5g-spectrum-auction-484088107-2026-03-14",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "5g-spectrum-auction-2026",
+   "topic": "5g-spectrum-auction-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Three operators - Jazz, Zong and Ufone - bid in a two-stage clock auction run by the PTA. The 2600 MHz band drew the fiercest contest and sold out completely, with Jazz taking 70 MHz and its rivals 60 MHz each. In the 3500 MHz band, the global standard for 5G, Ufone dominated with 120 MHz against 50 MHz each for Jazz and Zong. The 1800 and 2100 MHz bands found no buyers."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The sale had been held up for years while the Ufone-Telenor merger was settled, so its completion cleared the way for commercial 5G. The government set the rollout expectation at five major cities within five to six months, and the proceeds - payable after a one-year period under the terms reported - added a large one-off receipt to the exchequer."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember 10 March 2026, 480 MHz, $507-509.6 million, and the split 190-180-110 for Jazz, Ufone and Zong."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-03-501",
+   "record_type": "article",
+   "headline": "Nepal's RSP wins landslide as Balendra Shah heads for premiership",
+   "summary": "Balendra Shah's Rastriya Swatantra Party won 182 of 275 lower-house seats in Nepal's March 2026 election. The result, confirmed on 12 March, left established parties far behind and put the former Kathmandu mayor on course to become prime minister.",
+   "explanation": "The election was Nepal's first since youth-led protests toppled the previous government in 2025. Voters backed a party founded only in 2022 over the Nepali Congress and the Marxist party of former prime minister K. P. Sharma Oli.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 5 March vote elected a 275-member House of Representatives, with 165 seats chosen directly and 110 by proportional representation. The RSP won 125 direct seats and 57 proportional seats. Shah defeated Oli in Jhapa-5 by 49,614 votes."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The scale of the win showed a strong public rejection of established parties after the 2025 uprising. With a clear majority, the RSP could form a government without coalition partners, though it fell two seats short of a two-thirds majority."
+    }
+   ],
+   "key_facts": [
+    "RSP won 182 of 275 seats",
+    "125 seats were won directly and 57 through proportional representation",
+    "Nepali Congress finished second with 38 seats",
+    "Turnout was about 60 percent"
+   ],
+   "exam_relevance": "Useful for South Asia politics questions on Nepal's 2026 election and Balendra Shah's rise.",
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "topic": "Nepal election 2026",
+   "event_date": "2026-03-12",
+   "publication_date": "2026-03-12",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory",
+   "source_links": [
+    {
+     "title": "Al Jazeera on Nepal landslide",
+     "url": "https://www.aljazeera.com/news/2026/3/12/ex-rapper-balendra-shah-sweeps-to-power-in-nepal-landslide-election-victory"
+    },
+    {
+     "title": "The Hindu on RSP majority",
+     "url": "https://www.thehindu.com/news/international/nepals-rsp-party-of-balendra-shah-wins-majority-election-commission/article70736058.ece"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Balendra Shah",
+    "K. P. Sharma Oli"
+   ]
+  },
+  {
+   "id": "ca-2026-03-504",
+   "record_type": "article",
+   "headline": "Frederiksen resigns after Danish election leaves no majority",
+   "summary": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority.",
+   "explanation": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority.\n\nSocial Democrats: 38 seats, worst since 1903 Left bloc 84 seats; right bloc 77 seats Majority threshold: 90 of 179 seats Moderates held 14 kingmaker seats.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Social Democrats: 38 seats, worst since 1903",
+    "Left bloc 84 seats; right bloc 77 seats",
+    "Majority threshold: 90 of 179 seats",
+    "Moderates held 14 kingmaker seats"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Danish Prime Minister Mette Frederiksen handed in her coalition government's resignation on 25 March 2026 after the Social Democrats' worst election since 1903. Her party won 38 of 179 seats, and neither bloc secured the 90 seats needed for a majority."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Social Democrats: 38 seats, worst since 1903 Left bloc 84 seats; right bloc 77 seats Majority threshold: 90 of 179 seats Moderates held 14 kingmaker seats"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "Denmark general election 2026",
+   "topic_slug": "denmark-general-election-2026",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-03-25",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/news/2026/3/25/denmarks-pm-resigns-after-failing-to-secure-majority-in-general-election",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.aljazeera.com/news/2026/3/25/denmarks-pm-resigns-after-failing-to-secure-majority-in-general-election"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "id": "ca-2026-03-003",
+   "record_type": "article",
+   "headline": "Pakistan brokers messages as US sends 15-point Iran peace plan via Islamabad",
+   "explanation": "In late March 2026 Pakistan emerged as the channel between Washington and Tehran, passing a 15-point US peace framework to Iran and offering to host talks.",
+   "summary": "In late March 2026 Pakistan emerged as the channel between Washington and Tehran, passing a 15-point US peace framework to Iran and offering to host talks.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan Foreign Policy",
+   "event_date": "2026-03-26",
+   "publication_date": "2026-03-26",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "US envoy Steve Witkoff confirmed on 26 March that a 15-point action list was circulated through Pakistan as mediator",
+    "The plan reportedly covered Iran's nuclear and missile programmes, Hormuz shipping and sanctions relief",
+    "Prime Minister Shehbaz Sharif offered to host conclusive talks if both sides agreed",
+    "Ishaq Dar confirmed Pakistan was acting as intermediary"
+   ],
+   "exam_relevance": "Pakistan's mediator role in the 2026 Iran war is a high-value topic for foreign policy and current affairs papers.",
+   "source_links": [
+    {
+     "title": "Witkoff confirms 15-point plan via Pakistan",
+     "url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260327-pdo02.htm"
+    },
+    {
+     "title": "Plan details via Pakistan",
+     "url": "https://www.moneycontrol.com/world/pakistan-hands-over-trump-s-15-point-ceasefire-proposal-to-iran-all-eyes-on-tehran-article-13870283.html"
+    }
+   ],
+   "source_url": "https://www.globalsecurity.org/wmd/library/news/iran/2026/03/iran-260327-pdo02.htm",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-mediates-iran-peace-plan",
+   "topic": "pakistan-mediates-iran-peace-plan",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "After the 28 February US-Israeli strikes on Iran and the closure of the Strait of Hormuz, Pakistan positioned itself as a go-between. Reports on 24-25 March said Washington had sent Tehran a 15-point plan through Pakistani intermediaries, touching on sanctions relief, civilian nuclear cooperation, rollback of Iran's nuclear programme, IAEA monitoring, missile limits and shipping access through Hormuz. On 26 March, US envoy Steve Witkoff publicly confirmed the plan had been circulated through the Pakistani government acting as mediator."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Pakistan balanced ties with Washington, Tehran, Beijing and Gulf capitals at once. Days later, on 31 March, Ishaq Dar and Wang Yi unveiled a joint five-point initiative in Beijing, and Dar also hosted Saudi, Egyptian and Turkish counterparts in Islamabad. The diplomacy set up the April ceasefire track."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember the sequence: 15-point plan via Pakistan (24-26 March), quad foreign ministers in Islamabad (29-30 March), Pakistan-China five-point initiative (31 March). Key names: Steve Witkoff, Ishaq Dar, Asim Munir as a reported interlocutor."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Steve Witkoff",
+    "Ishaq Dar",
+    "Shehbaz Sharif"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-03-002",
+   "record_type": "article",
+   "headline": "Pakistan and the IMF reach staff-level agreement on the third EFF review, unlocking about $1.2 billion",
+   "explanation": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
+   "summary": "On 27 March 2026 IMF staff and the Pakistani authorities reached a staff-level agreement on the third review of the 37-month Extended Fund Facility and the second review of the 28-month Resilience and Sustainability Facility, after talks in Karachi and Islamabad from 25 February to 2 March and further virtual discussions. Once the IMF Executive Board approved it, Pakistan would gain access to about $1.0 billion (SDR 760 million) under the EFF and about $210 million (SDR 154 million) under the RSF, taking total disbursements under the two arrangements to about $4.5 billion. The agreement also set out the broad outline of the 2026-27 budget, including a Federal Board of Revenue tax target of about Rs15.08 trillion.",
+   "category": "pakistan-economy",
+   "subcategory": "IMF Programme",
+   "event_date": "2026-03-27",
+   "publication_date": "2026-03-27",
+   "month": 3,
+   "year": 2026,
+   "key_facts": [
+    "Staff-level agreement reached 27 March 2026, announced 28 March 2026",
+    "Third review of the 37-month EFF; second review of the 28-month RSF",
+    "IMF mission led by Iva Petrova; talks 25 February to 2 March 2026",
+    "About $1.0 billion (SDR 760m) under the EFF and about $210 million (SDR 154m) under the RSF on Board approval",
+    "Total disbursements under both arrangements to reach about $4.5 billion",
+    "Budget outline agreed, including an FBR target of about Rs15.08 trillion for FY2026-27"
+   ],
+   "exam_relevance": "The bridge between the February mission and the May Board approval; know the date and the two amounts.",
+   "source_links": [
+    {
+     "title": "IMF press release No. 26/095, 28 March 2026",
+     "url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf"
+    }
+   ],
+   "source_url": "https://www.imf.org/en/news/articles/2026/03/27/pr-26095-pakistan-imf-reaches-agreement-3rd-rev-37mo-ext-arrang-eff-2nd-rev-28mo-arrang-rsf",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "imf-staff-level-agreement-2026",
+   "topic": "imf-staff-level-agreement-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The mission that had arrived on 25 February finished its work in early March and kept talking virtually until the agreement was struck on 27 March. IMF staff said Pakistan's economic programme was entrenching macroeconomic stability and rebuilding market confidence, while noting that the deal still needed Executive Board approval."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The agreement kept the $7 billion programme on track and, unusually, also locked in the shape of the next federal budget before it was presented in June. The final budget later set the FBR target slightly higher, at Rs15.264 trillion, so the March figure is the negotiation-stage number."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Date 27 March 2026; amounts $1.0 billion plus $210 million; total disbursements about $4.5 billion; mission chief Iva Petrova."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-03-502",
+   "record_type": "article",
+   "headline": "Pakistan hosts four foreign ministers and offers Islamabad for US-Iran talks",
+   "summary": "Pakistan, Saudi Arabia, Turkiye and Egypt held their second quadrilateral foreign ministers' meeting in Islamabad on 29 March 2026. Ishaq Dar said both Iran and the United States had expressed confidence in Pakistan facilitating talks.",
+   "explanation": "The meeting came as the US-Israel war on Iran disrupted Gulf energy routes and pushed Pakistan into an active mediation role. The four ministers backed de-escalation and structured negotiations.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Saudi foreign minister Prince Faisal bin Farhan, Turkiye's Hakan Fidan and Egypt's Badr Abdelatty joined Dar in Islamabad, following a first meeting in Riyadh on 19 March. Dar briefed them on prospects for US-Iran talks in Islamabad and said Pakistan would be honoured to host them."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The format showed Pakistan coordinating with key Muslim-majority states while keeping channels open to Washington and Tehran. It set the stage for Islamabad's later role as venue for US-Iran engagement."
+    }
+   ],
+   "key_facts": [
+    "Second quadrilateral meeting held in Islamabad on 29 March 2026",
+    "First meeting was in Riyadh on 19 March 2026",
+    "Ministers backed dialogue and de-escalation",
+    "Pakistan offered to host US-Iran talks"
+   ],
+   "exam_relevance": "Important for Pakistan foreign policy and Middle East mediation questions.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan Foreign Policy",
+   "topic": "Islamabad quadrilateral meeting",
+   "event_date": "2026-03-29",
+   "publication_date": "2026-03-29",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers",
+   "source_links": [
+    {
+     "title": "Pakistan Foreign Office statement",
+     "url": "https://mofa.gov.pk/press-releases/statement-by-the-deputy-prime-minister-foreign-minister-senator-mohammad-ishaq-dar-at-the-conclusion-of-2nd-meeting-of-four-foreign-ministers"
+    },
+    {
+     "title": "We News on Islamabad talks",
+     "url": "https://wenewsenglish.com/pakistan-to-host-talks-on-iran-war-with-saudi-arabia-turkiye-and-egypt/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Ishaq Dar",
+    "Faisal bin Farhan Al Saud",
+    "Hakan Fidan",
+    "Badr Abdelatty"
+   ]
+  },
+  {
+   "id": "ca-2026-03-505",
+   "record_type": "article",
+   "headline": "India defend T20 crown with record total as Samson and Bumrah star",
+   "summary": "India beat New Zealand by 96 runs in Ahmedabad on 8 March 2026 to retain the T20 World Cup, posting 255 for 5, the highest total in a final. Sanju Samson's 89 was a final record and earned him player of the tournament, while Jasprit Bumrah's 4 for 15 took player of the match.",
+   "explanation": "India beat New Zealand by 96 runs in Ahmedabad on 8 March 2026 to retain the T20 World Cup, posting 255 for 5, the highest total in a final. Sanju Samson's 89 was a final record and earned him player of the tournament, while Jasprit Bumrah's 4 for 15 took player of the match.\n\nFinal 8 March 2026, Ahmedabad India 255 for 5, highest total in a T20 World Cup final New Zealand 159; India won by 96 runs Sanju Samson 89 off 46; player of the tournament with 321 runs Jasprit Bumrah 4 for 15; player of the match\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Final 8 March 2026, Ahmedabad",
+    "India 255 for 5, highest total in a T20 World Cup final",
+    "New Zealand 159; India won by 96 runs",
+    "Sanju Samson 89 off 46; player of the tournament with 321 runs",
+    "Jasprit Bumrah 4 for 15; player of the match"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "India's batters produced a record final total of 255 for 5, and New Zealand folded for 159 in reply. The 96-run margin sealed a record third T20 world title."
+    },
+    {
+     "heading": "The stars",
+     "body": "Samson finished the tournament with 321 runs at 80.25, and Bumrah's four wickets broke the chase before it could build momentum."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "India became the first side to defend the T20 World Cup, underlining their depth in the shortest format ahead of the 2026 ODI cycle."
+    }
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Cricket - T20 World Cup",
+   "topic": "India defend T20 World Cup",
+   "topic_slug": "india-defend-t20-world-cup",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-03-08",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.olympics.com/en/news/t20-world-cup-2026-india-vs-new-zealand-final-match-report",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.olympics.com/en/news/t20-world-cup-2026-india-vs-new-zealand-final-match-report"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Sanju Samson",
+    "Jasprit Bumrah"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-2026-03-506",
+   "record_type": "article",
+   "headline": "Rapper-turned-mayor Balendra Shah sworn in as Nepal's youngest prime minister",
+   "summary": "Balendra Shah, the 35-year-old former Kathmandu mayor, was sworn in as Nepal's prime minister on 27 March 2026 after his Rastriya Swatantra Party won 182 of 275 seats. The first Madhesi to lead the country, he named economist Swarnim Wagle finance minister in a lean 15-member cabinet.",
+   "explanation": "Balendra Shah, the 35-year-old former Kathmandu mayor, was sworn in as Nepal's prime minister on 27 March 2026 after his Rastriya Swatantra Party won 182 of 275 seats. The first Madhesi to lead the country, he named economist Swarnim Wagle finance minister in a lean 15-member cabinet.\n\nSworn in 27 March 2026 by President Ramchandra Paudel Aged 35; youngest Nepali prime minister in decades First Madhesi prime minister of Nepal RSP won 182 of 275 seats on 5 March 2026 Swarnim Wagle finance minister; 14 other ministers\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Sworn in 27 March 2026 by President Ramchandra Paudel",
+    "Aged 35; youngest Nepali prime minister in decades",
+    "First Madhesi prime minister of Nepal",
+    "RSP won 182 of 275 seats on 5 March 2026",
+    "Swarnim Wagle finance minister; 14 other ministers"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "President Ramchandra Paudel administered the oath at Sheetal Niwas, three weeks after Shah defeated former premier K. P. Sharma Oli in Jhapa-5 in the 5 March election."
+    },
+    {
+     "heading": "The cabinet",
+     "body": "Fourteen ministers joined Shah, including Swarnim Wagle at finance, Sudan Gurung at home and Shishir Khanal at foreign affairs, keeping a pledge of a small government."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The landslide, powered by the 2025 Gen Z anti-corruption protests, reset Nepal's politics; the Nepali Congress fell to 38 seats and the UML to 25."
+    }
+   ],
+   "category": "international-current-affairs",
+   "subcategory": "South Asia",
+   "topic": "Balendra Shah becomes Nepal PM",
+   "topic_slug": "balendra-shah-becomes-nepal-pm",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-03-27",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://kathmandupost.com/politics/2026/03/28/balendra-shah-becomes-40th-prime-minister-of-nepal",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://kathmandupost.com/politics/2026/03/28/balendra-shah-becomes-40th-prime-minister-of-nepal"
+    },
+    {
+     "title": "Source",
+     "url": "https://www.reuters.com/world/china/ex-rapper-shah-sworn-nepal-prime-minister-after-sweeping-election-win-2026-03-27/"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Balendra Shah",
+    "Swarnim Wagle"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original record based on the cited source and corroborating reports of the same development."
+  },
+  {
+   "id": "ca-2026-03-507",
+   "record_type": "article",
+   "headline": "ADB launches 2026-2030 partnership strategy for Pakistan",
+   "summary": "The Asian Development Bank launched its Country Partnership Strategy for Pakistan 2026-2030 on 18 March 2026, envisaging about $10 billion of financing over five years.",
+   "explanation": "The Asian Development Bank launched its Country Partnership Strategy for Pakistan 2026-2030 on 18 March 2026, envisaging about $10 billion of financing over five years.\n\nLaunched on 18 March 2026 About $10 billion expected over five years Three pathways: private sector, inclusion, resilience Country Director: Emma Fan ADB has supported Pakistan since 1966\n\nFor examination purposes, candidates should note the date, the people and institutions involved and the headline figures, as these are the elements most often tested on this development.",
+   "key_facts": [
+    "Launched on 18 March 2026",
+    "About $10 billion expected over five years",
+    "Three pathways: private sector, inclusion, resilience",
+    "Country Director: Emma Fan",
+    "ADB has supported Pakistan since 1966"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Asian Development Bank launched its Country Partnership Strategy for Pakistan 2026-2030 on 18 March 2026, envisaging about $10 billion of financing over five years."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Launched on 18 March 2026 About $10 billion expected over five years Three pathways: private sector, inclusion, resilience Country Director: Emma Fan ADB has supported Pakistan since 1966"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is a likely current-affairs topic for competitive examinations in 2026; the date, names and key figures above are the points most often asked."
+    }
+   ],
+   "category": "pakistan-economy",
+   "subcategory": "Development finance",
+   "topic": "ADB strategy",
+   "topic_slug": "adb-strategy",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Likely to be asked in CSS, PMS, FPSC and other competitive examinations as a 2026 current-affairs topic; note the date, names and figures.",
+   "event_date": "2026-03-18",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-pakistan-promote-sustainable-and-inclusive",
+   "source_links": [
+    {
+     "title": "ADB official release",
+     "url": "https://www.adb.org/news/adb-launches-new-country-partnership-strategy-pakistan-promote-sustainable-and-inclusive"
+    },
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1983383"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Emma Fan"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-2026-03-508",
+   "record_type": "article",
+   "headline": "LUMS to lead Pakistan’s first National AI Hub for health",
+   "summary": "LUMS announced on 18 March 2026 that a multi-year Gates Foundation grant will establish Pakistan’s first nationally coordinated AI Hub, in partnership with Aga Khan University.",
+   "explanation": "LUMS announced on 18 March 2026 that a multi-year Gates Foundation grant will establish Pakistan’s first nationally coordinated AI Hub, in partnership with Aga Khan University.\n\nAnnounced on 18 March 2026 Funded by the Gates Foundation Partner: Aga Khan University Initial focus: maternal, newborn and child health Led by Dr Maryam Mustafa with Prof Fyezah Jehan\n\nFor examination purposes, candidates should note the date, the people and institutions involved and the headline figures, as these are the elements most often tested on this development.",
+   "key_facts": [
+    "Announced on 18 March 2026",
+    "Funded by the Gates Foundation",
+    "Partner: Aga Khan University",
+    "Initial focus: maternal, newborn and child health",
+    "Led by Dr Maryam Mustafa with Prof Fyezah Jehan"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "LUMS announced on 18 March 2026 that a multi-year Gates Foundation grant will establish Pakistan’s first nationally coordinated AI Hub, in partnership with Aga Khan University."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Announced on 18 March 2026 Funded by the Gates Foundation Partner: Aga Khan University Initial focus: maternal, newborn and child health Led by Dr Maryam Mustafa with Prof Fyezah Jehan"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is a likely current-affairs topic for competitive examinations in 2026; the date, names and key figures above are the points most often asked."
+    }
+   ],
+   "category": "science-and-technology",
+   "subcategory": "Artificial intelligence",
+   "topic": "National AI Hub",
+   "topic_slug": "national-ai-hub",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Likely to be asked in CSS, PMS, FPSC and other competitive examinations as a 2026 current-affairs topic; note the date, names and figures.",
+   "event_date": "2026-03-18",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1983565",
+   "source_links": [
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1983565"
+    },
+    {
+     "title": "Tribune report",
+     "url": "https://tribune.com.pk/story/2598306/lums-secures-gates-foundation-grant-to-launch-pakistans-first-national-ai-hub"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Maryam Mustafa",
+    "Fyezah Jehan"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-2026-03-509",
+   "record_type": "article",
+   "headline": "One Battle After Another leads 98th Oscars with six wins",
+   "summary": "One Battle After Another won Best Picture and six awards in all at the 98th Academy Awards on 15 March 2026, hosted by Conan O’Brien at the Dolby Theatre.",
+   "explanation": "One Battle After Another won Best Picture and six awards in all at the 98th Academy Awards on 15 March 2026, hosted by Conan O’Brien at the Dolby Theatre.\n\nHeld on 15 March 2026 at the Dolby Theatre Best Picture: One Battle After Another, six wins from 13 nominations Best Director: Paul Thomas Anderson Supporting awards: Sean Penn and Amy Madigan New Best Casting category won by One Battle After Another\n\nFor examination purposes, candidates should note the date, the people and institutions involved and the headline figures, as these are the elements most often tested on this development.",
+   "key_facts": [
+    "Held on 15 March 2026 at the Dolby Theatre",
+    "Best Picture: One Battle After Another, six wins from 13 nominations",
+    "Best Director: Paul Thomas Anderson",
+    "Supporting awards: Sean Penn and Amy Madigan",
+    "New Best Casting category won by One Battle After Another"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "One Battle After Another won Best Picture and six awards in all at the 98th Academy Awards on 15 March 2026, hosted by Conan O’Brien at the Dolby Theatre."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Held on 15 March 2026 at the Dolby Theatre Best Picture: One Battle After Another, six wins from 13 nominations Best Director: Paul Thomas Anderson Supporting awards: Sean Penn and Amy Madigan New Best Casting category won by One Battle After Another"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is a likely current-affairs topic for competitive examinations in 2026; the date, names and key figures above are the points most often asked."
+    }
+   ],
+   "category": "awards-and-honours",
+   "subcategory": "Film awards",
+   "topic": "Oscars 2026",
+   "topic_slug": "oscars-2026",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Likely to be asked in CSS, PMS, FPSC and other competitive examinations as a 2026 current-affairs topic; note the date, names and figures.",
+   "event_date": "2026-03-15",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 3,
+   "year": 2026,
+   "source_url": "https://www.aljazeera.com/news/2026/3/16/oscars-2026-full-list-of-winners",
+   "source_links": [
+    {
+     "title": "Al Jazeera winners list",
+     "url": "https://www.aljazeera.com/news/2026/3/16/oscars-2026-full-list-of-winners"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Paul Thomas Anderson",
+    "Sean Penn",
+    "Amy Madigan"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  }
+ ]
 }

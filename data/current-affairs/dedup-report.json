@@ -1,8 +1,274 @@
 {
- "records_checked": 7202,
- "duplicate_groups": 0,
- "duplicates_dropped": 0,
- "kept": [],
- "dropped": [],
- "groups": []
+ "records_checked": 8163,
+ "duplicate_groups": 8,
+ "duplicates_dropped": 8,
+ "kept": [
+  {
+   "id": "ca-ol-2024-11-948",
+   "record_type": "one-liner",
+   "publication_date": "2026-12-14",
+   "preserved_source_urls": [
+    "https://www.arabnews.com/node/2578459/amp",
+    "https://www.delhipolicygroup.org/uploads_dpg/publication_file/global-horizons-5226.pdf"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2024-11-994"
+   ]
+  },
+  {
+   "id": "ca-ol-2025-02-906",
+   "record_type": "one-liner",
+   "publication_date": "2025-02-27",
+   "preserved_source_urls": [
+    "https://www.thenews.com.pk/print/1287211-pakistan-uae-sign-five-accords-to-enhance-ties"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2025-02-999"
+   ]
+  },
+  {
+   "id": "ca-ol-2025-03-923",
+   "record_type": "one-liner",
+   "publication_date": "2025-03-18",
+   "preserved_source_urls": [
+    "https://www.military.com/daily-news/2025/03/18/israeli-strikes-across-gaza-kill-more-400-palestinians-and-shatter-ceasefire-hamas.html",
+    "https://www.aljazeera.com/amp/news/2025/3/18/why-did-israel-break-the-ceasefire-in-gaza"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2025-03-996"
+   ]
+  },
+  {
+   "id": "ca-mcq-2025-08-007",
+   "record_type": "mcq",
+   "publication_date": "2025-08-30",
+   "preserved_source_urls": [
+    "https://www.crisisgroup.org/crisiswatch/database",
+    "https://tribune.com.pk/documents/pakistan/archives?page=352"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-mcq-2025-08-956"
+   ]
+  },
+  {
+   "id": "ca-ol-2025-08-016",
+   "record_type": "one-liner",
+   "publication_date": "2025-08-30",
+   "preserved_source_urls": [
+    "https://www.crisisgroup.org/crisiswatch/database",
+    "https://tribune.com.pk/documents/pakistan/archives?page=352"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2025-08-996"
+   ]
+  },
+  {
+   "id": "ca-ol-2026-02-918",
+   "record_type": "one-liner",
+   "publication_date": "2026-02-22",
+   "preserved_source_urls": [
+    "https://english.news.cn/europe/20260223/eebef76ada8e4e0aa517299a83979ced/c.html",
+    "https://en.wikipedia.org/wiki/2026_Winter_Olympics_medal_table"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2026-02-976"
+   ]
+  },
+  {
+   "id": "ca-mcq-2026-03-502",
+   "record_type": "mcq",
+   "publication_date": "2026-03-12",
+   "preserved_source_urls": [
+    "https://www.thehindu.com/news/international/nepals-rsp-party-of-balendra-shah-wins-majority-election-commission/article70736058.ece",
+    "https://www.dawn.com/news/1981570"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-mcq-2026-03-945"
+   ]
+  },
+  {
+   "id": "ca-ol-2026-03-004",
+   "record_type": "one-liner",
+   "publication_date": "2026-03-15",
+   "preserved_source_urls": [
+    "https://www.reuters.com/lifestyle/oscars-2026-winners-list-sinners-one-battle-after-another-sweep-2026-03-16/",
+    "https://www.aljazeera.com/news/2026/3/16/oscars-2026-full-list-of-winners"
+   ],
+   "absorbed_duplicate_ids": [
+    "ca-ol-2026-03-972"
+   ]
+  }
+ ],
+ "dropped": [
+  {
+   "id": "ca-ol-2024-11-994",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2024-11-948",
+   "reasons": {
+    "ca-ol-2024-11-948 ~ ca-ol-2024-11-994": [
+     "similar_text:jaccard-0.93"
+    ]
+   }
+  },
+  {
+   "id": "ca-ol-2025-02-999",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2025-02-906",
+   "reasons": {
+    "ca-ol-2025-02-906 ~ ca-ol-2025-02-999": [
+     "similar_text:0.91"
+    ]
+   }
+  },
+  {
+   "id": "ca-ol-2025-03-996",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2025-03-923",
+   "reasons": {
+    "ca-ol-2025-03-923 ~ ca-ol-2025-03-996": [
+     "similar_text:0.96"
+    ]
+   }
+  },
+  {
+   "id": "ca-mcq-2025-08-956",
+   "record_type": "mcq",
+   "kept_as": "ca-mcq-2025-08-007",
+   "reasons": {
+    "ca-mcq-2025-08-007 ~ ca-mcq-2025-08-956": [
+     "similar_text:0.86"
+    ]
+   }
+  },
+  {
+   "id": "ca-ol-2025-08-996",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2025-08-016",
+   "reasons": {
+    "ca-ol-2025-08-016 ~ ca-ol-2025-08-996": [
+     "similar_text:0.97"
+    ]
+   }
+  },
+  {
+   "id": "ca-ol-2026-02-976",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2026-02-918",
+   "reasons": {
+    "ca-ol-2026-02-918 ~ ca-ol-2026-02-976": [
+     "similar_text:0.87"
+    ]
+   }
+  },
+  {
+   "id": "ca-mcq-2026-03-945",
+   "record_type": "mcq",
+   "kept_as": "ca-mcq-2026-03-502",
+   "reasons": {
+    "ca-mcq-2026-03-502 ~ ca-mcq-2026-03-945": [
+     "exact_text"
+    ]
+   }
+  },
+  {
+   "id": "ca-ol-2026-03-972",
+   "record_type": "one-liner",
+   "kept_as": "ca-ol-2026-03-004",
+   "reasons": {
+    "ca-ol-2026-03-004 ~ ca-ol-2026-03-972": [
+     "similar_text:0.96"
+    ]
+   }
+  }
+ ],
+ "groups": [
+  {
+   "ids": [
+    "ca-ol-2024-11-948",
+    "ca-ol-2024-11-994"
+   ],
+   "reasons": {
+    "ca-ol-2024-11-948 ~ ca-ol-2024-11-994": [
+     "similar_text:jaccard-0.93"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-ol-2025-02-906",
+    "ca-ol-2025-02-999"
+   ],
+   "reasons": {
+    "ca-ol-2025-02-906 ~ ca-ol-2025-02-999": [
+     "similar_text:0.91"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-ol-2025-03-923",
+    "ca-ol-2025-03-996"
+   ],
+   "reasons": {
+    "ca-ol-2025-03-923 ~ ca-ol-2025-03-996": [
+     "similar_text:0.96"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-mcq-2025-08-007",
+    "ca-mcq-2025-08-956"
+   ],
+   "reasons": {
+    "ca-mcq-2025-08-007 ~ ca-mcq-2025-08-956": [
+     "similar_text:0.86"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-ol-2025-08-016",
+    "ca-ol-2025-08-996"
+   ],
+   "reasons": {
+    "ca-ol-2025-08-016 ~ ca-ol-2025-08-996": [
+     "similar_text:0.97"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-ol-2026-02-918",
+    "ca-ol-2026-02-976"
+   ],
+   "reasons": {
+    "ca-ol-2026-02-918 ~ ca-ol-2026-02-976": [
+     "similar_text:0.87"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-mcq-2026-03-502",
+    "ca-mcq-2026-03-945"
+   ],
+   "reasons": {
+    "ca-mcq-2026-03-502 ~ ca-mcq-2026-03-945": [
+     "exact_text"
+    ]
+   }
+  },
+  {
+   "ids": [
+    "ca-ol-2026-03-004",
+    "ca-ol-2026-03-972"
+   ],
+   "reasons": {
+    "ca-ol-2026-03-004 ~ ca-ol-2026-03-972": [
+     "similar_text:0.96"
+    ]
+   }
+  }
+ ]
 }

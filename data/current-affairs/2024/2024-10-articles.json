@@ -516,6 +516,104 @@
    "year": 2024,
    "original_or_authorized": "original",
    "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-10-507",
+   "record_type": "article",
+   "headline": "BRICS Kazan Summit Creates Partner-Country Category, Adds 13 Nations",
+   "explanation": "The 16th BRICS summit in Kazan on 22-24 October 2024, the first since the bloc expanded in January, added 13 partner countries instead of inviting new full members. More than 30 delegations attended under the theme of strengthening multilateralism for just global development and security.",
+   "summary": "The 16th BRICS summit in Kazan on 22-24 October 2024, the first since the bloc expanded in January, added 13 partner countries instead of inviting new full members. More than 30 delegations attended under the theme of strengthening multilateralism for just global development and security.",
+   "category": "summits-and-conferences",
+   "subcategory": "BRICS Kazan partner category",
+   "event_date": "2024-10-24",
+   "publication_date": "2026-12-18",
+   "month": 10,
+   "year": 2024,
+   "key_facts": [
+    "Summit held 22-24 October 2024 in Kazan",
+    "13 partner countries added",
+    "No new full members invited",
+    "Turkiye attended and had applied to join"
+   ],
+   "exam_relevance": "Multipolarity and Global South grouping questions.",
+   "source_links": [
+    {
+     "title": "European Parliament briefing",
+     "url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/766243/EPRS_ATA(2024)766243_EN.pdf"
+    },
+    {
+     "title": "PISM spotlight",
+     "url": "https://pism.pl/webroot/upload/files/Komentarz/PISM%20Spotlight%20no%2067-2024.pdf"
+    }
+   ],
+   "source_url": "https://www.europarl.europa.eu/RegData/etudes/ATAG/2024/766243/EPRS_ATA(2024)766243_EN.pdf",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "brics-kazan-summit-creates-partner-country-category-adds-13",
+   "topic": "BRICS Kazan partner category",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The 16th BRICS summit in Kazan on 22-24 October 2024, the first since the bloc expanded in January, added 13 partner countries instead of inviting new full members. More than 30 delegations attended under the theme of strengthening multilateralism for just global development and security."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Multipolarity and Global South grouping questions."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-10-508",
+   "record_type": "article",
+   "headline": "Pakistan Spinners Take All 20 Wickets to Beat England in Multan",
+   "explanation": "Pakistan beat England by 152 runs in Multan on 18 October 2024 for their first home Test win since February 2021. Spinners Sajid Khan and Noman Ali shared all 20 England wickets, the first pair to do so since Dennis Lillee and Bob Massie in 1972, after debutant Kamran Ghulam scored 118.",
+   "summary": "Pakistan beat England by 152 runs in Multan on 18 October 2024 for their first home Test win since February 2021. Spinners Sajid Khan and Noman Ali shared all 20 England wickets, the first pair to do so since Dennis Lillee and Bob Massie in 1972, after debutant Kamran Ghulam scored 118.",
+   "category": "sports-current-affairs",
+   "subcategory": "Pakistan spin win Multan",
+   "event_date": "2024-10-18",
+   "publication_date": "2026-12-18",
+   "month": 10,
+   "year": 2024,
+   "key_facts": [
+    "Pakistan won by 152 runs, series level 1-1",
+    "First home Test win since February 2021",
+    "Sajid and Noman shared all 20 wickets",
+    "Kamran Ghulam scored 118 on debut"
+   ],
+   "exam_relevance": "Landmark Pakistan cricket result for sports current affairs.",
+   "source_links": [
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1866134"
+    },
+    {
+     "title": "ESPNcricinfo report",
+     "url": "https://www.cricinfo.com/series/england-in-pakistan-2024-25-1442205/pakistan-vs-england-2nd-test-1442216/match-report"
+    }
+   ],
+   "source_url": "https://www.dawn.com/news/1866134",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-spinners-take-all-20-wickets-to-beat-england-in-mul",
+   "topic": "Pakistan spin win Multan",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan beat England by 152 runs in Multan on 18 October 2024 for their first home Test win since February 2021. Spinners Sajid Khan and Noman Ali shared all 20 England wickets, the first pair to do so since Dennis Lillee and Bob Massie in 1972, after debutant Kamran Ghulam scored 118."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Landmark Pakistan cricket result for sports current affairs."
+    }
+   ]
   }
  ]
 }

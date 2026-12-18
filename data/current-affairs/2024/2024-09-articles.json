@@ -619,6 +619,153 @@
    "year": 2024,
    "original_or_authorized": "original",
    "source_note": "Original record written Dec 2026 from the linked source; facts cross-checked against contemporaneous reporting."
+  },
+  {
+   "id": "ca-2024-09-909",
+   "record_type": "article",
+   "headline": "Pakistan Posts Second Straight Current Account Surplus in September 2024",
+   "explanation": "Pakistan recorded a current account surplus of $119 million in September 2024, its second consecutive monthly surplus, helped by remittances of $2.849 billion and stronger exports. The first-quarter deficit shrank 92 percent to $98 million from $1.24 billion a year earlier.",
+   "summary": "Pakistan recorded a current account surplus of $119 million in September 2024, its second consecutive monthly surplus, helped by remittances of $2.849 billion and stronger exports. The first-quarter deficit shrank 92 percent to $98 million from $1.24 billion a year earlier.",
+   "category": "pakistan-economy",
+   "subcategory": "Pakistan current account surplus September",
+   "event_date": "2024-09-30",
+   "publication_date": "2026-12-18",
+   "month": 9,
+   "year": 2024,
+   "key_facts": [
+    "September surplus US$119 million",
+    "Remittances US$2.849 billion, up 29 percent",
+    "Q1 FY25 deficit US$98 million, down 92 percent",
+    "Q1 FDI US$771 million, up 48 percent"
+   ],
+   "exam_relevance": "Core external-sector indicator for Pakistan economy questions.",
+   "source_links": [
+    {
+     "title": "Express Tribune report",
+     "url": "https://tribune.com.pk/story/2504410/second-straight-ca-surplus-recorded"
+    },
+    {
+     "title": "SIFC report",
+     "url": "https://sifc.gov.pk/news/449"
+    }
+   ],
+   "source_url": "https://tribune.com.pk/story/2504410/second-straight-ca-surplus-recorded",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "pakistan-posts-second-straight-current-account-surplus-in-se",
+   "topic": "Pakistan current account surplus September",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Pakistan recorded a current account surplus of $119 million in September 2024, its second consecutive monthly surplus, helped by remittances of $2.849 billion and stronger exports. The first-quarter deficit shrank 92 percent to $98 million from $1.24 billion a year earlier."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Core external-sector indicator for Pakistan economy questions."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-09-910",
+   "record_type": "article",
+   "headline": "India Win Historic Double Gold at 45th Chess Olympiad",
+   "explanation": "India won both the open and women's titles at the 45th Chess Olympiad in Budapest on 22 September 2024, a first for the country. The open team scored a record 21 of 22 points, while the women beat Azerbaijan 3.5-0.5 in the final round.",
+   "summary": "India won both the open and women's titles at the 45th Chess Olympiad in Budapest on 22 September 2024, a first for the country. The open team scored a record 21 of 22 points, while the women beat Azerbaijan 3.5-0.5 in the final round.",
+   "category": "sports-current-affairs",
+   "subcategory": "India chess double gold",
+   "event_date": "2024-09-22",
+   "publication_date": "2026-12-18",
+   "month": 9,
+   "year": 2024,
+   "key_facts": [
+    "Open and women's gold, a first for India",
+    "Open team 21 points from 22",
+    "Gukesh 9/10, Erigaisi 10/11",
+    "Women beat Azerbaijan 3.5-0.5"
+   ],
+   "exam_relevance": "Major chess milestone for sports current affairs.",
+   "source_links": [
+    {
+     "title": "ESPN report",
+     "url": "https://www.espn.ph/chess/story/_/id/41376355/india-win-historic-gold-fide-chess-olympiad-2024-open-women-gukesh-arjun-erigaisi"
+    },
+    {
+     "title": "Indian Express report",
+     "url": "https://indianexpress.com/article/sports/chess/chess-olympiad-double-delight-for-india-as-they-clinch-gold-medals-in-open-and-womens-events-gukesh-arjun-and-divya-star-once-more-9582621/"
+    }
+   ],
+   "source_url": "https://www.espn.ph/chess/story/_/id/41376355/india-win-historic-gold-fide-chess-olympiad-2024-open-women-gukesh-arjun-erigaisi",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "india-win-historic-double-gold-at-45th-chess-olympiad",
+   "topic": "India chess double gold",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "India won both the open and women's titles at the 45th Chess Olympiad in Budapest on 22 September 2024, a first for the country. The open team scored a record 21 of 22 points, while the women beat Azerbaijan 3.5-0.5 in the final round."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "Major chess milestone for sports current affairs."
+    }
+   ]
+  },
+  {
+   "id": "ca-2024-09-911",
+   "record_type": "article",
+   "headline": "Sri Lanka's New President Dissolves Parliament, Calls Snap Polls",
+   "explanation": "Sri Lanka's President Anura Kumara Dissanayake dissolved the 225-member parliament on 24 September 2024 and called elections for 14 November, a day after taking office. He appointed Harini Amarasuriya prime minister in a three-member cabinet, although his NPP held only three seats in the outgoing house.",
+   "summary": "Sri Lanka's President Anura Kumara Dissanayake dissolved the 225-member parliament on 24 September 2024 and called elections for 14 November, a day after taking office. He appointed Harini Amarasuriya prime minister in a three-member cabinet, although his NPP held only three seats in the outgoing house.",
+   "category": "international-current-affairs",
+   "subcategory": "Sri Lanka dissolves parliament",
+   "event_date": "2024-09-24",
+   "publication_date": "2026-12-18",
+   "month": 9,
+   "year": 2024,
+   "key_facts": [
+    "Parliament dissolved 24 September 2024",
+    "Snap election set for 14 November 2024",
+    "Amarasuriya appointed prime minister",
+    "NPP held only three outgoing seats"
+   ],
+   "exam_relevance": "South Asian politics and IMF-programme context for exams.",
+   "source_links": [
+    {
+     "title": "New Indian Express report",
+     "url": "https://www.newindianexpress.com/world/2024/Sep/24/sri-lankas-new-leftist-leader-dissanayake-dissolves-parliament-calls-snap-polls"
+    },
+    {
+     "title": "Daily Star report",
+     "url": "https://www.thedailystar.net/news/world/news/sri-lanka-president-dissanayake-picks-harini-amarasuriya-pm-3711006"
+    }
+   ],
+   "source_url": "https://www.newindianexpress.com/world/2024/Sep/24/sri-lankas-new-leftist-leader-dissanayake-dissolves-parliament-calls-snap-polls",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "subject_slug": "current-affairs",
+   "topic_slug": "sri-lanka-s-new-president-dissolves-parliament-calls-snap-po",
+   "topic": "Sri Lanka dissolves parliament",
+   "original_or_authorized": "original",
+   "source_note": "Original summary written from cited sources found by web search.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Sri Lanka's President Anura Kumara Dissanayake dissolved the 225-member parliament on 24 September 2024 and called elections for 14 November, a day after taking office. He appointed Harini Amarasuriya prime minister in a three-member cabinet, although his NPP held only three seats in the outgoing house."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "South Asian politics and IMF-programme context for exams."
+    }
+   ]
   }
  ]
 }

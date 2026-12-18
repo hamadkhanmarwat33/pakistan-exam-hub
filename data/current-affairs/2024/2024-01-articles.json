@@ -1,525 +1,698 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2024,
- "month": 1,
- "items": [
-  {
-   "id": "ca-2024-01-504",
-   "record_type": "article",
-   "headline": "Ethiopia's Somaliland Port Deal Reopens Horn of Africa Rivalries",
-   "summary": "Landlocked Ethiopia's agreement to use Somaliland's Berbera port promised sea access but angered Somalia, which claims Somaliland as its territory.",
-   "explanation": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory.\n\nThe deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa.",
-   "key_facts": [
-    "Agreement announced on 1 January 2024",
-    "Ethiopia to use about 20 km of Somaliland coastline including Berbera port",
-    "Somaliland said Ethiopia would eventually recognise its independence",
-    "Somalia rejected the deal as a sovereignty violation"
-   ],
-   "sections": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2024,
+  "month": 1,
+  "items": [
     {
-     "heading": "What happened",
-     "body": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory."
+      "id": "ca-2024-01-504",
+      "record_type": "article",
+      "headline": "Ethiopia's Somaliland Port Deal Reopens Horn of Africa Rivalries",
+      "summary": "Landlocked Ethiopia's agreement to use Somaliland's Berbera port promised sea access but angered Somalia, which claims Somaliland as its territory.",
+      "explanation": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory.\n\nThe deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa.",
+      "key_facts": [
+        "Agreement announced on 1 January 2024",
+        "Ethiopia to use about 20 km of Somaliland coastline including Berbera port",
+        "Somaliland said Ethiopia would eventually recognise its independence",
+        "Somalia rejected the deal as a sovereignty violation"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 1 January 2024 Ethiopia announced a memorandum with Somaliland to use about 20 kilometres of coastline, including the port of Berbera. Somaliland's leader said Ethiopia would in due course become the first country to recognise Somaliland's independence, while Ethiopia presented the deal as a route to sea access and a leased naval facility. Somalia rejected the agreement as a violation of its sovereignty, since it regards Somaliland as part of its territory."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Agreement announced on 1 January 2024\n• Ethiopia to use about 20 km of Somaliland coastline including Berbera port\n• Somaliland said Ethiopia would eventually recognise its independence\n• Somalia rejected the deal as a sovereignty violation"
+        }
+      ],
+      "category": "agreements-and-treaties",
+      "subcategory": "Bilateral Agreements",
+      "topic": "Ethiopia-Somaliland port agreement",
+      "topic_slug": "ethiopia-somaliland-port-deal",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-01-01",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port",
+      "source_links": [
+        {
+          "title": "Al Jazeera report on the agreement",
+          "url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port"
+        },
+        {
+          "title": "Current events portal, January 2024",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     },
     {
-     "heading": "Why it matters",
-     "body": "The deal mattered because Ethiopia, with a population of more than 120 million, has been landlocked since Eritrea's independence in 1993 and depends heavily on Djibouti's ports. It also raised the stakes in a crowded Red Sea arena where Gulf states, Turkey, Egypt and Western navies compete for influence. The episode is a useful example of how port access, recognition and regional rivalry intersect in the Horn of Africa."
+      "id": "ca-2024-01-503",
+      "record_type": "article",
+      "headline": "Two Aviation Incidents in Five Days Put Airline Safety in Focus",
+      "summary": "A runway collision in Tokyo and a door-plug blowout in the United States opened 2024 with hard questions for airlines, manufacturers and regulators.",
+      "explanation": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive.\n\nBoth events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight.",
+      "key_facts": [
+        "Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated",
+        "Five of six Japan Coast Guard occupants died at Haneda",
+        "Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland",
+        "The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Both events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated\n• Five of six Japan Coast Guard occupants died at Haneda\n• Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland\n• The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
+        }
+      ],
+      "category": "important-events",
+      "subcategory": "International Events",
+      "topic": "Aviation safety incidents January 2024",
+      "topic_slug": "aviation-safety-january-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-01-02",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024",
+      "source_links": [
+        {
+          "title": "Current events portal, January 2024",
+          "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     },
     {
-     "heading": "Key facts",
-     "body": "• Agreement announced on 1 January 2024\n• Ethiopia to use about 20 km of Somaliland coastline including Berbera port\n• Somaliland said Ethiopia would eventually recognise its independence\n• Somalia rejected the deal as a sovereignty violation"
+      "id": "ca-2024-01-501",
+      "record_type": "article",
+      "headline": "Kerman Bombings Kill Scores at Soleimani Commemoration in Iran",
+      "summary": "Two explosions struck a commemoration for Qassem Soleimani in the Iranian city of Kerman on 3 January 2024, killing more than 80 people and injuring over 200. Islamic State claimed responsibility for the attack, described as Iran's deadliest in decades.",
+      "explanation": "On 3 January 2024, dual bombings hit crowds gathered in Kerman for the fourth anniversary of the killing of Islamic Revolutionary Guards Corps Quds Force commander Qassem Soleimani. More than 80 people were killed and more than 200 injured. Islamic State claimed the attack, which came amid rising regional tensions linked to the Gaza war.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Suicide bombers detonated explosives in the crowd at the commemoration ceremony in Kerman, in south-eastern Iran. Reports put the toll at over 80 dead and more than 200 wounded, and Islamic State later claimed responsibility."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The attack showed Islamic State's continued ability to strike inside Iran despite years of pressure on the group. It also added to a volatile month in which Iran later struck targets in Iraq, Syria and Pakistan."
+        }
+      ],
+      "key_facts": [
+        "Date: 3 January 2024",
+        "Place: Kerman, Iran",
+        "Occasion: commemoration for Qassem Soleimani",
+        "Toll: more than 80 killed and over 200 injured",
+        "Islamic State claimed responsibility"
+      ],
+      "exam_relevance": "Useful for questions on Islamic State activity, Iran's internal security and Middle East escalation in early 2024.",
+      "category": "international-current-affairs",
+      "subcategory": "Conflicts",
+      "topic": "Kerman bombings",
+      "event_date": "2024-01-03",
+      "publication_date": "2024-01-05",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31",
+      "source_links": [
+        {
+          "title": "International Crisis Group CrisisWatch",
+          "url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31"
+        },
+        {
+          "title": "JINSA January 2024 Iran summary",
+          "url": "https://jinsa.org/wp-content/uploads/2024/02/Iran-Summary-%E2%80%93-January-2024-V2.pdf"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2024-01-003",
+      "headline": "Gabriel Attal Becomes France's Youngest Prime Minister",
+      "explanation": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French history and the first openly gay person to hold the office. The former education minister was tasked with reviving a government weakened by rows over immigration and pensions, ahead of European Parliament elections in June.",
+      "category": "important-appointments",
+      "subcategory": "International Appointments",
+      "event_date": "2024-01-09",
+      "publication_date": "2024-01-09",
+      "key_facts": [
+        "Gabriel Attal was appointed prime minister of France on 9 January 2024",
+        "At 34 he was France's youngest prime minister",
+        "He succeeded Elisabeth Borne, who resigned on 8 January",
+        "He had previously served as education minister"
+      ],
+      "exam_relevance": "Important appointments are a staple of CSS/PMS and FPSC current affairs. Remember Attal's age, his predecessor, and the year of his appointment.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://examshortcut.in/current-affairs/2024/01/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://examshortcut.in/current-affairs/2024/01/",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "international-appointments",
+      "year": 2024,
+      "month": 1,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French histo",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French history and the first openly gay person to hold the office. The former education minister was tasked with reviving a government weakened by rows over immigration and pensions, ahead of European Parliament elections in June."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Gabriel Attal was appointed prime minister of France on 9 January 2024\n• At 34 he was France's youngest prime minister\n• He succeeded Elisabeth Borne, who resigned on 8 January\n• He had previously served as education minister"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Important appointments are a staple of CSS/PMS and FPSC current affairs. Remember Attal's age, his predecessor, and the year of his appointment."
+        }
+      ],
+      "topic": "Gabriel Attal Becomes France's Youngest Prime Minister"
+    },
+    {
+      "id": "ca-2024-01-004",
+      "headline": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs",
+      "explanation": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa declared a state of emergency and then, on 9 January, an internal armed conflict, ordering the military to neutralise 22 criminal groups designated as terrorist organisations. The violence exposed how drug-trafficking gangs had turned once-peaceful Ecuador into a key cocaine transit route.",
+      "category": "international-current-affairs",
+      "subcategory": "Conflicts",
+      "event_date": "2024-01-09",
+      "publication_date": "2024-01-09",
+      "key_facts": [
+        "Gang leader Adolfo Macias disappeared from prison on 7 January 2024",
+        "Armed men raided a Guayaquil television studio on 9 January 2024",
+        "President Daniel Noboa declared an internal armed conflict the same day",
+        "22 criminal groups were designated terrorist organisations"
+      ],
+      "exam_relevance": "Useful for questions on Latin America, organised crime and state security. Remember Noboa's name and the internal armed conflict declaration of January 2024.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://www.crisisgroup.org/crisiswatch/database?crisis_state=deteriorated&created=&from_month=1&from_year=2025&to_month=1&to_year=2025&page=24"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://www.crisisgroup.org/crisiswatch/database?crisis_state=deteriorated&created=&from_month=1&from_year=2025&to_month=1&to_year=2025&page=24",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "international-affairs",
+      "year": 2024,
+      "month": 1,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa ",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa declared a state of emergency and then, on 9 January, an internal armed conflict, ordering the military to neutralise 22 criminal groups designated as terrorist organisations. The violence exposed how drug-trafficking gangs had turned once-peaceful Ecuador into a key cocaine transit route."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Gang leader Adolfo Macias disappeared from prison on 7 January 2024\n• Armed men raided a Guayaquil television studio on 9 January 2024\n• President Daniel Noboa declared an internal armed conflict the same day\n• 22 criminal groups were designated terrorist organisations"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Useful for questions on Latin America, organised crime and state security. Remember Noboa's name and the internal armed conflict declaration of January 2024."
+        }
+      ],
+      "topic": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs"
+    },
+    {
+      "id": "ca-2024-01-001",
+      "headline": "IMF Completes First Review of Pakistan's Stand-By Arrangement; Second Tranche of $705.6 Million Released",
+      "explanation": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up.",
+      "category": "pakistan-economy",
+      "subcategory": "IMF Programme",
+      "event_date": "2024-01-11",
+      "publication_date": "2024-01-17",
+      "key_facts": [
+        "IMF Executive Board completed the first SBA review on 11 January 2024",
+        "Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024",
+        "Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme",
+        "The SBA was a nine-month arrangement approved on 12 July 2023",
+        "The UAE rolled over two $1 billion deposits with the SBP in January 2024"
+      ],
+      "exam_relevance": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total.",
+      "source_links": [
+        {
+          "title": "IMF press release, 11 Jan 2024",
+          "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
+        },
+        {
+          "title": "The News: Pakistan gets $705.6m IMF tranche",
+          "url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-economy",
+      "year": 2024,
+      "month": 1,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of P",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• IMF Executive Board completed the first SBA review on 11 January 2024\n• Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024\n• Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme\n• The SBA was a nine-month arrangement approved on 12 July 2023\n• The UAE rolled over two $1 billion deposits with the SBP in January 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total."
+        }
+      ],
+      "topic": "IMF Programme"
+    },
+    {
+      "id": "ca-2024-01-002",
+      "headline": "Iran-Pakistan Missile Strikes of January 2024",
+      "explanation": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January.",
+      "category": "foreign-policy",
+      "subcategory": "Pakistan-Iran Relations",
+      "event_date": "2024-01-16",
+      "publication_date": "2024-01-18",
+      "key_facts": [
+        "Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases",
+        "Pakistan recalled its ambassador to Iran on 17 January 2024",
+        "Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province",
+        "Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
+      ],
+      "exam_relevance": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        },
+        {
+          "title": "Dunya News flashback 2024 timeline",
+          "url": "https://dunyanews.tv/amp/english/859739.php"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-foreign-policy",
+      "year": 2024,
+      "month": 1,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases\n• Pakistan recalled its ambassador to Iran on 17 January 2024\n• Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province\n• Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January."
+        }
+      ],
+      "topic": "Pakistan-Iran Relations"
+    },
+    {
+      "id": "ca-2024-01-502",
+      "record_type": "article",
+      "headline": "Western Donors Pause UNRWA Funding After Allegations Against Staff",
+      "summary": "Several Western donor countries paused funding to UNRWA in late January 2024 after Israel alleged that some agency employees took part in the 7 October 2023 attacks. UNRWA dismissed several staff and opened an investigation, while UN leaders warned that aid to Palestinians in Gaza was at risk.",
+      "explanation": "UNRWA said on 26 January 2024 that it had terminated the contracts of several employees and launched an investigation after receiving information from Israel about alleged involvement in the 7 October attacks. The United States paused additional funding the same day, and other donors including Canada, Australia, the United Kingdom, Germany and Italy followed over the next day. UNRWA's commissioner-general warned that suspending funds threatened humanitarian work, especially in Gaza.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The United States said 12 employees may have been involved, according to the allegations it cited. By 27 January, at least nine countries had suspended or paused funding, while Ireland and Norway expressed continued support for the agency."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "UNRWA is the main UN agency assisting Palestinian refugees and a central aid channel in Gaza, so a funding pause had immediate humanitarian and diplomatic consequences. The episode also raised questions about donor oversight, staff vetting and the agency's future role."
+        }
+      ],
+      "key_facts": [
+        "UNRWA announced dismissals and an investigation on 26 January 2024",
+        "The US cited allegations involving 12 employees",
+        "At least nine countries paused funding by 27 January 2024",
+        "UN leaders warned Gaza aid could be scaled back",
+        "Ireland and Norway continued to support UNRWA"
+      ],
+      "exam_relevance": "Relevant to questions on the United Nations, humanitarian aid in Gaza and donor politics during the Israel-Hamas war.",
+      "category": "international-organizations",
+      "subcategory": "United Nations",
+      "topic": "UNRWA funding pause",
+      "event_date": "2024-01-26",
+      "publication_date": "2024-01-27",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations",
+      "source_links": [
+        {
+          "title": "Al Jazeera on UNRWA funding suspension",
+          "url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations"
+        },
+        {
+          "title": "WHRO on UN chief's call for continued aid",
+          "url": "https://www.whro.org/2024-01-26/u-n-chief-calls-for-continued-palestinian-aid-after-some-countries-halted-funding"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": []
+    },
+    {
+      "id": "ca-2024-01-505",
+      "record_type": "article",
+      "headline": "Uganda Takes NAM Chair at Kampala Summit",
+      "summary": "The 19th Non-Aligned Movement summit in Kampala handed the chair from Azerbaijan to Uganda for 2024-2027.",
+      "explanation": "Heads of state and government of the Non-Aligned Movement met in Kampala on 19-20 January 2024 under the theme Deepening Cooperation for Shared Global Affluence. Uganda formally took over the rotating chair from Azerbaijan, which had led the 120-member movement since 2019, with President Yoweri Museveni elected chair by acclamation.\n\nUganda set five priorities for its term: regional and international peace and security, counter-terrorism, migration and humanitarian crises, human trafficking and drug smuggling, and Agenda 2030. The summit also preceded Uganda assuming the G77 chairship and hosting its Third South Summit, underlining Kampala's brief moment at the centre of Global South diplomacy.",
+      "key_facts": [
+        "19th NAM Summit: Kampala, 19-20 January 2024",
+        "Theme: Deepening Cooperation for Shared Global Affluence",
+        "Chair passed from Azerbaijan to Uganda for 2024-2027",
+        "NAM has 120 member states"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Heads of state and government of the Non-Aligned Movement met in Kampala on 19-20 January 2024 under the theme Deepening Cooperation for Shared Global Affluence. Uganda formally took over the rotating chair from Azerbaijan, which had led the 120-member movement since 2019, with President Yoweri Museveni elected chair by acclamation."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Uganda set five priorities for its term: regional and international peace and security, counter-terrorism, migration and humanitarian crises, human trafficking and drug smuggling, and Agenda 2030. The summit also preceded Uganda assuming the G77 chairship and hosting its Third South Summit, underlining Kampala's brief moment at the centre of Global South diplomacy."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• 19th NAM Summit: Kampala, 19-20 January 2024\n• Theme: Deepening Cooperation for Shared Global Affluence\n• Chair passed from Azerbaijan to Uganda for 2024-2027\n• NAM has 120 member states"
+        }
+      ],
+      "category": "summits-and-conferences",
+      "subcategory": "Multilateral Summits",
+      "topic": "19th NAM Summit Kampala",
+      "topic_slug": "nam-summit-kampala-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-01-19",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.gov.za/news/media-advisories/visits-foreign-countries/president-cyril-ramaphosa-attends-19th-non-aligned",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.gov.za/news/media-advisories/visits-foreign-countries/president-cyril-ramaphosa-attends-19th-non-aligned"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Yoweri Museveni"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "South African government official advisory on the summit. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-01-506",
+      "record_type": "article",
+      "headline": "India Opens Its Longest Sea Bridge, Atal Setu",
+      "summary": "The 21.8 km Mumbai Trans Harbour Link opened in January 2024 as India's longest bridge.",
+      "explanation": "Prime Minister Narendra Modi inaugurated the Atal Bihari Vajpayee Sewri-Nhava Sheva Atal Setu in Navi Mumbai on 12 January 2024. The six-lane bridge is about 21.8 kilometres long, with roughly 16.5 kilometres over the sea, and was built for more than Rs 17,840 crore.\n\nThe link cuts travel between south Mumbai and Navi Mumbai from about two hours to around twenty minutes and is named after former prime minister Atal Bihari Vajpayee. For exam purposes, remember the length, the sea portion, the endpoints and its status as India's longest bridge and longest sea bridge.",
+      "key_facts": [
+        "Inaugurated 12 January 2024 — a key detail of Atal Setu Mumbai",
+        "Length about 21.8 km, 16.5 km over sea",
+        "Connects Sewri, Mumbai with Nhava Sheva",
+        "Cost more than Rs 17,840 crore"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Prime Minister Narendra Modi inaugurated the Atal Bihari Vajpayee Sewri-Nhava Sheva Atal Setu in Navi Mumbai on 12 January 2024. The six-lane bridge is about 21.8 kilometres long, with roughly 16.5 kilometres over the sea, and was built for more than Rs 17,840 crore."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The link cuts travel between south Mumbai and Navi Mumbai from about two hours to around twenty minutes and is named after former prime minister Atal Bihari Vajpayee. For exam purposes, remember the length, the sea portion, the endpoints and its status as India's longest bridge and longest sea bridge."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Inaugurated 12 January 2024\n• Length about 21.8 km, 16.5 km over sea\n• Connects Sewri, Mumbai with Nhava Sheva\n• Cost more than Rs 17,840 crore"
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Infrastructure",
+      "topic": "Atal Setu Mumbai",
+      "topic_slug": "atal-setu-mumbai-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-01-12",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-atal-bihari-vajpayee-sewri-nhava-sheva-atal-setu-in-navi-mumbai/",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-atal-bihari-vajpayee-sewri-nhava-sheva-atal-setu-in-navi-mumbai/"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Narendra Modi"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Prime Minister of India official release. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-01-507",
+      "record_type": "article",
+      "headline": "Pakistan and Iran Restore Ambassadors After January Strikes",
+      "summary": "Islamabad and Tehran agreed in late January 2024 to return ambassadors and resume high-level contact after cross-border strikes.",
+      "explanation": "Pakistan and Iran agreed on 22 January 2024 that their ambassadors could return to post by 26 January, days after Iranian strikes in Balochistan and Pakistan's retaliatory Operation Marg Bar Sarmachar. The foreign ministers also arranged for Iran's Hossein Amir-Abdollahian to visit Islamabad on 29 January at Jalil Abbas Jilani's invitation.\n\nThe rapid de-escalation is a useful case study in crisis diplomacy between neighbours: military signalling was followed within days by restoration of diplomatic representation and a ministerial visit. Remember the sequence of strikes, ambassador recall, phone diplomacy and agreed return date.",
+      "key_facts": [
+        "Ambassadors to return by 26 January 2024",
+        "Iranian foreign minister invited for 29 January",
+        "De-escalation followed cross-border strikes",
+        "Jalil Abbas Jilani and Hossein Amir-Abdollahian led phone diplomacy"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Pakistan and Iran agreed on 22 January 2024 that their ambassadors could return to post by 26 January, days after Iranian strikes in Balochistan and Pakistan's retaliatory Operation Marg Bar Sarmachar. The foreign ministers also arranged for Iran's Hossein Amir-Abdollahian to visit Islamabad on 29 January at Jalil Abbas Jilani's invitation."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The rapid de-escalation is a useful case study in crisis diplomacy between neighbours: military signalling was followed within days by restoration of diplomatic representation and a ministerial visit. Remember the sequence of strikes, ambassador recall, phone diplomacy and agreed return date."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Ambassadors to return by 26 January 2024 Iranian foreign minister invited for 29 January De-escalation followed cross-border strikes Jalil Abbas Jilani and Hossein Amir-Abdollahian led phone diplomacy"
+        }
+      ],
+      "category": "foreign-policy",
+      "subcategory": "Pakistan-Iran relations",
+      "topic": "Pakistan-Iran de-escalation 2024",
+      "topic_slug": "pakistan-iran-de-escalation-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-01-22",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1807880",
+      "source_links": [
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1807880"
+        },
+        {
+          "title": "Telegraph India report",
+          "url": "https://www.telegraphindia.com/amp/world/pakistan-and-iran-mutually-agreed-to-reinstate-ambassadors-in-each-others-country/cid/1995554"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Jalil Abbas Jilani",
+        "Hossein Amir-Abdollahian"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-01-508",
+      "record_type": "article",
+      "headline": "China's Population Falls Again as Births Drop to 9.02 Million",
+      "summary": "Official Chinese statistics in January 2024 showed a second annual population decline and a record-low birth count.",
+      "explanation": "China's National Bureau of Statistics reported on 17 January 2024 that the population at the end of 2023 was 1,409.67 million, down 2.08 million from a year earlier. Births totalled 9.02 million, giving a birth rate of 6.39 per 1,000 people.\n\nThe figures matter for questions on demographic transition, ageing and the economic effects of a shrinking workforce. They also form part of the context for India having overtaken China as the world's most populous country.",
+      "key_facts": [
+        "End-2023 population: 1,409.67 million",
+        "Annual fall: 2.08 million",
+        "Births in 2023: 9.02 million",
+        "Birth rate: 6.39 per 1,000"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "China's National Bureau of Statistics reported on 17 January 2024 that the population at the end of 2023 was 1,409.67 million, down 2.08 million from a year earlier. Births totalled 9.02 million, giving a birth rate of 6.39 per 1,000 people."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The figures matter for questions on demographic transition, ageing and the economic effects of a shrinking workforce. They also form part of the context for India having overtaken China as the world's most populous country."
+        },
+        {
+          "heading": "Key facts",
+          "body": "End-2023 population: 1,409.67 million Annual fall: 2.08 million Births in 2023: 9.02 million Birth rate: 6.39 per 1,000"
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Demographics",
+      "topic": "China population decline 2023",
+      "topic_slug": "china-population-decline-2023",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-01-17",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://english.www.gov.cn/archive/statistics/202401/17/content_WS65a74159c6d0868f4e8e32e8.html",
+      "source_links": [
+        {
+          "title": "Chinese government statistics",
+          "url": "https://english.www.gov.cn/archive/statistics/202401/17/content_WS65a74159c6d0868f4e8e32e8.html"
+        },
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1806661"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-01-509",
+      "record_type": "article",
+      "headline": "Peter Jacob Receives US Religious Freedom Award",
+      "summary": "Pakistani advocate Peter Jacob was honoured in Washington in January 2024 for work documenting blasphemy cases and defending minorities.",
+      "explanation": "Peter Jacob, who heads the Lahore-based Centre for Social Justice, received the US Secretary of State's International Religious Freedom Award at a Washington ceremony on 18 January 2024. His organisation has compiled a database documenting more than 2,000 blasphemy cases in Pakistan since 1987.\n\nThe award links a Pakistani civil-society figure to international religious-freedom diplomacy. For revision, connect Jacob with the Centre for Social Justice, the award date and the blasphemy-case database.",
+      "key_facts": [
+        "Award presented in Washington on 18 January 2024",
+        "Jacob heads Centre for Social Justice",
+        "Database covers more than 2,000 cases since 1987",
+        "Award is from the US Secretary of State"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Peter Jacob, who heads the Lahore-based Centre for Social Justice, received the US Secretary of State's International Religious Freedom Award at a Washington ceremony on 18 January 2024. His organisation has compiled a database documenting more than 2,000 blasphemy cases in Pakistan since 1987."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The award links a Pakistani civil-society figure to international religious-freedom diplomacy. For revision, connect Jacob with the Centre for Social Justice, the award date and the blasphemy-case database."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Award presented in Washington on 18 January 2024 Jacob heads Centre for Social Justice Database covers more than 2,000 cases since 1987 Award is from the US Secretary of State"
+        }
+      ],
+      "category": "awards-and-honours",
+      "subcategory": "Religious freedom",
+      "topic": "Peter Jacob award 2024",
+      "topic_slug": "peter-jacob-award-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-01-18",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 1,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1807689",
+      "source_links": [
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1807689"
+        },
+        {
+          "title": "National Endowment for Democracy",
+          "url": "https://www.ned.org/state-department-honors-ned-partners-with-international-religious-freedom-award/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Peter Jacob"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     }
-   ],
-   "category": "agreements-and-treaties",
-   "subcategory": "Bilateral Agreements",
-   "topic": "Ethiopia-Somaliland port agreement",
-   "topic_slug": "ethiopia-somaliland-port-deal",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-01-01",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port",
-   "source_links": [
-    {
-     "title": "Al Jazeera report on the agreement",
-     "url": "https://www.aljazeera.com/news/2024/1/1/ethiopia-signs-agreement-to-use-somalilands-red-sea-port"
-    },
-    {
-     "title": "Current events portal, January 2024",
-     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
-  },
-  {
-   "id": "ca-2024-01-503",
-   "record_type": "article",
-   "headline": "Two Aviation Incidents in Five Days Put Airline Safety in Focus",
-   "summary": "A runway collision in Tokyo and a door-plug blowout in the United States opened 2024 with hard questions for airlines, manufacturers and regulators.",
-   "explanation": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive.\n\nBoth events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight.",
-   "key_facts": [
-    "Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated",
-    "Five of six Japan Coast Guard occupants died at Haneda",
-    "Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland",
-    "The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 2 January 2024 a Japan Airlines Airbus A350 landing at Tokyo's Haneda Airport collided with a Japan Coast Guard Dash 8 on the runway. All 379 people aboard the airliner were evacuated, while five of the six Coast Guard occupants died. Three days later, an Alaska Airlines Boeing 737 MAX 9 lost a door plug covering an unused exit shortly after leaving Portland, Oregon, and returned safely with all 177 occupants alive."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Both events were survivable because crews evacuated or landed quickly, but they exposed different weak points: runway-incursion prevention and communication at a busy airport, and manufacturing quality control at Boeing. The US Federal Aviation Administration temporarily grounded 737 MAX 9 aircraft fitted with door plugs for inspection, while Japanese investigators examined how the Coast Guard aircraft came to be on the active runway. For exam purposes the pair is a compact case study in how one month can test both airport operations and aircraft production oversight."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Haneda collision: 2 January 2024; all 379 aboard the Japan Airlines A350 evacuated\n• Five of six Japan Coast Guard occupants died at Haneda\n• Alaska Airlines Flight 1282 lost a door plug on 5 January 2024 and landed safely at Portland\n• The FAA temporarily grounded Boeing 737 MAX 9 aircraft fitted with door plugs"
-    }
-   ],
-   "category": "important-events",
-   "subcategory": "International Events",
-   "topic": "Aviation safety incidents January 2024",
-   "topic_slug": "aviation-safety-january-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-01-02",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024",
-   "source_links": [
-    {
-     "title": "Current events portal, January 2024",
-     "url": "https://en.wikipedia.org/wiki/Portal:Current_events/January_2024"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
-  },
-  {
-   "id": "ca-2024-01-501",
-   "record_type": "article",
-   "headline": "Kerman Bombings Kill Scores at Soleimani Commemoration in Iran",
-   "summary": "Two explosions struck a commemoration for Qassem Soleimani in the Iranian city of Kerman on 3 January 2024, killing more than 80 people and injuring over 200. Islamic State claimed responsibility for the attack, described as Iran's deadliest in decades.",
-   "explanation": "On 3 January 2024, dual bombings hit crowds gathered in Kerman for the fourth anniversary of the killing of Islamic Revolutionary Guards Corps Quds Force commander Qassem Soleimani. More than 80 people were killed and more than 200 injured. Islamic State claimed the attack, which came amid rising regional tensions linked to the Gaza war.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Suicide bombers detonated explosives in the crowd at the commemoration ceremony in Kerman, in south-eastern Iran. Reports put the toll at over 80 dead and more than 200 wounded, and Islamic State later claimed responsibility."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The attack showed Islamic State's continued ability to strike inside Iran despite years of pressure on the group. It also added to a volatile month in which Iran later struck targets in Iraq, Syria and Pakistan."
-    }
-   ],
-   "key_facts": [
-    "Date: 3 January 2024",
-    "Place: Kerman, Iran",
-    "Occasion: commemoration for Qassem Soleimani",
-    "Toll: more than 80 killed and over 200 injured",
-    "Islamic State claimed responsibility"
-   ],
-   "exam_relevance": "Useful for questions on Islamic State activity, Iran's internal security and Middle East escalation in early 2024.",
-   "category": "international-current-affairs",
-   "subcategory": "Conflicts",
-   "topic": "Kerman bombings",
-   "event_date": "2024-01-03",
-   "publication_date": "2024-01-05",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31",
-   "source_links": [
-    {
-     "title": "International Crisis Group CrisisWatch",
-     "url": "https://www.crisisgroup.org/crisiswatch/database?location_region%5B0%5D=81&location%255=&page=31"
-    },
-    {
-     "title": "JINSA January 2024 Iran summary",
-     "url": "https://jinsa.org/wp-content/uploads/2024/02/Iran-Summary-%E2%80%93-January-2024-V2.pdf"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2024-01-003",
-   "headline": "Gabriel Attal Becomes France's Youngest Prime Minister",
-   "explanation": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French history and the first openly gay person to hold the office. The former education minister was tasked with reviving a government weakened by rows over immigration and pensions, ahead of European Parliament elections in June.",
-   "category": "important-appointments",
-   "subcategory": "International Appointments",
-   "event_date": "2024-01-09",
-   "publication_date": "2024-01-09",
-   "key_facts": [
-    "Gabriel Attal was appointed prime minister of France on 9 January 2024",
-    "At 34 he was France's youngest prime minister",
-    "He succeeded Elisabeth Borne, who resigned on 8 January",
-    "He had previously served as education minister"
-   ],
-   "exam_relevance": "Important appointments are a staple of CSS/PMS and FPSC current affairs. Remember Attal's age, his predecessor, and the year of his appointment.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://examshortcut.in/current-affairs/2024/01/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://examshortcut.in/current-affairs/2024/01/",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "international-appointments",
-   "year": 2024,
-   "month": 1,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French histo",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 9 January 2024, French President Emmanuel Macron appointed Gabriel Attal as prime minister after Elisabeth Borne resigned. At 34, Attal became the youngest head of government in modern French history and the first openly gay person to hold the office. The former education minister was tasked with reviving a government weakened by rows over immigration and pensions, ahead of European Parliament elections in June."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Gabriel Attal was appointed prime minister of France on 9 January 2024\n• At 34 he was France's youngest prime minister\n• He succeeded Elisabeth Borne, who resigned on 8 January\n• He had previously served as education minister"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Important appointments are a staple of CSS/PMS and FPSC current affairs. Remember Attal's age, his predecessor, and the year of his appointment."
-    }
-   ],
-   "topic": "Gabriel Attal Becomes France's Youngest Prime Minister"
-  },
-  {
-   "id": "ca-2024-01-004",
-   "headline": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs",
-   "explanation": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa declared a state of emergency and then, on 9 January, an internal armed conflict, ordering the military to neutralise 22 criminal groups designated as terrorist organisations. The violence exposed how drug-trafficking gangs had turned once-peaceful Ecuador into a key cocaine transit route.",
-   "category": "international-current-affairs",
-   "subcategory": "Conflicts",
-   "event_date": "2024-01-09",
-   "publication_date": "2024-01-09",
-   "key_facts": [
-    "Gang leader Adolfo Macias disappeared from prison on 7 January 2024",
-    "Armed men raided a Guayaquil television studio on 9 January 2024",
-    "President Daniel Noboa declared an internal armed conflict the same day",
-    "22 criminal groups were designated terrorist organisations"
-   ],
-   "exam_relevance": "Useful for questions on Latin America, organised crime and state security. Remember Noboa's name and the internal armed conflict declaration of January 2024.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://www.crisisgroup.org/crisiswatch/database?crisis_state=deteriorated&created=&from_month=1&from_year=2025&to_month=1&to_year=2025&page=24"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.crisisgroup.org/crisiswatch/database?crisis_state=deteriorated&created=&from_month=1&from_year=2025&to_month=1&to_year=2025&page=24",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "international-affairs",
-   "year": 2024,
-   "month": 1,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa ",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Ecuador plunged into crisis in January 2024 after a powerful gang leader disappeared from prison and armed men stormed a television studio in Guayaquil during a live broadcast. President Daniel Noboa declared a state of emergency and then, on 9 January, an internal armed conflict, ordering the military to neutralise 22 criminal groups designated as terrorist organisations. The violence exposed how drug-trafficking gangs had turned once-peaceful Ecuador into a key cocaine transit route."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Gang leader Adolfo Macias disappeared from prison on 7 January 2024\n• Armed men raided a Guayaquil television studio on 9 January 2024\n• President Daniel Noboa declared an internal armed conflict the same day\n• 22 criminal groups were designated terrorist organisations"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Useful for questions on Latin America, organised crime and state security. Remember Noboa's name and the internal armed conflict declaration of January 2024."
-    }
-   ],
-   "topic": "Ecuador Declares Internal Armed Conflict Against Criminal Gangs"
-  },
-  {
-   "id": "ca-2024-01-001",
-   "headline": "IMF Completes First Review of Pakistan's Stand-By Arrangement; Second Tranche of $705.6 Million Released",
-   "explanation": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up.",
-   "category": "pakistan-economy",
-   "subcategory": "IMF Programme",
-   "event_date": "2024-01-11",
-   "publication_date": "2024-01-17",
-   "key_facts": [
-    "IMF Executive Board completed the first SBA review on 11 January 2024",
-    "Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024",
-    "Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme",
-    "The SBA was a nine-month arrangement approved on 12 July 2023",
-    "The UAE rolled over two $1 billion deposits with the SBP in January 2024"
-   ],
-   "exam_relevance": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total.",
-   "source_links": [
-    {
-     "title": "IMF press release, 11 Jan 2024",
-     "url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement"
-    },
-    {
-     "title": "The News: Pakistan gets $705.6m IMF tranche",
-     "url": "https://www.thenews.com.pk/amp/1148980-pakistan-gets-705-6m-imf-tranche"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "source_url": "https://www.imf.org/en/News/Articles/2024/01/11/pr2406-pak-imf-exec-board-completes-first-review-of-the-stand-by-arrangement",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-economy",
-   "year": 2024,
-   "month": 1,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of P",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 11 January 2024, the IMF Executive Board completed the first review of Pakistan's economic reform programme under the nine-month, $3 billion Stand-By Arrangement (SBA) approved in July 2023. The decision allowed an immediate disbursement of SDR 528 million, about $700 million. The State Bank of Pakistan confirmed receipt of $705.6 million on 16 January 2024, taking total disbursements under the SBA to about $1.9 billion. In the same week the UAE rolled over two deposits of $1 billion each placed with the State Bank, easing pressure on foreign exchange reserves. The first review assessed performance in the July-September 2023 quarter and noted tentative signs of economic activity picking up."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• IMF Executive Board completed the first SBA review on 11 January 2024\n• Immediate disbursement of SDR 528 million, about $700 million; SBP received $705.6 million on 16 January 2024\n• Total SBA disbursements after the tranche reached about $1.9 billion of the $3 billion programme\n• The SBA was a nine-month arrangement approved on 12 July 2023\n• The UAE rolled over two $1 billion deposits with the SBP in January 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Core economy topic: IMF tranches, SDR figures and the SBA timeline are standard exam questions. Note the exact figure $705.6 million (SDR 528 million) and the $1.9 billion cumulative total."
-    }
-   ],
-   "topic": "IMF Programme"
-  },
-  {
-   "id": "ca-2024-01-002",
-   "headline": "Iran-Pakistan Missile Strikes of January 2024",
-   "explanation": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January.",
-   "category": "foreign-policy",
-   "subcategory": "Pakistan-Iran Relations",
-   "event_date": "2024-01-16",
-   "publication_date": "2024-01-18",
-   "key_facts": [
-    "Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases",
-    "Pakistan recalled its ambassador to Iran on 17 January 2024",
-    "Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province",
-    "Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
-   ],
-   "exam_relevance": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January.",
-   "source_links": [
-    {
-     "title": "2024 in Pakistan (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
-    },
-    {
-     "title": "Dunya News flashback 2024 timeline",
-     "url": "https://dunyanews.tv/amp/english/859739.php"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-foreign-policy",
-   "year": 2024,
-   "month": 1,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "In mid-January 2024, Iran and Pakistan exchanged missile and air strikes across their shared border, the sharpest direct clash between the two neighbours in years. On 16 January, Iran fired missiles into Balochistan, saying it was hitting bases of the militant group Jaish al-Adl. Pakistan called the strike a violation of its airspace, recalled its ambassador from Tehran on 17 January, and answered on 18 January with precision air strikes on separatist militant hideouts in Iran's Sistan-Baluchestan province, in an operation it named Marg Bar Sarmachar. Both sides then moved quickly to calm the crisis, and diplomatic ties were restored within days, with Iran's foreign minister visiting Islamabad on 29 January."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Iran launched missile strikes inside Pakistan's Balochistan on 16 January 2024, targeting what it called Jaish al-Adl bases\n• Pakistan recalled its ambassador to Iran on 17 January 2024\n• Pakistan retaliated on 18 January 2024 with Operation Marg Bar Sarmachar, striking targets in Iran's Sistan-Baluchestan province\n• Diplomatic relations were restored within days; Iran's foreign minister visited Islamabad on 29 January 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Frequently asked in CSS/PMS current affairs: Pakistan-Iran relations, border security, and the sequence of the January 2024 crisis. Remember the operation name Marg Bar Sarmachar and the dates 16-18 January."
-    }
-   ],
-   "topic": "Pakistan-Iran Relations"
-  },
-  {
-   "id": "ca-2024-01-502",
-   "record_type": "article",
-   "headline": "Western Donors Pause UNRWA Funding After Allegations Against Staff",
-   "summary": "Several Western donor countries paused funding to UNRWA in late January 2024 after Israel alleged that some agency employees took part in the 7 October 2023 attacks. UNRWA dismissed several staff and opened an investigation, while UN leaders warned that aid to Palestinians in Gaza was at risk.",
-   "explanation": "UNRWA said on 26 January 2024 that it had terminated the contracts of several employees and launched an investigation after receiving information from Israel about alleged involvement in the 7 October attacks. The United States paused additional funding the same day, and other donors including Canada, Australia, the United Kingdom, Germany and Italy followed over the next day. UNRWA's commissioner-general warned that suspending funds threatened humanitarian work, especially in Gaza.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The United States said 12 employees may have been involved, according to the allegations it cited. By 27 January, at least nine countries had suspended or paused funding, while Ireland and Norway expressed continued support for the agency."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "UNRWA is the main UN agency assisting Palestinian refugees and a central aid channel in Gaza, so a funding pause had immediate humanitarian and diplomatic consequences. The episode also raised questions about donor oversight, staff vetting and the agency's future role."
-    }
-   ],
-   "key_facts": [
-    "UNRWA announced dismissals and an investigation on 26 January 2024",
-    "The US cited allegations involving 12 employees",
-    "At least nine countries paused funding by 27 January 2024",
-    "UN leaders warned Gaza aid could be scaled back",
-    "Ireland and Norway continued to support UNRWA"
-   ],
-   "exam_relevance": "Relevant to questions on the United Nations, humanitarian aid in Gaza and donor politics during the Israel-Hamas war.",
-   "category": "international-organizations",
-   "subcategory": "United Nations",
-   "topic": "UNRWA funding pause",
-   "event_date": "2024-01-26",
-   "publication_date": "2024-01-27",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations",
-   "source_links": [
-    {
-     "title": "Al Jazeera on UNRWA funding suspension",
-     "url": "https://www.aljazeera.com/news/2024/1/27/palestinians-slam-suspension-of-unrwa-funding-by-some-western-nations"
-    },
-    {
-     "title": "WHRO on UN chief's call for continued aid",
-     "url": "https://www.whro.org/2024-01-26/u-n-chief-calls-for-continued-palestinian-aid-after-some-countries-halted-funding"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": []
-  },
-  {
-   "id": "ca-2024-01-505",
-   "record_type": "article",
-   "headline": "Uganda Takes NAM Chair at Kampala Summit",
-   "summary": "The 19th Non-Aligned Movement summit in Kampala handed the chair from Azerbaijan to Uganda for 2024-2027.",
-   "explanation": "Heads of state and government of the Non-Aligned Movement met in Kampala on 19-20 January 2024 under the theme Deepening Cooperation for Shared Global Affluence. Uganda formally took over the rotating chair from Azerbaijan, which had led the 120-member movement since 2019, with President Yoweri Museveni elected chair by acclamation.\n\nUganda set five priorities for its term: regional and international peace and security, counter-terrorism, migration and humanitarian crises, human trafficking and drug smuggling, and Agenda 2030. The summit also preceded Uganda assuming the G77 chairship and hosting its Third South Summit, underlining Kampala's brief moment at the centre of Global South diplomacy.",
-   "key_facts": [
-    "19th NAM Summit: Kampala, 19-20 January 2024",
-    "Theme: Deepening Cooperation for Shared Global Affluence",
-    "Chair passed from Azerbaijan to Uganda for 2024-2027",
-    "NAM has 120 member states"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Heads of state and government of the Non-Aligned Movement met in Kampala on 19-20 January 2024 under the theme Deepening Cooperation for Shared Global Affluence. Uganda formally took over the rotating chair from Azerbaijan, which had led the 120-member movement since 2019, with President Yoweri Museveni elected chair by acclamation."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Uganda set five priorities for its term: regional and international peace and security, counter-terrorism, migration and humanitarian crises, human trafficking and drug smuggling, and Agenda 2030. The summit also preceded Uganda assuming the G77 chairship and hosting its Third South Summit, underlining Kampala's brief moment at the centre of Global South diplomacy."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• 19th NAM Summit: Kampala, 19-20 January 2024\n• Theme: Deepening Cooperation for Shared Global Affluence\n• Chair passed from Azerbaijan to Uganda for 2024-2027\n• NAM has 120 member states"
-    }
-   ],
-   "category": "summits-and-conferences",
-   "subcategory": "Multilateral Summits",
-   "topic": "19th NAM Summit Kampala",
-   "topic_slug": "nam-summit-kampala-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-01-19",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.gov.za/news/media-advisories/visits-foreign-countries/president-cyril-ramaphosa-attends-19th-non-aligned",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.gov.za/news/media-advisories/visits-foreign-countries/president-cyril-ramaphosa-attends-19th-non-aligned"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Yoweri Museveni"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "South African government official advisory on the summit. Original summary; no copied text."
-  },
-  {
-   "id": "ca-2024-01-506",
-   "record_type": "article",
-   "headline": "India Opens Its Longest Sea Bridge, Atal Setu",
-   "summary": "The 21.8 km Mumbai Trans Harbour Link opened in January 2024 as India's longest bridge.",
-   "explanation": "Prime Minister Narendra Modi inaugurated the Atal Bihari Vajpayee Sewri-Nhava Sheva Atal Setu in Navi Mumbai on 12 January 2024. The six-lane bridge is about 21.8 kilometres long, with roughly 16.5 kilometres over the sea, and was built for more than Rs 17,840 crore.\n\nThe link cuts travel between south Mumbai and Navi Mumbai from about two hours to around twenty minutes and is named after former prime minister Atal Bihari Vajpayee. For exam purposes, remember the length, the sea portion, the endpoints and its status as India's longest bridge and longest sea bridge.",
-   "key_facts": [
-    "Inaugurated 12 January 2024 — a key detail of Atal Setu Mumbai",
-    "Length about 21.8 km, 16.5 km over sea",
-    "Connects Sewri, Mumbai with Nhava Sheva",
-    "Cost more than Rs 17,840 crore"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Prime Minister Narendra Modi inaugurated the Atal Bihari Vajpayee Sewri-Nhava Sheva Atal Setu in Navi Mumbai on 12 January 2024. The six-lane bridge is about 21.8 kilometres long, with roughly 16.5 kilometres over the sea, and was built for more than Rs 17,840 crore."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The link cuts travel between south Mumbai and Navi Mumbai from about two hours to around twenty minutes and is named after former prime minister Atal Bihari Vajpayee. For exam purposes, remember the length, the sea portion, the endpoints and its status as India's longest bridge and longest sea bridge."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Inaugurated 12 January 2024\n• Length about 21.8 km, 16.5 km over sea\n• Connects Sewri, Mumbai with Nhava Sheva\n• Cost more than Rs 17,840 crore"
-    }
-   ],
-   "category": "international-current-affairs",
-   "subcategory": "Infrastructure",
-   "topic": "Atal Setu Mumbai",
-   "topic_slug": "atal-setu-mumbai-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-01-12",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 1,
-   "year": 2024,
-   "source_url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-atal-bihari-vajpayee-sewri-nhava-sheva-atal-setu-in-navi-mumbai/",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-atal-bihari-vajpayee-sewri-nhava-sheva-atal-setu-in-navi-mumbai/"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Narendra Modi"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Prime Minister of India official release. Original summary; no copied text."
-  }
- ]
+  ]
 }

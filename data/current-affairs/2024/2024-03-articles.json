@@ -1,581 +1,760 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2024,
- "month": 3,
- "items": [
-  {
-   "id": "ca-2024-03-001",
-   "headline": "New Federal Government Takes Shape: Shehbaz Sharif Prime Minister, Asif Ali Zardari President",
-   "explanation": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker prime minister Anwaar-ul-Haq Kakar. On 9 March, parliament elected Asif Ali Zardari of the PPP as President of Pakistan for a second time, with 411 votes against 181 for Mahmood Khan Achakzai; he took the oath on 10 March, succeeding Arif Alvi. Under the PML-N-PPP power-sharing understanding, Zardari had previously served as president from 2008 to 2013 and Sharif as prime minister from April 2022 to August 2023, so both men returned to offices they had held before.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Government Formation",
-   "event_date": "2024-03-03",
-   "publication_date": "2024-03-10",
-   "key_facts": [
-    "Shehbaz Sharif elected prime minister on 3 March 2024 with 201 votes; Omar Ayub Khan received 92",
-    "Shehbaz Sharif took the oath as prime minister on 4 March 2024",
-    "Asif Ali Zardari elected president on 9 March 2024 with 411 votes; Mahmood Khan Achakzai received 181",
-    "Zardari took the oath as president on 10 March 2024, succeeding Arif Alvi",
-    "Both men held the same offices before: Sharif as PM 2022-2023 and Zardari as president 2008-2013"
-   ],
-   "exam_relevance": "Essential office-holder facts for 2024: dates, vote counts and the fact that both leaders were serving second terms. Often asked alongside the 8 February election results.",
-   "source_links": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2024,
+  "month": 3,
+  "items": [
     {
-     "title": "2024 in Pakistan (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+      "id": "ca-2024-03-001",
+      "headline": "New Federal Government Takes Shape: Shehbaz Sharif Prime Minister, Asif Ali Zardari President",
+      "explanation": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker prime minister Anwaar-ul-Haq Kakar. On 9 March, parliament elected Asif Ali Zardari of the PPP as President of Pakistan for a second time, with 411 votes against 181 for Mahmood Khan Achakzai; he took the oath on 10 March, succeeding Arif Alvi. Under the PML-N-PPP power-sharing understanding, Zardari had previously served as president from 2008 to 2013 and Sharif as prime minister from April 2022 to August 2023, so both men returned to offices they had held before.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Government Formation",
+      "event_date": "2024-03-03",
+      "publication_date": "2024-03-10",
+      "key_facts": [
+        "Shehbaz Sharif elected prime minister on 3 March 2024 with 201 votes; Omar Ayub Khan received 92",
+        "Shehbaz Sharif took the oath as prime minister on 4 March 2024",
+        "Asif Ali Zardari elected president on 9 March 2024 with 411 votes; Mahmood Khan Achakzai received 181",
+        "Zardari took the oath as president on 10 March 2024, succeeding Arif Alvi",
+        "Both men held the same offices before: Sharif as PM 2022-2023 and Zardari as president 2008-2013"
+      ],
+      "exam_relevance": "Essential office-holder facts for 2024: dates, vote counts and the fact that both leaders were serving second terms. Often asked alongside the 8 February election results.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        },
+        {
+          "title": "Himalayan Times: Zardari elected president",
+          "url": "https://thehimalayantimes.com/world/pakistans-lawmakers-pick-asif-ali-zardari-as-the-countrys-president-for-a-second-time"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics",
+      "year": 2024,
+      "month": 3,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker pri",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker prime minister Anwaar-ul-Haq Kakar. On 9 March, parliament elected Asif Ali Zardari of the PPP as President of Pakistan for a second time, with 411 votes against 181 for Mahmood Khan Achakzai; he took the oath on 10 March, succeeding Arif Alvi. Under the PML-N-PPP power-sharing understanding, Zardari had previously served as president from 2008 to 2013 and Sharif as prime minister from April 2022 to August 2023, so both men returned to offices they had held before."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Shehbaz Sharif elected prime minister on 3 March 2024 with 201 votes; Omar Ayub Khan received 92\n• Shehbaz Sharif took the oath as prime minister on 4 March 2024\n• Asif Ali Zardari elected president on 9 March 2024 with 411 votes; Mahmood Khan Achakzai received 181\n• Zardari took the oath as president on 10 March 2024, succeeding Arif Alvi\n• Both men held the same offices before: Sharif as PM 2022-2023 and Zardari as president 2008-2013"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Essential office-holder facts for 2024: dates, vote counts and the fact that both leaders were serving second terms. Often asked alongside the 8 February election results."
+        }
+      ],
+      "topic": "Government Formation"
     },
     {
-     "title": "Himalayan Times: Zardari elected president",
-     "url": "https://thehimalayantimes.com/world/pakistans-lawmakers-pick-asif-ali-zardari-as-the-countrys-president-for-a-second-time"
+      "id": "ca-2024-03-504",
+      "record_type": "article",
+      "headline": "Super Tuesday Sets Up a Biden-Trump Rematch",
+      "summary": "The biggest day of the US primary calendar confirmed both parties' likely nominees in March 2024.",
+      "explanation": "Super Tuesday fell on 5 March 2024, when more than a dozen states held presidential primaries. Donald Trump dominated the Republican contests, winning almost every state and pushing Nikki Haley, his last major rival, to suspend her campaign the next day. President Joe Biden likewise swept the Democratic contests, despite protest votes over his Gaza policy in some states.\n\nThe results effectively locked in a rematch of the 2020 election between two historically unpopular candidates, with age, the economy, immigration and abortion rights shaping the campaign. For students of US politics, Super Tuesday shows how the primary calendar front-loads delegate selection: a single day can settle both nominations months before the conventions.",
+      "key_facts": [
+        "Super Tuesday: 5 March 2024",
+        "Trump dominated Republican primaries; Haley suspended her campaign on 6 March",
+        "Biden swept Democratic contests",
+        "The results set up a 2020 election rematch"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Super Tuesday fell on 5 March 2024, when more than a dozen states held presidential primaries. Donald Trump dominated the Republican contests, winning almost every state and pushing Nikki Haley, his last major rival, to suspend her campaign the next day. President Joe Biden likewise swept the Democratic contests, despite protest votes over his Gaza policy in some states."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The results effectively locked in a rematch of the 2020 election between two historically unpopular candidates, with age, the economy, immigration and abortion rights shaping the campaign. For students of US politics, Super Tuesday shows how the primary calendar front-loads delegate selection: a single day can settle both nominations months before the conventions."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Super Tuesday: 5 March 2024\n• Trump dominated Republican primaries; Haley suspended her campaign on 6 March\n• Biden swept Democratic contests\n• The results set up a 2020 election rematch"
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Global Politics",
+      "topic": "US Super Tuesday 2024",
+      "topic_slug": "us-super-tuesday-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-03-05",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/",
+      "source_links": [
+        {
+          "title": "Verification source",
+          "url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Verified against EIU, Christian Post, Yonhap and QNA reports of 5 March primaries."
+    },
+    {
+      "id": "ca-2024-03-002",
+      "headline": "Supreme Court Rules Zulfikar Ali Bhutto Was Denied a Fair Trial",
+      "explanation": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, which had asked whether Bhutto's trial was fair. The bench held that the trial by the Lahore High Court and the appeal before the Supreme Court did not meet the requirements of a fair trial and due process. The ruling was declaratory: it addressed a historic question of law and did not overturn the conviction itself. Bhutto, the founder of the Pakistan People's Party, was hanged on 4 April 1979 after being convicted of conspiracy to murder.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Judiciary",
+      "event_date": "2024-03-06",
+      "publication_date": "2024-03-06",
+      "key_facts": [
+        "Supreme Court ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto was denied a fair trial",
+        "The court answered a presidential reference filed in 2011 under Article 186 of the Constitution",
+        "The nine-member bench found the trial and appeal did not meet fair-trial and due-process requirements",
+        "Bhutto was executed on 4 April 1979 after a murder-conspiracy conviction"
+      ],
+      "exam_relevance": "A landmark judicial event: the reference mechanism under Article 186, the 2011 filing date, and the distinction that the opinion was declaratory. Frequently asked in judiciary and Pakistan-history questions.",
+      "source_links": [
+        {
+          "title": "2024 in Pakistan (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-judiciary",
+      "year": 2024,
+      "month": 3,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, whi",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, which had asked whether Bhutto's trial was fair. The bench held that the trial by the Lahore High Court and the appeal before the Supreme Court did not meet the requirements of a fair trial and due process. The ruling was declaratory: it addressed a historic question of law and did not overturn the conviction itself. Bhutto, the founder of the Pakistan People's Party, was hanged on 4 April 1979 after being convicted of conspiracy to murder."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Supreme Court ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto was denied a fair trial\n• The court answered a presidential reference filed in 2011 under Article 186 of the Constitution\n• The nine-member bench found the trial and appeal did not meet fair-trial and due-process requirements\n• Bhutto was executed on 4 April 1979 after a murder-conspiracy conviction"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "A landmark judicial event: the reference mechanism under Article 186, the 2011 filing date, and the distinction that the opinion was declaratory. Frequently asked in judiciary and Pakistan-history questions."
+        }
+      ],
+      "topic": "Judiciary"
+    },
+    {
+      "id": "ca-2024-03-503",
+      "record_type": "article",
+      "headline": "Moody's Lifts Outlook on Pakistan's Banks to Stable",
+      "summary": "A ratings upgrade for the banking sector signalled easing, though still severe, macroeconomic pressure in March 2024.",
+      "explanation": "On 7 March 2024 Moody's Investors Service changed its outlook on Pakistan's banking sector from negative to stable. The agency said solid profitability, stable funding and liquidity gave banks an adequate buffer against macroeconomic challenges and political turmoil, and forecast growth returning to about 2 percent in 2024 with inflation easing towards 23 percent.\n\nMoody's still warned that banks were highly exposed to the government through holdings of government securities amounting to about half of banking assets, linking their credit strength to the sovereign. The change therefore described stabilisation, not strength. In exam answers it pairs well with the IMF programme story: external financing and slower inflation improved sentiment, while debt and external vulnerability remained very high.",
+      "key_facts": [
+        "Outlook changed on 7 March 2024 from negative to stable",
+        "Moody's forecast about 2 percent growth in 2024",
+        "Government securities were about 51 percent of banking assets",
+        "Profitability and liquidity were cited as buffers"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 7 March 2024 Moody's Investors Service changed its outlook on Pakistan's banking sector from negative to stable. The agency said solid profitability, stable funding and liquidity gave banks an adequate buffer against macroeconomic challenges and political turmoil, and forecast growth returning to about 2 percent in 2024 with inflation easing towards 23 percent."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Moody's still warned that banks were highly exposed to the government through holdings of government securities amounting to about half of banking assets, linking their credit strength to the sovereign. The change therefore described stabilisation, not strength. In exam answers it pairs well with the IMF programme story: external financing and slower inflation improved sentiment, while debt and external vulnerability remained very high."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Outlook changed on 7 March 2024 from negative to stable\n• Moody's forecast about 2 percent growth in 2024\n• Government securities were about 51 percent of banking assets\n• Profitability and liquidity were cited as buffers"
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Banking and Finance",
+      "topic": "Moody's Pakistan banking outlook",
+      "topic_slug": "moodys-pakistan-banking-outlook-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-03-07",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1819835",
+      "source_links": [
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1819835"
+        },
+        {
+          "title": "Business Recorder report",
+          "url": "https://www.brecorder.com/news/40292482/moodys-upgrades-pakistans-banking-sector-outlook-from-negative-to-stable"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-03-003",
+      "headline": "Shehbaz Sharif's 19-Member Federal Cabinet Takes Oath",
+      "explanation": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took finance, Mohsin Naqvi became interior minister and Khawaja Asif defence minister. The Pakistan Peoples Party, the coalition's main partner, stayed out of the cabinet. Sharif told ministers to perform or perish, naming inflation, power theft, circular debt and privatisation as immediate tasks.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Government Formation",
+      "event_date": "2024-03-11",
+      "publication_date": "2024-03-11",
+      "key_facts": [
+        "The 19-member cabinet took oath on 11 March 2024",
+        "Ishaq Dar became foreign minister and Muhammad Aurangzeb finance minister",
+        "Mohsin Naqvi became interior minister",
+        "The PPP joined the coalition but took no ministries"
+      ],
+      "exam_relevance": "Cabinet portfolios are heavily tested after every government formation. Learn the finance, foreign, interior and defence ministers of March 2024.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://tribune.com.pk/story/2459035/new-look-cabinet-with-old-faces?amp=1"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://tribune.com.pk/story/2459035/new-look-cabinet-with-old-faces?amp=1",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-politics",
+      "year": 2024,
+      "month": 3,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took f",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took finance, Mohsin Naqvi became interior minister and Khawaja Asif defence minister. The Pakistan Peoples Party, the coalition's main partner, stayed out of the cabinet. Sharif told ministers to perform or perish, naming inflation, power theft, circular debt and privatisation as immediate tasks."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• The 19-member cabinet took oath on 11 March 2024\n• Ishaq Dar became foreign minister and Muhammad Aurangzeb finance minister\n• Mohsin Naqvi became interior minister\n• The PPP joined the coalition but took no ministries"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Cabinet portfolios are heavily tested after every government formation. Learn the finance, foreign, interior and defence ministers of March 2024."
+        }
+      ],
+      "topic": "Shehbaz Sharif's 19-Member Federal Cabinet Takes Oath"
+    },
+    {
+      "category": "international-organizations",
+      "event_date": "2024-03-21",
+      "exam_relevance": "Relevant to questions on the United Nations, emerging technology governance and the Sustainable Development Goals.",
+      "explanation": "The resolution was adopted without a vote, with support across the 193-member General Assembly. It encouraged states and other stakeholders to develop governance frameworks for AI, protect personal data and use the technology to advance the Sustainable Development Goals. General Assembly resolutions are not legally binding, but they signal global consensus.",
+      "headline": "UN General Assembly Adopts Its First Resolution on Artificial Intelligence",
+      "id": "ca-2024-03-502",
+      "key_facts": [
+        "The resolution was adopted on 21 March 2024 without a vote.",
+        "It was the General Assembly's first resolution on artificial intelligence.",
+        "The United States led the draft, backed by over 120 co-sponsors.",
+        "It called for AI use consistent with international human rights law.",
+        "It urged help for developing countries to access digital and AI benefits."
+      ],
+      "month": 3,
+      "original_or_authorized": "original",
+      "personalities": [
+        "Linda Thomas-Greenfield"
+      ],
+      "publication_date": "2024-03-21",
+      "record_type": "article",
+      "sections": [
+        {
+          "body": "On 21 March 2024 the General Assembly adopted a US-led draft resolution on safe, secure and trustworthy artificial intelligence for sustainable development. It was the Assembly's first resolution on regulating the field and was co-sponsored by more than 120 other member states.",
+          "heading": "What happened"
+        },
+        {
+          "body": "The text linked AI governance to human rights, privacy and equitable access for developing countries. It came days after the European Parliament passed the EU Artificial Intelligence Act, showing parallel moves toward AI rules at global and regional levels.",
+          "heading": "Why it matters"
+        }
+      ],
+      "source_links": [
+        {
+          "title": "General Assembly adopts landmark resolution on artificial intelligence",
+          "url": "https://news.un.org/en/story/2024/03/1147831"
+        },
+        {
+          "title": "UN approves its first resolution on artificial intelligence",
+          "url": "https://www.aljazeera.com/news/2024/3/21/the-un-approves-its-first-resolution-on-artificial-intelligence"
+        }
+      ],
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "source_url": "https://news.un.org/en/story/2024/03/1147831",
+      "subcategory": "United Nations",
+      "subject_slug": "current-affairs",
+      "summary": "The UN General Assembly adopted its first resolution on artificial intelligence on 21 March 2024, calling for safe, secure and trustworthy AI systems. The US-led text, backed by more than 120 other member states, stressed human rights and closing the digital divide.",
+      "topic": "UN General Assembly AI resolution",
+      "verification_status": "L1_OFFICIAL",
+      "year": 2024
+    },
+    {
+      "id": "ca-2024-03-004",
+      "headline": "March 2024 Attacks on Gwadar, Turbat and Chinese Engineers at Besham",
+      "explanation": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck the PNS Siddique naval air station in Turbat; and on 26 March a suicide bomber rammed a convoy near Besham in Shangla, killing five Chinese nationals working on the Dasu dam project and their Pakistani driver. The attacks raised fresh questions about the security of Chinese personnel and CPEC-linked sites.",
+      "category": "pakistan-current-affairs",
+      "subcategory": "Security",
+      "event_date": "2024-03-26",
+      "publication_date": "2024-03-26",
+      "key_facts": [
+        "BLA militants attacked the Gwadar Port complex on 20 March 2024",
+        "PNS Siddique in Turbat was attacked on 25 March 2024",
+        "Five Chinese nationals and their driver were killed near Besham on 26 March 2024",
+        "The Besham convoy was carrying Dasu dam project staff"
+      ],
+      "exam_relevance": "Relevant to Pakistan-China relations, CPEC security and internal security essays. Remember the three dates and locations in sequence.",
+      "source_links": [
+        {
+          "title": "Source consulted",
+          "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-security",
+      "year": 2024,
+      "month": 3,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "Researched and written in own words; checked against the linked source.",
+      "summary": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck th",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck the PNS Siddique naval air station in Turbat; and on 26 March a suicide bomber rammed a convoy near Besham in Shangla, killing five Chinese nationals working on the Dasu dam project and their Pakistani driver. The attacks raised fresh questions about the security of Chinese personnel and CPEC-linked sites."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• BLA militants attacked the Gwadar Port complex on 20 March 2024\n• PNS Siddique in Turbat was attacked on 25 March 2024\n• Five Chinese nationals and their driver were killed near Besham on 26 March 2024\n• The Besham convoy was carrying Dasu dam project staff"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Relevant to Pakistan-China relations, CPEC security and internal security essays. Remember the three dates and locations in sequence."
+        }
+      ],
+      "topic": "March 2024 Attacks on Gwadar, Turbat and Chinese Engineers at Besham"
+    },
+    {
+      "category": "pakistan-current-affairs",
+      "event_date": "2024-03-26",
+      "exam_relevance": "Useful for questions on judicial independence, the Supreme Judicial Council and separation of powers in Pakistan.",
+      "explanation": "The letter, dated 25 March 2024 and received by the chief justice on 26 March, was signed by Justices Mohsin Akhtar Kayani, Tariq Mehmood Jahangiri, Babar Sattar, Sardar Ejaz Ishaq Khan, Arbab Muhammad Tahir and Saman Rafat Imtiaz. It cited instances of alleged intimidation, surveillance and abduction of relatives, and asked the Supreme Judicial Council for guidance. Chief Justice Qazi Faez Isa called a full court meeting and said interference in judicial work would not be tolerated.",
+      "headline": "Six Islamabad High Court Judges Allege Intelligence Interference in Judicial Affairs",
+      "id": "ca-2024-03-501",
+      "key_facts": [
+        "The letter was dated 25 March 2024 and reached the chief justice on 26 March.",
+        "It was signed by six Islamabad High Court judges.",
+        "The judges alleged pressure through relatives, surveillance and intimidation.",
+        "They asked the Supreme Judicial Council to convene a judicial convention.",
+        "Chief Justice Qazi Faez Isa held a full court meeting on the issue."
+      ],
+      "month": 3,
+      "original_or_authorized": "original",
+      "personalities": [
+        "Mohsin Akhtar Kayani",
+        "Tariq Mehmood Jahangiri",
+        "Babar Sattar",
+        "Sardar Ejaz Ishaq Khan",
+        "Arbab Muhammad Tahir",
+        "Saman Rafat Imtiaz",
+        "Qazi Faez Isa"
+      ],
+      "publication_date": "2024-03-27",
+      "record_type": "article",
+      "sections": [
+        {
+          "body": "Six Islamabad High Court judges sent a letter to the Supreme Judicial Council seeking guidance on alleged interference by members of the executive, including intelligence operatives. They listed seven instances of alleged pressure meant to influence cases and attached earlier letters written to the IHC chief justice in May 2023 and February 2024.",
+          "heading": "What happened"
+        },
+        {
+          "body": "The move was described as unprecedented because sitting judges publicly raised claims about pressure on the judiciary. It put judicial independence, the role of intelligence agencies and the Supreme Judicial Council's responsibilities at the centre of national debate.",
+          "heading": "Why it matters"
+        }
+      ],
+      "source_links": [
+        {
+          "title": "IHC judges letter: SC full court meeting deliberates on alleged meddling",
+          "url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary"
+        },
+        {
+          "title": "Six Pakistan high court judges allege intelligence agencies interference",
+          "url": "https://www.thehindu.com/news/international/six-pakistan-high-court-judges-allege-intelligence-agencies-interference-in-judicial-matters/article67997097.ece"
+        }
+      ],
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "source_url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary",
+      "subcategory": "Judiciary",
+      "subject_slug": "current-affairs",
+      "summary": "Six serving Islamabad High Court judges wrote to the Supreme Judicial Council in March 2024 alleging interference by intelligence operatives in judicial work. Their letter described pressure on judges and their relatives and asked for a judicial convention on protecting judicial independence.",
+      "topic": "IHC judges letter",
+      "verification_status": "L2_MULTI_SOURCE",
+      "year": 2024
+    },
+    {
+      "id": "ca-2024-03-505",
+      "record_type": "article",
+      "headline": "Pakistan Trade Gap Widens in March as Imports Jump",
+      "summary": "March 2024 imports surged even as remittances lifted the current account into surplus.",
+      "explanation": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply.\n\nYet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge.",
+      "key_facts": [
+        "March exports $2.572 billion (revised PBS)",
+        "March imports $4.873 billion — a key detail of Pakistan March 2024 Trade",
+        "Trade deficit $2.301 billion — a key detail of Pakistan March 2024 Trade",
+        "Remittances $2.954 billion, up 31 percent monthly"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Yet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• March exports $2.572 billion (revised PBS)\n• March imports $4.873 billion\n• Trade deficit $2.301 billion\n• Remittances $2.954 billion, up 31 percent monthly"
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "External Sector",
+      "topic": "Pakistan March 2024 Trade",
+      "topic_slug": "pakistan-trade-march-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-03-31",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "PBS revised March 2024 trade summary; remittances from SBP reporting. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-03-506",
+      "record_type": "article",
+      "headline": "Bhutan Confers Its Highest Honour on Narendra Modi",
+      "summary": "Modi received the Order of the Druk Gyalpo during his March 2024 Bhutan visit.",
+      "explanation": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu.\n\nThe award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date.",
+      "key_facts": [
+        "Award: Order of the Druk Gyalpo",
+        "Bhutan's highest honour — a key detail of Modi Bhutan honour",
+        "Conferred 22 March 2024 — a key detail of Modi Bhutan honour",
+        "Recipient: Narendra Modi — a key detail of Modi Bhutan honour"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Award: Order of the Druk Gyalpo\n• Bhutan's highest honour\n• Conferred 22 March 2024\n• Recipient: Narendra Modi"
+        }
+      ],
+      "category": "awards-and-honours",
+      "subcategory": "State Honours",
+      "topic": "Modi Bhutan honour",
+      "topic_slug": "modi-bhutan-honour-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-03-22",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Narendra Modi"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "India MEA official release 22 March 2024."
+    },
+    {
+      "id": "ca-2024-03-507",
+      "record_type": "article",
+      "headline": "Puneri Paltan Win First Pro Kabaddi Title",
+      "summary": "Puneri Paltan edged Haryana Steelers in the March 2024 final.",
+      "explanation": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders.\n\nPankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status.",
+      "key_facts": [
+        "10th Pro Kabaddi League — a key detail of Pro Kabaddi League 2024",
+        "Final: 1 March 2024 — a key detail of Pro Kabaddi League 2024",
+        "Puneri Paltan beat Haryana Steelers 28-25",
+        "First title for Puneri Paltan"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Pankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• 10th Pro Kabaddi League\n• Final: 1 March 2024\n• Puneri Paltan beat Haryana Steelers 28-25\n• First title for Puneri Paltan"
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Kabaddi",
+      "topic": "Pro Kabaddi League 2024",
+      "topic_slug": "pro-kabaddi-league-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
+      "event_date": "2024-03-01",
+      "publication_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "review_date": "2026-12-16",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/",
+      "source_links": [
+        {
+          "title": "Source",
+          "url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "IIT Kanpur SATHEE review of Hindu sports coverage. Original summary; no copied text."
+    },
+    {
+      "id": "ca-2024-03-508",
+      "record_type": "article",
+      "headline": "Nineteen-Member Federal Cabinet Takes Oath in Islamabad",
+      "summary": "Shehbaz Sharif's first cabinet mixed PML-N veterans with coalition partners and technocrats in March 2024.",
+      "explanation": "President Asif Ali Zardari swore in a 19-member federal cabinet on 11 March 2024. Ishaq Dar became foreign minister, Muhammad Aurangzeb finance minister, Khawaja Muhammad Asif took defence with defence production and aviation, and Mohsin Naqvi received interior and narcotics control. Shaza Fatima Khawaja was the lone woman, joining as minister of state initially without a portfolio.\n\nPortfolio allocation is a frequent one-paper topic because it tests both personalities and coalition arithmetic. The cabinet's composition also showed the PPP staying outside the federal cabinet despite supporting the government.",
+      "key_facts": [
+        "19 cabinet members sworn in on 11 March 2024",
+        "Ishaq Dar: Foreign Affairs",
+        "Muhammad Aurangzeb: Finance and Revenue",
+        "Shaza Fatima Khawaja: lone woman, minister of state"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "President Asif Ali Zardari swore in a 19-member federal cabinet on 11 March 2024. Ishaq Dar became foreign minister, Muhammad Aurangzeb finance minister, Khawaja Muhammad Asif took defence with defence production and aviation, and Mohsin Naqvi received interior and narcotics control. Shaza Fatima Khawaja was the lone woman, joining as minister of state initially without a portfolio."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Portfolio allocation is a frequent one-paper topic because it tests both personalities and coalition arithmetic. The cabinet's composition also showed the PPP staying outside the federal cabinet despite supporting the government."
+        },
+        {
+          "heading": "Key facts",
+          "body": "19 cabinet members sworn in on 11 March 2024 Ishaq Dar: Foreign Affairs Muhammad Aurangzeb: Finance and Revenue Shaza Fatima Khawaja: lone woman, minister of state"
+        }
+      ],
+      "category": "pakistan-current-affairs",
+      "subcategory": "Federal cabinet",
+      "topic": "Pakistan federal cabinet March 2024",
+      "topic_slug": "pakistan-federal-cabinet-march-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-03-11",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1820748",
+      "source_links": [
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1820748"
+        },
+        {
+          "title": "The News report",
+          "url": "https://www.thenews.com.pk/latest/1167311-shhebaz-sharif-allocates-portfolios-to-federal-ministers"
+        },
+        {
+          "title": "Geo News report",
+          "url": "https://www.geo.tv/amp/534587-portfolios-of-federal-ministers-announced"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Shehbaz Sharif",
+        "Ishaq Dar",
+        "Muhammad Aurangzeb"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-03-509",
+      "record_type": "article",
+      "headline": "UNDP Report Puts Pakistan's HDI Value at 0.540",
+      "summary": "The 2023-24 Human Development Report highlighted global gridlock and Pakistan's low human-development indicators.",
+      "explanation": "UNDP's 2023-24 Human Development Report, titled Breaking the Gridlock: Reimagining Cooperation in a Polarized World, gave Pakistan an HDI value of 0.540, placing it in the low human development category. Its inequality-adjusted HDI was 0.360, showing how unequal distribution reduces measured development.\n\nThe report is useful beyond a single ranking: it connects HDI, inequality adjustment and political polarization. Remember the title, Pakistan's HDI value and the adjusted figure together.",
+      "key_facts": [
+        "Report title: Breaking the Gridlock",
+        "Pakistan HDI value: 0.540",
+        "Inequality-adjusted HDI: 0.360",
+        "Category: low human development"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "UNDP's 2023-24 Human Development Report, titled Breaking the Gridlock: Reimagining Cooperation in a Polarized World, gave Pakistan an HDI value of 0.540, placing it in the low human development category. Its inequality-adjusted HDI was 0.360, showing how unequal distribution reduces measured development."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The report is useful beyond a single ranking: it connects HDI, inequality adjustment and political polarization. Remember the title, Pakistan's HDI value and the adjusted figure together."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Report title: Breaking the Gridlock Pakistan HDI value: 0.540 Inequality-adjusted HDI: 0.360 Category: low human development"
+        }
+      ],
+      "category": "international-organizations",
+      "subcategory": "Human development",
+      "topic": "UNDP Human Development Report 2023-24",
+      "topic_slug": "undp-human-development-report-2023-24",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-03-13",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://www.undp.org/pakistan/press-releases/undps-2023-2024-human-development-report-points-global-gridlock-increased-inequality-and-political-polarization",
+      "source_links": [
+        {
+          "title": "UNDP Pakistan release",
+          "url": "https://www.undp.org/pakistan/press-releases/undps-2023-2024-human-development-report-points-global-gridlock-increased-inequality-and-political-polarization"
+        },
+        {
+          "title": "Dawn report",
+          "url": "https://www.dawn.com/news/1821355"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-03-510",
+      "record_type": "article",
+      "headline": "Islamabad United Win PSL 9 in Last-Ball Final",
+      "summary": "Islamabad United beat Multan Sultans by two wickets in Karachi to claim a record third PSL title.",
+      "explanation": "Islamabad United defeated Multan Sultans by two wickets in the PSL 9 final at Karachi on 18 March 2024, chasing 160 off the last ball. Imad Wasim took 5 for 23, the first five-wicket haul in a PSL final, and was player of the match; Martin Guptill scored 50 in the chase.\n\nThe title was Islamabad's third, making them the first team to win the PSL three times, while Multan lost a third consecutive final. The champions received Rs140 million in prize money.",
+      "key_facts": [
+        "Final: 18 March 2024, Karachi",
+        "Islamabad United beat Multan Sultans by two wickets",
+        "Imad Wasim took 5 for 23",
+        "Third PSL title for Islamabad United"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Islamabad United defeated Multan Sultans by two wickets in the PSL 9 final at Karachi on 18 March 2024, chasing 160 off the last ball. Imad Wasim took 5 for 23, the first five-wicket haul in a PSL final, and was player of the match; Martin Guptill scored 50 in the chase."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The title was Islamabad's third, making them the first team to win the PSL three times, while Multan lost a third consecutive final. The champions received Rs140 million in prize money."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Final: 18 March 2024, Karachi Islamabad United beat Multan Sultans by two wickets Imad Wasim took 5 for 23 Third PSL title for Islamabad United"
+        }
+      ],
+      "category": "sports-current-affairs",
+      "subcategory": "Cricket",
+      "topic": "PSL 9 final 2024",
+      "topic_slug": "psl-9-final-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-03-18",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 3,
+      "year": 2024,
+      "source_url": "https://psl-t20.com/islamabad-united-crowned-champions-of-hbl-psl-9-after-nerve-wracking-contest/",
+      "source_links": [
+        {
+          "title": "PSL official report",
+          "url": "https://psl-t20.com/islamabad-united-crowned-champions-of-hbl-psl-9-after-nerve-wracking-contest/"
+        },
+        {
+          "title": "Al Jazeera live coverage",
+          "url": "https://www.aljazeera.com/amp/sports/liveblog/2024/3/18/live-multan-sultans-vs-islamabad-united-pakistan-super-league-final"
+        }
+      ],
+      "verification_status": "L1_OFFICIAL",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Imad Wasim",
+        "Shadab Khan"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-politics",
-   "year": 2024,
-   "month": 3,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker pri",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The post-election political settlement was completed in March 2024. On 3 March, the National Assembly elected Shehbaz Sharif of the PML-N as prime minister for a second term, with 201 votes against 92 for Omar Ayub Khan, the PTI-backed candidate. He took the oath on 4 March, succeeding caretaker prime minister Anwaar-ul-Haq Kakar. On 9 March, parliament elected Asif Ali Zardari of the PPP as President of Pakistan for a second time, with 411 votes against 181 for Mahmood Khan Achakzai; he took the oath on 10 March, succeeding Arif Alvi. Under the PML-N-PPP power-sharing understanding, Zardari had previously served as president from 2008 to 2013 and Sharif as prime minister from April 2022 to August 2023, so both men returned to offices they had held before."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Shehbaz Sharif elected prime minister on 3 March 2024 with 201 votes; Omar Ayub Khan received 92\n• Shehbaz Sharif took the oath as prime minister on 4 March 2024\n• Asif Ali Zardari elected president on 9 March 2024 with 411 votes; Mahmood Khan Achakzai received 181\n• Zardari took the oath as president on 10 March 2024, succeeding Arif Alvi\n• Both men held the same offices before: Sharif as PM 2022-2023 and Zardari as president 2008-2013"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Essential office-holder facts for 2024: dates, vote counts and the fact that both leaders were serving second terms. Often asked alongside the 8 February election results."
-    }
-   ],
-   "topic": "Government Formation"
-  },
-  {
-   "id": "ca-2024-03-504",
-   "record_type": "article",
-   "headline": "Super Tuesday Sets Up a Biden-Trump Rematch",
-   "summary": "The biggest day of the US primary calendar confirmed both parties' likely nominees in March 2024.",
-   "explanation": "Super Tuesday fell on 5 March 2024, when more than a dozen states held presidential primaries. Donald Trump dominated the Republican contests, winning almost every state and pushing Nikki Haley, his last major rival, to suspend her campaign the next day. President Joe Biden likewise swept the Democratic contests, despite protest votes over his Gaza policy in some states.\n\nThe results effectively locked in a rematch of the 2020 election between two historically unpopular candidates, with age, the economy, immigration and abortion rights shaping the campaign. For students of US politics, Super Tuesday shows how the primary calendar front-loads delegate selection: a single day can settle both nominations months before the conventions.",
-   "key_facts": [
-    "Super Tuesday: 5 March 2024",
-    "Trump dominated Republican primaries; Haley suspended her campaign on 6 March",
-    "Biden swept Democratic contests",
-    "The results set up a 2020 election rematch"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Super Tuesday fell on 5 March 2024, when more than a dozen states held presidential primaries. Donald Trump dominated the Republican contests, winning almost every state and pushing Nikki Haley, his last major rival, to suspend her campaign the next day. President Joe Biden likewise swept the Democratic contests, despite protest votes over his Gaza policy in some states."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The results effectively locked in a rematch of the 2020 election between two historically unpopular candidates, with age, the economy, immigration and abortion rights shaping the campaign. For students of US politics, Super Tuesday shows how the primary calendar front-loads delegate selection: a single day can settle both nominations months before the conventions."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Super Tuesday: 5 March 2024\n• Trump dominated Republican primaries; Haley suspended her campaign on 6 March\n• Biden swept Democratic contests\n• The results set up a 2020 election rematch"
-    }
-   ],
-   "category": "international-current-affairs",
-   "subcategory": "Global Politics",
-   "topic": "US Super Tuesday 2024",
-   "topic_slug": "us-super-tuesday-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-03-05",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 3,
-   "year": 2024,
-   "source_url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/",
-   "source_links": [
-    {
-     "title": "Verification source",
-     "url": "https://www.eiu.com/n/biden-and-trump-win-big-on-super-tuesday/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Verified against EIU, Christian Post, Yonhap and QNA reports of 5 March primaries."
-  },
-  {
-   "id": "ca-2024-03-002",
-   "headline": "Supreme Court Rules Zulfikar Ali Bhutto Was Denied a Fair Trial",
-   "explanation": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, which had asked whether Bhutto's trial was fair. The bench held that the trial by the Lahore High Court and the appeal before the Supreme Court did not meet the requirements of a fair trial and due process. The ruling was declaratory: it addressed a historic question of law and did not overturn the conviction itself. Bhutto, the founder of the Pakistan People's Party, was hanged on 4 April 1979 after being convicted of conspiracy to murder.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Judiciary",
-   "event_date": "2024-03-06",
-   "publication_date": "2024-03-06",
-   "key_facts": [
-    "Supreme Court ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto was denied a fair trial",
-    "The court answered a presidential reference filed in 2011 under Article 186 of the Constitution",
-    "The nine-member bench found the trial and appeal did not meet fair-trial and due-process requirements",
-    "Bhutto was executed on 4 April 1979 after a murder-conspiracy conviction"
-   ],
-   "exam_relevance": "A landmark judicial event: the reference mechanism under Article 186, the 2011 filing date, and the distinction that the opinion was declaratory. Frequently asked in judiciary and Pakistan-history questions.",
-   "source_links": [
-    {
-     "title": "2024 in Pakistan (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-judiciary",
-   "year": 2024,
-   "month": 3,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, whi",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 6 March 2024, a nine-member bench of the Supreme Court of Pakistan ruled unanimously that former prime minister Zulfikar Ali Bhutto had not received a fair trial before his execution in 1979. The court was answering a presidential reference filed in 2011 under Article 186 of the Constitution, which had asked whether Bhutto's trial was fair. The bench held that the trial by the Lahore High Court and the appeal before the Supreme Court did not meet the requirements of a fair trial and due process. The ruling was declaratory: it addressed a historic question of law and did not overturn the conviction itself. Bhutto, the founder of the Pakistan People's Party, was hanged on 4 April 1979 after being convicted of conspiracy to murder."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Supreme Court ruled unanimously on 6 March 2024 that Zulfikar Ali Bhutto was denied a fair trial\n• The court answered a presidential reference filed in 2011 under Article 186 of the Constitution\n• The nine-member bench found the trial and appeal did not meet fair-trial and due-process requirements\n• Bhutto was executed on 4 April 1979 after a murder-conspiracy conviction"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "A landmark judicial event: the reference mechanism under Article 186, the 2011 filing date, and the distinction that the opinion was declaratory. Frequently asked in judiciary and Pakistan-history questions."
-    }
-   ],
-   "topic": "Judiciary"
-  },
-  {
-   "id": "ca-2024-03-503",
-   "record_type": "article",
-   "headline": "Moody's Lifts Outlook on Pakistan's Banks to Stable",
-   "summary": "A ratings upgrade for the banking sector signalled easing, though still severe, macroeconomic pressure in March 2024.",
-   "explanation": "On 7 March 2024 Moody's Investors Service changed its outlook on Pakistan's banking sector from negative to stable. The agency said solid profitability, stable funding and liquidity gave banks an adequate buffer against macroeconomic challenges and political turmoil, and forecast growth returning to about 2 percent in 2024 with inflation easing towards 23 percent.\n\nMoody's still warned that banks were highly exposed to the government through holdings of government securities amounting to about half of banking assets, linking their credit strength to the sovereign. The change therefore described stabilisation, not strength. In exam answers it pairs well with the IMF programme story: external financing and slower inflation improved sentiment, while debt and external vulnerability remained very high.",
-   "key_facts": [
-    "Outlook changed on 7 March 2024 from negative to stable",
-    "Moody's forecast about 2 percent growth in 2024",
-    "Government securities were about 51 percent of banking assets",
-    "Profitability and liquidity were cited as buffers"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 7 March 2024 Moody's Investors Service changed its outlook on Pakistan's banking sector from negative to stable. The agency said solid profitability, stable funding and liquidity gave banks an adequate buffer against macroeconomic challenges and political turmoil, and forecast growth returning to about 2 percent in 2024 with inflation easing towards 23 percent."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Moody's still warned that banks were highly exposed to the government through holdings of government securities amounting to about half of banking assets, linking their credit strength to the sovereign. The change therefore described stabilisation, not strength. In exam answers it pairs well with the IMF programme story: external financing and slower inflation improved sentiment, while debt and external vulnerability remained very high."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Outlook changed on 7 March 2024 from negative to stable\n• Moody's forecast about 2 percent growth in 2024\n• Government securities were about 51 percent of banking assets\n• Profitability and liquidity were cited as buffers"
-    }
-   ],
-   "category": "pakistan-economy",
-   "subcategory": "Banking and Finance",
-   "topic": "Moody's Pakistan banking outlook",
-   "topic_slug": "moodys-pakistan-banking-outlook-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-03-07",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 3,
-   "year": 2024,
-   "source_url": "https://www.dawn.com/news/1819835",
-   "source_links": [
-    {
-     "title": "Dawn report",
-     "url": "https://www.dawn.com/news/1819835"
-    },
-    {
-     "title": "Business Recorder report",
-     "url": "https://www.brecorder.com/news/40292482/moodys-upgrades-pakistans-banking-sector-outlook-from-negative-to-stable"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Original summary written from the cited sources; no copied text."
-  },
-  {
-   "id": "ca-2024-03-003",
-   "headline": "Shehbaz Sharif's 19-Member Federal Cabinet Takes Oath",
-   "explanation": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took finance, Mohsin Naqvi became interior minister and Khawaja Asif defence minister. The Pakistan Peoples Party, the coalition's main partner, stayed out of the cabinet. Sharif told ministers to perform or perish, naming inflation, power theft, circular debt and privatisation as immediate tasks.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Government Formation",
-   "event_date": "2024-03-11",
-   "publication_date": "2024-03-11",
-   "key_facts": [
-    "The 19-member cabinet took oath on 11 March 2024",
-    "Ishaq Dar became foreign minister and Muhammad Aurangzeb finance minister",
-    "Mohsin Naqvi became interior minister",
-    "The PPP joined the coalition but took no ministries"
-   ],
-   "exam_relevance": "Cabinet portfolios are heavily tested after every government formation. Learn the finance, foreign, interior and defence ministers of March 2024.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://tribune.com.pk/story/2459035/new-look-cabinet-with-old-faces?amp=1"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://tribune.com.pk/story/2459035/new-look-cabinet-with-old-faces?amp=1",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-politics",
-   "year": 2024,
-   "month": 3,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took f",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 11 March 2024, President Asif Ali Zardari administered the oath to 19 members of Prime Minister Shehbaz Sharif's federal cabinet. Ishaq Dar became foreign minister, banker Muhammad Aurangzeb took finance, Mohsin Naqvi became interior minister and Khawaja Asif defence minister. The Pakistan Peoples Party, the coalition's main partner, stayed out of the cabinet. Sharif told ministers to perform or perish, naming inflation, power theft, circular debt and privatisation as immediate tasks."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• The 19-member cabinet took oath on 11 March 2024\n• Ishaq Dar became foreign minister and Muhammad Aurangzeb finance minister\n• Mohsin Naqvi became interior minister\n• The PPP joined the coalition but took no ministries"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Cabinet portfolios are heavily tested after every government formation. Learn the finance, foreign, interior and defence ministers of March 2024."
-    }
-   ],
-   "topic": "Shehbaz Sharif's 19-Member Federal Cabinet Takes Oath"
-  },
-  {
-   "category": "international-organizations",
-   "event_date": "2024-03-21",
-   "exam_relevance": "Relevant to questions on the United Nations, emerging technology governance and the Sustainable Development Goals.",
-   "explanation": "The resolution was adopted without a vote, with support across the 193-member General Assembly. It encouraged states and other stakeholders to develop governance frameworks for AI, protect personal data and use the technology to advance the Sustainable Development Goals. General Assembly resolutions are not legally binding, but they signal global consensus.",
-   "headline": "UN General Assembly Adopts Its First Resolution on Artificial Intelligence",
-   "id": "ca-2024-03-502",
-   "key_facts": [
-    "The resolution was adopted on 21 March 2024 without a vote.",
-    "It was the General Assembly's first resolution on artificial intelligence.",
-    "The United States led the draft, backed by over 120 co-sponsors.",
-    "It called for AI use consistent with international human rights law.",
-    "It urged help for developing countries to access digital and AI benefits."
-   ],
-   "month": 3,
-   "original_or_authorized": "original",
-   "personalities": [
-    "Linda Thomas-Greenfield"
-   ],
-   "publication_date": "2024-03-21",
-   "record_type": "article",
-   "sections": [
-    {
-     "body": "On 21 March 2024 the General Assembly adopted a US-led draft resolution on safe, secure and trustworthy artificial intelligence for sustainable development. It was the Assembly's first resolution on regulating the field and was co-sponsored by more than 120 other member states.",
-     "heading": "What happened"
-    },
-    {
-     "body": "The text linked AI governance to human rights, privacy and equitable access for developing countries. It came days after the European Parliament passed the EU Artificial Intelligence Act, showing parallel moves toward AI rules at global and regional levels.",
-     "heading": "Why it matters"
-    }
-   ],
-   "source_links": [
-    {
-     "title": "General Assembly adopts landmark resolution on artificial intelligence",
-     "url": "https://news.un.org/en/story/2024/03/1147831"
-    },
-    {
-     "title": "UN approves its first resolution on artificial intelligence",
-     "url": "https://www.aljazeera.com/news/2024/3/21/the-un-approves-its-first-resolution-on-artificial-intelligence"
-    }
-   ],
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "source_url": "https://news.un.org/en/story/2024/03/1147831",
-   "subcategory": "United Nations",
-   "subject_slug": "current-affairs",
-   "summary": "The UN General Assembly adopted its first resolution on artificial intelligence on 21 March 2024, calling for safe, secure and trustworthy AI systems. The US-led text, backed by more than 120 other member states, stressed human rights and closing the digital divide.",
-   "topic": "UN General Assembly AI resolution",
-   "verification_status": "L1_OFFICIAL",
-   "year": 2024
-  },
-  {
-   "id": "ca-2024-03-004",
-   "headline": "March 2024 Attacks on Gwadar, Turbat and Chinese Engineers at Besham",
-   "explanation": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck the PNS Siddique naval air station in Turbat; and on 26 March a suicide bomber rammed a convoy near Besham in Shangla, killing five Chinese nationals working on the Dasu dam project and their Pakistani driver. The attacks raised fresh questions about the security of Chinese personnel and CPEC-linked sites.",
-   "category": "pakistan-current-affairs",
-   "subcategory": "Security",
-   "event_date": "2024-03-26",
-   "publication_date": "2024-03-26",
-   "key_facts": [
-    "BLA militants attacked the Gwadar Port complex on 20 March 2024",
-    "PNS Siddique in Turbat was attacked on 25 March 2024",
-    "Five Chinese nationals and their driver were killed near Besham on 26 March 2024",
-    "The Besham convoy was carrying Dasu dam project staff"
-   ],
-   "exam_relevance": "Relevant to Pakistan-China relations, CPEC security and internal security essays. Remember the three dates and locations in sequence.",
-   "source_links": [
-    {
-     "title": "Source consulted",
-     "url": "https://en.wikipedia.org/wiki/2024_in_Pakistan"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024_in_Pakistan",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-security",
-   "year": 2024,
-   "month": 3,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "Researched and written in own words; checked against the linked source.",
-   "summary": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck th",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Pakistan suffered a series of major militant attacks in late March 2024. On 20 March, Balochistan Liberation Army militants attacked the Gwadar Port Authority complex; on 25 March, attackers struck the PNS Siddique naval air station in Turbat; and on 26 March a suicide bomber rammed a convoy near Besham in Shangla, killing five Chinese nationals working on the Dasu dam project and their Pakistani driver. The attacks raised fresh questions about the security of Chinese personnel and CPEC-linked sites."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• BLA militants attacked the Gwadar Port complex on 20 March 2024\n• PNS Siddique in Turbat was attacked on 25 March 2024\n• Five Chinese nationals and their driver were killed near Besham on 26 March 2024\n• The Besham convoy was carrying Dasu dam project staff"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Relevant to Pakistan-China relations, CPEC security and internal security essays. Remember the three dates and locations in sequence."
-    }
-   ],
-   "topic": "March 2024 Attacks on Gwadar, Turbat and Chinese Engineers at Besham"
-  },
-  {
-   "category": "pakistan-current-affairs",
-   "event_date": "2024-03-26",
-   "exam_relevance": "Useful for questions on judicial independence, the Supreme Judicial Council and separation of powers in Pakistan.",
-   "explanation": "The letter, dated 25 March 2024 and received by the chief justice on 26 March, was signed by Justices Mohsin Akhtar Kayani, Tariq Mehmood Jahangiri, Babar Sattar, Sardar Ejaz Ishaq Khan, Arbab Muhammad Tahir and Saman Rafat Imtiaz. It cited instances of alleged intimidation, surveillance and abduction of relatives, and asked the Supreme Judicial Council for guidance. Chief Justice Qazi Faez Isa called a full court meeting and said interference in judicial work would not be tolerated.",
-   "headline": "Six Islamabad High Court Judges Allege Intelligence Interference in Judicial Affairs",
-   "id": "ca-2024-03-501",
-   "key_facts": [
-    "The letter was dated 25 March 2024 and reached the chief justice on 26 March.",
-    "It was signed by six Islamabad High Court judges.",
-    "The judges alleged pressure through relatives, surveillance and intimidation.",
-    "They asked the Supreme Judicial Council to convene a judicial convention.",
-    "Chief Justice Qazi Faez Isa held a full court meeting on the issue."
-   ],
-   "month": 3,
-   "original_or_authorized": "original",
-   "personalities": [
-    "Mohsin Akhtar Kayani",
-    "Tariq Mehmood Jahangiri",
-    "Babar Sattar",
-    "Sardar Ejaz Ishaq Khan",
-    "Arbab Muhammad Tahir",
-    "Saman Rafat Imtiaz",
-    "Qazi Faez Isa"
-   ],
-   "publication_date": "2024-03-27",
-   "record_type": "article",
-   "sections": [
-    {
-     "body": "Six Islamabad High Court judges sent a letter to the Supreme Judicial Council seeking guidance on alleged interference by members of the executive, including intelligence operatives. They listed seven instances of alleged pressure meant to influence cases and attached earlier letters written to the IHC chief justice in May 2023 and February 2024.",
-     "heading": "What happened"
-    },
-    {
-     "body": "The move was described as unprecedented because sitting judges publicly raised claims about pressure on the judiciary. It put judicial independence, the role of intelligence agencies and the Supreme Judicial Council's responsibilities at the centre of national debate.",
-     "heading": "Why it matters"
-    }
-   ],
-   "source_links": [
-    {
-     "title": "IHC judges letter: SC full court meeting deliberates on alleged meddling",
-     "url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary"
-    },
-    {
-     "title": "Six Pakistan high court judges allege intelligence agencies interference",
-     "url": "https://www.thehindu.com/news/international/six-pakistan-high-court-judges-allege-intelligence-agencies-interference-in-judicial-matters/article67997097.ece"
-    }
-   ],
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "source_url": "https://www.thenews.com.pk/amp/1172872-cjp-calls-full-court-meeting-over-alleged-interference-of-spy-agencies-in-judiciary",
-   "subcategory": "Judiciary",
-   "subject_slug": "current-affairs",
-   "summary": "Six serving Islamabad High Court judges wrote to the Supreme Judicial Council in March 2024 alleging interference by intelligence operatives in judicial work. Their letter described pressure on judges and their relatives and asked for a judicial convention on protecting judicial independence.",
-   "topic": "IHC judges letter",
-   "verification_status": "L2_MULTI_SOURCE",
-   "year": 2024
-  },
-  {
-   "id": "ca-2024-03-505",
-   "record_type": "article",
-   "headline": "Pakistan Trade Gap Widens in March as Imports Jump",
-   "summary": "March 2024 imports surged even as remittances lifted the current account into surplus.",
-   "explanation": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply.\n\nYet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge.",
-   "key_facts": [
-    "March exports $2.572 billion (revised PBS)",
-    "March imports $4.873 billion — a key detail of Pakistan March 2024 Trade",
-    "Trade deficit $2.301 billion — a key detail of Pakistan March 2024 Trade",
-    "Remittances $2.954 billion, up 31 percent monthly"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Revised Pakistan Bureau of Statistics figures put March 2024 merchandise exports at $2.572 billion and imports at $4.873 billion, leaving a trade deficit of $2.301 billion. Imports rose nearly 30 percent year on year while exports grew about 9 percent, widening the monthly gap sharply."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Yet the external account still improved because Ramadan and Eid remittances jumped 31 percent month on month to $2.954 billion, pushing the current account into surplus. The contrast is the lesson: a wider goods gap can coexist with a stronger overall balance when remittances surge."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• March exports $2.572 billion (revised PBS)\n• March imports $4.873 billion\n• Trade deficit $2.301 billion\n• Remittances $2.954 billion, up 31 percent monthly"
-    }
-   ],
-   "category": "pakistan-economy",
-   "subcategory": "External Sector",
-   "topic": "Pakistan March 2024 Trade",
-   "topic_slug": "pakistan-trade-march-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-03-31",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 3,
-   "year": 2024,
-   "source_url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.pbos.gov.pk/wp-content/uploads/2020/07/Summary_March_2024-2.pdf"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "PBS revised March 2024 trade summary; remittances from SBP reporting. Original summary; no copied text."
-  },
-  {
-   "id": "ca-2024-03-506",
-   "record_type": "article",
-   "headline": "Bhutan Confers Its Highest Honour on Narendra Modi",
-   "summary": "Modi received the Order of the Druk Gyalpo during his March 2024 Bhutan visit.",
-   "explanation": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu.\n\nThe award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date.",
-   "key_facts": [
-    "Award: Order of the Druk Gyalpo",
-    "Bhutan's highest honour — a key detail of Modi Bhutan honour",
-    "Conferred 22 March 2024 — a key detail of Modi Bhutan honour",
-    "Recipient: Narendra Modi — a key detail of Modi Bhutan honour"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Bhutan's King Jigme Khesar Namgyel Wangchuck conferred the Order of the Druk Gyalpo, Bhutan's highest honour, on Indian Prime Minister Narendra Modi on 22 March 2024 during a two-day visit to Thimphu."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The award underlined the close India-Bhutan partnership, built on hydropower, trade and security cooperation in the Himalayas. For current-affairs purposes, link the honour's name, the conferring king and the March 2024 date."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Award: Order of the Druk Gyalpo\n• Bhutan's highest honour\n• Conferred 22 March 2024\n• Recipient: Narendra Modi"
-    }
-   ],
-   "category": "awards-and-honours",
-   "subcategory": "State Honours",
-   "topic": "Modi Bhutan honour",
-   "topic_slug": "modi-bhutan-honour-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-03-22",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 3,
-   "year": 2024,
-   "source_url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://www.mea.gov.in/press-releases?dtl/37736/Prime"
-    }
-   ],
-   "verification_status": "L1_OFFICIAL",
-   "original_or_authorized": "original",
-   "personalities": [
-    "Narendra Modi"
-   ],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "India MEA official release 22 March 2024."
-  },
-  {
-   "id": "ca-2024-03-507",
-   "record_type": "article",
-   "headline": "Puneri Paltan Win First Pro Kabaddi Title",
-   "summary": "Puneri Paltan edged Haryana Steelers in the March 2024 final.",
-   "explanation": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders.\n\nPankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status.",
-   "key_facts": [
-    "10th Pro Kabaddi League — a key detail of Pro Kabaddi League 2024",
-    "Final: 1 March 2024 — a key detail of Pro Kabaddi League 2024",
-    "Puneri Paltan beat Haryana Steelers 28-25",
-    "First title for Puneri Paltan"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Puneri Paltan won the 10th edition of the Pro Kabaddi League on 1 March 2024, beating Haryana Steelers 28-25 in a close final. It was the Pune franchise's first championship after years as contenders."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Pankaj Mohite starred in the final with nine raid points including a crucial super raid. The result is a useful sports marker: edition, winner, runner-up, score and first-title status."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• 10th Pro Kabaddi League\n• Final: 1 March 2024\n• Puneri Paltan beat Haryana Steelers 28-25\n• First title for Puneri Paltan"
-    }
-   ],
-   "category": "sports-current-affairs",
-   "subcategory": "Kabaddi",
-   "topic": "Pro Kabaddi League 2024",
-   "topic_slug": "pro-kabaddi-league-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, the main actors and the outcome stated in the key facts.",
-   "event_date": "2024-03-01",
-   "publication_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "review_date": "2026-12-16",
-   "month": 3,
-   "year": 2024,
-   "source_url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/",
-   "source_links": [
-    {
-     "title": "Source",
-     "url": "https://sathee.iitk.ac.in/gk/current-affair/hindu-review-january-march-2024/sports-current-affairs/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "IIT Kanpur SATHEE review of Hindu sports coverage. Original summary; no copied text."
-  }
- ]
+  ]
 }

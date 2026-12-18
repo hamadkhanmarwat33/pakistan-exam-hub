@@ -1,534 +1,655 @@
 {
- "schema_version": 1,
- "record_type": "article",
- "year": 2024,
- "month": 6,
- "items": [
-  {
-   "id": "ca-2024-06-003",
-   "record_type": "article",
-   "headline": "Pakistan Elected to UN Security Council for 2025-26 Term",
-   "explanation": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
-   "summary": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
-   "category": "international-organizations",
-   "subcategory": "UN Security Council",
-   "event_date": "2024-06-06",
-   "publication_date": "2024-06-06",
-   "month": 6,
-   "year": 2024,
-   "key_facts": [
-    "Elected on 6 June 2024 with 182 votes; 124 were needed",
-    "Term runs 1 January 2025 to 31 December 2026",
-    "Pakistan's eighth term on the Security Council",
-    "Took the Asia-Pacific Group seat held by Japan",
-    "Denmark, Panama, Greece and Somalia were also elected"
-   ],
-   "exam_relevance": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat.",
-   "source_links": [
+  "schema_version": 1,
+  "record_type": "article",
+  "year": 2024,
+  "month": 6,
+  "items": [
     {
-     "title": "Dawn: Pakistan elected to UN Security Council",
-     "url": "https://www.dawn.com/news/1838300"
+      "id": "ca-2024-06-003",
+      "record_type": "article",
+      "headline": "Pakistan Elected to UN Security Council for 2025-26 Term",
+      "explanation": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
+      "summary": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant. Pakistan's term runs until 31 December 2026, giving it a vote on the Council's binding decisions on international peace and security.",
+      "category": "international-organizations",
+      "subcategory": "UN Security Council",
+      "event_date": "2024-06-06",
+      "publication_date": "2024-06-06",
+      "month": 6,
+      "year": 2024,
+      "key_facts": [
+        "Elected on 6 June 2024 with 182 votes; 124 were needed",
+        "Term runs 1 January 2025 to 31 December 2026",
+        "Pakistan's eighth term on the Security Council",
+        "Took the Asia-Pacific Group seat held by Japan",
+        "Denmark, Panama, Greece and Somalia were also elected"
+      ],
+      "exam_relevance": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat.",
+      "source_links": [
+        {
+          "title": "Dawn: Pakistan elected to UN Security Council",
+          "url": "https://www.dawn.com/news/1838300"
+        },
+        {
+          "title": "Arab News: Five new members elected to Security Council",
+          "url": "https://www.arabnews.com/world/5-new-members-elected-to-un-security-council-for-2025-2026-term-2525331"
+        },
+        {
+          "title": "UN Denmark: Pakistan, Somalia, Panama, Denmark and Greece elected",
+          "url": "https://un.dk/pakistan-somalia-panama-denmark-and-greece-elected-to-un-security-council/"
+        }
+      ],
+      "source_url": "https://www.dawn.com/news/1838300",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-un-security-council-2025-26",
+      "topic": "Pakistan UN Security Council election 2024",
+      "original_or_authorized": "original",
+      "source_note": "Checked against Dawn, Arab News and UN Denmark reports.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Elected on 6 June 2024 with 182 votes; 124 were needed\n• Term runs 1 January 2025 to 31 December 2026\n• Pakistan's eighth term on the Security Council\n• Took the Asia-Pacific Group seat held by Japan\n• Denmark, Panama, Greece and Somalia were also elected"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat."
+        }
+      ]
     },
     {
-     "title": "Arab News: Five new members elected to Security Council",
-     "url": "https://www.arabnews.com/world/5-new-members-elected-to-un-security-council-for-2025-2026-term-2525331"
+      "id": "ca-2024-06-004",
+      "record_type": "article",
+      "headline": "UN Security Council Resolution 2735 Backs Gaza Ceasefire Proposal",
+      "explanation": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
+      "summary": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
+      "category": "international-organizations",
+      "subcategory": "United Nations",
+      "event_date": "2024-06-10",
+      "publication_date": "2024-06-10",
+      "month": 6,
+      "year": 2024,
+      "key_facts": [
+        "Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining",
+        "Endorsed the three-phase proposal announced on 31 May 2024",
+        "Called on Hamas to accept the proposal",
+        "Rejected demographic or territorial change in Gaza",
+        "Reaffirmed support for a two-state solution"
+      ],
+      "exam_relevance": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal.",
+      "source_links": [
+        {
+          "title": "United Nations: Resolution 2735 document page",
+          "url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/"
+        },
+        {
+          "title": "Al Jazeera: Security Council votes for Gaza ceasefire resolution",
+          "url": "https://www.aljazeera.com/news/2024/6/10/un-security-council-votes-for-us-sponsored-gaza-ceasefire-resolution"
+        }
+      ],
+      "source_url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": "2026-12-13",
+      "updated_date": "2026-12-13",
+      "subject_slug": "current-affairs",
+      "topic_slug": "unsc-resolution-2735",
+      "topic": "UN Security Council Resolution 2735",
+      "original_or_authorized": "original",
+      "source_note": "United Nations document page, cross-checked with Al Jazeera report.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining\n• Endorsed the three-phase proposal announced on 31 May 2024\n• Called on Hamas to accept the proposal\n• Rejected demographic or territorial change in Gaza\n• Reaffirmed support for a two-state solution"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal."
+        }
+      ]
     },
     {
-     "title": "UN Denmark: Pakistan, Somalia, Panama, Denmark and Greece elected",
-     "url": "https://un.dk/pakistan-somalia-panama-denmark-and-greece-elected-to-un-security-council/"
+      "id": "ca-2024-06-001",
+      "headline": "Federal Budget 2024-25: Rs18.9 Trillion Outlay with Record Tax Target",
+      "explanation": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillion (6.9 percent of GDP). It set an ambitious Federal Board of Revenue tax target of Rs12.97 trillion, about Rs13 trillion and 38 percent higher than the previous year, as part of the conditions for a new IMF programme. The budget targeted GDP growth of 3.6 percent and inflation of 12 percent. It raised salaries of civil servants in grades 1-16 by 25 percent and grades 17-22 by 20 percent, and pensions by 15 percent. Interest payments alone were budgeted at Rs9,775 billion. The National Assembly passed the budget on 28 June 2024 and it took effect on 1 July.",
+      "category": "pakistan-economy",
+      "subcategory": "Federal Budget",
+      "event_date": "2024-06-12",
+      "publication_date": "2024-06-12",
+      "key_facts": [
+        "Budget presented on 12 June 2024 by Finance Minister Muhammad Aurangzeb",
+        "Total outlay Rs18.877 trillion; fiscal deficit Rs8.5 trillion (6.9 percent of GDP)",
+        "FBR tax collection target Rs12.97 trillion, about 38 percent higher than the previous year",
+        "GDP growth target 3.6 percent; inflation target 12 percent",
+        "Salaries raised 25 percent (grades 1-16) and 20 percent (grades 17-22); pensions raised 15 percent",
+        "Interest payments budgeted at Rs9,775 billion; budget passed 28 June 2024"
+      ],
+      "exam_relevance": "The budget is a guaranteed exam topic every year: outlay, tax target, growth and inflation targets, deficit, and the salary/pension increases. Remember it was Aurangzeb's first budget.",
+      "source_links": [
+        {
+          "title": "2024-25 Pakistan federal budget (Wikipedia)",
+          "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget"
+        },
+        {
+          "title": "Dawn: Aurangzeb presents Rs18.9tr budget",
+          "url": "https://www.dawn.com/news/print/1839433"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "pakistan-economy",
+      "year": 2024,
+      "month": 6,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillio",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillion (6.9 percent of GDP). It set an ambitious Federal Board of Revenue tax target of Rs12.97 trillion, about Rs13 trillion and 38 percent higher than the previous year, as part of the conditions for a new IMF programme. The budget targeted GDP growth of 3.6 percent and inflation of 12 percent. It raised salaries of civil servants in grades 1-16 by 25 percent and grades 17-22 by 20 percent, and pensions by 15 percent. Interest payments alone were budgeted at Rs9,775 billion. The National Assembly passed the budget on 28 June 2024 and it took effect on 1 July."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Budget presented on 12 June 2024 by Finance Minister Muhammad Aurangzeb\n• Total outlay Rs18.877 trillion; fiscal deficit Rs8.5 trillion (6.9 percent of GDP)\n• FBR tax collection target Rs12.97 trillion, about 38 percent higher than the previous year\n• GDP growth target 3.6 percent; inflation target 12 percent\n• Salaries raised 25 percent (grades 1-16) and 20 percent (grades 17-22); pensions raised 15 percent\n• Interest payments budgeted at Rs9,775 billion; budget passed 28 June 2024"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "The budget is a guaranteed exam topic every year: outlay, tax target, growth and inflation targets, deficit, and the salary/pension increases. Remember it was Aurangzeb's first budget."
+        }
+      ],
+      "topic": "Federal Budget"
+    },
+    {
+      "id": "ca-2024-06-502",
+      "record_type": "article",
+      "headline": "Ukraine Peace Summit in Switzerland Ends With 80 Countries Backing Joint Communique",
+      "summary": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign.",
+      "explanation": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign. The text centred on nuclear safety, food security and prisoner exchanges rather than a full peace settlement.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The communique reaffirmed sovereignty and territorial integrity, including Ukraine's within its internationally recognised borders. It said nuclear threats were inadmissible, food security must not be weaponised, prisoners of war should be exchanged completely, and deported Ukrainian children and detained civilians should be returned."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Supporters presented the summit as a first step that kept Ukraine's position at the centre of diplomacy. Critics and non-signatories argued that a durable settlement would need Russia at the table, a point India made while refusing to endorse the document."
+        }
+      ],
+      "key_facts": [
+        "Summit held at Burgenstock, Switzerland, on 15-16 June 2024",
+        "80 countries and four organisations signed the joint communique",
+        "India, Saudi Arabia, South Africa, Thailand, Indonesia, Mexico and the UAE were among non-signatories",
+        "Russia was not invited and China did not attend",
+        "Three themes: nuclear safety, food security and humanitarian issues"
+      ],
+      "exam_relevance": "Tests understanding of multilateral diplomacy, territorial integrity and the limits of peace talks without both warring parties.",
+      "category": "summits-and-conferences",
+      "subcategory": "International Summits",
+      "topic": "Summit on Peace in Ukraine",
+      "event_date": "2024-06-16",
+      "publication_date": "2024-06-17",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/",
+      "source_links": [
+        {
+          "title": "Swiss peace summit: India opts out of Ukraine declaration - Indian Express",
+          "url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/"
+        },
+        {
+          "title": "Ukraine peace summit in Switzerland ends with joint communique - TRT World",
+          "url": "https://www.trtworld.com/article/18173886/amp"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Volodymyr Zelenskyy"
+      ]
+    },
+    {
+      "id": "ca-2024-06-503",
+      "record_type": "article",
+      "headline": "Kenya's finance bill protests force a presidential U-turn",
+      "summary": "Youth-led protests against tax rises in Kenya culminated in the storming of parliament on 25 June 2024; President William Ruto withdrew the Finance Bill the next day.",
+      "explanation": "Protests led largely by young Kenyans erupted from 18 June 2024 against a Finance Bill that proposed new taxes, including on everyday goods, as the government tried to raise revenue and service heavy debt. Demonstrations spread from Nairobi to towns across the country under the slogan of rejecting the bill.\n\nOn 25 June, lawmakers passed the bill by 195 votes to 106, and protesters breached parliament buildings, setting parts ablaze. The Kenya National Commission on Human Rights reported at least 22 people killed that day. On 26 June President William Ruto announced he would not sign the bill and withdrew it entirely, a rare concession, though anger over governance and police violence kept protesters on the streets and led him to dismiss his cabinet in July.",
+      "key_facts": [
+        "Protests began on 18 June 2024 against proposed tax increases",
+        "Parliament passed the bill 195-106 on 25 June and was then stormed",
+        "At least 22 deaths reported by the national rights commission",
+        "President Ruto withdrew the bill on 26 June 2024",
+        "Cabinet dismissed on 11 July 2024 as pressure continued"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Kenya's youth-led movement against the Finance Bill grew from 18 June 2024 into nationwide protests. When parliament passed the bill on 25 June, demonstrators stormed the building and at least 22 people were reported killed."
+        },
+        {
+          "heading": "The U-turn",
+          "body": "On 26 June President William Ruto declined to sign the bill and withdrew it, accepting the protesters' central demand while warning about the fiscal consequences for debt repayment."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The episode became a case study in digitally organised protest, the limits of austerity under debt pressure, and accountability, with the cabinet's dismissal following on 11 July."
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Global Politics",
+      "topic": "Kenya Finance Bill protests 2024",
+      "topic_slug": "kenya-finance-bill-protests-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for international politics and governance essays: protest triggers, the 195-106 vote, the withdrawal date and the cabinet dismissal.",
+      "event_date": "2024-06-25",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://www.thehindu.com/news/international/kenyas-president-withdraws-finance-bill-that-prompted-deadly-protests/article68337096.ece/amp/",
+      "source_links": [
+        {
+          "title": "The Hindu: Kenya president withdraws finance bill",
+          "url": "https://www.thehindu.com/news/international/kenyas-president-withdraws-finance-bill-that-prompted-deadly-protests/article68337096.ece/amp/"
+        },
+        {
+          "title": "The Straits Times: Kenyan protesters promise more rallies",
+          "url": "https://www.straitstimes.com/world/kenyan-protesters-promise-more-rallies-after-deadly-parliament-violence"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Reported by The Hindu and The Straits Times; death toll as reported then."
+    },
+    {
+      "id": "ca-2024-06-501",
+      "record_type": "article",
+      "headline": "Karachi Heatwave: Morgues Overflow as Temperatures Pass 40 Degrees",
+      "summary": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather.",
+      "explanation": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather. The episode underlined the danger that heat, humidity and power cuts together pose to poor and homeless residents.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Temperatures in Karachi rose above 40 degrees Celsius for several days, with humidity making conditions feel far hotter. The Edhi Foundation said it received 427 bodies in four days, and later reporting put the figure at 568 bodies collected over six days, including 141 on 25 June alone. Civil Hospital Karachi admitted 267 heatstroke patients between 23 and 26 June, of whom 12 died."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The figures were contested: local authorities attributed far fewer deaths directly to weather, and the cause of each death brought to a morgue was not established. Even so, the surge exposed how heatwaves strain hospitals, morgues and electricity supply, and why exam questions on climate adaptation increasingly focus on cities such as Karachi."
+        }
+      ],
+      "key_facts": [
+        "Edhi Foundation reported receiving 427 bodies in four days during the heatwave",
+        "Later reporting put bodies collected over six days at 568, with 141 on 25 June",
+        "Civil Hospital Karachi admitted 267 heatstroke patients from 23 to 26 June; 12 died",
+        "Karachi temperatures exceeded 40 degrees Celsius with high humidity",
+        "Officials disputed the share of deaths directly caused by heat"
+      ],
+      "exam_relevance": "A Pakistan-specific climate case linking heatwaves, urban vulnerability, public health and disputed disaster statistics.",
+      "category": "climate-and-environment",
+      "subcategory": "Natural Disasters",
+      "topic": "Karachi heatwave June 2024",
+      "event_date": "2024-06-26",
+      "publication_date": "2024-06-27",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://www.dawn.com/news/1841993",
+      "source_links": [
+        {
+          "title": "Relatives blame outages for deaths amid severe heat - Dawn",
+          "url": "https://www.dawn.com/news/1841993"
+        },
+        {
+          "title": "More than 500 die in six days as Pakistan swelters",
+          "url": "https://www.myjoyonline.com/more-than-500-die-in-six-days-as-pakistan-swelters/"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "subject_slug": "current-affairs",
+      "original_or_authorized": "original",
+      "source_note": "Researched via web search; facts checked against the linked sources.",
+      "personalities": [
+        "Faisal Edhi"
+      ]
+    },
+    {
+      "id": "ca-2024-06-504",
+      "record_type": "article",
+      "headline": "Bolivia's three-hour coup attempt collapses in La Paz",
+      "summary": "Troops led by army commander Juan Jose Zuniga seized Plaza Murillo in La Paz on 26 June 2024 and rammed the palace doors, but the attempt folded within hours and Zuniga was arrested.",
+      "explanation": "Bolivia was shaken on 26 June 2024 when army commander General Juan Jose Zuniga led soldiers and armoured vehicles into Plaza Murillo in La Paz, the seat of government, and an armoured vehicle rammed the doors of the presidential palace. President Luis Arce confronted Zuniga inside and ordered the troops to withdraw, denouncing an irregular mobilisation aimed at a coup.\n\nThe stand-off lasted about three hours before soldiers pulled back and Zuniga was arrested, along with former navy chief Juan Arnez; 17 arrests were reported by the next day. Zuniga claimed Arce had ordered the deployment to boost his popularity, an allegation the government denied. Regional leaders condemned the attempt, which revived memories of Bolivia's long history of military interventions and the disputed 2019 removal of Evo Morales.",
+      "key_facts": [
+        "Attempt took place on 26 June 2024 at Plaza Murillo, La Paz",
+        "Led by army commander General Juan Jose Zuniga",
+        "Armoured vehicle rammed the presidential palace doors",
+        "Collapsed in about three hours; Zuniga and ex-navy chief arrested",
+        "Zuniga claimed President Arce ordered it; government denied the claim"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 26 June 2024 troops under General Juan Jose Zuniga occupied the government square in La Paz and rammed the palace doors. President Luis Arce refused to step aside and the soldiers withdrew within about three hours."
+        },
+        {
+          "heading": "Arrests and claims",
+          "body": "Zuniga and former navy commander Juan Arnez were arrested, with 17 arrests reported by 27 June. Zuniga alleged the president staged the deployment, which the government rejected."
+        },
+        {
+          "heading": "Context",
+          "body": "Bolivia has a long record of coups and the 2019 crisis that removed Evo Morales remains contested, making any military move against an elected president regionally explosive."
+        }
+      ],
+      "category": "international-current-affairs",
+      "subcategory": "Regional Developments",
+      "topic": "Bolivia coup attempt 2024",
+      "topic_slug": "bolivia-coup-attempt-2024",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Relevant to Latin America and civil-military relations questions: date, Zuniga's name, Plaza Murillo and the three-hour duration.",
+      "event_date": "2024-06-26",
+      "publication_date": "2026-12-14",
+      "updated_date": "2026-12-14",
+      "review_date": "2026-12-14",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://www.arabnews.com/node/2538371",
+      "source_links": [
+        {
+          "title": "Arab News: Bolivia coup attempt",
+          "url": "https://www.arabnews.com/node/2538371"
+        },
+        {
+          "title": "The Straits Times: Bolivia president slams army mobilisation",
+          "url": "https://www.straitstimes.com/world/bolivias-president-slams-irregular-mobilization-of-army-units"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Reported by Arab News and The Straits Times."
+    },
+    {
+      "id": "ca-2024-06-002",
+      "headline": "ICC Men's T20 World Cup 2024: India Beat South Africa in the Final as Pakistan Exit Early",
+      "explanation": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scored 76 and was named Player of the Match, while Jasprit Bumrah, with 15 wickets, was Player of the Tournament. It was India's second T20 World Cup title after the inaugural edition in 2007. Pakistan had a poor tournament: co-hosts the USA beat them in a Super Over in Dallas on 6 June, and India beat them by six runs in New York on 9 June. Pakistan finished third in Group A and were eliminated in the group stage, while the USA advanced to the Super 8s.",
+      "category": "sports-current-affairs",
+      "subcategory": "Cricket",
+      "event_date": "2024-06-29",
+      "publication_date": "2024-06-29",
+      "key_facts": [
+        "Ninth ICC Men's T20 World Cup, 1-29 June 2024, co-hosted by the USA and West Indies with a record 20 teams",
+        "India beat South Africa by seven runs in the final at Kensington Oval, Barbados, on 29 June 2024",
+        "Virat Kohli scored 76 and was Player of the Match; Jasprit Bumrah was Player of the Tournament with 15 wickets",
+        "India's second T20 World Cup title, after 2007",
+        "USA beat Pakistan in a Super Over on 6 June 2024 in Dallas; India beat Pakistan by six runs on 9 June 2024",
+        "Pakistan were eliminated in the group stage; the USA advanced to the Super 8s"
+      ],
+      "exam_relevance": "Sports current affairs staple: winner, runner-up, final margin and venue, Player of the Match and Tournament, and Pakistan's early exit including the USA upset.",
+      "source_links": [
+        {
+          "title": "Pakistan Today: India become T20 World Champions",
+          "url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions"
+        },
+        {
+          "title": "Sky Sports: T20 World Cup 2024 results",
+          "url": "https://www.skysports.com/cricket/news/13042693/icc-mens-t20-cricket-world-cup-2024-fixtures-schedule-and-start-times-with-all-matches-live-on-sky-sports"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
+      "review_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "subject_slug": "current-affairs",
+      "topic_slug": "sports",
+      "year": 2024,
+      "month": 6,
+      "record_type": "article",
+      "original_or_authorized": "original",
+      "source_note": "",
+      "summary": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scor",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scored 76 and was named Player of the Match, while Jasprit Bumrah, with 15 wickets, was Player of the Tournament. It was India's second T20 World Cup title after the inaugural edition in 2007. Pakistan had a poor tournament: co-hosts the USA beat them in a Super Over in Dallas on 6 June, and India beat them by six runs in New York on 9 June. Pakistan finished third in Group A and were eliminated in the group stage, while the USA advanced to the Super 8s."
+        },
+        {
+          "heading": "Key facts",
+          "body": "• Ninth ICC Men's T20 World Cup, 1-29 June 2024, co-hosted by the USA and West Indies with a record 20 teams\n• India beat South Africa by seven runs in the final at Kensington Oval, Barbados, on 29 June 2024\n• Virat Kohli scored 76 and was Player of the Match; Jasprit Bumrah was Player of the Tournament with 15 wickets\n• India's second T20 World Cup title, after 2007\n• USA beat Pakistan in a Super Over on 6 June 2024 in Dallas; India beat Pakistan by six runs on 9 June 2024\n• Pakistan were eliminated in the group stage; the USA advanced to the Super 8s"
+        },
+        {
+          "heading": "Why it matters for exams",
+          "body": "Sports current affairs staple: winner, runner-up, final margin and venue, Player of the Match and Tournament, and Pakistan's early exit including the USA upset."
+        }
+      ],
+      "topic": "Cricket"
+    },
+    {
+      "id": "ca-2024-06-505",
+      "record_type": "article",
+      "headline": "Chang'e-6 Returns First Samples From the Far Side of the Moon",
+      "explanation": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
+      "summary": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
+      "category": "science-and-technology",
+      "subcategory": "Chang'e-6 lunar mission",
+      "event_date": "2024-06-25",
+      "publication_date": "2026-12-16",
+      "month": 6,
+      "year": 2024,
+      "key_facts": [
+        "Capsule landed 25 June 2024 in Inner Mongolia",
+        "First far-side lunar samples in history",
+        "Sample mass 1,935.3 grams — a key detail of Chang'e-6 lunar mission",
+        "Landing site in Apollo Basin, South Pole-Aitken Basin"
+      ],
+      "exam_relevance": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters.",
+      "source_links": [
+        {
+          "title": "CNSA announcement",
+          "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html"
+        }
+      ],
+      "source_url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html",
+      "verification_status": "L1_OFFICIAL",
+      "review_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "subject_slug": "current-affairs",
+      "topic_slug": "chang-e-6-returns-first-samples-from-the-far-side-of-the-moo",
+      "topic": "Chang'e-6 lunar mission",
+      "original_or_authorized": "original",
+      "source_note": "Original summary written from cited sources found by web search.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-06-506",
+      "record_type": "article",
+      "headline": "EU Announces Extra Tariffs of up to 38 Percent on Chinese Electric Cars",
+      "explanation": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
+      "summary": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
+      "category": "international-economy",
+      "subcategory": "EU-China EV tariffs",
+      "event_date": "2024-06-12",
+      "publication_date": "2026-12-16",
+      "month": 6,
+      "year": 2024,
+      "key_facts": [
+        "Announced 12 June 2024, applying from 4 July",
+        "Maximum rate 38.1 percent plus existing 10 percent",
+        "BYD 17.4 percent, Geely 20 percent, SAIC 38.1 percent",
+        "Anti-subsidy investigation into Chinese EV support"
+      ],
+      "exam_relevance": "Core trade-war topic linking industrial policy, subsidies and EU-China relations.",
+      "source_links": [
+        {
+          "title": "Daily Star report",
+          "url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371"
+        }
+      ],
+      "source_url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371",
+      "verification_status": "L2_MULTI_SOURCE",
+      "review_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "subject_slug": "current-affairs",
+      "topic_slug": "eu-announces-extra-tariffs-of-up-to-38-percent-on-chinese-el",
+      "topic": "EU-China EV tariffs",
+      "original_or_authorized": "original",
+      "source_note": "Original summary written from cited sources found by web search.",
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "Core trade-war topic linking industrial policy, subsidies and EU-China relations."
+        }
+      ]
+    },
+    {
+      "id": "ca-2024-06-507",
+      "record_type": "article",
+      "headline": "Economic Survey Shows Agriculture-Led Growth in FY2024",
+      "summary": "Pakistan's Economic Survey 2023-24 reported strong farm growth alongside weak industry and services expansion.",
+      "explanation": "Finance Minister Muhammad Aurangzeb launched the Economic Survey 2023-24 on 11 June 2024. Agriculture grew 6.25 percent, the highest in 19 years, with important crops up 16.82 percent, while industry and services each grew 1.21 percent and services accounted for 57.7 percent of GDP.\n\nThe sector pattern explains why headline growth remained modest despite an exceptional crop year. For revision, pair the survey launch date with the agriculture, crops and services figures.",
+      "key_facts": [
+        "Launched 11 June 2024 by Muhammad Aurangzeb",
+        "Agriculture growth: 6.25 percent",
+        "Important crops growth: 16.82 percent",
+        "Services share of GDP: 57.7 percent"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Finance Minister Muhammad Aurangzeb launched the Economic Survey 2023-24 on 11 June 2024. Agriculture grew 6.25 percent, the highest in 19 years, with important crops up 16.82 percent, while industry and services each grew 1.21 percent and services accounted for 57.7 percent of GDP."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The sector pattern explains why headline growth remained modest despite an exceptional crop year. For revision, pair the survey launch date with the agriculture, crops and services figures."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Launched 11 June 2024 by Muhammad Aurangzeb Agriculture growth: 6.25 percent Important crops growth: 16.82 percent Services share of GDP: 57.7 percent"
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Economic Survey",
+      "topic": "Pakistan Economic Survey 2023-24",
+      "topic_slug": "pakistan-economic-survey-2023-24",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-06-11",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://www.thenews.com.pk/latest/1199354-finmin-aurangzeb-launches-pakistan-economic-survey-2023-24",
+      "source_links": [
+        {
+          "title": "The News report",
+          "url": "https://www.thenews.com.pk/latest/1199354-finmin-aurangzeb-launches-pakistan-economic-survey-2023-24"
+        },
+        {
+          "title": "Business Recorder report",
+          "url": "https://www.brecorder.com/news/amp/40307937"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Muhammad Aurangzeb"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
+    },
+    {
+      "id": "ca-2024-06-508",
+      "record_type": "article",
+      "headline": "Tax-Heavy FY2025 Budget Passed After Amendments",
+      "summary": "Parliament approved the FY2025 finance bill in late June 2024 as Pakistan negotiated a new IMF programme.",
+      "explanation": "Finance Minister Muhammad Aurangzeb presented the FY2025 budget on 12 June 2024 with a 3.6 percent growth target, 12 percent inflation projection, an FBR target of about Rs12.97 trillion and debt servicing of about Rs9.775 trillion. Amendments announced on 25 June restored some zero-rating and reduced PSDP allocation, shifting funds toward public-private partnership headings, before the National Assembly passed the budget on 28 June with a projected fiscal deficit of 5.9 percent of GDP.\n\nThe budget was designed to support a new IMF programme through higher taxation and fiscal consolidation. Remember the presentation and passage dates separately from the headline targets.",
+      "key_facts": [
+        "Presented 12 June 2024",
+        "Passed 28 June 2024",
+        "Growth target 3.6 percent, inflation 12 percent",
+        "Fiscal deficit projected at 5.9 percent of GDP"
+      ],
+      "sections": [
+        {
+          "heading": "What happened",
+          "body": "Finance Minister Muhammad Aurangzeb presented the FY2025 budget on 12 June 2024 with a 3.6 percent growth target, 12 percent inflation projection, an FBR target of about Rs12.97 trillion and debt servicing of about Rs9.775 trillion. Amendments announced on 25 June restored some zero-rating and reduced PSDP allocation, shifting funds toward public-private partnership headings, before the National Assembly passed the budget on 28 June with a projected fiscal deficit of 5.9 percent of GDP."
+        },
+        {
+          "heading": "Why it matters",
+          "body": "The budget was designed to support a new IMF programme through higher taxation and fiscal consolidation. Remember the presentation and passage dates separately from the headline targets."
+        },
+        {
+          "heading": "Key facts",
+          "body": "Presented 12 June 2024 Passed 28 June 2024 Growth target 3.6 percent, inflation 12 percent Fiscal deficit projected at 5.9 percent of GDP"
+        }
+      ],
+      "category": "pakistan-economy",
+      "subcategory": "Federal budget",
+      "topic": "Pakistan federal budget FY2025",
+      "topic_slug": "pakistan-federal-budget-fy2025",
+      "subject_slug": "current-affairs",
+      "exam_relevance": "Useful for CSS/PMS and one-paper current affairs: remember the date, main actors and outcome in the key facts.",
+      "event_date": "2024-06-28",
+      "publication_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "review_date": "2026-12-18",
+      "month": 6,
+      "year": 2024,
+      "source_url": "https://www.telegraphindia.com/amp/business/pakistan-to-pass-tax-laden-budget-ahead-of-fresh-international-monetary-fund-loan/cid/2030234",
+      "source_links": [
+        {
+          "title": "Telegraph India report",
+          "url": "https://www.telegraphindia.com/amp/business/pakistan-to-pass-tax-laden-budget-ahead-of-fresh-international-monetary-fund-loan/cid/2030234"
+        },
+        {
+          "title": "Geo News budget summary",
+          "url": "https://www.geo.tv/amp/549048-key-takeaways-from-pakistans-budget-2024-25"
+        },
+        {
+          "title": "Dawn amendments report",
+          "url": "https://epaper.dawn.com/news/print/26_06_2024_005_001"
+        }
+      ],
+      "verification_status": "L2_MULTI_SOURCE",
+      "original_or_authorized": "original",
+      "personalities": [
+        "Muhammad Aurangzeb",
+        "Shehbaz Sharif"
+      ],
+      "related_mcq_ids": [],
+      "related_one_liner_ids": [],
+      "source_note": "Original summary written from the cited sources; no copied text."
     }
-   ],
-   "source_url": "https://www.dawn.com/news/1838300",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-un-security-council-2025-26",
-   "topic": "Pakistan UN Security Council election 2024",
-   "original_or_authorized": "original",
-   "source_note": "Checked against Dawn, Arab News and UN Denmark reports.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 6 June 2024 Pakistan was elected a non-permanent member of the United Nations Security Council for the 2025-26 term. In the UN General Assembly vote Pakistan received 182 votes, far above the 124 needed for the required two-thirds majority. It took the Asia-Pacific Group seat previously held by Japan, beginning its eighth term on the 15-member Council on 1 January 2025. Denmark, Panama, Greece and Somalia were elected the same day for the other four seats falling vacant."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Elected on 6 June 2024 with 182 votes; 124 were needed\n• Term runs 1 January 2025 to 31 December 2026\n• Pakistan's eighth term on the Security Council\n• Took the Asia-Pacific Group seat held by Japan\n• Denmark, Panama, Greece and Somalia were also elected"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "High-value Pakistan and UN topic: remember the vote count, the term dates, the eighth term and the Asia-Pacific seat."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-06-004",
-   "record_type": "article",
-   "headline": "UN Security Council Resolution 2735 Backs Gaza Ceasefire Proposal",
-   "explanation": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
-   "summary": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution. The vote showed broad international backing for the proposal even as fighting continued.",
-   "category": "international-organizations",
-   "subcategory": "United Nations",
-   "event_date": "2024-06-10",
-   "publication_date": "2024-06-10",
-   "month": 6,
-   "year": 2024,
-   "key_facts": [
-    "Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining",
-    "Endorsed the three-phase proposal announced on 31 May 2024",
-    "Called on Hamas to accept the proposal",
-    "Rejected demographic or territorial change in Gaza",
-    "Reaffirmed support for a two-state solution"
-   ],
-   "exam_relevance": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal.",
-   "source_links": [
-    {
-     "title": "United Nations: Resolution 2735 document page",
-     "url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/"
-    },
-    {
-     "title": "Al Jazeera: Security Council votes for Gaza ceasefire resolution",
-     "url": "https://www.aljazeera.com/news/2024/6/10/un-security-council-votes-for-us-sponsored-gaza-ceasefire-resolution"
-    }
-   ],
-   "source_url": "https://www.un.org/unispal/document/sres2735-2024-10jun24/",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": "2026-12-13",
-   "updated_date": "2026-12-13",
-   "subject_slug": "current-affairs",
-   "topic_slug": "unsc-resolution-2735",
-   "topic": "UN Security Council Resolution 2735",
-   "original_or_authorized": "original",
-   "source_note": "United Nations document page, cross-checked with Al Jazeera report.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 10 June 2024 the UN Security Council adopted Resolution 2735, endorsing the three-phase Gaza ceasefire proposal that US President Joe Biden had outlined on 31 May. The resolution passed by 14 votes to none, with Russia abstaining. It welcomed the proposal's first phase of a six-week ceasefire with hostage and prisoner exchanges, noted that Israel had accepted the plan, and called on Hamas to accept it as well. It also rejected any attempt at demographic or territorial change in Gaza and reaffirmed support for a two-state solution."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Adopted on 10 June 2024 by 14 votes to 0, Russia abstaining\n• Endorsed the three-phase proposal announced on 31 May 2024\n• Called on Hamas to accept the proposal\n• Rejected demographic or territorial change in Gaza\n• Reaffirmed support for a two-state solution"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Important UN and Middle East topic: know the resolution number, adoption date, vote and its link to the 31 May proposal."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-06-001",
-   "headline": "Federal Budget 2024-25: Rs18.9 Trillion Outlay with Record Tax Target",
-   "explanation": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillion (6.9 percent of GDP). It set an ambitious Federal Board of Revenue tax target of Rs12.97 trillion, about Rs13 trillion and 38 percent higher than the previous year, as part of the conditions for a new IMF programme. The budget targeted GDP growth of 3.6 percent and inflation of 12 percent. It raised salaries of civil servants in grades 1-16 by 25 percent and grades 17-22 by 20 percent, and pensions by 15 percent. Interest payments alone were budgeted at Rs9,775 billion. The National Assembly passed the budget on 28 June 2024 and it took effect on 1 July.",
-   "category": "pakistan-economy",
-   "subcategory": "Federal Budget",
-   "event_date": "2024-06-12",
-   "publication_date": "2024-06-12",
-   "key_facts": [
-    "Budget presented on 12 June 2024 by Finance Minister Muhammad Aurangzeb",
-    "Total outlay Rs18.877 trillion; fiscal deficit Rs8.5 trillion (6.9 percent of GDP)",
-    "FBR tax collection target Rs12.97 trillion, about 38 percent higher than the previous year",
-    "GDP growth target 3.6 percent; inflation target 12 percent",
-    "Salaries raised 25 percent (grades 1-16) and 20 percent (grades 17-22); pensions raised 15 percent",
-    "Interest payments budgeted at Rs9,775 billion; budget passed 28 June 2024"
-   ],
-   "exam_relevance": "The budget is a guaranteed exam topic every year: outlay, tax target, growth and inflation targets, deficit, and the salary/pension increases. Remember it was Aurangzeb's first budget.",
-   "source_links": [
-    {
-     "title": "2024-25 Pakistan federal budget (Wikipedia)",
-     "url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget"
-    },
-    {
-     "title": "Dawn: Aurangzeb presents Rs18.9tr budget",
-     "url": "https://www.dawn.com/news/print/1839433"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Pakistan_federal_budget",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "pakistan-economy",
-   "year": 2024,
-   "month": 6,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillio",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 12 June 2024, Finance Minister Muhammad Aurangzeb presented the federal budget for fiscal year 2024-25 in the National Assembly, his first budget in the role. The budget had a total outlay of Rs18.877 trillion, about 30 percent larger than the previous year, with a fiscal deficit of Rs8.5 trillion (6.9 percent of GDP). It set an ambitious Federal Board of Revenue tax target of Rs12.97 trillion, about Rs13 trillion and 38 percent higher than the previous year, as part of the conditions for a new IMF programme. The budget targeted GDP growth of 3.6 percent and inflation of 12 percent. It raised salaries of civil servants in grades 1-16 by 25 percent and grades 17-22 by 20 percent, and pensions by 15 percent. Interest payments alone were budgeted at Rs9,775 billion. The National Assembly passed the budget on 28 June 2024 and it took effect on 1 July."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Budget presented on 12 June 2024 by Finance Minister Muhammad Aurangzeb\n• Total outlay Rs18.877 trillion; fiscal deficit Rs8.5 trillion (6.9 percent of GDP)\n• FBR tax collection target Rs12.97 trillion, about 38 percent higher than the previous year\n• GDP growth target 3.6 percent; inflation target 12 percent\n• Salaries raised 25 percent (grades 1-16) and 20 percent (grades 17-22); pensions raised 15 percent\n• Interest payments budgeted at Rs9,775 billion; budget passed 28 June 2024"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "The budget is a guaranteed exam topic every year: outlay, tax target, growth and inflation targets, deficit, and the salary/pension increases. Remember it was Aurangzeb's first budget."
-    }
-   ],
-   "topic": "Federal Budget"
-  },
-  {
-   "id": "ca-2024-06-502",
-   "record_type": "article",
-   "headline": "Ukraine Peace Summit in Switzerland Ends With 80 Countries Backing Joint Communique",
-   "summary": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign.",
-   "explanation": "More than 90 countries attended the Summit on Peace in Ukraine at Burgenstock on 15-16 June 2024, and 80 countries plus four organisations signed the closing communique. Russia was not invited and China stayed away, while several participating states, including India, declined to sign. The text centred on nuclear safety, food security and prisoner exchanges rather than a full peace settlement.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The communique reaffirmed sovereignty and territorial integrity, including Ukraine's within its internationally recognised borders. It said nuclear threats were inadmissible, food security must not be weaponised, prisoners of war should be exchanged completely, and deported Ukrainian children and detained civilians should be returned."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Supporters presented the summit as a first step that kept Ukraine's position at the centre of diplomacy. Critics and non-signatories argued that a durable settlement would need Russia at the table, a point India made while refusing to endorse the document."
-    }
-   ],
-   "key_facts": [
-    "Summit held at Burgenstock, Switzerland, on 15-16 June 2024",
-    "80 countries and four organisations signed the joint communique",
-    "India, Saudi Arabia, South Africa, Thailand, Indonesia, Mexico and the UAE were among non-signatories",
-    "Russia was not invited and China did not attend",
-    "Three themes: nuclear safety, food security and humanitarian issues"
-   ],
-   "exam_relevance": "Tests understanding of multilateral diplomacy, territorial integrity and the limits of peace talks without both warring parties.",
-   "category": "summits-and-conferences",
-   "subcategory": "International Summits",
-   "topic": "Summit on Peace in Ukraine",
-   "event_date": "2024-06-16",
-   "publication_date": "2024-06-17",
-   "month": 6,
-   "year": 2024,
-   "source_url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/",
-   "source_links": [
-    {
-     "title": "Swiss peace summit: India opts out of Ukraine declaration - Indian Express",
-     "url": "https://indianexpress.com/article/india/swiss-peace-summit-flagging-need-for-russia-to-be-in-india-opts-out-of-ukraine-declaration-9396505/lite/"
-    },
-    {
-     "title": "Ukraine peace summit in Switzerland ends with joint communique - TRT World",
-     "url": "https://www.trtworld.com/article/18173886/amp"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Volodymyr Zelenskyy"
-   ]
-  },
-  {
-   "id": "ca-2024-06-503",
-   "record_type": "article",
-   "headline": "Kenya's finance bill protests force a presidential U-turn",
-   "summary": "Youth-led protests against tax rises in Kenya culminated in the storming of parliament on 25 June 2024; President William Ruto withdrew the Finance Bill the next day.",
-   "explanation": "Protests led largely by young Kenyans erupted from 18 June 2024 against a Finance Bill that proposed new taxes, including on everyday goods, as the government tried to raise revenue and service heavy debt. Demonstrations spread from Nairobi to towns across the country under the slogan of rejecting the bill.\n\nOn 25 June, lawmakers passed the bill by 195 votes to 106, and protesters breached parliament buildings, setting parts ablaze. The Kenya National Commission on Human Rights reported at least 22 people killed that day. On 26 June President William Ruto announced he would not sign the bill and withdrew it entirely, a rare concession, though anger over governance and police violence kept protesters on the streets and led him to dismiss his cabinet in July.",
-   "key_facts": [
-    "Protests began on 18 June 2024 against proposed tax increases",
-    "Parliament passed the bill 195-106 on 25 June and was then stormed",
-    "At least 22 deaths reported by the national rights commission",
-    "President Ruto withdrew the bill on 26 June 2024",
-    "Cabinet dismissed on 11 July 2024 as pressure continued"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Kenya's youth-led movement against the Finance Bill grew from 18 June 2024 into nationwide protests. When parliament passed the bill on 25 June, demonstrators stormed the building and at least 22 people were reported killed."
-    },
-    {
-     "heading": "The U-turn",
-     "body": "On 26 June President William Ruto declined to sign the bill and withdrew it, accepting the protesters' central demand while warning about the fiscal consequences for debt repayment."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The episode became a case study in digitally organised protest, the limits of austerity under debt pressure, and accountability, with the cabinet's dismissal following on 11 July."
-    }
-   ],
-   "category": "international-current-affairs",
-   "subcategory": "Global Politics",
-   "topic": "Kenya Finance Bill protests 2024",
-   "topic_slug": "kenya-finance-bill-protests-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Useful for international politics and governance essays: protest triggers, the 195-106 vote, the withdrawal date and the cabinet dismissal.",
-   "event_date": "2024-06-25",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 6,
-   "year": 2024,
-   "source_url": "https://www.thehindu.com/news/international/kenyas-president-withdraws-finance-bill-that-prompted-deadly-protests/article68337096.ece/amp/",
-   "source_links": [
-    {
-     "title": "The Hindu: Kenya president withdraws finance bill",
-     "url": "https://www.thehindu.com/news/international/kenyas-president-withdraws-finance-bill-that-prompted-deadly-protests/article68337096.ece/amp/"
-    },
-    {
-     "title": "The Straits Times: Kenyan protesters promise more rallies",
-     "url": "https://www.straitstimes.com/world/kenyan-protesters-promise-more-rallies-after-deadly-parliament-violence"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Reported by The Hindu and The Straits Times; death toll as reported then."
-  },
-  {
-   "id": "ca-2024-06-501",
-   "record_type": "article",
-   "headline": "Karachi Heatwave: Morgues Overflow as Temperatures Pass 40 Degrees",
-   "summary": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather.",
-   "explanation": "Karachi endured days of extreme heat and humidity in late June 2024, with the Edhi Foundation reporting an exceptional number of bodies brought to its morgues. Hospitals treated hundreds of heatstroke patients while officials disputed how many deaths were directly caused by the weather. The episode underlined the danger that heat, humidity and power cuts together pose to poor and homeless residents.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "Temperatures in Karachi rose above 40 degrees Celsius for several days, with humidity making conditions feel far hotter. The Edhi Foundation said it received 427 bodies in four days, and later reporting put the figure at 568 bodies collected over six days, including 141 on 25 June alone. Civil Hospital Karachi admitted 267 heatstroke patients between 23 and 26 June, of whom 12 died."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "The figures were contested: local authorities attributed far fewer deaths directly to weather, and the cause of each death brought to a morgue was not established. Even so, the surge exposed how heatwaves strain hospitals, morgues and electricity supply, and why exam questions on climate adaptation increasingly focus on cities such as Karachi."
-    }
-   ],
-   "key_facts": [
-    "Edhi Foundation reported receiving 427 bodies in four days during the heatwave",
-    "Later reporting put bodies collected over six days at 568, with 141 on 25 June",
-    "Civil Hospital Karachi admitted 267 heatstroke patients from 23 to 26 June; 12 died",
-    "Karachi temperatures exceeded 40 degrees Celsius with high humidity",
-    "Officials disputed the share of deaths directly caused by heat"
-   ],
-   "exam_relevance": "A Pakistan-specific climate case linking heatwaves, urban vulnerability, public health and disputed disaster statistics.",
-   "category": "climate-and-environment",
-   "subcategory": "Natural Disasters",
-   "topic": "Karachi heatwave June 2024",
-   "event_date": "2024-06-26",
-   "publication_date": "2024-06-27",
-   "month": 6,
-   "year": 2024,
-   "source_url": "https://www.dawn.com/news/1841993",
-   "source_links": [
-    {
-     "title": "Relatives blame outages for deaths amid severe heat - Dawn",
-     "url": "https://www.dawn.com/news/1841993"
-    },
-    {
-     "title": "More than 500 die in six days as Pakistan swelters",
-     "url": "https://www.myjoyonline.com/more-than-500-die-in-six-days-as-pakistan-swelters/"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "subject_slug": "current-affairs",
-   "original_or_authorized": "original",
-   "source_note": "Researched via web search; facts checked against the linked sources.",
-   "personalities": [
-    "Faisal Edhi"
-   ]
-  },
-  {
-   "id": "ca-2024-06-504",
-   "record_type": "article",
-   "headline": "Bolivia's three-hour coup attempt collapses in La Paz",
-   "summary": "Troops led by army commander Juan Jose Zuniga seized Plaza Murillo in La Paz on 26 June 2024 and rammed the palace doors, but the attempt folded within hours and Zuniga was arrested.",
-   "explanation": "Bolivia was shaken on 26 June 2024 when army commander General Juan Jose Zuniga led soldiers and armoured vehicles into Plaza Murillo in La Paz, the seat of government, and an armoured vehicle rammed the doors of the presidential palace. President Luis Arce confronted Zuniga inside and ordered the troops to withdraw, denouncing an irregular mobilisation aimed at a coup.\n\nThe stand-off lasted about three hours before soldiers pulled back and Zuniga was arrested, along with former navy chief Juan Arnez; 17 arrests were reported by the next day. Zuniga claimed Arce had ordered the deployment to boost his popularity, an allegation the government denied. Regional leaders condemned the attempt, which revived memories of Bolivia's long history of military interventions and the disputed 2019 removal of Evo Morales.",
-   "key_facts": [
-    "Attempt took place on 26 June 2024 at Plaza Murillo, La Paz",
-    "Led by army commander General Juan Jose Zuniga",
-    "Armoured vehicle rammed the presidential palace doors",
-    "Collapsed in about three hours; Zuniga and ex-navy chief arrested",
-    "Zuniga claimed President Arce ordered it; government denied the claim"
-   ],
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 26 June 2024 troops under General Juan Jose Zuniga occupied the government square in La Paz and rammed the palace doors. President Luis Arce refused to step aside and the soldiers withdrew within about three hours."
-    },
-    {
-     "heading": "Arrests and claims",
-     "body": "Zuniga and former navy commander Juan Arnez were arrested, with 17 arrests reported by 27 June. Zuniga alleged the president staged the deployment, which the government rejected."
-    },
-    {
-     "heading": "Context",
-     "body": "Bolivia has a long record of coups and the 2019 crisis that removed Evo Morales remains contested, making any military move against an elected president regionally explosive."
-    }
-   ],
-   "category": "international-current-affairs",
-   "subcategory": "Regional Developments",
-   "topic": "Bolivia coup attempt 2024",
-   "topic_slug": "bolivia-coup-attempt-2024",
-   "subject_slug": "current-affairs",
-   "exam_relevance": "Relevant to Latin America and civil-military relations questions: date, Zuniga's name, Plaza Murillo and the three-hour duration.",
-   "event_date": "2024-06-26",
-   "publication_date": "2026-12-14",
-   "updated_date": "2026-12-14",
-   "review_date": "2026-12-14",
-   "month": 6,
-   "year": 2024,
-   "source_url": "https://www.arabnews.com/node/2538371",
-   "source_links": [
-    {
-     "title": "Arab News: Bolivia coup attempt",
-     "url": "https://www.arabnews.com/node/2538371"
-    },
-    {
-     "title": "The Straits Times: Bolivia president slams army mobilisation",
-     "url": "https://www.straitstimes.com/world/bolivias-president-slams-irregular-mobilization-of-army-units"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "original_or_authorized": "original",
-   "personalities": [],
-   "related_mcq_ids": [],
-   "related_one_liner_ids": [],
-   "source_note": "Reported by Arab News and The Straits Times."
-  },
-  {
-   "id": "ca-2024-06-002",
-   "headline": "ICC Men's T20 World Cup 2024: India Beat South Africa in the Final as Pakistan Exit Early",
-   "explanation": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scored 76 and was named Player of the Match, while Jasprit Bumrah, with 15 wickets, was Player of the Tournament. It was India's second T20 World Cup title after the inaugural edition in 2007. Pakistan had a poor tournament: co-hosts the USA beat them in a Super Over in Dallas on 6 June, and India beat them by six runs in New York on 9 June. Pakistan finished third in Group A and were eliminated in the group stage, while the USA advanced to the Super 8s.",
-   "category": "sports-current-affairs",
-   "subcategory": "Cricket",
-   "event_date": "2024-06-29",
-   "publication_date": "2024-06-29",
-   "key_facts": [
-    "Ninth ICC Men's T20 World Cup, 1-29 June 2024, co-hosted by the USA and West Indies with a record 20 teams",
-    "India beat South Africa by seven runs in the final at Kensington Oval, Barbados, on 29 June 2024",
-    "Virat Kohli scored 76 and was Player of the Match; Jasprit Bumrah was Player of the Tournament with 15 wickets",
-    "India's second T20 World Cup title, after 2007",
-    "USA beat Pakistan in a Super Over on 6 June 2024 in Dallas; India beat Pakistan by six runs on 9 June 2024",
-    "Pakistan were eliminated in the group stage; the USA advanced to the Super 8s"
-   ],
-   "exam_relevance": "Sports current affairs staple: winner, runner-up, final margin and venue, Player of the Match and Tournament, and Pakistan's early exit including the USA upset.",
-   "source_links": [
-    {
-     "title": "Pakistan Today: India become T20 World Champions",
-     "url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions"
-    },
-    {
-     "title": "Sky Sports: T20 World Cup 2024 results",
-     "url": "https://www.skysports.com/cricket/news/13042693/icc-mens-t20-cricket-world-cup-2024-fixtures-schedule-and-start-times-with-all-matches-live-on-sky-sports"
-    }
-   ],
-   "verification_status": "L2_MULTI_SOURCE",
-   "source_url": "https://www.pakistantoday.com.pk/2024/06/30/india-beat-south-africa-to-become-t20-world-cup-champions",
-   "review_date": "2026-12-11",
-   "updated_date": "2026-12-11",
-   "subject_slug": "current-affairs",
-   "topic_slug": "sports",
-   "year": 2024,
-   "month": 6,
-   "record_type": "article",
-   "original_or_authorized": "original",
-   "source_note": "",
-   "summary": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scor",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "The ninth ICC Men's T20 World Cup was played from 1 to 29 June 2024 in the United States and the West Indies, the first edition with a record 20 teams. India won the tournament by beating South Africa by seven runs in the final at Kensington Oval in Bridgetown, Barbados, on 29 June. Virat Kohli scored 76 and was named Player of the Match, while Jasprit Bumrah, with 15 wickets, was Player of the Tournament. It was India's second T20 World Cup title after the inaugural edition in 2007. Pakistan had a poor tournament: co-hosts the USA beat them in a Super Over in Dallas on 6 June, and India beat them by six runs in New York on 9 June. Pakistan finished third in Group A and were eliminated in the group stage, while the USA advanced to the Super 8s."
-    },
-    {
-     "heading": "Key facts",
-     "body": "• Ninth ICC Men's T20 World Cup, 1-29 June 2024, co-hosted by the USA and West Indies with a record 20 teams\n• India beat South Africa by seven runs in the final at Kensington Oval, Barbados, on 29 June 2024\n• Virat Kohli scored 76 and was Player of the Match; Jasprit Bumrah was Player of the Tournament with 15 wickets\n• India's second T20 World Cup title, after 2007\n• USA beat Pakistan in a Super Over on 6 June 2024 in Dallas; India beat Pakistan by six runs on 9 June 2024\n• Pakistan were eliminated in the group stage; the USA advanced to the Super 8s"
-    },
-    {
-     "heading": "Why it matters for exams",
-     "body": "Sports current affairs staple: winner, runner-up, final margin and venue, Player of the Match and Tournament, and Pakistan's early exit including the USA upset."
-    }
-   ],
-   "topic": "Cricket"
-  },
-  {
-   "id": "ca-2024-06-505",
-   "record_type": "article",
-   "headline": "Chang'e-6 Returns First Samples From the Far Side of the Moon",
-   "explanation": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
-   "summary": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch.",
-   "category": "science-and-technology",
-   "subcategory": "Chang'e-6 lunar mission",
-   "event_date": "2024-06-25",
-   "publication_date": "2026-12-16",
-   "month": 6,
-   "year": 2024,
-   "key_facts": [
-    "Capsule landed 25 June 2024 in Inner Mongolia",
-    "First far-side lunar samples in history",
-    "Sample mass 1,935.3 grams — a key detail of Chang'e-6 lunar mission",
-    "Landing site in Apollo Basin, South Pole-Aitken Basin"
-   ],
-   "exam_relevance": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters.",
-   "source_links": [
-    {
-     "title": "CNSA announcement",
-     "url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html"
-    }
-   ],
-   "source_url": "https://www.cnsa.gov.cn/english/n6465652/n6465653/c10573163/content.html",
-   "verification_status": "L1_OFFICIAL",
-   "review_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "subject_slug": "current-affairs",
-   "topic_slug": "chang-e-6-returns-first-samples-from-the-far-side-of-the-moo",
-   "topic": "Chang'e-6 lunar mission",
-   "original_or_authorized": "original",
-   "source_note": "Original summary written from cited sources found by web search.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "China's Chang'e-6 capsule landed in Inner Mongolia on 25 June 2024, completing a 53-day mission and delivering the first material ever collected from the far side of the Moon. The lander had touched down on 2 June in the Apollo Basin inside the South Pole-Aitken Basin, scooping and drilling samples that an ascender carried to lunar orbit for transfer to the return capsule. The China National Space Administration later announced a sample mass of 1,935.3 grams and described the soil as more viscous and clumpier than earlier lunar material. The mission followed Chang'e-5's near-side sample return in 2020 and strengthened China's lunar programme, which also carried Pakistan's ICUBE-Qamar orbiter on the same launch."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "A landmark space first; know the mission name, sample mass, landing region and why far-side material matters."
-    }
-   ]
-  },
-  {
-   "id": "ca-2024-06-506",
-   "record_type": "article",
-   "headline": "EU Announces Extra Tariffs of up to 38 Percent on Chinese Electric Cars",
-   "explanation": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
-   "summary": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology.",
-   "category": "international-economy",
-   "subcategory": "EU-China EV tariffs",
-   "event_date": "2024-06-12",
-   "publication_date": "2026-12-16",
-   "month": 6,
-   "year": 2024,
-   "key_facts": [
-    "Announced 12 June 2024, applying from 4 July",
-    "Maximum rate 38.1 percent plus existing 10 percent",
-    "BYD 17.4 percent, Geely 20 percent, SAIC 38.1 percent",
-    "Anti-subsidy investigation into Chinese EV support"
-   ],
-   "exam_relevance": "Core trade-war topic linking industrial policy, subsidies and EU-China relations.",
-   "source_links": [
-    {
-     "title": "Daily Star report",
-     "url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371"
-    }
-   ],
-   "source_url": "https://www.thedailystar.net/business/news/eu-impose-tariffs-38-chinese-evs-3633371",
-   "verification_status": "L2_MULTI_SOURCE",
-   "review_date": "2026-12-16",
-   "updated_date": "2026-12-16",
-   "subject_slug": "current-affairs",
-   "topic_slug": "eu-announces-extra-tariffs-of-up-to-38-percent-on-chinese-el",
-   "topic": "EU-China EV tariffs",
-   "original_or_authorized": "original",
-   "source_note": "Original summary written from cited sources found by web search.",
-   "sections": [
-    {
-     "heading": "What happened",
-     "body": "On 12 June 2024 the European Commission pre-disclosed provisional countervailing duties of up to 38.1 percent on battery electric vehicles imported from China, on top of the existing 10 percent car tariff. Brussels said its anti-subsidy investigation had provisionally found unfair subsidisation threatening injury to European producers. Individual rates were set at 17.4 percent for BYD, 20 percent for Geely and 38.1 percent for SAIC, with cooperating non-sampled producers at 21 percent. The duties were to apply from 4 July for up to four months while the investigation continued toward possible definitive measures in November. Beijing warned of retaliation, making the move a major front in EU-China trade tensions over green technology."
-    },
-    {
-     "heading": "Why it matters",
-     "body": "Core trade-war topic linking industrial policy, subsidies and EU-China relations."
-    }
-   ]
-  }
- ]
+  ]
 }

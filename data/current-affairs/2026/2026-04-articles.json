@@ -1,494 +1,609 @@
 {
-  "schema_version": 1,
-  "record_type": "article",
-  "year": 2026,
-  "month": 4,
-  "items": [
+ "schema_version": 1,
+ "record_type": "article",
+ "year": 2026,
+ "month": 4,
+ "items": [
+  {
+   "id": "ca-2026-04-004",
+   "record_type": "article",
+   "headline": "Artemis II crew flies farther from Earth than any humans before",
+   "explanation": "NASA's Artemis II mission carried four astronauts around the Moon between 1 and 10 April 2026, reaching 252,756 miles from Earth and splashing down safely off San Diego.",
+   "summary": "NASA's Artemis II mission carried four astronauts around the Moon between 1 and 10 April 2026, reaching 252,756 miles from Earth and splashing down safely off San Diego.",
+   "category": "science-and-technology",
+   "subcategory": "Space",
+   "event_date": "2026-04-10",
+   "publication_date": "2026-04-10",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Launched 1 April 2026 on the Space Launch System from Kennedy Space Center",
+    "Crew: Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen",
+    "Farthest point 252,756 miles from Earth on 6 April, beating Apollo 13",
+    "Closest approach about 4,067 miles above the lunar surface",
+    "Splashdown 10 April 2026 in the Pacific off San Diego after nearly 10 days"
+   ],
+   "exam_relevance": "Space missions and records are standard general-knowledge and current-affairs material.",
+   "source_links": [
     {
-      "id": "ca-2026-04-004",
-      "record_type": "article",
-      "headline": "Artemis II crew flies farther from Earth than any humans before",
-      "explanation": "NASA's Artemis II mission carried four astronauts around the Moon between 1 and 10 April 2026, reaching 252,756 miles from Earth and splashing down safely off San Diego.",
-      "summary": "NASA's Artemis II mission carried four astronauts around the Moon between 1 and 10 April 2026, reaching 252,756 miles from Earth and splashing down safely off San Diego.",
-      "category": "science-and-technology",
-      "subcategory": "Space",
-      "event_date": "2026-04-10",
-      "publication_date": "2026-04-10",
-      "month": 4,
-      "year": 2026,
-      "key_facts": [
-        "Launched 1 April 2026 on the Space Launch System from Kennedy Space Center",
-        "Crew: Reid Wiseman, Victor Glover, Christina Koch and Jeremy Hansen",
-        "Farthest point 252,756 miles from Earth on 6 April, beating Apollo 13",
-        "Closest approach about 4,067 miles above the lunar surface",
-        "Splashdown 10 April 2026 in the Pacific off San Diego after nearly 10 days"
-      ],
-      "exam_relevance": "Space missions and records are standard general-knowledge and current-affairs material.",
-      "source_links": [
-        {
-          "title": "Reuters splashdown report",
-          "url": "https://www.taiwannews.com.tw/news/6338736"
-        },
-        {
-          "title": "Artemis II mission summary",
-          "url": "https://spaceandsky.com/artemis-ii-crew-mission-what-comes-next/"
-        }
-      ],
-      "source_url": "https://www.taiwannews.com.tw/news/6338736",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "artemis-ii-moon-flyby",
-      "topic": "artemis-ii-moon-flyby",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Artemis II, NASA's first crewed flight around the Moon in more than 50 years, launched on 1 April 2026. Commander Reid Wiseman, pilot Victor Glover, mission specialist Christina Koch and Canadian astronaut Jeremy Hansen looped around the Moon's far side in the Orion capsule Integrity. On 6 April they passed Apollo 13's 1970 distance record and reached 252,756 miles from Earth, coming within about 4,067 miles of the lunar surface."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The flight was a crewed test of Orion and the SLS rocket ahead of planned lunar landings from 2028. Glover, Koch and Hansen were respectively the first Black astronaut, first woman and first non-US citizen on a lunar mission. The capsule splashed down off San Diego on 10 April after a fiery re-entry."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Key facts: launch 1 April, flyby 6 April, splashdown 10 April 2026; record 252,756 miles; capsule Integrity; crew of four including one Canadian. Do not confuse the flyby with a landing: Artemis II did not land."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [
-        "Reid Wiseman",
-        "Victor Glover",
-        "Christina Koch",
-        "Jeremy Hansen"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Written in own words from the linked source(s)."
+     "title": "Reuters splashdown report",
+     "url": "https://www.taiwannews.com.tw/news/6338736"
     },
     {
-      "id": "ca-2026-04-003",
-      "record_type": "article",
-      "headline": "Islamabad Talks: Pakistan hosts historic US-Iran negotiations that end without a deal",
-      "explanation": "Pakistan brokered a two-week US-Iran ceasefire on 8 April 2026 and hosted 21 hours of talks in Islamabad on 11-12 April, the highest-level contact since 1979, but the sides left without agreement.",
-      "summary": "Pakistan brokered a two-week US-Iran ceasefire on 8 April 2026 and hosted 21 hours of talks in Islamabad on 11-12 April, the highest-level contact since 1979, but the sides left without agreement.",
-      "category": "foreign-policy",
-      "subcategory": "Pakistan Foreign Policy",
-      "event_date": "2026-04-11",
-      "publication_date": "2026-04-11",
-      "month": 4,
-      "year": 2026,
-      "key_facts": [
-        "Two-week ceasefire agreed 8 April, conditioned on reopening the Strait of Hormuz",
-        "JD Vance led the US team; Mohammad Bagher Ghalibaf led Iran's delegation",
-        "Talks ran about 21 hours over three rounds at Islamabad",
-        "Vance said Iran would not commit to abandoning nuclear weapons development",
-        "US began a naval blockade of Iranian ports on 13 April"
-      ],
-      "exam_relevance": "Pakistan's mediator role, the Islamabad Talks and the Hormuz crisis are central current-affairs topics for 2026 exams.",
-      "source_links": [
-        {
-          "title": "TRT World on Islamabad Talks",
-          "url": "https://www.trtworld.com/article/b801281e9381/amp"
-        },
-        {
-          "title": "IDSA Iran Digest April 2026",
-          "url": "https://idsa.in/wp-content/uploads/2024/01/Iran-Digest-Apr-2026.pdf"
-        }
-      ],
-      "source_url": "https://www.trtworld.com/article/b801281e9381/amp",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "islamabad-talks-april-2026",
-      "topic": "islamabad-talks-april-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "After weeks of war following the 28 February strikes on Iran, Pakistan's prime minister and military chief mediated a two-week ceasefire announced on 8 April 2026. Delegations then met in Islamabad on 11-12 April: Vice President JD Vance with Steve Witkoff and Jared Kushner for the United States, and parliament speaker Mohammad Bagher Ghalibaf with Foreign Minister Abbas Araghchi for Iran. After about 21 hours across three rounds, Vance announced no agreement, saying Iran had not accepted US terms on nuclear weapons."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "It was the first direct high-level US-Iran engagement since 1979 and placed Pakistan at the centre of regional diplomacy, alongside Turkiye, Saudi Arabia and Egypt. The failure was followed within a day by a US naval blockade of Iranian ports, keeping Hormuz shipping and oil prices under pressure."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Memorise the chain: ceasefire 8 April, Islamabad Talks 11-12 April, blockade 13 April. Key names: Vance, Ghalibaf, Witkoff, Araghchi, Sharif, Munir, Dar. Core disputes: Iran's nuclear programme and control of Hormuz."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [
-        "JD Vance",
-        "Mohammad Bagher Ghalibaf",
-        "Shehbaz Sharif",
-        "Asim Munir"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Written in own words from the linked source(s)."
-    },
-    {
-      "id": "ca-2026-04-501",
-      "record_type": "article",
-      "headline": "Tisza landslide ends Orban era in Hungary",
-      "summary": "Peter Magyar's Tisza Party won 141 of 199 seats in Hungary's 12 April 2026 election. The result ended Viktor Orban's 16-year rule and gave Tisza a two-thirds majority.",
-      "explanation": "A two-thirds majority is the threshold needed to amend Hungary's Fundamental Law, making the scale of victory constitutionally significant.",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Tisza won 141 seats, Fidesz-KDNP won 52 and Our Homeland won six, according to IPU Parline. Turnout reached 79.6 percent and a record 54 women were elected."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The result replaced a government in power since 2010 and gave the incoming administration the parliamentary strength to pursue constitutional change."
-        }
-      ],
-      "key_facts": [
-        "Election held on 12 April 2026",
-        "Tisza won 141 of 199 seats",
-        "Fidesz-KDNP won 52 seats",
-        "Turnout was 79.6 percent",
-        "A record 54 women were elected"
-      ],
-      "exam_relevance": "Hungary's 2026 election is a key European politics and constitutional-majority fact for current-affairs papers.",
-      "category": "international-current-affairs",
-      "subcategory": "Global Politics",
-      "topic": "Hungary parliamentary election",
-      "event_date": "2026-04-12",
-      "publication_date": "2026-04-12",
-      "month": 4,
-      "year": 2026,
-      "source_url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/",
-      "source_links": [
-        {
-          "title": "IPU Parline Hungary election results",
-          "url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/"
-        }
-      ],
-      "verification_status": "L1_OFFICIAL",
-      "subject_slug": "current-affairs",
-      "original_or_authorized": "original",
-      "source_note": "Researched via web search; facts checked against the linked sources.",
-      "personalities": [
-        "Peter Magyar",
-        "Viktor Orban"
-      ]
-    },
-    {
-      "id": "ca-2026-04-001",
-      "record_type": "article",
-      "headline": "Saudi Arabia sends $2 billion to the State Bank as Pakistan seeks more IMF support",
-      "explanation": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
-      "summary": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
-      "category": "pakistan-economy",
-      "subcategory": "External Support",
-      "event_date": "2026-04-15",
-      "publication_date": "2026-04-15",
-      "month": 4,
-      "year": 2026,
-      "key_facts": [
-        "Saudi $2 billion deposit received by the State Bank on 15 April 2026",
-        "Saudi Arabia extended a new $3 billion loan; Saudi Arabia and Qatar pledged about $5 billion combined",
-        "Government asked the IMF to increase the size of the $7 billion bailout package",
-        "World Bank (April 2026): growth to stay at 3% in FY2026, cut from 3.4% projected in October 2025",
-        "World Bank: inflation seen rising to 7.4% in FY2026, from 4.5% in FY2025"
-      ],
-      "exam_relevance": "Shows how external support, the IMF programme and growth forecasts interacted in one month.",
-      "source_links": [
-        {
-          "title": "Morning News 15 April 2026 (Business Recorder / Tribune summaries)",
-          "url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur"
-        }
-      ],
-      "source_url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur",
-      "verification_status": "L2_MULTI_SOURCE",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "saudi-support-2026",
-      "topic": "saudi-support-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "The Saudi deposit plugged a sudden hole in reserves during the IMF-World Bank Spring Meetings in Washington, where Finance Minister Muhammad Aurangzeb was meeting the IMF managing director and regional finance ministers. The government also sought a larger IMF package to offset the impact of the Middle East war on the economy."
-        },
-        {
-          "heading": "The World Bank view",
-          "body": "The Bank's Middle East, North Africa, Afghanistan and Pakistan update said growth would stay at 3 percent, about last year's level, after cutting 0.4 points from its earlier projection. It also warned the current account deficit could widen to 1.2 percent of GDP, about $4.9 billion, as the war lifted fuel costs."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Remember the April sequence: $2 billion deposit on 15 April, $3 billion new Saudi loan, $5 billion combined Saudi-Qatari pledge, and the World Bank's 3 percent growth call."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": ""
-    },
-    {
-      "id": "ca-2026-04-502",
-      "record_type": "article",
-      "headline": "Pakistan returns to Eurobond market and upsizes issue to $750 million",
-      "summary": "Pakistan returned to international capital markets in April 2026 with a US$500 million three-year Eurobond, then upsized it to US$750 million through a green-shoe option. The bond carried a 6.975 percent coupon and matures in April 2029.",
-      "explanation": "The issue followed repayment of a maturing Eurobond and came as higher oil imports increased Pakistan's foreign-exchange needs.",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "The initial US$500 million issue was announced on 17 April. Strong demand allowed an additional US$250 million placement, announced on 20 April, taking the total to US$750 million."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The sale marked Pakistan's return to international capital markets after four years and tested investor confidence during an energy-price shock."
-        }
-      ],
-      "key_facts": [
-        "Initial issue was US$500 million",
-        "Green-shoe option added US$250 million",
-        "Final size was US$750 million",
-        "Coupon was 6.975 percent",
-        "Maturity is April 2029"
-      ],
-      "exam_relevance": "The Eurobond return links Pakistan's external financing, debt management and IMF programme in economy questions.",
-      "category": "pakistan-economy",
-      "subcategory": "Banking and Finance",
-      "topic": "Pakistan Eurobond issuance",
-      "event_date": "2026-04-20",
-      "publication_date": "2026-04-20",
-      "month": 4,
-      "year": 2026,
-      "source_url": "https://www.dawn.com/news/1993495",
-      "source_links": [
-        {
-          "title": "Dawn on Pakistan Eurobond increase",
-          "url": "https://www.dawn.com/news/1993495"
-        },
-        {
-          "title": "Geo News on Eurobond upsizing",
-          "url": "https://www.geo.tv/latest/660854-pakistan-upsizes-eurobond-issuance-to-750m-amid-strong-investor-demand"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "subject_slug": "current-affairs",
-      "original_or_authorized": "original",
-      "source_note": "Researched via web search; facts checked against the linked sources.",
-      "personalities": []
-    },
-    {
-      "id": "ca-2026-04-002",
-      "record_type": "article",
-      "headline": "Pakistan launches its home-built EO-3 Earth observation satellite from China",
-      "explanation": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
-      "summary": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
-      "category": "science-and-technology",
-      "subcategory": "Space - Satellites",
-      "event_date": "2026-04-25",
-      "publication_date": "2026-04-25",
-      "month": 4,
-      "year": 2026,
-      "key_facts": [
-        "Launched 25 April 2026 from Taiyuan Satellite Launch Centre, China",
-        "Developed by SUPARCO; also named PRSC-EO3",
-        "Carried by a Long March-6 rocket; 640th flight of the Long March series",
-        "Electro-optical Earth observation satellite for high-resolution imaging",
-        "Completed the three-satellite PRSC-EOS constellation (EO1 Jan 2025, EO2 Feb 2026, EO3 Apr 2026)"
-      ],
-      "exam_relevance": "Space milestones are frequent exam questions; know the satellite, launcher, site and date.",
-      "source_links": [
-        {
-          "title": "MOFA press release, 25 April 2026",
-          "url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone"
-        }
-      ],
-      "source_url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone",
-      "verification_status": "L1_OFFICIAL",
-      "review_date": null,
-      "updated_date": null,
-      "subject_slug": "current-affairs",
-      "topic_slug": "eo3-satellite-2026",
-      "topic": "eo3-satellite-2026",
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "EO-3 lifted off at 8:15 pm Beijing time on Saturday 25 April 2026 and was placed in its planned low Earth orbit. The Foreign Office called it another significant milestone in Pakistan's space capabilities, and the Prime Minister praised the professional excellence of SUPARCO's engineers and scientists."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "EO-3 is described as indigenous and is Pakistan's largest domestically developed satellite to date, carrying experimental systems including a multi-geometry imaging module and an onboard AI-powered data processing unit. Finishing the three-satellite electro-optical constellation gives Pakistan a fuller home-grown remote-sensing layer instead of relying on a single satellite."
-        },
-        {
-          "heading": "Exam angle",
-          "body": "Date 25 April 2026; launcher Long March-6; site Taiyuan; operator SUPARCO; name EO-3 / PRSC-EO3."
-        }
-      ],
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": ""
-    },
-    {
-      "id": "ca-2026-04-504",
-      "record_type": "article",
-      "headline": "Study: Pakistan imported over 50 GW of solar panels in five years",
-      "summary": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts.",
-      "explanation": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts.\n\nImports: over 50 GW in five years Value: about $18 billion Operating by 2025: 38 GW.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Imports: over 50 GW in five years",
-        "Value: about $18 billion",
-        "Operating by 2025: 38 GW"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts."
-        },
-        {
-          "heading": "Key facts",
-          "body": "Imports: over 50 GW in five years Value: about $18 billion Operating by 2025: 38 GW"
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-        }
-      ],
-      "category": "climate-and-environment",
-      "subcategory": "Climate Change",
-      "topic": "Pakistan solar imports study",
-      "topic_slug": "pakistan-solar-imports-study",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-04-25",
-      "publication_date": "2026-12-14",
-      "updated_date": "2026-12-14",
-      "review_date": "2026-12-14",
-      "month": 4,
-      "year": 2026,
-      "source_url": "https://solarbazaar.io/news/industry-news/pakistan-imported-50-gigawatt-solar-panels-worth-18bn-in-five-years-study",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://solarbazaar.io/news/industry-news/pakistan-imported-50-gigawatt-solar-panels-worth-18bn-in-five-years-study"
-        }
-      ],
-      "verification_status": "L2_MULTI_SOURCE",
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original summary based on the cited source."
-    },
-    {
-      "id": "ca-2026-04-503",
-      "record_type": "article",
-      "headline": "First EU-Pakistan Business Forum concludes in Islamabad with 600 B2B meetings",
-      "summary": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining.",
-      "explanation": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining.\n\nDates: 28-29 April 2026, Islamabad Over 600 B2B meetings Business Network: 300+ European companies EIB financing agreements: 160 million euros.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Dates: 28-29 April 2026, Islamabad",
-        "Over 600 B2B meetings",
-        "Business Network: 300+ European companies",
-        "EIB financing agreements: 160 million euros"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining."
-        },
-        {
-          "heading": "Key facts",
-          "body": "Dates: 28-29 April 2026, Islamabad Over 600 B2B meetings Business Network: 300+ European companies EIB financing agreements: 160 million euros"
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
-        }
-      ],
-      "category": "summits-and-conferences",
-      "subcategory": "Pakistan-Hosted Events",
-      "topic": "EU-Pakistan Business Forum 2026",
-      "topic_slug": "eu-pakistan-business-forum-2026",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-04-29",
-      "publication_date": "2026-12-14",
-      "updated_date": "2026-12-14",
-      "review_date": "2026-12-14",
-      "month": 4,
-      "year": 2026,
-      "source_url": "https://www.eeas.europa.eu/delegations/pakistan/high-level-eu%E2%80%93pakistan-business-forum-concludes-joint-agreements-sustainable-economic-cooperation_en?s=175",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://www.eeas.europa.eu/delegations/pakistan/high-level-eu%E2%80%93pakistan-business-forum-concludes-joint-agreements-sustainable-economic-cooperation_en?s=175"
-        }
-      ],
-      "verification_status": "L1_OFFICIAL",
-      "original_or_authorized": "original",
-      "personalities": [],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original summary based on the cited source."
-    },
-    {
-      "id": "ca-2026-04-505",
-      "record_type": "article",
-      "headline": "Laureus awards in Madrid honour Norris, McIlroy, Yamal and Comaneci",
-      "summary": "The Laureus World Sports Awards in Madrid on 20 April 2026 named Lando Norris Breakthrough of the Year, Rory McIlroy Comeback of the Year and Lamine Yamal the inaugural Young Sportsperson. Toni Kroos took Sporting Inspiration, Nadia Comaneci received Lifetime Achievement fifty years after her perfect 10, and Chloe Kim and Gabriel Araujo won the action and disability honours.",
-      "explanation": "The Laureus World Sports Awards in Madrid on 20 April 2026 named Lando Norris Breakthrough of the Year, Rory McIlroy Comeback of the Year and Lamine Yamal the inaugural Young Sportsperson. Toni Kroos took Sporting Inspiration, Nadia Comaneci received Lifetime Achievement fifty years after her perfect 10, and Chloe Kim and Gabriel Araujo won the action and disability honours.\n\nCeremony in Madrid on 20 April 2026 Breakthrough: Lando Norris; Comeback: Rory McIlroy Young Sportsperson (inaugural): Lamine Yamal Sporting Inspiration: Toni Kroos; Lifetime Achievement: Nadia Comaneci Action: Chloe Kim; Disability: Gabriel Araujo\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
-      "key_facts": [
-        "Ceremony in Madrid on 20 April 2026",
-        "Breakthrough: Lando Norris; Comeback: Rory McIlroy",
-        "Young Sportsperson (inaugural): Lamine Yamal",
-        "Sporting Inspiration: Toni Kroos; Lifetime Achievement: Nadia Comaneci",
-        "Action: Chloe Kim; Disability: Gabriel Araujo"
-      ],
-      "sections": [
-        {
-          "heading": "What happened",
-          "body": "Carlos Alcaraz and Aryna Sabalenka led the night as sportsman and sportswoman of the year, while the supporting categories spread honours across Formula One, golf, football, gymnastics, snowboarding and Paralympic swimming."
-        },
-        {
-          "heading": "Milestones",
-          "body": "Yamal became the first winner of the new Young Sportsperson award, and Comaneci's lifetime honour fell exactly fifty years after her flawless routine at Montreal 1976."
-        },
-        {
-          "heading": "Why it matters",
-          "body": "The Laureus awards are sport's leading cross-discipline honours; the 2026 list signals the generational shift toward stars such as Yamal and Norris."
-        }
-      ],
-      "category": "awards-and-honours",
-      "subcategory": "Laureus Awards",
-      "topic": "Laureus World Sports Awards 2026",
-      "topic_slug": "laureus-world-sports-awards-2026",
-      "subject_slug": "current-affairs",
-      "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
-      "event_date": "2026-04-20",
-      "publication_date": "2026-12-16",
-      "updated_date": "2026-12-16",
-      "review_date": "2026-12-16",
-      "month": 4,
-      "year": 2026,
-      "source_url": "https://www.laureus.com/news/alcaraz-sabalenka-norris-mcilroy-kroos-yamal-among-winners-at-laureus-world-sports-awards",
-      "source_links": [
-        {
-          "title": "Source",
-          "url": "https://www.laureus.com/news/alcaraz-sabalenka-norris-mcilroy-kroos-yamal-among-winners-at-laureus-world-sports-awards"
-        }
-      ],
-      "verification_status": "L1_OFFICIAL",
-      "original_or_authorized": "original",
-      "personalities": [
-        "Lando Norris",
-        "Rory McIlroy",
-        "Lamine Yamal",
-        "Nadia Comaneci"
-      ],
-      "related_mcq_ids": [],
-      "related_one_liner_ids": [],
-      "source_note": "Original record based on the official source cited."
+     "title": "Artemis II mission summary",
+     "url": "https://spaceandsky.com/artemis-ii-crew-mission-what-comes-next/"
     }
-  ]
+   ],
+   "source_url": "https://www.taiwannews.com.tw/news/6338736",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "artemis-ii-moon-flyby",
+   "topic": "artemis-ii-moon-flyby",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Artemis II, NASA's first crewed flight around the Moon in more than 50 years, launched on 1 April 2026. Commander Reid Wiseman, pilot Victor Glover, mission specialist Christina Koch and Canadian astronaut Jeremy Hansen looped around the Moon's far side in the Orion capsule Integrity. On 6 April they passed Apollo 13's 1970 distance record and reached 252,756 miles from Earth, coming within about 4,067 miles of the lunar surface."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The flight was a crewed test of Orion and the SLS rocket ahead of planned lunar landings from 2028. Glover, Koch and Hansen were respectively the first Black astronaut, first woman and first non-US citizen on a lunar mission. The capsule splashed down off San Diego on 10 April after a fiery re-entry."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Key facts: launch 1 April, flyby 6 April, splashdown 10 April 2026; record 252,756 miles; capsule Integrity; crew of four including one Canadian. Do not confuse the flyby with a landing: Artemis II did not land."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "Reid Wiseman",
+    "Victor Glover",
+    "Christina Koch",
+    "Jeremy Hansen"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-04-003",
+   "record_type": "article",
+   "headline": "Islamabad Talks: Pakistan hosts historic US-Iran negotiations that end without a deal",
+   "explanation": "Pakistan brokered a two-week US-Iran ceasefire on 8 April 2026 and hosted 21 hours of talks in Islamabad on 11-12 April, the highest-level contact since 1979, but the sides left without agreement.",
+   "summary": "Pakistan brokered a two-week US-Iran ceasefire on 8 April 2026 and hosted 21 hours of talks in Islamabad on 11-12 April, the highest-level contact since 1979, but the sides left without agreement.",
+   "category": "foreign-policy",
+   "subcategory": "Pakistan Foreign Policy",
+   "event_date": "2026-04-11",
+   "publication_date": "2026-04-11",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Two-week ceasefire agreed 8 April, conditioned on reopening the Strait of Hormuz",
+    "JD Vance led the US team; Mohammad Bagher Ghalibaf led Iran's delegation",
+    "Talks ran about 21 hours over three rounds at Islamabad",
+    "Vance said Iran would not commit to abandoning nuclear weapons development",
+    "US began a naval blockade of Iranian ports on 13 April"
+   ],
+   "exam_relevance": "Pakistan's mediator role, the Islamabad Talks and the Hormuz crisis are central current-affairs topics for 2026 exams.",
+   "source_links": [
+    {
+     "title": "TRT World on Islamabad Talks",
+     "url": "https://www.trtworld.com/article/b801281e9381/amp"
+    },
+    {
+     "title": "IDSA Iran Digest April 2026",
+     "url": "https://idsa.in/wp-content/uploads/2024/01/Iran-Digest-Apr-2026.pdf"
+    }
+   ],
+   "source_url": "https://www.trtworld.com/article/b801281e9381/amp",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "islamabad-talks-april-2026",
+   "topic": "islamabad-talks-april-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "After weeks of war following the 28 February strikes on Iran, Pakistan's prime minister and military chief mediated a two-week ceasefire announced on 8 April 2026. Delegations then met in Islamabad on 11-12 April: Vice President JD Vance with Steve Witkoff and Jared Kushner for the United States, and parliament speaker Mohammad Bagher Ghalibaf with Foreign Minister Abbas Araghchi for Iran. After about 21 hours across three rounds, Vance announced no agreement, saying Iran had not accepted US terms on nuclear weapons."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "It was the first direct high-level US-Iran engagement since 1979 and placed Pakistan at the centre of regional diplomacy, alongside Turkiye, Saudi Arabia and Egypt. The failure was followed within a day by a US naval blockade of Iranian ports, keeping Hormuz shipping and oil prices under pressure."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Memorise the chain: ceasefire 8 April, Islamabad Talks 11-12 April, blockade 13 April. Key names: Vance, Ghalibaf, Witkoff, Araghchi, Sharif, Munir, Dar. Core disputes: Iran's nuclear programme and control of Hormuz."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [
+    "JD Vance",
+    "Mohammad Bagher Ghalibaf",
+    "Shehbaz Sharif",
+    "Asim Munir"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Written in own words from the linked source(s)."
+  },
+  {
+   "id": "ca-2026-04-501",
+   "record_type": "article",
+   "headline": "Tisza landslide ends Orban era in Hungary",
+   "summary": "Peter Magyar's Tisza Party won 141 of 199 seats in Hungary's 12 April 2026 election. The result ended Viktor Orban's 16-year rule and gave Tisza a two-thirds majority.",
+   "explanation": "A two-thirds majority is the threshold needed to amend Hungary's Fundamental Law, making the scale of victory constitutionally significant.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Tisza won 141 seats, Fidesz-KDNP won 52 and Our Homeland won six, according to IPU Parline. Turnout reached 79.6 percent and a record 54 women were elected."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The result replaced a government in power since 2010 and gave the incoming administration the parliamentary strength to pursue constitutional change."
+    }
+   ],
+   "key_facts": [
+    "Election held on 12 April 2026",
+    "Tisza won 141 of 199 seats",
+    "Fidesz-KDNP won 52 seats",
+    "Turnout was 79.6 percent",
+    "A record 54 women were elected"
+   ],
+   "exam_relevance": "Hungary's 2026 election is a key European politics and constitutional-majority fact for current-affairs papers.",
+   "category": "international-current-affairs",
+   "subcategory": "Global Politics",
+   "topic": "Hungary parliamentary election",
+   "event_date": "2026-04-12",
+   "publication_date": "2026-04-12",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/",
+   "source_links": [
+    {
+     "title": "IPU Parline Hungary election results",
+     "url": "https://data.ipu.org/parliament/HU/HU-LC01/election/HU-LC01-E20260412/"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": [
+    "Peter Magyar",
+    "Viktor Orban"
+   ]
+  },
+  {
+   "id": "ca-2026-04-001",
+   "record_type": "article",
+   "headline": "Saudi Arabia sends $2 billion to the State Bank as Pakistan seeks more IMF support",
+   "explanation": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
+   "summary": "On 15 April 2026 the State Bank of Pakistan received a two-billion-dollar deposit from Saudi Arabia, the first part of a fresh round of Saudi support that also included a new $3 billion loan, while Saudi Arabia and Qatar together pledged about $5 billion. The inflow came as the Middle East war pushed up fuel prices and strained Pakistan's reserves, and the government asked the IMF to enlarge the existing $7 billion bailout to cushion the shock. At the same time the World Bank, in its April regional update, cut Pakistan's growth forecast for the fiscal year to 3 percent, down from 3.4 percent projected in October 2025, and saw inflation rising to 7.4 percent.",
+   "category": "pakistan-economy",
+   "subcategory": "External Support",
+   "event_date": "2026-04-15",
+   "publication_date": "2026-04-15",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Saudi $2 billion deposit received by the State Bank on 15 April 2026",
+    "Saudi Arabia extended a new $3 billion loan; Saudi Arabia and Qatar pledged about $5 billion combined",
+    "Government asked the IMF to increase the size of the $7 billion bailout package",
+    "World Bank (April 2026): growth to stay at 3% in FY2026, cut from 3.4% projected in October 2025",
+    "World Bank: inflation seen rising to 7.4% in FY2026, from 4.5% in FY2025"
+   ],
+   "exam_relevance": "Shows how external support, the IMF programme and growth forecasts interacted in one month.",
+   "source_links": [
+    {
+     "title": "Morning News 15 April 2026 (Business Recorder / Tribune summaries)",
+     "url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur"
+    }
+   ],
+   "source_url": "https://www.mcbfunds.com/?wpfb_dl=16210&lang=ur",
+   "verification_status": "L2_MULTI_SOURCE",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "saudi-support-2026",
+   "topic": "saudi-support-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Saudi deposit plugged a sudden hole in reserves during the IMF-World Bank Spring Meetings in Washington, where Finance Minister Muhammad Aurangzeb was meeting the IMF managing director and regional finance ministers. The government also sought a larger IMF package to offset the impact of the Middle East war on the economy."
+    },
+    {
+     "heading": "The World Bank view",
+     "body": "The Bank's Middle East, North Africa, Afghanistan and Pakistan update said growth would stay at 3 percent, about last year's level, after cutting 0.4 points from its earlier projection. It also warned the current account deficit could widen to 1.2 percent of GDP, about $4.9 billion, as the war lifted fuel costs."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Remember the April sequence: $2 billion deposit on 15 April, $3 billion new Saudi loan, $5 billion combined Saudi-Qatari pledge, and the World Bank's 3 percent growth call."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-04-502",
+   "record_type": "article",
+   "headline": "Pakistan returns to Eurobond market and upsizes issue to $750 million",
+   "summary": "Pakistan returned to international capital markets in April 2026 with a US$500 million three-year Eurobond, then upsized it to US$750 million through a green-shoe option. The bond carried a 6.975 percent coupon and matures in April 2029.",
+   "explanation": "The issue followed repayment of a maturing Eurobond and came as higher oil imports increased Pakistan's foreign-exchange needs.",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The initial US$500 million issue was announced on 17 April. Strong demand allowed an additional US$250 million placement, announced on 20 April, taking the total to US$750 million."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The sale marked Pakistan's return to international capital markets after four years and tested investor confidence during an energy-price shock."
+    }
+   ],
+   "key_facts": [
+    "Initial issue was US$500 million",
+    "Green-shoe option added US$250 million",
+    "Final size was US$750 million",
+    "Coupon was 6.975 percent",
+    "Maturity is April 2029"
+   ],
+   "exam_relevance": "The Eurobond return links Pakistan's external financing, debt management and IMF programme in economy questions.",
+   "category": "pakistan-economy",
+   "subcategory": "Banking and Finance",
+   "topic": "Pakistan Eurobond issuance",
+   "event_date": "2026-04-20",
+   "publication_date": "2026-04-20",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1993495",
+   "source_links": [
+    {
+     "title": "Dawn on Pakistan Eurobond increase",
+     "url": "https://www.dawn.com/news/1993495"
+    },
+    {
+     "title": "Geo News on Eurobond upsizing",
+     "url": "https://www.geo.tv/latest/660854-pakistan-upsizes-eurobond-issuance-to-750m-amid-strong-investor-demand"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "subject_slug": "current-affairs",
+   "original_or_authorized": "original",
+   "source_note": "Researched via web search; facts checked against the linked sources.",
+   "personalities": []
+  },
+  {
+   "id": "ca-2026-04-002",
+   "record_type": "article",
+   "headline": "Pakistan launches its home-built EO-3 Earth observation satellite from China",
+   "explanation": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
+   "summary": "On 25 April 2026 the Pakistan Space and Upper Atmosphere Research Commission (SUPARCO) successfully launched its indigenous electro-optical satellite EO-3, also called PRSC-EO3, from the Taiyuan Satellite Launch Centre in Shanxi, China, aboard a Long March-6 rocket. The satellite entered its planned orbit, and the flight was the 640th mission of China's Long March rocket series. EO-3 completed Pakistan's three-satellite electro-optical remote-sensing constellation, following PRSC-EO1 in January 2025 and PRSC-EO2 in February 2026, and is meant to strengthen Earth observation for uses such as agriculture, urban planning, disaster management and climate monitoring.",
+   "category": "science-and-technology",
+   "subcategory": "Space - Satellites",
+   "event_date": "2026-04-25",
+   "publication_date": "2026-04-25",
+   "month": 4,
+   "year": 2026,
+   "key_facts": [
+    "Launched 25 April 2026 from Taiyuan Satellite Launch Centre, China",
+    "Developed by SUPARCO; also named PRSC-EO3",
+    "Carried by a Long March-6 rocket; 640th flight of the Long March series",
+    "Electro-optical Earth observation satellite for high-resolution imaging",
+    "Completed the three-satellite PRSC-EOS constellation (EO1 Jan 2025, EO2 Feb 2026, EO3 Apr 2026)"
+   ],
+   "exam_relevance": "Space milestones are frequent exam questions; know the satellite, launcher, site and date.",
+   "source_links": [
+    {
+     "title": "MOFA press release, 25 April 2026",
+     "url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone"
+    }
+   ],
+   "source_url": "https://mofa.gov.pk/press-releases/pakistan-launches-indigenous-EO-3-satellite-marking-major-space-milestone",
+   "verification_status": "L1_OFFICIAL",
+   "review_date": null,
+   "updated_date": null,
+   "subject_slug": "current-affairs",
+   "topic_slug": "eo3-satellite-2026",
+   "topic": "eo3-satellite-2026",
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "EO-3 lifted off at 8:15 pm Beijing time on Saturday 25 April 2026 and was placed in its planned low Earth orbit. The Foreign Office called it another significant milestone in Pakistan's space capabilities, and the Prime Minister praised the professional excellence of SUPARCO's engineers and scientists."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "EO-3 is described as indigenous and is Pakistan's largest domestically developed satellite to date, carrying experimental systems including a multi-geometry imaging module and an onboard AI-powered data processing unit. Finishing the three-satellite electro-optical constellation gives Pakistan a fuller home-grown remote-sensing layer instead of relying on a single satellite."
+    },
+    {
+     "heading": "Exam angle",
+     "body": "Date 25 April 2026; launcher Long March-6; site Taiyuan; operator SUPARCO; name EO-3 / PRSC-EO3."
+    }
+   ],
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": ""
+  },
+  {
+   "id": "ca-2026-04-504",
+   "record_type": "article",
+   "headline": "Study: Pakistan imported over 50 GW of solar panels in five years",
+   "summary": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts.",
+   "explanation": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts.\n\nImports: over 50 GW in five years Value: about $18 billion Operating by 2025: 38 GW.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Imports: over 50 GW in five years",
+    "Value: about $18 billion",
+    "Operating by 2025: 38 GW"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "A study reported in April 2026 found Pakistan had imported more than 50 gigawatts of solar panels worth about $18 billion over five years, matching the country's grid capacity. About 38 gigawatts was actively operating by 2025, with the rest in inventory or remote districts."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Imports: over 50 GW in five years Value: about $18 billion Operating by 2025: 38 GW"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+    }
+   ],
+   "category": "climate-and-environment",
+   "subcategory": "Climate Change",
+   "topic": "Pakistan solar imports study",
+   "topic_slug": "pakistan-solar-imports-study",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-04-25",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://solarbazaar.io/news/industry-news/pakistan-imported-50-gigawatt-solar-panels-worth-18bn-in-five-years-study",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://solarbazaar.io/news/industry-news/pakistan-imported-50-gigawatt-solar-panels-worth-18bn-in-five-years-study"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "id": "ca-2026-04-503",
+   "record_type": "article",
+   "headline": "First EU-Pakistan Business Forum concludes in Islamabad with 600 B2B meetings",
+   "summary": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining.",
+   "explanation": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining.\n\nDates: 28-29 April 2026, Islamabad Over 600 B2B meetings Business Network: 300+ European companies EIB financing agreements: 160 million euros.\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Dates: 28-29 April 2026, Islamabad",
+    "Over 600 B2B meetings",
+    "Business Network: 300+ European companies",
+    "EIB financing agreements: 160 million euros"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The first High-Level EU-Pakistan Business Forum concluded in Islamabad on 29 April 2026, launching an EU-Pakistan Business Network of more than 300 European companies operating in Pakistan. The forum facilitated over 600 business-to-business meetings across agribusiness, digital innovation, green logistics, renewable energy, textiles and responsible mining."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Dates: 28-29 April 2026, Islamabad Over 600 B2B meetings Business Network: 300+ European companies EIB financing agreements: 160 million euros"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is relevant to current-affairs preparation because it combines a clear date, named institutions and measurable outcomes that examiners can test directly."
+    }
+   ],
+   "category": "summits-and-conferences",
+   "subcategory": "Pakistan-Hosted Events",
+   "topic": "EU-Pakistan Business Forum 2026",
+   "topic_slug": "eu-pakistan-business-forum-2026",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-04-29",
+   "publication_date": "2026-12-14",
+   "updated_date": "2026-12-14",
+   "review_date": "2026-12-14",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.eeas.europa.eu/delegations/pakistan/high-level-eu%E2%80%93pakistan-business-forum-concludes-joint-agreements-sustainable-economic-cooperation_en?s=175",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.eeas.europa.eu/delegations/pakistan/high-level-eu%E2%80%93pakistan-business-forum-concludes-joint-agreements-sustainable-economic-cooperation_en?s=175"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original summary based on the cited source."
+  },
+  {
+   "id": "ca-2026-04-505",
+   "record_type": "article",
+   "headline": "Laureus awards in Madrid honour Norris, McIlroy, Yamal and Comaneci",
+   "summary": "The Laureus World Sports Awards in Madrid on 20 April 2026 named Lando Norris Breakthrough of the Year, Rory McIlroy Comeback of the Year and Lamine Yamal the inaugural Young Sportsperson. Toni Kroos took Sporting Inspiration, Nadia Comaneci received Lifetime Achievement fifty years after her perfect 10, and Chloe Kim and Gabriel Araujo won the action and disability honours.",
+   "explanation": "The Laureus World Sports Awards in Madrid on 20 April 2026 named Lando Norris Breakthrough of the Year, Rory McIlroy Comeback of the Year and Lamine Yamal the inaugural Young Sportsperson. Toni Kroos took Sporting Inspiration, Nadia Comaneci received Lifetime Achievement fifty years after her perfect 10, and Chloe Kim and Gabriel Araujo won the action and disability honours.\n\nCeremony in Madrid on 20 April 2026 Breakthrough: Lando Norris; Comeback: Rory McIlroy Young Sportsperson (inaugural): Lamine Yamal Sporting Inspiration: Toni Kroos; Lifetime Achievement: Nadia Comaneci Action: Chloe Kim; Disability: Gabriel Araujo\n\nFor examination purposes, candidates should note the date, the institutions or people involved and the headline figures, as these are the elements most often tested in current-affairs questions on this development.",
+   "key_facts": [
+    "Ceremony in Madrid on 20 April 2026",
+    "Breakthrough: Lando Norris; Comeback: Rory McIlroy",
+    "Young Sportsperson (inaugural): Lamine Yamal",
+    "Sporting Inspiration: Toni Kroos; Lifetime Achievement: Nadia Comaneci",
+    "Action: Chloe Kim; Disability: Gabriel Araujo"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Carlos Alcaraz and Aryna Sabalenka led the night as sportsman and sportswoman of the year, while the supporting categories spread honours across Formula One, golf, football, gymnastics, snowboarding and Paralympic swimming."
+    },
+    {
+     "heading": "Milestones",
+     "body": "Yamal became the first winner of the new Young Sportsperson award, and Comaneci's lifetime honour fell exactly fifty years after her flawless routine at Montreal 1976."
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The Laureus awards are sport's leading cross-discipline honours; the 2026 list signals the generational shift toward stars such as Yamal and Norris."
+    }
+   ],
+   "category": "awards-and-honours",
+   "subcategory": "Laureus Awards",
+   "topic": "Laureus World Sports Awards 2026",
+   "topic_slug": "laureus-world-sports-awards-2026",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Tests recall of the date, institutions, people and headline figures of this development.",
+   "event_date": "2026-04-20",
+   "publication_date": "2026-12-16",
+   "updated_date": "2026-12-16",
+   "review_date": "2026-12-16",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.laureus.com/news/alcaraz-sabalenka-norris-mcilroy-kroos-yamal-among-winners-at-laureus-world-sports-awards",
+   "source_links": [
+    {
+     "title": "Source",
+     "url": "https://www.laureus.com/news/alcaraz-sabalenka-norris-mcilroy-kroos-yamal-among-winners-at-laureus-world-sports-awards"
+    }
+   ],
+   "verification_status": "L1_OFFICIAL",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Lando Norris",
+    "Rory McIlroy",
+    "Lamine Yamal",
+    "Nadia Comaneci"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original record based on the official source cited."
+  },
+  {
+   "id": "ca-2026-04-506",
+   "record_type": "article",
+   "headline": "Laura Cardoso takes first nine-wicket haul in T20I history",
+   "summary": "Brazil’s Laura Cardoso took 9 for 4 in three overs against Lesotho on 9 April 2026, becoming the first player, male or female, to take nine wickets in a T20 international.",
+   "explanation": "Brazil’s Laura Cardoso took 9 for 4 in three overs against Lesotho on 9 April 2026, becoming the first player, male or female, to take nine wickets in a T20 international.\n\nFigures: 9 for 4 in three overs Opponent: Lesotho, bowled out for 13 Brazil won by 189 runs after scoring 202 for 8 Previous T20I best: Sonam Yeshey’s 8 for 7\n\nFor examination purposes, candidates should note the date, the people and institutions involved and the headline figures, as these are the elements most often tested on this development.",
+   "key_facts": [
+    "Figures: 9 for 4 in three overs",
+    "Opponent: Lesotho, bowled out for 13",
+    "Brazil won by 189 runs after scoring 202 for 8",
+    "Previous T20I best: Sonam Yeshey’s 8 for 7"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "Brazil’s Laura Cardoso took 9 for 4 in three overs against Lesotho on 9 April 2026, becoming the first player, male or female, to take nine wickets in a T20 international."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Figures: 9 for 4 in three overs Opponent: Lesotho, bowled out for 13 Brazil won by 189 runs after scoring 202 for 8 Previous T20I best: Sonam Yeshey’s 8 for 7"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is a likely current-affairs topic for competitive examinations in 2026; the date, names and key figures above are the points most often asked."
+    }
+   ],
+   "category": "sports-current-affairs",
+   "subcategory": "Cricket records",
+   "topic": "T20I record",
+   "topic_slug": "t20i-record",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Likely to be asked in CSS, PMS, FPSC and other competitive examinations as a 2026 current-affairs topic; note the date, names and figures.",
+   "event_date": "2026-04-09",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.cricinfo.com/story/brazil-s-laura-cardoso-becomes-first-player-to-take-nine-for-in-a-t20i-1531101",
+   "source_links": [
+    {
+     "title": "ESPNcricinfo report",
+     "url": "https://www.cricinfo.com/story/brazil-s-laura-cardoso-becomes-first-player-to-take-nine-for-in-a-t20i-1531101"
+    },
+    {
+     "title": "Al Jazeera report",
+     "url": "https://www.aljazeera.com/amp/sports/2026/4/9/brazil-bowler-cardoso-takes-9-lesotho-wickets-in-record-breaking-t20-win"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [
+    "Laura Cardoso"
+   ],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  },
+  {
+   "id": "ca-2026-04-507",
+   "record_type": "article",
+   "headline": "Punjab Assembly sets 18 as minimum marriage age for both sexes",
+   "summary": "The Punjab Assembly passed the Child Marriage Restraint Bill 2026 on 27 April, fixing 18 as the minimum marriage age for boys and girls and making child marriage a cognisable, non-bailable offence.",
+   "explanation": "The Punjab Assembly passed the Child Marriage Restraint Bill 2026 on 27 April, fixing 18 as the minimum marriage age for boys and girls and making child marriage a cognisable, non-bailable offence.\n\nPassed on 27 April 2026 Minimum age 18 for both sexes, replacing 16 for women Adult marrying a child: 2-3 years and up to Rs500,000 fine Offence made cognisable, non-bailable and non-compoundable Child’s best interests made primary in proceedings\n\nFor examination purposes, candidates should note the date, the people and institutions involved and the headline figures, as these are the elements most often tested on this development.",
+   "key_facts": [
+    "Passed on 27 April 2026",
+    "Minimum age 18 for both sexes, replacing 16 for women",
+    "Adult marrying a child: 2-3 years and up to Rs500,000 fine",
+    "Offence made cognisable, non-bailable and non-compoundable",
+    "Child’s best interests made primary in proceedings"
+   ],
+   "sections": [
+    {
+     "heading": "What happened",
+     "body": "The Punjab Assembly passed the Child Marriage Restraint Bill 2026 on 27 April, fixing 18 as the minimum marriage age for boys and girls and making child marriage a cognisable, non-bailable offence."
+    },
+    {
+     "heading": "Key facts",
+     "body": "Passed on 27 April 2026 Minimum age 18 for both sexes, replacing 16 for women Adult marrying a child: 2-3 years and up to Rs500,000 fine Offence made cognisable, non-bailable and non-compoundable Child’s best interests made primary in proceedings"
+    },
+    {
+     "heading": "Why it matters",
+     "body": "The development is a likely current-affairs topic for competitive examinations in 2026; the date, names and key figures above are the points most often asked."
+    }
+   ],
+   "category": "pakistan-current-affairs",
+   "subcategory": "Legislation",
+   "topic": "Child marriage law",
+   "topic_slug": "child-marriage-law",
+   "subject_slug": "current-affairs",
+   "exam_relevance": "Likely to be asked in CSS, PMS, FPSC and other competitive examinations as a 2026 current-affairs topic; note the date, names and figures.",
+   "event_date": "2026-04-27",
+   "publication_date": "2026-12-18",
+   "updated_date": "2026-12-18",
+   "review_date": "2026-12-18",
+   "month": 4,
+   "year": 2026,
+   "source_url": "https://www.dawn.com/news/1995556",
+   "source_links": [
+    {
+     "title": "Dawn report",
+     "url": "https://www.dawn.com/news/1995556"
+    },
+    {
+     "title": "Geo News report",
+     "url": "https://www.geo.tv/latest/661929-punjab-assembly-passes-bill-banning-under-18-marriage-offenders-to-face-jail-fine"
+    }
+   ],
+   "verification_status": "L2_MULTI_SOURCE",
+   "original_or_authorized": "original",
+   "personalities": [],
+   "related_mcq_ids": [],
+   "related_one_liner_ids": [],
+   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+  }
+ ]
 }

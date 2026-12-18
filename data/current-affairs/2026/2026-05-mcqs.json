@@ -1488,7 +1488,7 @@
     "Minotaur"
    ],
    "answer_index": 0,
-   "explanation": "Sandra Wollner’s Everytime won the Un Certain Regard Prize; Elephants in the Fog took that section’s Jury Prize.",
+   "explanation": "Sandra Wollner\u2019s Everytime won the Un Certain Regard Prize; Elephants in the Fog took that section\u2019s Jury Prize.",
    "category": "awards-and-honours",
    "topic": "Cannes 2026",
    "month": 5,
@@ -1504,7 +1504,7 @@
   {
    "id": "ca-mcq-2026-05-939",
    "record_type": "mcq",
-   "question": "How was Bulgaria’s winning 516 points at Eurovision 2026 split?",
+   "question": "How was Bulgaria\u2019s winning 516 points at Eurovision 2026 split?",
    "options": [
     "204 jury and 312 televote",
     "312 jury and 204 televote",
@@ -1537,24 +1537,24 @@
    ],
    "answer_index": 1,
    "explanation": "Himanta Biswa Sarma was sworn in for a second term as Assam chief minister on 12 May 2026.",
-   "category": "world-politics",
+   "category": "international-current-affairs",
    "topic": "India state elections",
    "month": 5,
    "year": 2026,
    "event_date": "2026-05-12",
    "publication_date": "2026-05-12",
-   "source_url": "https://www.moneylife.in/article/3-cms-out-new-power-centres-rise-bjp-sweeps-bengal-retains-assam-congress-finds-solace-in-kerala/80377.html",
-   "verification_status": "L3_NEEDS_REVIEW",
+   "source_url": "https://www.thehindu.com/elections/assam-assembly/himanta-biswa-sarma-assam-cm-swearing-in-on-may-12-2026/article70968621.ece",
+   "verification_status": "L2_MULTI_SOURCE",
    "original_or_authorized": "original",
    "personalities": [
     "Himanta Biswa Sarma"
    ],
-   "source_note": "Original wording; facts checked against the linked source and corroborating reports."
+   "source_note": "Original wording; re-verified on 2026-12-18 against the linked source and corroborating reports."
   },
   {
    "id": "ca-mcq-2026-05-941",
    "record_type": "mcq",
-   "question": "Who was player of the match in Bangladesh’s Sylhet Test win over Pakistan in May 2026?",
+   "question": "Who was player of the match in Bangladesh\u2019s Sylhet Test win over Pakistan in May 2026?",
    "options": [
     "Mushfiqur Rahim",
     "Litton Das",
@@ -1588,7 +1588,7 @@
     "Abdul Qadir"
    ],
    "answer_index": 0,
-   "explanation": "Minhas’ 5 for 32 bettered Zakir Khan’s 4 for 19 against New Zealand in 1984 as Pakistan’s best ODI-debut figures.",
+   "explanation": "Minhas\u2019 5 for 32 bettered Zakir Khan\u2019s 4 for 19 against New Zealand in 1984 as Pakistan\u2019s best ODI-debut figures.",
    "category": "sports-current-affairs",
    "topic": "Arafat Minhas debut",
    "month": 5,
@@ -1607,7 +1607,7 @@
   {
    "id": "ca-mcq-2026-05-943",
    "record_type": "mcq",
-   "question": "Investor demand for Pakistan’s first Panda bond exceeded how much?",
+   "question": "Investor demand for Pakistan\u2019s first Panda bond exceeded how much?",
    "options": [
     "RMB3.5 billion",
     "RMB5.2 billion",

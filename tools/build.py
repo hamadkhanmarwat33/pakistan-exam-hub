@@ -5,6 +5,7 @@ import json, pathlib, html, re, datetime, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 BASE = "https://hamadkhanmarwat33.github.io/pakistan-exam-hub/"  # live canonical base (GitHub Pages); switch to pakistanexamhub.pages.dev if Cloudflare Pages is connected (see README)
+ANALYTICS_ID = "G-FMQC89J73N"  # GA4 Measurement ID; empty = no tracking
 SITE = "Pakistan Exam Hub"
 TAGLINE = "Competitive Exam Preparation"
 EMAIL = "hamadkhanmarwat33@gmail.com"
@@ -180,6 +181,11 @@ def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None,
               "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": t,
                                    "item": BASE + (u or path)} for i, (t, u) in enumerate(breadcrumbs)]}
         ld += '<script type="application/ld+json">' + json.dumps(bl) + "</script>"
+    ga = ""
+    if ANALYTICS_ID:
+        ga = ('<script async src="https://www.googletagmanager.com/gtag/js?id=' + ANALYTICS_ID + '"></script>'
+              '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}'
+              "gtag('js',new Date());gtag('config','" + ANALYTICS_ID + "',{anonymize_ip:true});</script>")
     scripts = "".join(f'<script src="{p}assets/{s}" defer></script>' for s in extra_scripts)
     doc = f'''<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
@@ -193,7 +199,7 @@ def page(path, title, desc, body, indexable=True, extra_scripts=(), jsonld=None,
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{BASE}{path}">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="{p}assets/style.css">{ld}</head>
+<link rel="stylesheet" href="{p}assets/style.css">{ld}{ga}</head>
 <body>{header(p)}{crumbs}<main id="main">{body}</main>{footer(p)}
 <script src="{p}assets/app.js" defer></script><script src="{p}assets/reader.js" defer></script><script src="{p}assets/listing.js" defer></script>{scripts}</body></html>'''
     out = ROOT / path
@@ -1730,11 +1736,12 @@ location.href="mailto:{EMAIL}?subject="+encodeURIComponent(f.subject.value)+"&bo
     page("contact.html", "Contact Pakistan Exam Hub", "Contact Pakistan Exam Hub by email for questions and content corrections.",
          body, breadcrumbs=[("Home", "index.html"), ("Contact Us", None)])
     trust_page("privacy-policy.html", "Privacy Policy | Pakistan Exam Hub",
-        "Privacy policy: no accounts, no personal data collection, browser-local storage for test history, and future advertising/cookies disclosure.",
+        "Privacy policy: no accounts, browser-local storage for test history, Google Analytics visit counting, and future advertising/cookies disclosure.",
         "Privacy Policy", "This policy explains what data Pakistan Exam Hub does and does not collect.",
         [("No accounts, no personal data collection", ["You can use every feature without creating an account. We do not ask for your name, CNIC, phone number or any personal information, and this static website has no server database collecting your data."]),
          ("Browser-local storage (localStorage)", ["Mock-test attempts, scores, bookmarks, incorrect-question collections, recently viewed notes and daily-challenge completion are stored only in your own browser using localStorage, so your dashboard can show your progress. This data never leaves your device, is not sent to us, and does not sync between devices. You can delete it at any time from the dashboard (“Delete all my local data”) or by clearing your browser data."]),
          ("Cookies and advertising", ["The site currently sets no advertising cookies and shows no advertisements; clearly labelled empty advertisement spaces are reserved in the layout. If Google AdSense or similar advertising is added in future, third-party vendors including Google may use cookies to serve ads based on prior visits, and this policy will be updated before ads go live. You will be able to opt out of personalised advertising through Google Ads Settings."]),
+         ("Analytics", ["We use Google Analytics 4 (free) to count visits and see which pages are read, so we can improve the site. It uses cookies and collects usage data such as pages viewed, approximate location and device type, with IP anonymisation enabled. We do not use it to identify you personally, and the site still has no accounts and no server database of your data. You can block analytics cookies in your browser settings."]),
          ("External links", ["Links to official commission websites and other external sites are provided for verification. We are not responsible for the privacy practices of external websites."]),
          ("Contact", [f'Privacy questions: <a href="mailto:{EMAIL}">{EMAIL}</a>.'])])
     trust_page("terms.html", "Terms and Conditions | Pakistan Exam Hub",
